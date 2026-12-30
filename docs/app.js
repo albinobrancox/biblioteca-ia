@@ -443,11 +443,41 @@ $('montar-prompt').addEventListener('input',()=>{
   montarDeb=setTimeout(()=>rodarLocal(false),250);
 });
 /* Copiar prompt: a IA escreve um prompt completo a partir da ideia +
-   ferramentas sugeridas. Cota/erro/Worker antigo: copia o fallback local. */
-async function copiarPromptGerado(){
-  if(montarPrompt.length<3||!montarSelecao.length)return;
-  const btn=/** @type {HTMLButtonElement} */($('montar-copy'));
-  btn.disabled=true;montarStatus('Gerando prompt com IA…');
+   ferramentas sugeridas. Cota/erro/Worker antigo: copia o fallback local.
+   A escrita na área de transferência começa ainda no clique (gesto do
+   usuário): ClipboardItem aceita a Promise do texto que a IA ainda vai
+   gerar. writeText depois do fetch perde o gesto e o navegador nega. */
+/** Última tentativa de cópia, síncrona. @param {string} texto @returns {boolean} */
+function copiarComTextarea(texto){
+  const ta=document.createElement('textarea');
+  ta.value=texto;ta.setAttribute('readonly','');
+  ta.style.position='fixed';ta.style.opacity='0';
+  document.body.append(ta);ta.select();
+  let ok=false;
+  try{ok=document.execCommand('copy');}catch{ok=false;}
+  ta.remove();
+  return ok;
+}
+/** @param {string} texto @returns {Promise<boolean>} */
+async function copiarTexto(texto){
+  try{await navigator.clipboard.writeText(texto);return true;}
+  catch{return copiarComTextarea(texto);}
+}
+/** Inicia a cópia dentro do gesto, antes de o texto existir.
+    @param {Promise<string>} promessaTexto @returns {Promise<boolean>} */
+function iniciarCopia(promessaTexto){
+  try{
+    if(navigator.clipboard&&navigator.clipboard.write&&typeof ClipboardItem!=='undefined'){
+      const item=new ClipboardItem({'text/plain':
+        promessaTexto.then(t=>new Blob([t],{type:'text/plain'}))});
+      return navigator.clipboard.write([item]).then(()=>true,
+        ()=>promessaTexto.then(copiarTexto));
+    }
+  }catch{/* cai para o caminho comum abaixo */}
+  return promessaTexto.then(copiarTexto);
+}
+/** @returns {Promise<{texto:string,aviso:string}>} */
+async function gerarTextoPrompt(){
   let texto='',aviso='';
   try{
     if(!IA_WORKER_URL)throw new Error('sem worker');
@@ -467,17 +497,35 @@ async function copiarPromptGerado(){
     texto=promptDaSelecao();
     if(!aviso)aviso='IA indisponível agora — prompt local copiado.';
   }
+  return {texto,aviso};
+}
+async function copiarPromptGerado(){
+  if(montarPrompt.length<3||!montarSelecao.length)return;
+  const btn=/** @type {HTMLButtonElement} */($('montar-copy'));
+  btn.disabled=true;montarStatus('Gerando prompt com IA…');
+  const resultado=gerarTextoPrompt();
+  /* Ainda dentro do clique: o navegador aceita a Promise do texto. */
+  const copia=iniciarCopia(resultado.then(r=>r.texto));
+  const {texto,aviso}=await resultado;
   $('montar-preview-texto').textContent=texto;
   $('montar-preview').hidden=false;
-  try{
-    await navigator.clipboard.writeText(texto);
+  if(await copia){
     montarStatus(aviso||'Prompt gerado e copiado. Cole no seu agente.');
-  }catch{
+  }else{
     /** @type {HTMLDetailsElement} */($('montar-preview')).open=true;
-    montarStatus((aviso?aviso+' ':'')+'Copiar automático falhou — copie da prévia abaixo.');
-  }finally{btn.disabled=false;}
+    montarStatus((aviso?aviso+' ':'')+'Copiar automático falhou — use o botão Copiar na prévia abaixo.');
+  }
+  btn.disabled=false;
 }
 $('montar-copy').addEventListener('click',copiarPromptGerado);
+/* Garantia manual: copiar direto da prévia, um clique, gesto fresco. */
+$('montar-preview-copy').addEventListener('click',async()=>{
+  const texto=$('montar-preview-texto').textContent||'';
+  if(!texto)return;
+  montarStatus(await copiarTexto(texto)
+    ?'Prompt copiado. Cole no seu agente.'
+    :'Não consegui copiar — selecione o texto da prévia e copie com Ctrl+C.');
+});
 /* Refinar com IA: chama o Worker (a chave/conta fica lá, nunca aqui).
    Sem Worker configurado ou com erro, a seleção local permanece. */
 async function refinarComIA(){
