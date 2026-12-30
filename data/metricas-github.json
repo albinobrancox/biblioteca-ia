@@ -5,6 +5,12 @@
     "estrelas": 123,
     "forks": 19
   },
+  "ACE-Music/ACE-Step-1.5": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:27:22Z",
+    "estrelas": 16988,
+    "forks": 2270
+  },
   "AUTOMATIC1111/stable-diffusion-webui": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T05:01:49Z",
@@ -35,6 +41,18 @@
     "estrelas": 7210,
     "forks": 749
   },
+  "Graphify-Labs/graphify": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:37:22Z",
+    "estrelas": 166723,
+    "forks": 16114
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:25:20Z",
+    "estrelas": 62191,
+    "forks": 5418
+  },
   "Leonxlnx/taste-skill": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T05:07:47Z",
@@ -46,6 +64,12 @@
     "atualizado_em": "2026-12-29T18:10:08Z",
     "estrelas": 1914,
     "forks": 301
+  },
+  "OpenMontageInc/OpenMontage": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:30:41Z",
+    "estrelas": 91952,
+    "forks": 12590
   },
   "PatrickJS/awesome-cursorrules": {
     "arquivado": false,
@@ -76,6 +100,18 @@
     "atualizado_em": "2026-12-30T04:59:08Z",
     "estrelas": 3713,
     "forks": 1226
+  },
+  "UXCentury/open-bone": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T13:55:58Z",
+    "estrelas": 102,
+    "forks": 19
+  },
+  "VoltAgent/awesome-design-md": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:37:28Z",
+    "estrelas": 149016,
+    "forks": 15777
   },
   "Wan-Video/Wan2.1": {
     "arquivado": false,
@@ -125,6 +161,18 @@
     "estrelas": 41504,
     "forks": 1150
   },
+  "awesomedata/awesome-public-datasets": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:46:46Z",
+    "estrelas": 81270,
+    "forks": 12037
+  },
+  "black-forest-labs/flux": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:52:08Z",
+    "estrelas": 26116,
+    "forks": 1947
+  },
   "crewAIInc/crewAI": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T02:46:57Z",
@@ -154,6 +202,12 @@
     "atualizado_em": "2026-12-30T03:55:48Z",
     "estrelas": 8101,
     "forks": 1052
+  },
+  "duckdb/duckdb": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:58:21Z",
+    "estrelas": 44646,
+    "forks": 4457
   },
   "dukeluo/awesome-awesome-ai": {
     "arquivado": false,
@@ -197,17 +251,35 @@
     "estrelas": 157588,
     "forks": 14124
   },
+  "gitleaks/gitleaks": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:19:37Z",
+    "estrelas": 32253,
+    "forks": 2530
+  },
   "google/adk-python": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T03:10:04Z",
     "estrelas": 22884,
     "forks": 4666
   },
+  "google/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:36:02Z",
+    "estrelas": 27964,
+    "forks": 2322
+  },
   "guardrails-ai/guardrails": {
     "arquivado": true,
     "atualizado_em": "2026-12-30T04:11:21Z",
     "estrelas": 7729,
     "forks": 778
+  },
+  "hexgrad/kokoro": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:25:43Z",
+    "estrelas": 11240,
+    "forks": 1320
   },
   "heygen-com/hyperframes": {
     "arquivado": false,
@@ -292,6 +364,12 @@
     "atualizado_em": "2026-12-30T05:06:34Z",
     "estrelas": 71154,
     "forks": 8539
+  },
+  "meta/astryx": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:35:42Z",
+    "estrelas": 38283,
+    "forks": 2919
   },
   "michalsnik/aos": {
     "arquivado": false,
@@ -395,6 +473,12 @@
     "estrelas": 133204,
     "forks": 8159
   },
+  "pixijs/pixijs": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:41:21Z",
+    "estrelas": 49401,
+    "forks": 5297
+  },
   "pmndrs/react-three-fiber": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T04:39:26Z",
@@ -443,6 +527,18 @@
     "estrelas": 53415,
     "forks": 8965
   },
+  "shoelace-style/webawesome": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-26T20:31:07Z",
+    "estrelas": 1431,
+    "forks": 228
+  },
+  "sindresorhus/awesome": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:36:47Z",
+    "estrelas": 561018,
+    "forks": 39429
+  },
   "skillmatic-ai/awesome-agent-skills": {
     "arquivado": false,
     "atualizado_em": "2026-12-29T00:39:23Z",
@@ -490,5 +586,17 @@
     "atualizado_em": "2026-12-30T04:54:35Z",
     "estrelas": 28799,
     "forks": 6126
+  },
+  "webpro-nl/knip": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T00:27:45Z",
+    "estrelas": 12928,
+    "forks": 657
+  },
+  "xinntao/Real-ESRGAN": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:34:04Z",
+    "estrelas": 38504,
+    "forks": 4664
   }
 }

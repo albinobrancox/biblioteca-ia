@@ -456,16 +456,18 @@
    "como_integrar": "Índice/link",
    "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 82,
-   "faixa": "sólido",
+   "estrelas": 81270,
+   "forks": 12037,
+   "ultimo_push": "2026-12-30T06:46:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 90,
+   "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 41.7,
+    "forks": 13.0,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "api",
@@ -508,6 +510,39 @@
     "imagem"
    ],
    "autor": "microsoft",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "duckdb-duckdb",
+   "nome": "duckdb/duckdb",
+   "url": "https://github.com/duckdb/duckdb",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Banco analítico SQL embutido que consulta CSV/Parquet/JSON direto, sem servidor; agentes analisam arquivos e dados locais",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (sem edição enterprise); extensões comunitárias têm licenças próprias",
+   "como_integrar": "pip install duckdb (ou CLI/Wasm/Node); SQL direto sobre arquivos",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 44646,
+   "forks": 4457,
+   "ultimo_push": "2026-12-30T06:58:21Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 91,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.5,
+    "forks": 11.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "duckdb",
    "verificado_em": "2026-12-30"
   }
  ]

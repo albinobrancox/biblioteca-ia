@@ -361,16 +361,18 @@
    "como_integrar": "CLI/pre-commit/CI",
    "sinalizacao": "✅ MIT (CLI); ⚠️ checar Action",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 76,
+   "estrelas": 32253,
+   "forks": 2530,
+   "ultimo_push": "2026-12-30T07:19:37Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 83,
    "faixa": "sólido",
    "score_detalhe": {
+    "estrelas": 38.3,
+    "forks": 10.9,
+    "atividade": 15.0,
     "licenca": 9.0,
-    "integracao": 10.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 10.0
    },
    "tags": [
     "qualidade"
@@ -591,6 +593,39 @@
     "qualidade"
    ],
    "autor": "oxc-project",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "webpro-nl-knip",
+   "nome": "webpro-nl/knip",
+   "url": "https://github.com/webpro-nl/knip",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Acha arquivos, exports e dependências não usados (e não declarados) em projetos JS/TS: limpa o código morto que agentes deixam; tem servidor MCP oficial",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "ISC",
+   "como_integrar": "npm init @knip/config e rodar no CI; revisar antes de usar --fix",
+   "sinalizacao": "✅ Código aberto — ISC",
+   "rea": false,
+   "estrelas": 12928,
+   "forks": 657,
+   "ultimo_push": "2026-12-30T00:27:45Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.9,
+    "forks": 9.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "qualidade"
+   ],
+   "autor": "webpro-nl",
    "verificado_em": "2026-12-30"
   }
  ]

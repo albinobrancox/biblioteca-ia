@@ -5,6 +5,12 @@
    "0ex-more-awesome"
   ]
  },
+ "ACE-Music": {
+  "count": 1,
+  "ids": [
+   "ace-music-ace-step-1-5"
+  ]
+ },
  "AUTOMATIC1111": {
   "count": 1,
   "ids": [
@@ -35,6 +41,18 @@
    "lighthouse-lighthouse-ci"
   ]
  },
+ "Graphify-Labs": {
+  "count": 1,
+  "ids": [
+   "graphify-labs-graphify"
+  ]
+ },
+ "K-Dense-AI": {
+  "count": 1,
+  "ids": [
+   "k-dense-ai-scientific-agent-skills"
+  ]
+ },
  "Leonxlnx": {
   "count": 1,
   "ids": [
@@ -57,6 +75,12 @@
   "count": 1,
   "ids": [
    "opencut"
+  ]
+ },
+ "OpenMontageInc": {
+  "count": 1,
+  "ids": [
+   "openmontageinc-openmontage"
   ]
  },
  "PatrickJS": {
@@ -87,6 +111,12 @@
   "count": 1,
   "ids": [
    "inspect-ai"
+  ]
+ },
+ "UXCentury": {
+  "count": 1,
+  "ids": [
+   "uxcentury-open-bone"
   ]
  },
  "VoltAgent": {
@@ -324,6 +354,12 @@
    "dribbble-behance"
   ]
  },
+ "duckdb": {
+  "count": 1,
+  "ids": [
+   "duckdb-duckdb"
+  ]
+ },
  "dukeluo": {
   "count": 1,
   "ids": [
@@ -371,6 +407,12 @@
   "ids": [
    "material-symbols",
    "google-fonts"
+  ]
+ },
+ "fontshare.com": {
+  "count": 1,
+  "ids": [
+   "fontshare"
   ]
  },
  "fontsource.org": {
@@ -423,8 +465,9 @@
   ]
  },
  "google": {
-  "count": 1,
+  "count": 2,
   "ids": [
+   "google-skills",
    "google-adk"
   ]
  },
@@ -597,6 +640,12 @@
   "count": 1,
   "ids": [
    "mem0"
+  ]
+ },
+ "meta": {
+  "count": 1,
+  "ids": [
+   "meta-astryx"
   ]
  },
  "metmuseum.org": {
@@ -772,6 +821,12 @@
    "pixabay"
   ]
  },
+ "pixijs": {
+  "count": 1,
+  "ids": [
+   "pixijs-pixijs"
+  ]
+ },
  "playwright.dev": {
   "count": 1,
   "ids": [
@@ -926,6 +981,12 @@
   "count": 1,
   "ids": [
    "shadertoy"
+  ]
+ },
+ "shoelace-style": {
+  "count": 1,
+  "ids": [
+   "shoelace-style-webawesome"
   ]
  },
  "shotstack.io": {
@@ -1108,6 +1169,12 @@
   "count": 1,
   "ids": [
    "wcag-wai-aria-authoring-practices"
+  ]
+ },
+ "webpro-nl": {
+  "count": 1,
+  "ids": [
+   "webpro-nl-knip"
   ]
  },
  "xinntao": {

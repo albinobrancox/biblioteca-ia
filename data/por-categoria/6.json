@@ -700,6 +700,37 @@
    ],
    "autor": "iconify",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "fontshare",
+   "nome": "Fontshare",
+   "url": "https://www.fontshare.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Banco de fontes da Indian Type Foundry com famílias variáveis de personalidade forte; alternativa de tipografia ao Google Fonts p/ fugir do visual padrão",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Varia por família: “Open Source” sob SIL OFL; “Closed Source” sob ITF Free Font License (uso comercial e self-host ok; proibido modificar, redistribuir o arquivo ou oferecer como fonte selecionável a terceiros)",
+   "como_integrar": "Baixar a família ou usar API/@font-face com self-host no projeto próprio",
+   "sinalizacao": "⚠️ Licença varia por família (SIL OFL × ITF FFL) — conferir o selo da família antes de usar/redistribuir",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "api",
+    "fontes"
+   ],
+   "autor": "fontshare.com",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

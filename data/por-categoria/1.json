@@ -967,6 +967,72 @@
    ],
    "autor": "ChromeDevTools",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "google-skills",
+   "nome": "google/skills",
+   "url": "https://github.com/google/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais do Google p/ Google Cloud/Gemini (GKE, BigQuery, IAM, agentes), com plugins que combinam skills + MCP",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx skills add google/skills só com as skills necessárias; revisar antes de instalar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 27964,
+   "forks": 2322,
+   "ultimo_push": "2026-12-30T07:36:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.8,
+    "forks": 10.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "google",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "k-dense-ai-scientific-agent-skills",
+   "nome": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "177 skills científicas validadas (bioinformática, química, medicina, dados, 100+ bases) p/ agente assistente de pesquisa",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repositório; cada skill declara licença própria no SKILL.md, podendo diferir e ter termos extras",
+   "como_integrar": "npx skills add K-Dense-AI/scientific-agent-skills só nas categorias usadas; revisar scripts antes",
+   "sinalizacao": "⚠️ MIT no repo; conferir a licença de cada skill antes de usar/redistribuir",
+   "rea": false,
+   "estrelas": 62191,
+   "forks": 5418,
+   "ultimo_push": "2026-12-30T07:25:20Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 40.7,
+    "forks": 11.9,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "dados",
+    "skills"
+   ],
+   "autor": "K-Dense-AI",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

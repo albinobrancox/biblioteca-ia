@@ -845,6 +845,40 @@
    ],
    "autor": "e2b-dev",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "graphify-labs-graphify",
+   "nome": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Converte codebase + docs/PDFs em grafo de conhecimento consultável localmente (AST via tree-sitter, sem vector store): contexto estrutural reutilizável p/ agentes, com skill/MCP",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 declarada no pyproject.toml/LICENSE; o pacote também distribui um LICENSE-MIT sem escopo explícito por arquivo",
+   "como_integrar": "uv tool install graphifyy && graphify install (PyPI com “yy”); revisar antes de usar",
+   "sinalizacao": "⚠️ Tratar como Apache-2.0; conferir o escopo do LICENSE-MIT adicional antes de redistribuir",
+   "rea": false,
+   "estrelas": 166723,
+   "forks": 16114,
+   "ultimo_push": "2026-12-30T07:37:22Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 44.3,
+    "forks": 13.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "documentacao",
+    "mcp",
+    "skills"
+   ],
+   "autor": "Graphify-Labs",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

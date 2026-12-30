@@ -53,7 +53,7 @@ Agentes com acesso ao servidor MCP oficial do GitHub podem ler este repositório
 - **REA** — item não aberto ou restritivo, sinalizado como candidato a estudo com o [REA — Reverse Engineer Anything](https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria, sempre dentro da lei e dos termos aplicáveis. Não copiar código, assets ou conteúdo protegido sem permissão.
 - ⚠️ **Verificar** — licença confirmada como variável por item/arquivo/pasta/pacote ou parcial (ex.: acervos como Openverse/Freesound, pastas enterprise); conferir o item específico antes de qualquer cópia ou integração.
 
-Totais do catálogo (verificação de licenças em 2026-12-30): **205 recursos** — 139 ✅ código aberto, 49 REA e 17 ⚠️ verificar por item.
+Totais do catálogo (verificação de licenças em 2026-12-30): **217 recursos** — 146 ✅ código aberto, 50 REA e 21 ⚠️ verificar por item.
 
 ## v2: pontuação, playbooks e MCP
 

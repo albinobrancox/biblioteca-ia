@@ -48,7 +48,7 @@ URLs brutas públicas (sem login nem chave):
 - ✅ **Código aberto:** pode reutilizar seguindo a licença do item (manter aviso de licença, atribuição e copyleft quando exigidos).
 - **REA:** item não aberto/restritivo. Não copie código, assets ou conteúdo protegido. Quando fizer sentido e for lícito/autorizado, use o REA (https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria; caso contrário, use apenas como referência/inspiração, via API oficial ou com licença paga.
 - ⚠️ **Verificar:** a licença foi confirmada como variável por item/arquivo/pasta/pacote ou parcial (acervos como Openverse/Freesound/Hugging Face, skills por pasta, pastas `ee/` enterprise). Confira a licença do item específico que você vai usar antes de copiar ou integrar; não presuma a licença do acervo inteiro.
-- Totais atuais do catálogo: 205 recursos — 138 ✅, 49 REA, 17 ⚠️ (licenças conferidas na fonte oficial em 2026-12-30).
+- Totais atuais do catálogo: 217 recursos — 146 ✅, 50 REA, 21 ⚠️ (licenças conferidas na fonte oficial em 2026-12-30).
 - Skills e servidores MCP executam código: leia o `SKILL.md`, os scripts e as permissões antes de instalar ou recomendar.
 - Em modelos de IA, a licença dos pesos pode diferir da licença do código; confira o checkpoint exato.
 - Nunca exponha chaves de API, tokens, senhas ou dados pessoais em código, commits ou respostas. Este acervo não contém segredos e nenhum segredo deve ser adicionado a ele.

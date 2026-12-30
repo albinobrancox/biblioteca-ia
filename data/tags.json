@@ -1,6 +1,6 @@
 {
  "agentes": {
-  "count": 60,
+  "count": 68,
   "ids": [
    "agents-md",
    "llms-txt",
@@ -31,6 +31,8 @@
    "github-mcp-registry-docker-mcp-catalog",
    "vercel-labs-skills",
    "chromedevtools-chrome-devtools-mcp",
+   "google-skills",
+   "k-dense-ai-scientific-agent-skills",
    "langgraph",
    "langchain",
    "crewai",
@@ -58,14 +60,20 @@
    "github-spec-kit",
    "a2aproject-a2a",
    "e2b-dev-e2b",
+   "graphify-labs-graphify",
+   "meta-astryx",
+   "uxcentury-open-bone",
    "hyperframes",
    "openfilm",
+   "openmontageinc-openmontage",
+   "duckdb-duckdb",
+   "webpro-nl-knip",
    "voltagent-awesome-design-md",
    "vostoklabs-ui-catalogue"
   ]
  },
  "animacao": {
-  "count": 41,
+  "count": 44,
   "ids": [
    "pbakaus-impeccable",
    "magic-ui",
@@ -89,6 +97,8 @@
    "lygia",
    "gsap-demos-showcase",
    "paper-shaders",
+   "pixijs-pixijs",
+   "uxcentury-open-bone",
    "hyperframes",
    "motion-canvas",
    "revideo",
@@ -105,13 +115,14 @@
    "losslesscut",
    "shotstack-creatomate-json2video",
    "openfilm",
+   "openmontageinc-openmontage",
    "storyset",
    "godly-recent",
    "vostoklabs-ui-catalogue"
   ]
  },
  "skills": {
-  "count": 31,
+  "count": 34,
   "ids": [
    "agents-md",
    "llms-txt",
@@ -142,12 +153,15 @@
    "github-mcp-registry-docker-mcp-catalog",
    "vercel-labs-skills",
    "chromedevtools-chrome-devtools-mcp",
+   "google-skills",
+   "k-dense-ai-scientific-agent-skills",
+   "graphify-labs-graphify",
    "openfilm",
    "fluyeporlaweb-awesome-design-stack"
   ]
  },
  "curadoria": {
-  "count": 31,
+  "count": 32,
   "ids": [
    "nextlevelbuilder-ui-ux-pro-max-skill",
    "voltagent-awesome-agent-skills",
@@ -159,6 +173,7 @@
    "punkpeye-awesome-mcp-servers",
    "github-mcp-registry-docker-mcp-catalog",
    "smolagents",
+   "shoelace-style-webawesome",
    "gsap-demos-showcase",
    "public-apis-public-apis",
    "dados-gov-br",
@@ -182,8 +197,44 @@
    "vostoklabs-ui-catalogue"
   ]
  },
+ "api": {
+  "count": 31,
+  "ids": [
+   "official-mcp-registry",
+   "context7-upstash-context7",
+   "mcp-brasil-mcp-brasil",
+   "lottiefiles",
+   "shotstack-creatomate-json2video",
+   "unsplash",
+   "pexels",
+   "pixabay",
+   "openverse",
+   "wikimedia-commons",
+   "iconify",
+   "fontshare",
+   "midjourney-runway-elevenlabs-suno-referencia",
+   "ace-music-ace-step-1-5",
+   "public-apis-public-apis",
+   "brasilapi",
+   "ibge-servico-de-dados",
+   "banco-central-dados-abertos-sgs",
+   "dados-gov-br",
+   "viacep",
+   "openstreetmap-nominatim",
+   "open-meteo",
+   "open-library-gutendex",
+   "met-museum-open-access-art-institute-of-chicago",
+   "jsonplaceholder",
+   "coingecko",
+   "hugging-face-hub-datasets",
+   "kaggle-datasets",
+   "awesome-public-datasets",
+   "markitdown",
+   "duckdb-duckdb"
+  ]
+ },
  "ia-generativa": {
-  "count": 29,
+  "count": 30,
   "ids": [
    "pbakaus-impeccable",
    "langchain",
@@ -212,45 +263,13 @@
    "gfpgan",
    "midjourney-runway-elevenlabs-suno-referencia",
    "qwen3-tts",
+   "ace-music-ace-step-1-5",
    "hugging-face-hub-datasets",
-   "markitdown"
-  ]
- },
- "api": {
-  "count": 28,
-  "ids": [
-   "official-mcp-registry",
-   "context7-upstash-context7",
-   "mcp-brasil-mcp-brasil",
-   "lottiefiles",
-   "shotstack-creatomate-json2video",
-   "unsplash",
-   "pexels",
-   "pixabay",
-   "openverse",
-   "wikimedia-commons",
-   "iconify",
-   "midjourney-runway-elevenlabs-suno-referencia",
-   "public-apis-public-apis",
-   "brasilapi",
-   "ibge-servico-de-dados",
-   "banco-central-dados-abertos-sgs",
-   "dados-gov-br",
-   "viacep",
-   "openstreetmap-nominatim",
-   "open-meteo",
-   "open-library-gutendex",
-   "met-museum-open-access-art-institute-of-chicago",
-   "jsonplaceholder",
-   "coingecko",
-   "hugging-face-hub-datasets",
-   "kaggle-datasets",
-   "awesome-public-datasets",
    "markitdown"
   ]
  },
  "video": {
-  "count": 27,
+  "count": 29,
   "ids": [
    "leonxlnx-taste-skill",
    "tt-a1i-archify",
@@ -270,6 +289,7 @@
    "losslesscut",
    "shotstack-creatomate-json2video",
    "openfilm",
+   "openmontageinc-openmontage",
    "pexels",
    "pixabay",
    "comfyui",
@@ -278,11 +298,12 @@
    "hunyuanvideo-tencent",
    "real-esrgan",
    "midjourney-runway-elevenlabs-suno-referencia",
+   "ace-music-ace-step-1-5",
    "vostoklabs-ui-catalogue"
   ]
  },
  "qualidade": {
-  "count": 24,
+  "count": 25,
   "ids": [
    "mattpocock-skills",
    "obra-superpowers",
@@ -307,13 +328,15 @@
    "dependabot-github",
    "docusaurus",
    "wcag-wai-aria-authoring-practices",
-   "oxc-oxlint-oxfmt"
+   "oxc-oxlint-oxfmt",
+   "webpro-nl-knip"
   ]
  },
  "dados": {
-  "count": 19,
+  "count": 21,
   "ids": [
    "chromedevtools-chrome-devtools-mcp",
+   "k-dense-ai-scientific-agent-skills",
    "llamaindex",
    "ant-design",
    "public-apis-public-apis",
@@ -331,7 +354,54 @@
    "hugging-face-hub-datasets",
    "kaggle-datasets",
    "awesome-public-datasets",
-   "markitdown"
+   "markitdown",
+   "duckdb-duckdb"
+  ]
+ },
+ "mcp": {
+  "count": 18,
+  "ids": [
+   "anthropics-skills",
+   "morluto-rea",
+   "official-mcp-registry",
+   "punkpeye-awesome-mcp-servers",
+   "context7-upstash-context7",
+   "microsoft-playwright-mcp",
+   "github-github-mcp-server",
+   "mcp-brasil-mcp-brasil",
+   "github-mcp-registry-docker-mcp-catalog",
+   "chromedevtools-chrome-devtools-mcp",
+   "google-skills",
+   "openai-agents-sdk",
+   "a2aproject-a2a",
+   "graphify-labs-graphify",
+   "shadcn-ui",
+   "uxcentury-open-bone",
+   "openfilm",
+   "webpro-nl-knip"
+  ]
+ },
+ "design-system": {
+  "count": 18,
+  "ids": [
+   "nextlevelbuilder-ui-ux-pro-max-skill",
+   "shadcn-ui",
+   "ant-design",
+   "mantine",
+   "chakra-ui",
+   "magic-ui",
+   "react-bits",
+   "aceternity-ui",
+   "bootstrap",
+   "daisyui",
+   "storybook",
+   "base-ui",
+   "meta-astryx",
+   "shoelace-style-webawesome",
+   "remocn",
+   "iconify",
+   "vitest",
+   "storybook-2"
   ]
  },
  "imagem": {
@@ -357,48 +427,8 @@
    "vostoklabs-ui-catalogue"
   ]
  },
- "design-system": {
-  "count": 16,
-  "ids": [
-   "nextlevelbuilder-ui-ux-pro-max-skill",
-   "shadcn-ui",
-   "ant-design",
-   "mantine",
-   "chakra-ui",
-   "magic-ui",
-   "react-bits",
-   "aceternity-ui",
-   "bootstrap",
-   "daisyui",
-   "storybook",
-   "base-ui",
-   "remocn",
-   "iconify",
-   "vitest",
-   "storybook-2"
-  ]
- },
- "mcp": {
-  "count": 14,
-  "ids": [
-   "anthropics-skills",
-   "morluto-rea",
-   "official-mcp-registry",
-   "punkpeye-awesome-mcp-servers",
-   "context7-upstash-context7",
-   "microsoft-playwright-mcp",
-   "github-github-mcp-server",
-   "mcp-brasil-mcp-brasil",
-   "github-mcp-registry-docker-mcp-catalog",
-   "chromedevtools-chrome-devtools-mcp",
-   "openai-agents-sdk",
-   "a2aproject-a2a",
-   "shadcn-ui",
-   "openfilm"
-  ]
- },
  "css": {
-  "count": 13,
+  "count": 15,
   "ids": [
    "shadcn-ui",
    "tailwind-css",
@@ -406,6 +436,8 @@
    "bootstrap",
    "daisyui",
    "base-ui",
+   "meta-astryx",
+   "shoelace-style-webawesome",
    "codepen",
    "animate-css",
    "hyperframes",
@@ -416,7 +448,7 @@
   ]
  },
  "react": {
-  "count": 12,
+  "count": 13,
   "ids": [
    "shadcn-ui",
    "material-ui-mui",
@@ -424,6 +456,7 @@
    "react-bits",
    "recharts",
    "base-ui",
+   "meta-astryx",
    "motion",
    "react-three-fiber-drei",
    "react-spring",
@@ -433,7 +466,7 @@
   ]
  },
  "audio": {
-  "count": 12,
+  "count": 13,
   "ids": [
    "kenney",
    "pixabay",
@@ -446,6 +479,7 @@
    "musicgen-audiocraft-meta",
    "midjourney-runway-elevenlabs-suno-referencia",
    "qwen3-tts",
+   "ace-music-ace-step-1-5",
    "markitdown"
   ]
  },
@@ -464,26 +498,40 @@
   ]
  },
  "3d": {
-  "count": 7,
+  "count": 8,
   "ids": [
    "three-js-exemplos",
    "react-three-fiber-drei",
    "codrops",
    "vanta-js",
+   "pixijs-pixijs",
    "kenney",
    "poly-haven",
    "quaternius"
   ]
  },
+ "documentacao": {
+  "count": 7,
+  "ids": [
+   "llms-txt",
+   "context7-upstash-context7",
+   "graphify-labs-graphify",
+   "storybook",
+   "meta-astryx",
+   "storybook-2",
+   "docusaurus"
+  ]
+ },
  "fontes": {
-  "count": 6,
+  "count": 7,
   "ids": [
    "nextlevelbuilder-ui-ux-pro-max-skill",
    "leonxlnx-taste-skill",
    "tt-a1i-archify",
    "codrops",
    "kenney",
-   "fontsource"
+   "fontsource",
+   "fontshare"
   ]
  },
  "acessibilidade": {
@@ -497,14 +545,14 @@
    "wcag-wai-aria-authoring-practices"
   ]
  },
- "documentacao": {
+ "prompts": {
   "count": 5,
   "ids": [
-   "llms-txt",
-   "context7-upstash-context7",
-   "storybook",
-   "storybook-2",
-   "docusaurus"
+   "prompts-chat",
+   "fabric",
+   "langfuse",
+   "promptfoo",
+   "openmontageinc-openmontage"
   ]
  },
  "scroll": {
@@ -534,15 +582,6 @@
    "magic-ui",
    "aceternity-ui",
    "land-book-lapa-ninja"
-  ]
- },
- "prompts": {
-  "count": 4,
-  "ids": [
-   "prompts-chat",
-   "fabric",
-   "langfuse",
-   "promptfoo"
   ]
  },
  "vue": {

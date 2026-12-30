@@ -594,6 +594,71 @@
    ],
    "autor": "shaders.paper.design",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "pixijs-pixijs",
+   "nome": "pixijs/pixijs",
+   "url": "https://github.com/pixijs/pixijs",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Renderer 2D WebGL/WebGPU consolidado p/ animação e cenas interativas densas (sprites, partículas, filtros, máscaras, texto) além do DOM",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install pixi.js",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 49401,
+   "forks": 5297,
+   "ultimo_push": "2026-12-30T06:41:21Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.9,
+    "forks": 11.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "pixijs",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "uxcentury-open-bone",
+   "nome": "UXCentury/open-bone",
+   "url": "https://github.com/UXCentury/open-bone",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação esquelética 2D aberta (rigging tipo Spine + state machines tipo Rive) com editor, runtimes web/nativos e servidor MCP p/ o agente animar; nicho promissor, ainda jovem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT em todo o repositório (editor, runtime e MCP); arte/sons dos exemplos têm licenças próprias de terceiros",
+   "como_integrar": "npm install @openbone/player; MCP npx -y @openbone/mcp revisando antes; não reutilizar assets de exemplo sem conferir",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 102,
+   "forks": 19,
+   "ultimo_push": "2026-12-29T13:55:58Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 61,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 17.1,
+    "forks": 4.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "UXCentury",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

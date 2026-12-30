@@ -14,16 +14,18 @@
    "como_integrar": "Índice/link",
    "sinalizacao": "✅ Código aberto — CC0/domínio público",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 82,
-   "faixa": "sólido",
+   "estrelas": 561018,
+   "forks": 39429,
+   "ultimo_push": "2026-12-30T07:36:47Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 95,
+   "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 45,
+    "forks": 14.7,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "curadoria"
@@ -408,16 +410,18 @@
    "como_integrar": "Referência; não reproduzir identidade alheia",
    "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 58,
-   "faixa": "nicho",
+   "estrelas": 149016,
+   "forks": 15777,
+   "ultimo_push": "2026-12-30T07:37:28Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 87,
+   "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 43.9,
+    "forks": 13.4,
+    "atividade": 15.0,
     "licenca": 9.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "agentes",

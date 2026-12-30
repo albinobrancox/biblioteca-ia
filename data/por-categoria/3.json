@@ -583,6 +583,74 @@
    ],
    "autor": "base-ui.com",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "meta-astryx",
+   "nome": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design system React da Meta em beta: 150+ componentes acessíveis, temas por CSS vars, templates e CLI/docs pensados p/ agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (beta: API pode mudar)",
+   "como_integrar": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex + CLI init (React 19+); fixar versão",
+   "sinalizacao": "✅ Código aberto — MIT (beta)",
+   "rea": false,
+   "estrelas": 38283,
+   "forks": 2919,
+   "ultimo_push": "2026-12-30T07:35:42Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.9,
+    "forks": 11.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "meta",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "shoelace-style-webawesome",
+   "nome": "shoelace-style/webawesome",
+   "url": "https://github.com/shoelace-style/webawesome",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Sucessor do Shoelace: componentes Web Components (Lit) agnósticos de framework, com temas/utilitários CSS",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Core MIT; componentes/temas Pro sob licença comercial separada, sem redistribuir assets Pro a não-assinantes",
+   "como_integrar": "npm install @awesome.me/webawesome ou CDN, só o Core",
+   "sinalizacao": "⚠️ Parcial — Core MIT; Pro só com assinatura/licença comercial",
+   "rea": false,
+   "estrelas": 1431,
+   "forks": 228,
+   "ultimo_push": "2026-12-26T20:31:07Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 68,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 26.8,
+    "forks": 7.5,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "css",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "shoelace-style",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

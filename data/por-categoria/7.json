@@ -142,16 +142,18 @@
    "como_integrar": "Pesos via HF/ComfyUI",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 88,
+   "estrelas": 26116,
+   "forks": 1947,
+   "ultimo_push": "2026-12-30T04:52:08Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 85,
    "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 37.5,
+    "forks": 10.5,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
@@ -392,16 +394,18 @@
    "como_integrar": "Dependência/pesos",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 88,
-   "faixa": "destaque",
+   "estrelas": 11240,
+   "forks": 1320,
+   "ultimo_push": "2026-12-30T07:25:43Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
    "score_detalhe": {
+    "estrelas": 34.4,
+    "forks": 10.0,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 7.0
    },
    "tags": [
     "audio",
@@ -548,16 +552,18 @@
    "como_integrar": "Dependência/pesos",
    "sinalizacao": "✅ Código aberto — BSD-3-Clause",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
+   "estrelas": 38504,
+   "forks": 4664,
+   "ultimo_push": "2026-12-30T07:34:04Z",
+   "metricas_coletadas_em": "2026-12-30",
    "score": 88,
    "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 38.9,
+    "forks": 11.7,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
@@ -662,6 +668,40 @@
     "ia-generativa"
    ],
    "autor": "QwenLM",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "ace-music-ace-step-1-5",
+   "nome": "ACE-Music/ACE-Step-1.5",
+   "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo local de geração de música completa (letra + estilo, 50+ idiomas, até 10 min) em hardware de consumo; trilha/tema p/ vídeo de produto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e no checkpoint oficial ACE-Music/Ace-Step1.5 (model card declara uso comercial das músicas geradas); LMs derivam de Qwen3 — conferir o componente escolhido",
+   "como_integrar": "CLI/API/Gradio do repo ou pesos via Hugging Face",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "estrelas": 16988,
+   "forks": 2270,
+   "ultimo_push": "2026-12-30T07:27:22Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 87,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.9,
+    "forks": 10.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "ACE-Music",
    "verificado_em": "2026-12-30"
   }
  ]

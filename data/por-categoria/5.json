@@ -512,6 +512,40 @@
    ],
    "autor": "openfilm",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "openmontageinc-openmontage",
+   "nome": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Sistema de produção de vídeo dirigido por agente de código: pesquisa, roteiro, assets, edição, legenda e render final a partir de prompt",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft de rede: serviço hospedado modificado exige abrir o código); provedores pagos opcionais de imagem/vídeo/voz têm termos próprios",
+   "como_integrar": "Clonar e operar via agente de código local (Python/FFmpeg/Node); revisar pipeline e chaves antes de usar",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "estrelas": 91952,
+   "forks": 12590,
+   "ultimo_push": "2026-12-30T07:30:41Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 95,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.1,
+    "forks": 13.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "prompts",
+    "video"
+   ],
+   "autor": "OpenMontageInc",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

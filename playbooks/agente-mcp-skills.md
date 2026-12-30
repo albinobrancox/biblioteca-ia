@@ -10,7 +10,7 @@ Objetivo: agente de código/produto com ferramentas reais e processo confiável.
 - Descoberta: [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT, lista) e o MCP desta biblioteca (`mcp/`).
 
 ## Alternativa de estilo diferente
-Leve e direto: [smolagents](https://github.com/huggingface/smolagents) (Apache-2.0) ou [Pydantic AI](https://github.com/pydantic/pydantic-ai) (MIT). Curinga: [Mcp-Brasil](https://github.com/Mcp-Brasil/mcp-brasil) (MIT) para dados brasileiros.
+Leve e direto: [smolagents](https://github.com/huggingface/smolagents) (Apache-2.0) ou [Pydantic AI](https://github.com/pydantic/pydantic-ai) (MIT). Curinga: [Mcp-Brasil](https://github.com/Mcp-Brasil/mcp-brasil) (MIT) para dados brasileiros. Contexto estrutural do codebase: [Graphify](https://github.com/Graphify-Labs/graphify) (Apache-2.0, conferir LICENSE-MIT adicional).
 
 ## Passos
 1. Liste as ferramentas mínimas; cada MCP é código executando — leia antes de instalar.

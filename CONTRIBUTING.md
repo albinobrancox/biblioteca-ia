@@ -15,3 +15,13 @@ Poucas regras, todas obrigatórias:
    `python3 scripts/build_catalogo.py` e `python3 scripts/validar.py`.
 7. **Remoção/correção:** se você é autor de algo catalogado e quer correção
    ou remoção, abra uma issue no repositório.
+
+## Interface (TypeScript gradual, sem build)
+
+O JS da interface vive em `docs/app.js` com tipos via JSDoc (`// @ts-check`).
+O navegador roda o arquivo direto — nenhuma etapa de build na publicação.
+Antes de publicar mudança na interface, confira os tipos:
+
+    npx -y -p typescript tsc -p jsconfig.json
+
+A checagem é estrita (`strict` + `checkJs`); erro de tipo bloqueia a publicação.

@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 205,
+  "total": 217,
   "categorias": [
     {
       "id": 1,
@@ -1021,6 +1021,72 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "google-skills",
+      "nome": "google/skills",
+      "url": "https://github.com/google/skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skills oficiais do Google p/ Google Cloud/Gemini (GKE, BigQuery, IAM, agentes), com plugins que combinam skills + MCP",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npx skills add google/skills só com as skills necessárias; revisar antes de instalar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 27964,
+      "forks": 2322,
+      "ultimo_push": "2026-12-30T07:36:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.8,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "skills"
+      ],
+      "autor": "google",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "k-dense-ai-scientific-agent-skills",
+      "nome": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "177 skills científicas validadas (bioinformática, química, medicina, dados, 100+ bases) p/ agente assistente de pesquisa",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT no repositório; cada skill declara licença própria no SKILL.md, podendo diferir e ter termos extras",
+      "como_integrar": "npx skills add K-Dense-AI/scientific-agent-skills só nas categorias usadas; revisar scripts antes",
+      "sinalizacao": "⚠️ MIT no repo; conferir a licença de cada skill antes de usar/redistribuir",
+      "rea": false,
+      "estrelas": 62191,
+      "forks": 5418,
+      "ultimo_push": "2026-12-30T07:25:20Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 40.7,
+        "forks": 11.9,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "dados",
+        "skills"
+      ],
+      "autor": "K-Dense-AI",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "langgraph",
       "nome": "LangGraph",
       "url": "https://github.com/langchain-ai/langgraph",
@@ -1865,6 +1931,40 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "graphify-labs-graphify",
+      "nome": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Converte codebase + docs/PDFs em grafo de conhecimento consultável localmente (AST via tree-sitter, sem vector store): contexto estrutural reutilizável p/ agentes, com skill/MCP",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Apache-2.0 declarada no pyproject.toml/LICENSE; o pacote também distribui um LICENSE-MIT sem escopo explícito por arquivo",
+      "como_integrar": "uv tool install graphifyy && graphify install (PyPI com “yy”); revisar antes de usar",
+      "sinalizacao": "⚠️ Tratar como Apache-2.0; conferir o escopo do LICENSE-MIT adicional antes de redistribuir",
+      "rea": false,
+      "estrelas": 166723,
+      "forks": 16114,
+      "ultimo_push": "2026-12-30T07:37:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.3,
+        "forks": 13.4,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "documentacao",
+        "mcp",
+        "skills"
+      ],
+      "autor": "Graphify-Labs",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -2444,6 +2544,74 @@
         "react"
       ],
       "autor": "base-ui.com",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "meta-astryx",
+      "nome": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Design system React da Meta em beta: 150+ componentes acessíveis, temas por CSS vars, templates e CLI/docs pensados p/ agentes",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (beta: API pode mudar)",
+      "como_integrar": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex + CLI init (React 19+); fixar versão",
+      "sinalizacao": "✅ Código aberto — MIT (beta)",
+      "rea": false,
+      "estrelas": 38283,
+      "forks": 2919,
+      "ultimo_push": "2026-12-30T07:35:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.9,
+        "forks": 11.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "css",
+        "design-system",
+        "documentacao",
+        "react"
+      ],
+      "autor": "meta",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "shoelace-style-webawesome",
+      "nome": "shoelace-style/webawesome",
+      "url": "https://github.com/shoelace-style/webawesome",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Sucessor do Shoelace: componentes Web Components (Lit) agnósticos de framework, com temas/utilitários CSS",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Core MIT; componentes/temas Pro sob licença comercial separada, sem redistribuir assets Pro a não-assinantes",
+      "como_integrar": "npm install @awesome.me/webawesome ou CDN, só o Core",
+      "sinalizacao": "⚠️ Parcial — Core MIT; Pro só com assinatura/licença comercial",
+      "rea": false,
+      "estrelas": 1431,
+      "forks": 228,
+      "ultimo_push": "2026-12-26T20:31:07Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 68,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 26.8,
+        "forks": 7.5,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "css",
+        "curadoria",
+        "design-system"
+      ],
+      "autor": "shoelace-style",
       "verificado_em": "2026-12-30"
     },
     {
@@ -3040,6 +3208,71 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "pixijs-pixijs",
+      "nome": "pixijs/pixijs",
+      "url": "https://github.com/pixijs/pixijs",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Renderer 2D WebGL/WebGPU consolidado p/ animação e cenas interativas densas (sprites, partículas, filtros, máscaras, texto) além do DOM",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm install pixi.js",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 49401,
+      "forks": 5297,
+      "ultimo_push": "2026-12-30T06:41:21Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.9,
+        "forks": 11.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao"
+      ],
+      "autor": "pixijs",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "uxcentury-open-bone",
+      "nome": "UXCentury/open-bone",
+      "url": "https://github.com/UXCentury/open-bone",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Animação esquelética 2D aberta (rigging tipo Spine + state machines tipo Rive) com editor, runtimes web/nativos e servidor MCP p/ o agente animar; nicho promissor, ainda jovem",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT em todo o repositório (editor, runtime e MCP); arte/sons dos exemplos têm licenças próprias de terceiros",
+      "como_integrar": "npm install @openbone/player; MCP npx -y @openbone/mcp revisando antes; não reutilizar assets de exemplo sem conferir",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 102,
+      "forks": 19,
+      "ultimo_push": "2026-12-29T13:55:58Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 61,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 17.1,
+        "forks": 4.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "mcp"
+      ],
+      "autor": "UXCentury",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -3548,6 +3781,40 @@
         "video"
       ],
       "autor": "openfilm",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "openmontageinc-openmontage",
+      "nome": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Sistema de produção de vídeo dirigido por agente de código: pesquisa, roteiro, assets, edição, legenda e render final a partir de prompt",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "AGPL-3.0 (copyleft de rede: serviço hospedado modificado exige abrir o código); provedores pagos opcionais de imagem/vídeo/voz têm termos próprios",
+      "como_integrar": "Clonar e operar via agente de código local (Python/FFmpeg/Node); revisar pipeline e chaves antes de usar",
+      "sinalizacao": "✅ Código aberto — AGPL-3.0",
+      "rea": false,
+      "estrelas": 91952,
+      "forks": 12590,
+      "ultimo_push": "2026-12-30T07:30:41Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.1,
+        "forks": 13.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "prompts",
+        "video"
+      ],
+      "autor": "OpenMontageInc",
       "verificado_em": "2026-12-30"
     },
     {
@@ -4250,6 +4517,37 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "fontshare",
+      "nome": "Fontshare",
+      "url": "https://www.fontshare.com/",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Banco de fontes da Indian Type Foundry com famílias variáveis de personalidade forte; alternativa de tipografia ao Google Fonts p/ fugir do visual padrão",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Varia por família: “Open Source” sob SIL OFL; “Closed Source” sob ITF Free Font License (uso comercial e self-host ok; proibido modificar, redistribuir o arquivo ou oferecer como fonte selecionável a terceiros)",
+      "como_integrar": "Baixar a família ou usar API/@font-face com self-host no projeto próprio",
+      "sinalizacao": "⚠️ Licença varia por família (SIL OFL × ITF FFL) — conferir o selo da família antes de usar/redistribuir",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "fontes"
+      ],
+      "autor": "fontshare.com",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "comfyui",
       "nome": "ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
@@ -4389,16 +4687,18 @@
       "como_integrar": "Pesos via HF/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
+      "estrelas": 26116,
+      "forks": 1947,
+      "ultimo_push": "2026-12-30T04:52:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
       "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 37.5,
+        "forks": 10.5,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
@@ -4639,16 +4939,18 @@
       "como_integrar": "Dependência/pesos",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
-      "faixa": "destaque",
+      "estrelas": 11240,
+      "forks": 1320,
+      "ultimo_push": "2026-12-30T07:25:43Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 81,
+      "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 34.4,
+        "forks": 10.0,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "audio",
@@ -4795,16 +5097,18 @@
       "como_integrar": "Dependência/pesos",
       "sinalizacao": "✅ Código aberto — BSD-3-Clause",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
+      "estrelas": 38504,
+      "forks": 4664,
+      "ultimo_push": "2026-12-30T07:34:04Z",
+      "metricas_coletadas_em": "2026-12-30",
       "score": 88,
       "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 38.9,
+        "forks": 11.7,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
@@ -4909,6 +5213,40 @@
         "ia-generativa"
       ],
       "autor": "QwenLM",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "ace-music-ace-step-1-5",
+      "nome": "ACE-Music/ACE-Step-1.5",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo local de geração de música completa (letra + estilo, 50+ idiomas, até 10 min) em hardware de consumo; trilha/tema p/ vídeo de produto",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no código e no checkpoint oficial ACE-Music/Ace-Step1.5 (model card declara uso comercial das músicas geradas); LMs derivam de Qwen3 — conferir o componente escolhido",
+      "como_integrar": "CLI/API/Gradio do repo ou pesos via Hugging Face",
+      "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+      "rea": false,
+      "estrelas": 16988,
+      "forks": 2270,
+      "ultimo_push": "2026-12-30T07:27:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.9,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "audio",
+        "ia-generativa",
+        "video"
+      ],
+      "autor": "ACE-Music",
       "verificado_em": "2026-12-30"
     },
     {
@@ -5365,16 +5703,18 @@
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": 81270,
+      "forks": 12037,
+      "ultimo_push": "2026-12-30T06:46:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 41.7,
+        "forks": 13.0,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "api",
@@ -5417,6 +5757,39 @@
         "imagem"
       ],
       "autor": "microsoft",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "duckdb-duckdb",
+      "nome": "duckdb/duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Banco analítico SQL embutido que consulta CSV/Parquet/JSON direto, sem servidor; agentes analisam arquivos e dados locais",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (sem edição enterprise); extensões comunitárias têm licenças próprias",
+      "como_integrar": "pip install duckdb (ou CLI/Wasm/Node); SQL direto sobre arquivos",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 44646,
+      "forks": 4457,
+      "ultimo_push": "2026-12-30T06:58:21Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 91,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.5,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados"
+      ],
+      "autor": "duckdb",
       "verificado_em": "2026-12-30"
     },
     {
@@ -5778,16 +6151,18 @@
       "como_integrar": "CLI/pre-commit/CI",
       "sinalizacao": "✅ MIT (CLI); ⚠️ checar Action",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 76,
+      "estrelas": 32253,
+      "forks": 2530,
+      "ultimo_push": "2026-12-30T07:19:37Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
       "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 38.3,
+        "forks": 10.9,
+        "atividade": 15.0,
         "licenca": 9.0,
-        "integracao": 10.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 10.0
       },
       "tags": [
         "qualidade"
@@ -6011,6 +6386,39 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "webpro-nl-knip",
+      "nome": "webpro-nl/knip",
+      "url": "https://github.com/webpro-nl/knip",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Acha arquivos, exports e dependências não usados (e não declarados) em projetos JS/TS: limpa o código morto que agentes deixam; tem servidor MCP oficial",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "ISC",
+      "como_integrar": "npm init @knip/config e rodar no CI; revisar antes de usar --fix",
+      "sinalizacao": "✅ Código aberto — ISC",
+      "rea": false,
+      "estrelas": 12928,
+      "forks": 657,
+      "ultimo_push": "2026-12-30T00:27:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.9,
+        "forks": 9.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "qualidade"
+      ],
+      "autor": "webpro-nl",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "sindresorhus-awesome",
       "nome": "sindresorhus/awesome",
       "url": "https://github.com/sindresorhus/awesome",
@@ -6022,16 +6430,18 @@
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — CC0/domínio público",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": 561018,
+      "forks": 39429,
+      "ultimo_push": "2026-12-30T07:36:47Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 45,
+        "forks": 14.7,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "curadoria"
@@ -6416,16 +6826,18 @@
       "como_integrar": "Referência; não reproduzir identidade alheia",
       "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 58,
-      "faixa": "nicho",
+      "estrelas": 149016,
+      "forks": 15777,
+      "ultimo_push": "2026-12-30T07:37:28Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 43.9,
+        "forks": 13.4,
+        "atividade": 15.0,
         "licenca": 9.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "agentes",
