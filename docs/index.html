@@ -240,6 +240,24 @@
   dialog{max-height:min(88dvh,760px);overflow-y:auto}
   @media (hover:none){.card:hover,.concept:hover,.chip:hover,.btn:hover{transform:none}}
   @media (max-width:640px){.dlg{padding:22px}.dlg h3{font-size:1.5rem}}
+
+  /* Montar meu projeto: recomendador local, sem chave e sem custo */
+  .montar-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+  .montar-box textarea{width:100%;min-height:96px;resize:vertical;font:inherit;color:var(--ink);
+    background:var(--bg);border:1px solid var(--border-strong);border-radius:14px;padding:14px 16px}
+  .montar-box textarea:focus-visible{
+    outline:2.5px solid var(--accent);outline-offset:2px}
+  .montar-ex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+  .montar-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .montar-status{color:var(--muted);margin:16px 0 0;min-height:1.2em}
+  .montar-front{margin-top:26px}
+  .montar-front h3{margin:0 0 4px;font-size:var(--text-lg);letter-spacing:-.02em}
+  .montar-front .why{color:var(--muted);margin:0 0 14px;font-size:var(--text-sm)}
+  .montar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:16px}
+  .montar-card .role{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+  .montar-card .motivo{margin:0;color:var(--muted);font-size:var(--text-sm)}
+  .montar-play{margin-top:22px}
 </style>
 </head>
 <body>
@@ -247,7 +265,7 @@
 
 <div class="topbar"><div class="wrap in">
   <a class="brand" href="#"><span class="mark">IA</span>Biblioteca IA</a>
-  <nav><a href="#playbooks">Playbooks</a><a href="#vitrine">Conceitos</a><a href="#agentes">Para agentes</a><a href="#acervo">Acervo</a></nav>
+  <nav><a href="#montar">Montar projeto</a><a href="#playbooks">Playbooks</a><a href="#vitrine">Conceitos</a><a href="#agentes">Para agentes</a><a href="#acervo">Acervo</a></nav>
   <span class="sp"></span>
   <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro"><span id="themeLabel">Tema do sistema</span></button>
 </div></div>
@@ -259,6 +277,22 @@
   <div class="actions" style="margin-top:26px"><a class="btn primary" href="#acervo">Explorar o acervo</a><button class="btn" id="copy-prompt-hero" type="button">Copiar prompt para o agente</button></div>
   <div class="stats" id="stats" aria-label="Totais do catálogo"></div>
 </header>
+
+
+<section id="montar" aria-labelledby="montar-title" style="padding-top:34px">
+  <div class="sec-head"><span class="no">00</span><h2 class="sec" id="montar-title">Montar meu projeto</h2></div>
+  <div class="montar-box">
+    <label for="montar-prompt" style="font-weight:650">O que você vai criar?</label>
+    <textarea id="montar-prompt" maxlength="600" placeholder="Ex.: uma landing para vender meu curso, com vídeo, animação no scroll e pagamento"></textarea>
+    <div class="montar-ex" id="montar-ex" role="group" aria-label="Exemplos"></div>
+    <div class="montar-row">
+      <button class="btn primary" id="montar-go" type="button">Montar seleção</button>
+      <button class="btn" id="montar-copy" type="button" hidden>Copiar prompt para o agente</button>
+    </div>
+    <p class="montar-status" id="montar-status" aria-live="polite"></p>
+    <div id="montar-result" aria-live="polite"></div>
+  </div>
+</section>
 
 <section id="vitrine" aria-labelledby="showcase-title" style="padding-top:34px">
   <div class="sec-head"><span class="no">01</span><h2 class="sec" id="showcase-title">Feita com a própria biblioteca</h2></div>
@@ -372,6 +406,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=2026-12-30-1" defer></script>
+<script src="app.js?v=2026-12-30-2" defer></script>
 </body>
 </html>

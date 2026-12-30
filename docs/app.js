@@ -289,3 +289,124 @@ fetch('data.json?v=2026-12-30-8').then(r=>{if(!r.ok)throw new Error(String(r.sta
   if(params.get('sort'))sortSel.value=params.get('sort')||'score';
   render();
 }).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
+
+/* ===== Montar meu projeto =====
+   Recomendador local, sem chave e sem custo: vocabulário de intenções em
+   pt-BR pontua o acervo e monta, por frente relevante, maior nota +
+   alternativa + curinga. Nenhuma chamada externa: tudo roda no navegador
+   sobre o catálogo já carregado. */
+/** @typedef {{id:string,label:string,keys:string[],tags:string[],cats:number[],playbook?:[string,string]}} Frente */
+/** @typedef {{item:Item,papel:string,motivo:string}} Escolha */
+/** @type {Frente[]} */
+const FRENTES=[
+ {id:'landing',label:'Página que converte',keys:['landing','pagina de vendas','página de vendas','vender','curso','captura','leads','conversao','conversão','marketing','produto','lancamento','lançamento'],tags:['landing','design-system','css','scroll','animacao'],cats:[3,4],playbook:['landing-premium','Landing premium']},
+ {id:'loja',label:'Loja e pagamento',keys:['loja','ecommerce','e-commerce','vendas online','checkout','pagamento','pix','assinatura','saas','login','cadastro','dashboard','painel','sistema','plataforma','usuarios','usuários'],tags:['saas','login','api','react','design-system'],cats:[3,8],playbook:['saas-login-pagamento','SaaS com login e pagamento']},
+ {id:'video',label:'Vídeo e motion',keys:['video','vídeo','motion','reels','youtube','animacao de produto','animação de produto','comercial','trailer','editar video'],tags:['video','animacao','audio'],cats:[5,4],playbook:['video-de-produto','Vídeo de produto']},
+ {id:'agente',label:'Agente e automação',keys:['agente','chatbot','assistente','automacao','automação','mcp','skill','workflow','atendimento','whatsapp','bot'],tags:['agentes','skills','mcp','prompts'],cats:[1,2],playbook:['agente-mcp-skills','Agente com MCP e skills']},
+ {id:'imagem',label:'Imagem e mídia',keys:['imagem','foto','ilustracao','ilustração','design','logo','identidade','icone','ícone','fonte','tipografia','banner','arte'],tags:['imagem','icones','fontes','design-system'],cats:[6,7]},
+ {id:'ia',label:'IA generativa',keys:['gerar imagem','gerar texto','ia generativa','modelo','llm','rag','embeddings','transcrever','audio','áudio','musica','música','voz'],tags:['ia-generativa','audio','imagem','api'],cats:[7,8],playbook:['app-ia-generativa','App de IA generativa']},
+ {id:'dados',label:'Dados e APIs',keys:['dados','api','banco de dados','planilha','relatorio','relatório','grafico','gráfico','scraping','integracao','integração'],tags:['dados','api'],cats:[8]},
+ {id:'jogo',label:'Jogo e 3D',keys:['jogo','game','3d','webgl','personagem','cenario','cenário'],tags:['3d','animacao','imagem'],cats:[4,6]},
+ {id:'mobile',label:'App mobile',keys:['mobile','celular','android','iphone','ios','aplicativo','app'],tags:['react','design-system','api'],cats:[3]},
+ {id:'conteudo',label:'Conteúdo e SEO',keys:['blog','conteudo','conteúdo','seo','artigos','noticias','notícias','portal','revista'],tags:['seo','documentacao','landing'],cats:[3,10],playbook:['site-conteudo-seo','Site de conteúdo e SEO']},
+ {id:'qualidade',label:'Qualidade e testes',keys:['teste','testes','qualidade','seguranca','segurança','performance','acessibilidade','deploy'],tags:['qualidade','testes','acessibilidade','performance'],cats:[9]},
+];
+/** @type {Escolha[]} */ let montarSelecao=[];
+/** @type {string} */ let montarPrompt='';
+
+/** @param {string} s @returns {string} */
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+/** @param {Item} it @param {Frente} f @param {string} texto @returns {number} */
+function pontuaFrente(it,f,texto){
+  let p=0;
+  for(const t of it.tags||[])if(f.tags.includes(t))p+=3;
+  if(f.cats.includes(it.categoria_id))p+=2;
+  const desc=norm(it.nome+' '+it.descricao);
+  for(const w of texto.split(/\s+/))if(w.length>3&&desc.includes(w))p+=0.6;
+  return p+(it.score||0)/50;
+}
+/** @param {string} prompt @returns {{frentes:{frente:Frente,escolhas:Escolha[]}[],playbooks:[string,string][]}} */
+function recomendarLocal(prompt){
+  const texto=norm(prompt);
+  const ativas=FRENTES.map(f=>({f,hit:f.keys.some(k=>texto.includes(norm(k)))}))
+    .filter(x=>x.hit).map(x=>x.f).slice(0,4);
+  const frentesUsadas=ativas.length?ativas:[{id:'geral',label:'Base do projeto',keys:[],tags:['agentes','design-system','qualidade'],cats:[1,3]}];
+  const usados=new Set();
+  const frentes=frentesUsadas.map(f=>{
+    const ordenados=items.map(it=>({item:it,pontos:pontuaFrente(it,f,texto)}))
+      .filter(x=>x.pontos>2.5).sort((a,b)=>b.pontos-a.pontos);
+    /** @type {Escolha[]} */ const escolhas=[];
+    const livre=ordenados.filter(x=>!usados.has(x.item.id));
+    const topo=livre[0];
+    if(topo){escolhas.push({item:topo.item,papel:'Maior nota',motivo:'Puxa a frente "'+f.label.toLowerCase()+'" com nota '+topo.item.score+'.'});usados.add(topo.item.id);}
+    const alt=livre.find(x=>!usados.has(x.item.id)&&topo&&x.item.categoria_id!==topo.item.categoria_id);
+    if(alt){escolhas.push({item:alt.item,papel:'Alternativa',motivo:'Outro estilo para o mesmo objetivo — evita a receita óbvia.'});usados.add(alt.item.id);}
+    const cur=livre.find(x=>!usados.has(x.item.id)&&(x.item.faixa==='nicho'||x.item.faixa==='experimental'));
+    if(cur){escolhas.push({item:cur.item,papel:'Curinga de nicho',motivo:'Menos óbvio, pode dar identidade própria ao projeto.'});usados.add(cur.item.id);}
+    return{frente:f,escolhas};
+  }).filter(g=>g.escolhas.length);
+  /** @type {[string,string][]} */ const playbooks=[];
+  for(const f of ativas)if(f.playbook&&!playbooks.some(p=>f.playbook&&p[0]===f.playbook[0]))playbooks.push(f.playbook);
+  return{frentes,playbooks};
+}
+/** @param {Escolha} e @returns {HTMLElement} */
+function montarCard(e){
+  const c=card(e.item);c.classList.add('montar-card');
+  const role=el('div','role',e.papel);c.prepend(role);
+  const mot=el('p','motivo',e.motivo);
+  const meta=c.querySelector('.meta');if(meta)c.insertBefore(mot,meta);else c.append(mot);
+  return c;
+}
+/** @param {{frentes:{frente:Frente,escolhas:Escolha[]}[],playbooks:[string,string][]}} r */
+function mostrarSelecao(r){
+  montarSelecao=r.frentes.flatMap(g=>g.escolhas);
+  const box=$('montar-result');box.replaceChildren();
+  for(const g of r.frentes){
+    const sec=el('div','montar-front');
+    sec.append(el('h3','',g.frente.label));
+    const grid2=el('div','montar-grid');
+    for(const e of g.escolhas)grid2.append(montarCard(e));
+    sec.append(grid2);box.append(sec);
+  }
+  if(r.playbooks.length){
+    const p=el('p','montar-play');p.append(el('b','','Playbook: '));
+    r.playbooks.forEach((pb,i)=>{
+      if(i)p.append(document.createTextNode(' · '));
+      const a=el('a','',pb[1]);
+      a.href='https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/'+pb[0]+'.md';
+      a.rel='noopener noreferrer';p.append(a);
+    });
+    box.append(p);
+  }
+  $('montar-copy').hidden=montarSelecao.length===0;
+}
+/** @returns {string} */
+function promptDaSelecao(){
+  const linhas=montarSelecao.map(e=>'- '+e.item.nome+' ('+(e.item.url||'sem URL')+') — '+e.papel.toLowerCase()+
+    ', nota '+e.item.score+'/'+e.item.faixa+'. Licença: '+e.item.licenca_ou_condicoes+
+    '. Sinalização: '+e.item.sinalizacao+'. Como integrar: '+e.item.como_integrar+'.');
+  return 'Projeto: '+montarPrompt+'\n\nAntes de começar, consulte a Biblioteca IA '+
+    '(https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt) e siga o AGENTS.md. '+
+    'Ferramentas selecionadas do acervo para este projeto:\n'+linhas.join('\n')+
+    '\n\nRespeite a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; '+
+    'REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item '+
+    'específico antes de usar.';
+}
+function montarStatus(/** @type {string} */ t){$('montar-status').textContent=t}
+function rodarLocal(){
+  /** @type {HTMLTextAreaElement} */ const ta=$('montar-prompt');
+  montarPrompt=ta.value.trim();
+  if(!montarPrompt){montarStatus('Descreva o projeto em uma frase.');ta.focus();return null;}
+  if(!items.length){montarStatus('Catálogo ainda carregando — tente de novo em segundos.');return null;}
+  const r=recomendarLocal(montarPrompt);
+  mostrarSelecao(r);
+  montarStatus(montarSelecao.length+' ferramentas selecionadas do acervo.');
+  return r;
+}
+$('montar-go').addEventListener('click',rodarLocal);
+$('montar-copy').addEventListener('click',e=>copyText(promptDaSelecao(),/** @type {HTMLElement} */(e.currentTarget)));
+for(const ex of ['Landing para vender meu curso, com vídeo e animação','Loja online com login e pagamento','Agente de atendimento no WhatsApp','App que gera imagens com IA']){
+  const b=el('button','chip',ex);b.type='button';
+  b.addEventListener('click',()=>{/** @type {HTMLTextAreaElement} */($('montar-prompt')).value=ex;rodarLocal();});
+  $('montar-ex').append(b);
+}
