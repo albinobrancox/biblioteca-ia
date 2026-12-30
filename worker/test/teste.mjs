@@ -60,4 +60,16 @@ confere("prompt gigante: 413", r3.status === 413, "status " + r3.status);
 const r4 = await chamar({ prompt: "  " });
 confere("prompt vazio: 400", r4.status === 400, "status " + r4.status);
 
+// 5. Cota esgotada (3036/4006/mensagem) vira 429 cota_esgotada; outro erro, 502.
+const chamarComErro = (erro) => worker.fetch(new Request("https://biblioteca-ia.exemplo.workers.dev/", {
+  method: "POST",
+  headers: { "Content-Type": "application/json", Origin: ORIGEM, "CF-Connecting-IP": "203.0.113.8" },
+  body: JSON.stringify({ prompt: "criar um jogo no navegador" }),
+}), { AI: { async run() { throw erro; } } });
+const r5 = await chamarComErro(Object.assign(
+  new Error("AiError: you have used up your daily free allocation of 10,000 neurons"), { code: 3036 }));
+confere("cota esgotada: 429 cota_esgotada", r5.status === 429 && (await r5.json()).erro === "cota_esgotada", "status " + r5.status);
+const r6 = await chamarComErro(new Error("modelo fora do ar"));
+confere("outro erro: 502 generico", r6.status === 502, "status " + r6.status);
+
 process.exit(falhas ? 1 : 0);

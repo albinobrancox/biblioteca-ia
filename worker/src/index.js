@@ -164,8 +164,15 @@ export default {
         temperature: 0.3,
         chat_template_kwargs: { enable_thinking: false },
       });
-    } catch {
-      // Cota diaria esgotada ou modelo indisponivel: o site mantem a selecao local.
+    } catch (e) {
+      // Cota diaria gratuita esgotada: Cloudflare documenta codigo 3036
+      // ("Account limited"); na pratica a mensagem tambem vem com 4006.
+      // Detecta pelos dois codigos e pelo texto, para o site avisar certo.
+      const msg = String(e?.message || e || "");
+      const codigo = Number(e?.code || e?.cause?.code || 0);
+      if (codigo === 3036 || codigo === 4006 || /3036|4006|daily free allocation|neurons/i.test(msg)) {
+        return json({ erro: "cota_esgotada" }, 429, origin);
+      }
       return json({ erro: "ia indisponivel agora" }, 502, origin);
     }
 
