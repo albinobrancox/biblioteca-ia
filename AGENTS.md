@@ -10,21 +10,32 @@ Antes de iniciar ou planejar um projeto, consulte este acervo para:
 2. Preferir recursos de código aberto com licença permissiva ou CC0.
 3. Respeitar a licença, a atribuição e as restrições de cada item.
 
-## Onde ler (nesta ordem)
+## Onde ler (por orçamento de contexto)
 
-1. `llms.txt` — mapa rápido do repositório.
-2. `data/stats.json` — totais em arquivo pequeno; leia antes do catálogo inteiro.
-3. `data/catalogo.json` — catálogo estruturado. Para leitura parcial: `data/por-categoria/<id>.json`, `data/tags.json` (tag → ids), `data/autores.json`, `data/taxonomia.json`. Alternativa em linhas: `data/catalogo.jsonl`. Referência de campos e receitas de busca: `data/README.md`.
+1. **Mínimo:** `llms.txt` (mapa) + `data/stats.json` (totais) + `data/busca.json` — índice leve de todos os itens (`id`, `nome`, `categoria_id`, `tags`, `score`, `faixa`, `sinalizacao`, maior score primeiro). Varra, escolha ids, detalhe só os escolhidos.
+2. **Médio:** `data/tags.json` (tag → ids), `data/taxonomia.json` (categoria → total/tags), `data/autores.json`, ou `data/por-categoria/<id>.json` (só uma categoria, itens completos).
+3. **Completo:** `data/catalogo.json` / `data/catalogo.jsonl` (um item por linha, bom p/ grep/jq) e `catalogo.md`. Campos e receitas: `data/README.md`.
 4. `playbooks/*.md` — receitas por resultado (landing premium, SaaS, vídeo, agente MCP, IA generativa, conteúdo/SEO). Comece pelo playbook se o objetivo casar com um deles.
-5. `catalogo.md` — catálogo completo em Markdown.
-6. `checklists/licencas-e-seguranca.md` — regras de licença e segurança antes de integrar qualquer item.
-7. `mcp/biblioteca_mcp.py` — servidor MCP local (só biblioteca padrão do Python) com `buscar_recursos`, `recomendar` e `listar_playbooks`.
+5. `checklists/licencas-e-seguranca.md` — antes de integrar qualquer item.
+6. **MCP local** (`python3 mcp/biblioteca_mcp.py`, só stdlib): `buscar_recursos(termo, categoria, licenca, tag, faixa, score_minimo, somente_codigo_aberto, limite)`, `detalhar_recurso(id_ou_nome)` (item completo), `comparar_recursos(ids)` (2–5 lado a lado), `recomendar(objetivo, somente_codigo_aberto)` (maior nota + alternativa + curinga), `listar_playbooks()`. Fluxo: buscar → detalhar/comparar os finalistas → recomendar.
 
-URLs brutas públicas (sem login nem chave):
+URLs brutas públicas (sem login nem chave), base `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/`:
 
-- https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt
-- https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json
-- https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md
+- `llms.txt` · `AGENTS.md` · `data/stats.json` · `data/busca.json` · `data/tags.json`
+- `data/catalogo.json` · `data/catalogo.jsonl` · `catalogo.md` · `mcp/biblioteca_mcp.py`
+
+## Receitas rápidas por objetivo
+
+| Objetivo | Comece por | Filtre |
+|---|---|---|
+| Landing com vídeo/animação | `playbooks/landing-premium.md` + `video-de-produto.md` | tags `landing`, `video`, `scroll`, `animacao`; categorias 3, 4, 5 |
+| Agente com MCP/skills | `playbooks/agente-mcp-skills.md` | tags `mcp`, `skills`, `agentes`; categorias 1, 2 |
+| SaaS com login/pagamento | `playbooks/saas-login-pagamento.md` | tags `saas`, `login`, `api`; categorias 3, 8, 9 |
+| App de IA generativa | `playbooks/app-ia-generativa.md` | tags `ia-generativa`, `imagem`, `audio`; categoria 7 |
+| Site de conteúdo/SEO | `playbooks/site-conteudo-seo.md` | tags `seo`, `documentacao`, `performance`; categorias 3, 10 |
+| Jogo/3D no navegador | `data/busca.json` | tags `3d`, `animacao`, `imagem`; categorias 4, 6 |
+
+Em qualquer receita: maior nota + alternativa de estilo diferente + curinga de nicho, conferindo licença/sinalização de cada escolhido.
 
 ## Campos de cada item em data/catalogo.json
 
@@ -61,4 +72,5 @@ A lista é grande de propósito: reduzir o acervo faria tudo que nasce dele fica
 - Ao recomendar, apresente **1 opção de maior nota + 1 alternativa de estilo/categoria diferente + 1 curinga de nicho** (`faixa` nicho/experimental) quando fizer sentido.
 - Não repita sempre os mesmos itens entre projetos; varie a direção estética e a stack.
 - Nicho não é demérito: é diversidade. Item de nicho bem escolhido vale mais que o destaque óbvio repetido.
-8. `docs/design-system.md` — tokens, estados e checklist da interface; siga ao mexer no site.
+
+Ao mexer no site, siga `docs/design-system.md` (tokens, estados, checklist).

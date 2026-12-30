@@ -50,6 +50,19 @@ for cat in data['categorias']:
     parcial = le(f"data/por-categoria/{cat['id']}.json")
     checa(all(i['categoria_id'] == cat['id'] for i in parcial['itens']),
           f"por-categoria/{cat['id']}.json: item de outra categoria")
+busca = le('data/busca.json')
+checa(busca['total'] == len(itens), 'busca.json: total divergente')
+checa([b['id'] for b in busca['itens']] and
+      {b['id'] for b in busca['itens']} == set(ids),
+      'busca.json: ids divergem do catálogo')
+por_id = {i['id']: i for i in itens}
+for b in busca['itens']:
+    it = por_id[b['id']]
+    checa(all(b[k] == it[k] for k in
+              ('nome', 'categoria_id', 'tags', 'score', 'faixa', 'sinalizacao')),
+          f"busca.json: {b['id']} diverge do catálogo")
+scores = [b['score'] for b in busca['itens']]
+checa(scores == sorted(scores, reverse=True), 'busca.json: fora de ordem de score')
 
 segredo = re.compile(r'(ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN)')
 for p in (ROOT / 'data').rglob('*.json*'):

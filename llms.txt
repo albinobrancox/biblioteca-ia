@@ -7,12 +7,16 @@
 ## Para agentes
 
 - [Instruções para agentes](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md): como consultar o acervo, campos do catálogo e regras de licença/REA.
-- [Catálogo JSON](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json): todos os itens estruturados (nome, URL oficial, categoria, descrição, código aberto, licença, como integrar, sinalização, rea).
+Ordem de leitura por orçamento de contexto: stats.json + busca.json (mínimo) → tags/taxonomia/por-categoria (médio) → catalogo.jsonl/json (completo). Detalhe só dos ids escolhidos.
+
+- [Totais](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/stats.json): arquivo pequeno, leia primeiro.
+- [Índice leve de busca](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/busca.json): todos os itens só com id, nome, categoria_id, tags, score, faixa e sinalização, maior score primeiro — para varrer o acervo com pouco contexto e escolher ids.
+- [Catálogo JSON](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json): todos os itens estruturados (nome, URL oficial, categoria, descrição, código aberto, licença, como integrar, sinalização, rea, score_detalhe).
 - [Catálogo JSONL](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.jsonl): um item por linha, para scripts e busca.
-- [Índices derivados](https://github.com/albinobrancox/biblioteca-ia/tree/main/data): stats.json (totais), taxonomia.json, tags.json (tag → ids), autores.json e por-categoria/<id>.json para leitura parcial. Campos e receitas em data/README.md. Cada item tem tags de vocabulário controlado, autor/fonte e verificado_em (schema v3).
+- [Índices derivados](https://github.com/albinobrancox/biblioteca-ia/tree/main/data): taxonomia.json, tags.json (tag → ids), autores.json e por-categoria/<id>.json para leitura parcial. Campos e receitas em data/README.md. Cada item tem tags de vocabulário controlado, autor/fonte e verificado_em (schema v3).
 - [Catálogo completo em Markdown](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md): resumo, prioridades por categoria, tabelas completas, estrutura proposta e próximos passos.
-- [Playbooks](https://github.com/albinobrancox/biblioteca-ia/tree/main/playbooks): receitas por resultado — landing-premium, saas-login-pagamento, video-de-produto, agente-mcp-skills, app-ia-generativa, site-conteudo-seo.
-- [Servidor MCP da biblioteca](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/mcp/biblioteca_mcp.py): buscar_recursos, recomendar (maior nota + alternativa + curinga), listar_playbooks.
+- [Playbooks](https://github.com/albinobrancox/biblioteca-ia/tree/main/playbooks): receitas por resultado — landing-premium, saas-login-pagamento, video-de-produto, agente-mcp-skills, app-ia-generativa, site-conteudo-seo. Receitas rápidas por objetivo (tags/categorias) no AGENTS.md.
+- [Servidor MCP da biblioteca](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/mcp/biblioteca_mcp.py): buscar_recursos (termo/categoria/licença/tag/faixa/score mínimo/só código aberto), detalhar_recurso (item completo por id ou nome), comparar_recursos (2–5 lado a lado), recomendar (maior nota + alternativa + curinga), listar_playbooks.
 - [Checklist de licenças e segurança](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/checklists/licencas-e-seguranca.md): o que conferir antes de integrar qualquer item.
 
 ## Categorias

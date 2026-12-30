@@ -60,7 +60,7 @@ Totais do catálogo (verificação de licenças em 2026-12-30): **241 recursos**
 - **Score 0–100 por item** no JSON (`score`, `faixa`, `score_detalhe`, `estrelas`, `forks`, `ultimo_push`): estrelas em escala logarítmica, forks, atividade, licença e integração. Fórmula aberta em [scripts/pontuar.py](scripts/pontuar.py); métricas reais em [data/metricas-github.json](data/metricas-github.json). Faixas: destaque, sólido, nicho, experimental — nicho é diversidade, não demérito.
 - **Anti-monocultura:** a lista não encolhe. Recomendação boa = maior nota + alternativa de estilo diferente + curinga de nicho, sem repetir sempre os mesmos itens.
 - **Playbooks** em [playbooks/](playbooks/): landing premium, SaaS com login/pagamento, vídeo de produto, agente com MCP/skills, app de IA generativa, site de conteúdo/SEO.
-- **MCP local** em [mcp/biblioteca_mcp.py](mcp/biblioteca_mcp.py) (só biblioteca padrão): `buscar_recursos`, `recomendar`, `listar_playbooks`.
+- **MCP local** em [mcp/biblioteca_mcp.py](mcp/biblioteca_mcp.py) (só biblioteca padrão): `buscar_recursos` (com faixa, score mínimo e só código aberto), `detalhar_recurso`, `comparar_recursos`, `recomendar`, `listar_playbooks`. Para pouco contexto, [data/busca.json](data/busca.json) traz todos os itens em versão leve (id, tags, score, faixa, sinalização).
 
 ## Estrutura
 

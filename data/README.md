@@ -9,6 +9,7 @@
 | `catalogo.json` | Catálogo completo (schema v3) |
 | `catalogo.jsonl` | Um item por linha, para scripts e grep |
 | `stats.json` | Totais: itens, categorias, faixas, sinalização (arquivo pequeno, leia primeiro) |
+| `busca.json` | Índice leve p/ pouco contexto: `id`, `nome`, `categoria_id`, `tags`, `score`, `faixa`, `sinalizacao` de todos os itens, maior score primeiro |
 | `taxonomia.json` | Categoria → total e tags mais usadas nela |
 | `tags.json` | Tag → `{count, ids}`, mais usadas primeiro |
 | `autores.json` | Autor/fonte → `{count, ids}` |
@@ -25,9 +26,20 @@
 `scripts/tags.py`, cruzam categorias), `autor` (dono do repo ou domínio da
 fonte), `verificado_em` (data da última regeneração/conferência).
 
+Ordem por orçamento de contexto: `stats.json` + `busca.json` → `tags.json`/
+`taxonomia.json`/`por-categoria/` → `catalogo.jsonl`/`catalogo.json`.
+Escolha ids no índice leve e detalhe só eles (MCP `detalhar_recurso`,
+`comparar_recursos` p/ 2–5 finalistas; ver `mcp/README.md`).
+
 ## Receitas
 
 ```bash
+# Varrer o acervo leve: top 10 da tag video, só código aberto
+jq -r '.itens[] | select(.tags|index("video")) | select(.sinalizacao|startswith("✅")) | "\(.score)\t\(.id)"' data/busca.json | head
+
+# Detalhar um id escolhido sem ler o catálogo inteiro
+jq -c 'select(.id=="pixijs-pixijs")' data/catalogo.jsonl
+
 # Animação de scroll, maior nota primeiro
 jq -c 'select(.tags|index("scroll")) | {nome, score, faixa, url}' data/catalogo.jsonl | sort -t: -k2 -rn | head
 

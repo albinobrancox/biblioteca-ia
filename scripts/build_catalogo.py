@@ -110,6 +110,15 @@ def main():
         grava(f'data/por-categoria/{cid}.json',
               {'categoria_id': cid, 'categoria': nome,
                'itens': [i for i in items if i['categoria_id'] == cid]})
+    # Índice leve p/ agentes com pouco contexto: varrer tudo e escolher ids,
+    # depois detalhar só os escolhidos (MCP detalhar_recurso ou catalogo.jsonl).
+    campos_busca = ['id', 'nome', 'categoria_id', 'tags', 'score', 'faixa', 'sinalizacao']
+    busca = {'total': len(items), 'gerado_em': hoje, 'campos': campos_busca,
+             'itens': [{k: i[k] for k in campos_busca}
+                       for i in sorted(items, key=lambda i: -(i.get('score') or 0))]}
+    (ROOT / 'data/busca.json').write_text(
+        json.dumps(busca, ensure_ascii=False, separators=(',', ':')) + '\n',
+        encoding='utf-8')
     print(f'{len(items)} itens regenerados + índices derivados.')
 
 if __name__ == '__main__':
