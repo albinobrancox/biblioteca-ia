@@ -14,8 +14,10 @@ Antes de iniciar ou planejar um projeto, consulte este acervo para:
 
 1. `llms.txt` — mapa rápido do repositório.
 2. `data/catalogo.json` — catálogo estruturado (use este para filtrar por categoria, licença e sinalização). Alternativa em linhas: `data/catalogo.jsonl`.
-3. `catalogo.md` — catálogo completo em Markdown, com resumo, prioridades por categoria e proposta de estrutura.
-4. `checklists/licencas-e-seguranca.md` — regras de licença e segurança antes de integrar qualquer item.
+3. `playbooks/*.md` — receitas por resultado (landing premium, SaaS, vídeo, agente MCP, IA generativa, conteúdo/SEO). Comece pelo playbook se o objetivo casar com um deles.
+4. `catalogo.md` — catálogo completo em Markdown.
+5. `checklists/licencas-e-seguranca.md` — regras de licença e segurança antes de integrar qualquer item.
+6. `mcp/biblioteca_mcp.py` — servidor MCP local (só biblioteca padrão do Python) com `buscar_recursos`, `recomendar` e `listar_playbooks`.
 
 URLs brutas públicas (sem login nem chave):
 
@@ -33,6 +35,9 @@ URLs brutas públicas (sem login nem chave):
 - `como_integrar` — forma recomendada de integração.
 - `sinalizacao` — ✅ código aberto, REA ou ⚠️ verificar.
 - `rea` — `true` quando o item é candidato a estudo com o REA.
+- `score` (0–100) e `faixa` (`destaque` ≥85 · `sólido` ≥65 · `nicho` ≥45 · `experimental` <45) — pontuação transparente; fórmula e componentes em `score_detalhe` e `scripts/pontuar.py`. Item GitHub: estrelas (log) 45 + forks 15 + atividade 15 + licença 15 + integração 10. Fora do GitHub: licença/integração/clareza + baseline neutro declarado, sem métrica inventada.
+- `estrelas`, `forks`, `ultimo_push`, `metricas_coletadas_em` — métricas reais do GitHub quando coletadas; `null` quando não há dado.
+- O JSON tem `versao_schema: 2` e lista `playbooks`.
 
 ## Regras obrigatórias
 
@@ -44,3 +49,11 @@ URLs brutas públicas (sem login nem chave):
 - Em modelos de IA, a licença dos pesos pode diferir da licença do código; confira o checkpoint exato.
 - Nunca exponha chaves de API, tokens, senhas ou dados pessoais em código, commits ou respostas. Este acervo não contém segredos e nenhum segredo deve ser adicionado a ele.
 - Ao recomendar itens, cite nome, link oficial, licença e como integrar.
+
+## Anti-monocultura (obrigatório)
+
+A lista é grande de propósito: reduzir o acervo faria tudo que nasce dele ficar parecido. A pontuação orienta, não funila.
+
+- Ao recomendar, apresente **1 opção de maior nota + 1 alternativa de estilo/categoria diferente + 1 curinga de nicho** (`faixa` nicho/experimental) quando fizer sentido.
+- Não repita sempre os mesmos itens entre projetos; varie a direção estética e a stack.
+- Nicho não é demérito: é diversidade. Item de nicho bem escolhido vale mais que o destaque óbvio repetido.

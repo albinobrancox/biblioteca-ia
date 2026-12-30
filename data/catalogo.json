@@ -1,4 +1,13 @@
 {
+  "versao_schema": 2,
+  "playbooks": [
+    "agente-mcp-skills",
+    "app-ia-generativa",
+    "landing-premium",
+    "saas-login-pagamento",
+    "site-conteudo-seo",
+    "video-de-produto"
+  ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
   "total": 205,
@@ -56,7 +65,19 @@
       "licenca_ou_condicoes": "Especificação aberta; conteúdo de cada repo é do autor",
       "como_integrar": "Template próprio + link/referência",
       "sinalizacao": "✅ Padrão aberto — adotar como formato, escrever conteúdo próprio",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 70,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 21.2,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "llms-txt",
@@ -69,7 +90,19 @@
       "licenca_ou_condicoes": "Proposta aberta, sem órgão formal",
       "como_integrar": "Gerar p/ a biblioteca + link",
       "sinalizacao": "✅ Padrão aberto — útil, sem garantia de consumo",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 63,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "agent-skills-agentskills-io",
@@ -82,7 +115,19 @@
       "licenca_ou_condicoes": "Apache-2.0 (código do repo da spec) e CC-BY-4.0 (documentação/spec, exige atribuição)",
       "como_integrar": "Referência + validador",
       "sinalizacao": "✅ Padrão aberto — Apache-2.0 (código) e CC-BY-4.0 (documentação)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "anthropics-skills",
@@ -95,7 +140,20 @@
       "licenca_ou_condicoes": "Sem LICENSE na raiz; 18 das 19 skills têm LICENSE.txt Apache-2.0 na própria pasta (doc-coauthoring sem arquivo de licença)",
       "como_integrar": "Apenas link/referência e estudo",
       "sinalizacao": "⚠️ Parcial — Apache-2.0 por skill; conferir o LICENSE.txt da pasta antes de copiar",
-      "rea": false
+      "rea": false,
+      "estrelas": 213575,
+      "forks": 24910,
+      "ultimo_push": "2026-12-30T05:07:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 14.0,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "morluto-rea",
@@ -108,7 +166,20 @@
       "licenca_ou_condicoes": "MIT no código do REA; material de terceiros mantém licenças próprias; ferramentas comerciais (IDA/Hopper/JEB) exigem licença própria; uso apenas lícito/autorizado",
       "como_integrar": "Instalar como MCP/CLI do agente (npx rea-agents setup, a partir de pasta confiável); catalogar como ferramenta, não vendorizar binários de terceiros",
       "sinalizacao": "✅ Código aberto — MIT (código REA); ⚠️ respeitar licenças de terceiros e autorização sobre o alvo analisado",
-      "rea": true
+      "rea": true,
+      "estrelas": 515961,
+      "forks": 122073,
+      "ultimo_push": "2026-12-30T05:08:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 100,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 15,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "mattpocock-skills",
@@ -121,7 +192,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Plugin do agente ou copiar skills com aviso MIT; rodar a skill de setup uma vez por repositório",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 361148,
+      "forks": 30561,
+      "ultimo_push": "2026-12-30T05:09:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 14.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "obra-superpowers",
@@ -134,7 +218,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Plugin por harness/agente ou submodule/copiar com aviso MIT",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 345666,
+      "forks": 30635,
+      "ultimo_push": "2026-12-30T05:07:15Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 14.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -147,7 +244,20 @@
       "licenca_ou_condicoes": "MIT na versão básica deste repositório; versão Premium é separada/comercial",
       "como_integrar": "Instalar como skill/plugin/CLI no agente; catalogar em skills de design (uso principal também em frontend)",
       "sinalizacao": "✅ Código aberto — MIT (básico); REA apenas para a versão Premium, se um dia for estudada",
-      "rea": true
+      "rea": true,
+      "estrelas": 175957,
+      "forks": 18200,
+      "ultimo_push": "2026-12-30T05:08:09Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 98,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.5,
+        "forks": 13.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "leonxlnx-taste-skill",
@@ -160,7 +270,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Instalar como skill (design-taste-frontend) ou pacote compacto apontando o agente ao SKILL.md; scripts pedem Node e navegador Chromium",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 135103,
+      "forks": 9195,
+      "ultimo_push": "2026-12-30T05:07:47Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.6,
+        "forks": 12.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "pbakaus-impeccable",
@@ -173,7 +296,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (com NOTICE)",
       "como_integrar": "Instalar skills no agente via CLI do projeto; detector também roda em CI/terminal e extensão de navegador",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 133204,
+      "forks": 8159,
+      "ultimo_push": "2026-12-30T05:02:54Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.5,
+        "forks": 12.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "tt-a1i-archify",
@@ -186,7 +322,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (há também LICENSE-MIT/NOTICE — conferir qual parte cada licença cobre antes de redistribuir)",
       "como_integrar": "Instalar como skill/plugin do agente; saídas HTML/SVG/Excalidraw/PPTX conforme o modo",
       "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ conferir NOTICE/licenças por componente ao redistribuir",
-      "rea": false
+      "rea": false,
+      "estrelas": 115522,
+      "forks": 7947,
+      "ultimo_push": "2026-12-30T05:08:09Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.0,
+        "forks": 12.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "addyosmani-agent-skills",
@@ -199,7 +348,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Copiar com aviso",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 127465,
+      "forks": 13270,
+      "ultimo_push": "2026-12-30T05:06:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.3,
+        "forks": 13.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "voltagent-awesome-agent-skills",
@@ -212,7 +374,18 @@
       "licenca_ou_condicoes": "MIT (lista)",
       "como_integrar": "Apenas link/índice; cada skill tem licença própria",
       "sinalizacao": "✅ Código aberto — MIT (lista); itens individuais verificar",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "composiohq-awesome-claude-skills",
@@ -225,7 +398,20 @@
       "licenca_ou_condicoes": "Apache-2.0 declarado no README, sem arquivo LICENSE na raiz; agrega skills de terceiros e promove a plataforma SaaS Composio (termos próprios)",
       "como_integrar": "Apenas link/referência",
       "sinalizacao": "⚠️ Apache-2.0 declarado no README, sem LICENSE; conferir origem/licença de cada skill",
-      "rea": true
+      "rea": true,
+      "estrelas": 82481,
+      "forks": 10652,
+      "ultimo_push": "2026-12-30T04:00:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 41.7,
+        "forks": 12.9,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "sagargupta16-awesome-skills",
@@ -238,7 +424,20 @@
       "licenca_ou_condicoes": "CC0-1.0",
       "como_integrar": "Copiar/índice com proveniência",
       "sinalizacao": "✅ Código aberto — CC0-1.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 98,
+      "forks": 110,
+      "ultimo_push": "2026-12-30T00:05:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 60,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 16.9,
+        "forks": 6.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "skillmatic-ai-awesome-agent-skills",
@@ -251,7 +450,20 @@
       "licenca_ou_condicoes": "CC0-1.0",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — CC0-1.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 709,
+      "forks": 318,
+      "ultimo_push": "2026-12-29T00:39:23Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 68,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 24.2,
+        "forks": 8.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "patrickjs-awesome-cursorrules",
@@ -264,7 +476,20 @@
       "licenca_ou_condicoes": "CC0-1.0",
       "como_integrar": "Copiar/adaptar livremente",
       "sinalizacao": "✅ Código aberto — CC0-1.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 41277,
+      "forks": 3615,
+      "ultimo_push": "2026-12-30T04:14:36Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.2,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "prompts-chat",
@@ -277,7 +502,20 @@
       "licenca_ou_condicoes": "MIT (código/site) e CC0 1.0 (prompts/dados em domínio público)",
       "como_integrar": "Link; copiar só itens com licença clara",
       "sinalizacao": "✅ Código aberto — MIT (código) e CC0 (prompts)",
-      "rea": false
+      "rea": false,
+      "estrelas": 181813,
+      "forks": 22974,
+      "ultimo_push": "2026-12-30T04:57:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.7,
+        "forks": 13.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "fabric",
@@ -290,7 +528,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote/link",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 45050,
+      "forks": 4474,
+      "ultimo_push": "2026-12-30T04:00:40Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.5,
+        "forks": 11.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "official-mcp-registry",
@@ -303,7 +554,19 @@
       "licenca_ou_condicoes": "Serviço/registro; cada server tem licença própria",
       "como_integrar": "API/link; não hospeda código",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (usar via API oficial)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "punkpeye-awesome-mcp-servers",
@@ -316,7 +579,20 @@
       "licenca_ou_condicoes": "MIT (lista); cada server listado tem licença própria",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ auditar cada server (segurança/licença) antes de instalar",
-      "rea": false
+      "rea": false,
+      "estrelas": 99737,
+      "forks": 24353,
+      "ultimo_push": "2026-12-30T05:05:27Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.4,
+        "forks": 14.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "modelcontextprotocol-servers",
@@ -329,7 +605,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (código novo) / MIT (contribuições antigas)",
       "como_integrar": "Pacote/submodule com avisos",
       "sinalizacao": "✅ Código aberto — Apache-2.0/MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 93298,
+      "forks": 12115,
+      "ultimo_push": "2026-12-30T05:09:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.2,
+        "forks": 13.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "context7-upstash-context7",
@@ -342,7 +631,20 @@
       "licenca_ou_condicoes": "Server MIT; serviço hospedado com chave/limites",
       "como_integrar": "MCP/API oficial",
       "sinalizacao": "✅ Server MIT; REA p/ o serviço hospedado — usar API/MCP oficial, respeitar limites",
-      "rea": true
+      "rea": true,
+      "estrelas": 67139,
+      "forks": 3444,
+      "ultimo_push": "2026-12-30T04:34:04Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.0,
+        "forks": 11.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "microsoft-playwright-mcp",
@@ -355,7 +657,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Pacote MCP",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 41654,
+      "forks": 3708,
+      "ultimo_push": "2026-12-30T03:11:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.2,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "github-github-mcp-server",
@@ -368,7 +683,20 @@
       "licenca_ou_condicoes": "MIT; exige auth GitHub",
       "como_integrar": "Pacote/MCP remoto oficial",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 35642,
+      "forks": 5668,
+      "ultimo_push": "2026-12-30T04:46:05Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.6,
+        "forks": 12.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "mcp-brasil-mcp-brasil",
@@ -381,7 +709,20 @@
       "licenca_ou_condicoes": "MIT; algumas fontes exigem chave gratuita",
       "como_integrar": "Pacote MCP",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 1914,
+      "forks": 301,
+      "ultimo_push": "2026-12-29T18:10:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 73,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 27.9,
+        "forks": 7.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "github-mcp-registry-docker-mcp-catalog",
@@ -394,7 +735,19 @@
       "licenca_ou_condicoes": "Serviços de catálogo",
       "como_integrar": "Apenas link/instalação oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "vercel-labs-skills",
@@ -407,7 +760,20 @@
       "licenca_ou_condicoes": "MIT (CLI); cada skill instalada tem licença própria; telemetria anônima com opt-out DISABLE_TELEMETRY=1",
       "como_integrar": "npx skills add <owner/repo>; revisar cada skill antes de instalar",
       "sinalizacao": "✅ Código aberto — MIT (CLI); ⚠️ conferir licença/segurança de cada skill",
-      "rea": false
+      "rea": false,
+      "estrelas": 45719,
+      "forks": 4207,
+      "ultimo_push": "2026-12-30T05:03:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 91,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.6,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "chromedevtools-chrome-devtools-mcp",
@@ -420,7 +786,20 @@
       "licenca_ou_condicoes": "BSD-3-Clause (desde v1.17.0, dez/2026; antes Apache-2.0)",
       "como_integrar": "Config MCP npx -y chrome-devtools-mcp@latest; usar perfil sem contas/dados pessoais e --no-usage-statistics se quiser sem telemetria",
       "sinalizacao": "✅ Código aberto — BSD-3-Clause",
-      "rea": false
+      "rea": false,
+      "estrelas": 64981,
+      "forks": 4625,
+      "ultimo_push": "2026-12-30T05:03:25Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.9,
+        "forks": 11.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "langgraph",
@@ -433,7 +812,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 46993,
+      "forks": 8210,
+      "ultimo_push": "2026-12-30T04:48:31Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.7,
+        "forks": 12.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "langchain",
@@ -446,7 +838,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 151339,
+      "forks": 25413,
+      "ultimo_push": "2026-12-30T04:01:28Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.0,
+        "forks": 14.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "crewai",
@@ -459,7 +864,20 @@
       "licenca_ou_condicoes": "MIT; plataforma comercial à parte",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT (core)",
-      "rea": false
+      "rea": false,
+      "estrelas": 62396,
+      "forks": 9704,
+      "ultimo_push": "2026-12-30T02:46:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 40.7,
+        "forks": 12.7,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "openai-agents-sdk",
@@ -472,7 +890,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 31671,
+      "forks": 5333,
+      "ultimo_push": "2026-12-30T04:03:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.2,
+        "forks": 11.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "microsoft-agent-framework",
@@ -485,7 +916,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 548,
+      "forks": 2725,
+      "ultimo_push": "2026-12-30T04:40:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 71,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 23.3,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "autogen",
@@ -498,7 +942,20 @@
       "licenca_ou_condicoes": "MIT (código), CC-BY-4.0 (docs); arquivado",
       "como_integrar": "Só referência histórica",
       "sinalizacao": "✅ Código aberto — MIT, mas não iniciar projeto novo",
-      "rea": false
+      "rea": false,
+      "estrelas": 62041,
+      "forks": 9484,
+      "ultimo_push": "2026-12-29T22:59:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 40.7,
+        "forks": 12.7,
+        "atividade": 0.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "google-adk",
@@ -511,7 +968,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 22884,
+      "forks": 4666,
+      "ultimo_push": "2026-12-30T03:10:04Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.0,
+        "forks": 11.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "pydantic-ai",
@@ -524,7 +994,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 22007,
+      "forks": 3661,
+      "ultimo_push": "2026-12-30T04:59:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.9,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "mastra",
@@ -537,7 +1020,20 @@
       "licenca_ou_condicoes": "Apache-2.0 fora das pastas ee/; ee/ é source-available enterprise (produção só com acordo/chave, sem redistribuir)",
       "como_integrar": "Dependência evitando ee/",
       "sinalizacao": "⚠️ Parcial — Apache-2.0; evitar pastas ee/ sem licença enterprise",
-      "rea": false
+      "rea": false,
+      "estrelas": 30428,
+      "forks": 3270,
+      "ultimo_push": "2026-12-30T05:05:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 38.1,
+        "forks": 11.2,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "vercel-ai-sdk",
@@ -550,7 +1046,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 28799,
+      "forks": 6126,
+      "ultimo_push": "2026-12-30T04:54:35Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.9,
+        "forks": 12.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "smolagents",
@@ -563,7 +1072,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (segundo comparativos)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 31046,
+      "forks": 3412,
+      "ultimo_push": "2026-12-30T04:51:14Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.1,
+        "forks": 11.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "agno",
@@ -576,7 +1098,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 43656,
+      "forks": 6510,
+      "ultimo_push": "2026-12-30T04:26:20Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.4,
+        "forks": 12.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "llamaindex",
@@ -589,7 +1124,20 @@
       "licenca_ou_condicoes": "MIT (lib); LlamaParse hospedado",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT (lib)",
-      "rea": false
+      "rea": false,
+      "estrelas": 53415,
+      "forks": 8965,
+      "ultimo_push": "2026-12-30T02:51:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 40.1,
+        "forks": 12.6,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "haystack",
@@ -602,7 +1150,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 27348,
+      "forks": 3680,
+      "ultimo_push": "2026-12-29T21:28:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.7,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "ragflow",
@@ -615,7 +1176,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Self-host/submodule",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 96806,
+      "forks": 11872,
+      "ultimo_push": "2026-12-30T05:09:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.3,
+        "forks": 13.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "dify",
@@ -628,7 +1202,20 @@
       "licenca_ou_condicoes": "Licença custom baseada em Apache-2.0 com restrições",
       "como_integrar": "Self-host após ler termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": 163964,
+      "forks": 26058,
+      "ultimo_push": "2026-12-30T05:05:11Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.3,
+        "forks": 14.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "mem0",
@@ -641,7 +1228,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (lib); serviço gerenciado",
       "como_integrar": "Dependência/self-host",
       "sinalizacao": "✅ Código aberto — Apache-2.0 (lib)",
-      "rea": false
+      "rea": false,
+      "estrelas": 71154,
+      "forks": 8539,
+      "ultimo_push": "2026-12-30T05:06:34Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.2,
+        "forks": 12.5,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "letta",
@@ -654,7 +1254,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência após conferir LICENSE",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 25872,
+      "forks": 2705,
+      "ultimo_push": "2026-12-30T05:01:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.5,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "langfuse",
@@ -667,7 +1280,20 @@
       "licenca_ou_condicoes": "MIT (core open-core); pastas ee/ sob licença enterprise comercial (uso real exige licença válida, sem redistribuir)",
       "como_integrar": "Self-host core",
       "sinalizacao": "⚠️ Parcial — MIT (core); evitar ee/ sem licença enterprise",
-      "rea": false
+      "rea": false,
+      "estrelas": 39202,
+      "forks": 4557,
+      "ultimo_push": "2026-12-30T03:33:47Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 11.7,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "promptfoo",
@@ -680,7 +1306,20 @@
       "licenca_ou_condicoes": "MIT (repositório inteiro, CLI/biblioteca); edições Enterprise/On-Premise e Cloud são comerciais, com termos próprios",
       "como_integrar": "Dependência/CLI",
       "sinalizacao": "✅ MIT (repo); REA p/ Enterprise/Cloud comercial",
-      "rea": true
+      "rea": true,
+      "estrelas": 29025,
+      "forks": 3215,
+      "ultimo_push": "2026-12-30T04:55:32Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 37.9,
+        "forks": 11.2,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "inspect-ai",
@@ -693,7 +1332,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 3713,
+      "forks": 1226,
+      "ultimo_push": "2026-12-30T04:59:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.3,
+        "forks": 9.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "ragas-deepeval",
@@ -706,7 +1358,18 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "guardrails-ai",
@@ -719,7 +1382,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 7729,
+      "forks": 778,
+      "ultimo_push": "2026-12-30T04:11:21Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 64,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 33.0,
+        "forks": 9.2,
+        "atividade": 0.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "nemo-guardrails",
@@ -732,7 +1408,18 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "github-spec-kit",
@@ -745,7 +1432,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "uv tool install specify-cli e specify init; revisar extensões comunitárias antes de instalar",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 157588,
+      "forks": 14124,
+      "ultimo_push": "2026-12-30T05:03:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 97,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.1,
+        "forks": 13.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "a2aproject-a2a",
@@ -758,7 +1458,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "SDKs oficiais (Python/JS/Go/Java/.NET/Rust); tratar agente externo como não confiável",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 27124,
+      "forks": 2793,
+      "ultimo_push": "2026-12-30T03:29:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.6,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "e2b-dev-e2b",
@@ -771,7 +1484,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (SDKs/runtime, self-hostável); nuvem hospedada é serviço pago com termos próprios",
       "como_integrar": "pip install e2b/npm i e2b com chave própria ou self-host; nunca embutir a chave em código/repo",
       "sinalizacao": "✅ Código aberto — Apache-2.0 (SDK/runtime); REA p/ a nuvem comercial",
-      "rea": true
+      "rea": true,
+      "estrelas": 15419,
+      "forks": 1247,
+      "ultimo_push": "2026-12-30T05:00:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 35.6,
+        "forks": 9.9,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "shadcn-ui",
@@ -784,7 +1510,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "CLI copia código com aviso; registry",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "tailwind-css",
@@ -797,7 +1535,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "radix-ui",
@@ -810,7 +1560,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "material-ui-mui",
@@ -823,7 +1585,19 @@
       "licenca_ou_condicoes": "MIT core; MUI X Pro/Premium comercial",
       "como_integrar": "Dependência core",
       "sinalizacao": "✅ MIT core; REA p/ MUI X pago",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "ant-design",
@@ -836,7 +1610,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "mantine",
@@ -849,7 +1635,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "chakra-ui",
@@ -862,7 +1660,19 @@
       "licenca_ou_condicoes": "MIT core",
       "como_integrar": "Dependência core",
       "sinalizacao": "✅ MIT core; REA p/ Pro",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "vuetify",
@@ -875,7 +1685,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "primevue-primereact",
@@ -888,7 +1710,19 @@
       "licenca_ou_condicoes": "Versões novas sob PrimeUI Community/Commercial (não MIT)",
       "como_integrar": "Só com licença conferida",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 60,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "magic-ui",
@@ -901,7 +1735,19 @@
       "licenca_ou_condicoes": "MIT (free); Pro comercial",
       "como_integrar": "CLI/registry com aviso MIT",
       "sinalizacao": "✅ MIT (free); REA p/ Pro",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "react-bits",
@@ -914,7 +1760,19 @@
       "licenca_ou_condicoes": "MIT + Commons Clause: usar em app sim, vender/redistribuir componentes não",
       "como_integrar": "Instalar em projeto; não redistribuir como biblioteca",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (restrição de redistribuição)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "aceternity-ui",
@@ -927,7 +1785,19 @@
       "licenca_ou_condicoes": "Sem repo OSS; termos próprios, Pro pago, sem redistribuir fonte",
       "como_integrar": "Link/inspiração ou licença paga",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "tailwind-plus",
@@ -940,7 +1810,19 @@
       "licenca_ou_condicoes": "Licença comercial",
       "como_integrar": "Licença paga; inspiração",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "bootstrap",
@@ -953,7 +1835,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "daisyui",
@@ -966,7 +1860,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "storybook",
@@ -979,7 +1885,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "tanstack-table-query",
@@ -992,7 +1910,19 @@
       "licenca_ou_condicoes": "MIT nos dois pacotes (TanStack/table e TanStack/query)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "recharts",
@@ -1005,7 +1935,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "base-ui",
@@ -1018,7 +1960,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "npm i @base-ui/react; estilizar com Tailwind/CSS",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "motion",
@@ -1031,7 +1985,19 @@
       "licenca_ou_condicoes": "MIT; Motion+ pago opcional",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "gsap",
@@ -1044,7 +2010,19 @@
       "licenca_ou_condicoes": "Licença própria gratuita incl. comercial; não é OSS; limites anti-concorrência Webflow",
       "como_integrar": "Dependência instalada pelo usuário; não vendorizar fonte",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "three-js-exemplos",
@@ -1057,7 +2035,19 @@
       "licenca_ou_condicoes": "MIT (assets de exemplos podem variar)",
       "como_integrar": "Dependência; copiar exemplos com aviso, não assets sem checar",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "react-three-fiber-drei",
@@ -1070,7 +2060,20 @@
       "licenca_ou_condicoes": "MIT no React Three Fiber e no drei",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 34790,
+      "forks": 2261,
+      "ultimo_push": "2026-12-30T04:39:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.6,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "lenis",
@@ -1083,7 +2086,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "anime-js",
@@ -1096,7 +2111,19 @@
       "licenca_ou_condicoes": "MIT (editor pode ter licença separada)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "codrops",
@@ -1109,7 +2136,19 @@
       "licenca_ou_condicoes": "Demos de código MIT (página de licenciamento); freebies de design não redistribuíveis; alguns repos antigos sem LICENSE",
       "como_integrar": "Copiar demo com atribuição MIT; preferir repo com LICENSE",
       "sinalizacao": "✅ Demos MIT com atribuição; ⚠️ checar cada repo",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 63,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "shadertoy",
@@ -1122,7 +2161,19 @@
       "licenca_ou_condicoes": "Padrão CC BY-NC-SA 3.0 salvo declaração do autor",
       "como_integrar": "Inspiração; só usar shader com licença permissiva declarada",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "codepen",
@@ -1135,7 +2186,19 @@
       "licenca_ou_condicoes": "Licença por pen/autor",
       "como_integrar": "Inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "vanta-js",
@@ -1148,7 +2211,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 7651,
+      "forks": 1154,
+      "ultimo_push": "2026-12-30T00:23:11Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.0,
+        "forks": 9.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "tsparticles",
@@ -1161,7 +2237,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 9207,
+      "forks": 967,
+      "ultimo_push": "2026-12-30T04:47:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.7,
+        "forks": 9.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "animate-css",
@@ -1174,7 +2263,19 @@
       "licenca_ou_condicoes": "Hippocratic-2.1 segundo comparativo (não é MIT)",
       "como_integrar": "Dependência após ler termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 60,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "autoanimate",
@@ -1187,7 +2288,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "react-spring",
@@ -1200,7 +2313,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "aos",
@@ -1213,7 +2338,20 @@
       "licenca_ou_condicoes": "MIT (segundo guias)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 28049,
+      "forks": 2620,
+      "ultimo_push": "2026-12-30T02:11:07Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.8,
+        "forks": 10.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "barba-js",
@@ -1226,7 +2364,19 @@
       "licenca_ou_condicoes": "MIT (repo oficial barbajs/barba)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "lygia",
@@ -1239,7 +2389,20 @@
       "licenca_ou_condicoes": "Prosperity Public License 3.0.0 (source-available): uso não comercial gratuito; uso comercial só em trial de 30 dias, fora disso exige licença comercial do autor",
       "como_integrar": "Copiar função com licença",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial restrito)",
-      "rea": true
+      "rea": true,
+      "estrelas": 3708,
+      "forks": 241,
+      "ultimo_push": "2026-12-30T03:27:49Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 63,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 30.3,
+        "forks": 7.6,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "gsap-demos-showcase",
@@ -1252,7 +2415,19 @@
       "licenca_ou_condicoes": "Conteúdo do site; código dos demos sujeito aos termos GSAP",
       "como_integrar": "Inspiração/link + dependência GSAP",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "paper-shaders",
@@ -1265,7 +2440,19 @@
       "licenca_ou_condicoes": "Apache-2.0 nas versões atuais (antigas ≤0.0.47 eram PolyForm Shield)",
       "como_integrar": "npm i @paper-design/shaders-react ou vanilla; fixar versão exata (0.0.x)",
       "sinalizacao": "✅ Código aberto — Apache-2.0 (versões atuais)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "hyperframes",
@@ -1278,7 +2465,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
       "como_integrar": "Dependência/CLI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 116485,
+      "forks": 11292,
+      "ultimo_push": "2026-12-30T05:08:31Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.0,
+        "forks": 12.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "motion-canvas",
@@ -1291,7 +2491,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "revideo",
@@ -1304,7 +2516,18 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "manim",
@@ -1317,7 +2540,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "moviepy",
@@ -1330,7 +2565,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 15459,
+      "forks": 2267,
+      "ultimo_push": "2026-12-30T02:17:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 35.6,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "editly",
@@ -1343,7 +2591,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 5691,
+      "forks": 406,
+      "ultimo_push": "2026-12-30T02:11:11Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.9,
+        "forks": 8.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "ffmpeg",
@@ -1356,7 +2617,19 @@
       "licenca_ou_condicoes": "LGPL-2.1+; GPL se build com partes GPL",
       "como_integrar": "Binário/dependência; atenção ao build",
       "sinalizacao": "✅ Código aberto — LGPL/GPL conforme build (copyleft)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "remotion",
@@ -1369,7 +2642,19 @@
       "licenca_ou_condicoes": "Remotion License source-available: grátis indivíduo/empresa ≤3 pessoas; acima Company License paga",
       "como_integrar": "Dependência só com elegibilidade/licença",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "remocn",
@@ -1382,7 +2667,19 @@
       "licenca_ou_condicoes": "MIT, mas exige Remotion (licença acima)",
       "como_integrar": "Registry shadcn",
       "sinalizacao": "✅ MIT; ⚠️ licença do Remotion continua valendo",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "lottie-lottie-web",
@@ -1395,7 +2692,20 @@
       "licenca_ou_condicoes": "MIT (player); animações têm licença própria",
       "como_integrar": "Dependência + assets licenciados",
       "sinalizacao": "✅ Código aberto — MIT (player)",
-      "rea": false
+      "rea": false,
+      "estrelas": 33544,
+      "forks": 3083,
+      "ultimo_push": "2026-12-30T04:39:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.4,
+        "forks": 11.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "lottiefiles",
@@ -1408,7 +2718,19 @@
       "licenca_ou_condicoes": "Lottie Simple License nos free; premium pago; checar cada item",
       "como_integrar": "Download/API conforme licença do item",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "whisper-cpp",
@@ -1421,7 +2743,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Binário/dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 56579,
+      "forks": 6482,
+      "ultimo_push": "2026-12-30T02:58:55Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.4,
+        "forks": 12.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "opencut",
@@ -1434,7 +2769,18 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Self-host/referência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "losslesscut",
@@ -1447,7 +2793,20 @@
       "licenca_ou_condicoes": "GPL-2.0",
       "como_integrar": "Ferramenta, não embutir sem copyleft",
       "sinalizacao": "✅ Código aberto — GPL-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 47771,
+      "forks": 2514,
+      "ultimo_push": "2026-12-30T04:54:25Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.7,
+        "forks": 10.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "shotstack-creatomate-json2video",
@@ -1460,7 +2819,19 @@
       "licenca_ou_condicoes": "SaaS pago por uso",
       "como_integrar": "API oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "openfilm",
@@ -1473,7 +2844,20 @@
       "licenca_ou_condicoes": "MIT (nome/logo são marcas; assets de terceiros mantêm licenças próprias)",
       "como_integrar": "Skill do agente, plugin, MCP ou app desktop (Node 22.2+ e ffmpeg); revisar antes de usar",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 12227,
+      "forks": 1258,
+      "ultimo_push": "2026-12-30T05:09:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.7,
+        "forks": 9.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "kenney",
@@ -1486,7 +2870,19 @@
       "licenca_ou_condicoes": "CC0",
       "como_integrar": "Copiar assets livremente",
       "sinalizacao": "✅ Código aberto — CC0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "poly-haven",
@@ -1499,7 +2895,19 @@
       "licenca_ou_condicoes": "CC0",
       "como_integrar": "Copiar assets",
       "sinalizacao": "✅ Código aberto — CC0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "ambientcg",
@@ -1512,7 +2920,19 @@
       "licenca_ou_condicoes": "CC0",
       "como_integrar": "Copiar assets",
       "sinalizacao": "✅ Código aberto — CC0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "quaternius",
@@ -1525,7 +2945,19 @@
       "licenca_ou_condicoes": "Por kit: CC0 ou QAL v1.0 (Quaternius Asset License) — uso comercial sem crédito; QAL proíbe redistribuir/revender os assets isolados",
       "como_integrar": "Copiar após checar pack",
       "sinalizacao": "⚠️ Verificar a licença de cada kit (CC0 × QAL) antes de redistribuir",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "lucide",
@@ -1538,7 +2970,19 @@
       "licenca_ou_condicoes": "ISC; ícones derivados do Feather MIT",
       "como_integrar": "Pacote",
       "sinalizacao": "✅ Código aberto — ISC/MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "tabler-icons",
@@ -1551,7 +2995,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "heroicons",
@@ -1564,7 +3020,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "phosphor-icons",
@@ -1577,7 +3045,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "material-symbols",
@@ -1590,7 +3070,19 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Pacote/fonte",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "simple-icons",
@@ -1603,7 +3095,19 @@
       "licenca_ou_condicoes": "CC0 (ícones); marcas são dos titulares",
       "como_integrar": "Pacote com cautela de marca",
       "sinalizacao": "✅ CC0; ⚠️ não implicar endosso",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "google-fonts",
@@ -1616,7 +3120,19 @@
       "licenca_ou_condicoes": "Maioria SIL OFL 1.1; algumas Apache/UFL",
       "como_integrar": "Self-host/embed; checar família",
       "sinalizacao": "✅ Código aberto — OFL (maioria)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "fontsource",
@@ -1629,7 +3145,19 @@
       "licenca_ou_condicoes": "Licença da fonte (OFL/Apache); tooling MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — por fonte",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "unsplash",
@@ -1642,7 +3170,19 @@
       "licenca_ou_condicoes": "Unsplash License: uso comercial sem crédito; sem compilar serviço concorrente; pessoas/marcas não cobertas; Unsplash+ pago",
       "como_integrar": "API/link; baixar item a item",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "pexels",
@@ -1655,7 +3195,19 @@
       "licenca_ou_condicoes": "Pexels License: comercial sem crédito; sem venda standalone/redistribuir em stock",
       "como_integrar": "API/link item a item",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "pixabay",
@@ -1668,7 +3220,19 @@
       "licenca_ou_condicoes": "Pixabay Content License (pré-2019: CC0); sem standalone",
       "como_integrar": "API/link item a item",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "openverse",
@@ -1681,7 +3245,19 @@
       "licenca_ou_condicoes": "Licença Creative Commons ou domínio público por obra (inclui variantes NC/ND); o Openverse não garante a exatidão — conferir na fonte",
       "como_integrar": "API filtrando licença",
       "sinalizacao": "⚠️ Verificar cada obra; preferir CC0/CC BY e conferir na fonte",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "wikimedia-commons",
@@ -1694,7 +3270,19 @@
       "licenca_ou_condicoes": "Somente licenças livres ou domínio público, por arquivo (CC BY/CC BY-SA/CC0 etc., sem NC/ND); atribuição/share-alike conforme o arquivo",
       "como_integrar": "API/download com atribuição quando exigida",
       "sinalizacao": "⚠️ Verificar cada arquivo (atribuição/share-alike)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "undraw",
@@ -1707,7 +3295,19 @@
       "licenca_ou_condicoes": "Licença própria: comercial sem crédito; sem redistribuir como biblioteca; automação pode ser restrita",
       "como_integrar": "Download manual item a item",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "storyset",
@@ -1720,7 +3320,19 @@
       "licenca_ou_condicoes": "Free com atribuição; remover crédito = pago (Freepik)",
       "como_integrar": "Download com crédito ou licença paga",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "open-peeps-humaaans",
@@ -1733,7 +3345,19 @@
       "licenca_ou_condicoes": "CC0",
       "como_integrar": "Copiar assets",
       "sinalizacao": "✅ Código aberto — CC0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "freesound",
@@ -1746,7 +3370,19 @@
       "licenca_ou_condicoes": "Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial",
       "como_integrar": "Filtrar CC0/CC BY; conta p/ baixar",
       "sinalizacao": "⚠️ Verificar cada som; evitar NC/Sampling+ em uso comercial",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "opengameart",
@@ -1759,7 +3395,19 @@
       "licenca_ou_condicoes": "Por item: CC0, OGA-BY, CC-BY, CC-BY-SA ou GPL — todas permitem uso comercial; crédito e copyleft conforme o item",
       "como_integrar": "Filtrar licença",
       "sinalizacao": "⚠️ Verificar cada item (crédito/copyleft)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "iconify",
@@ -1772,7 +3420,20 @@
       "licenca_ou_condicoes": "Código MIT; a licença não cobre os ícones — cada conjunto tem a sua (MIT/Apache-2.0/CC BY etc.)",
       "como_integrar": "Dependência/componente ou API; registrar a licença do conjunto usado",
       "sinalizacao": "⚠️ MIT no código; licença varia por conjunto de ícones — conferir antes de usar, inclusive atribuição",
-      "rea": false
+      "rea": false,
+      "estrelas": 6469,
+      "forks": 214,
+      "ultimo_push": "2026-12-29T05:39:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.4,
+        "forks": 7.4,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "comfyui",
@@ -1785,7 +3446,20 @@
       "licenca_ou_condicoes": "GPL-3.0 (app); pesos têm licença própria",
       "como_integrar": "Self-host; workflows como JSON próprio",
       "sinalizacao": "✅ Código aberto — GPL-3.0 (copyleft)",
-      "rea": false
+      "rea": false,
+      "estrelas": 153857,
+      "forks": 18603,
+      "ultimo_push": "2026-12-30T05:08:09Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.0,
+        "forks": 13.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "invokeai",
@@ -1798,7 +3472,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Self-host",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 29522,
+      "forks": 3207,
+      "ultimo_push": "2026-12-30T03:51:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.0,
+        "forks": 11.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "automatic1111-sd-webui",
@@ -1811,7 +3498,20 @@
       "licenca_ou_condicoes": "AGPL-3.0; manutenção a confirmar",
       "como_integrar": "Self-host",
       "sinalizacao": "✅ Código aberto — AGPL-3.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 165538,
+      "forks": 30331,
+      "ultimo_push": "2026-12-30T05:01:49Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 44.3,
+        "forks": 14.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "hugging-face-diffusers",
@@ -1824,7 +3524,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (lib); pesos variam",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 35212,
+      "forks": 7626,
+      "ultimo_push": "2026-12-30T01:50:55Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.6,
+        "forks": 12.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "flux-1-schnell",
@@ -1837,7 +3550,18 @@
       "licenca_ou_condicoes": "Apache-2.0 (pesos schnell)",
       "como_integrar": "Pesos via HF/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "flux-1-2-dev-black-forest-labs",
@@ -1850,7 +3574,19 @@
       "licenca_ou_condicoes": "Licença não comercial dos pesos",
       "como_integrar": "Só uso não comercial ou licença paga",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "sdxl-stability-ai",
@@ -1863,7 +3599,19 @@
       "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
       "como_integrar": "Pesos via HF/ComfyUI",
       "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "stable-diffusion-3-5",
@@ -1876,7 +3624,19 @@
       "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
       "como_integrar": "Pesos após registro/termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "wan-2-1-2-2",
@@ -1889,7 +3649,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Pesos/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 17855,
+      "forks": 4381,
+      "ultimo_push": "2026-12-30T03:04:52Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.1,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "cogvideox-ltx-video",
@@ -1902,7 +3675,18 @@
       "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
       "como_integrar": "Pesos/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "hunyuanvideo-tencent",
@@ -1915,7 +3699,19 @@
       "licenca_ou_condicoes": "Tencent Hunyuan Community License",
       "como_integrar": "Só conforme termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "whisper",
@@ -1928,7 +3724,20 @@
       "licenca_ou_condicoes": "MIT (código e pesos)",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 116888,
+      "forks": 14208,
+      "ultimo_push": "2026-12-30T04:48:41Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 93,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.0,
+        "forks": 13.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "kokoro",
@@ -1941,7 +3750,18 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência/pesos",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "piper",
@@ -1954,7 +3774,20 @@
       "licenca_ou_condicoes": "Engine MIT; vozes sob a licença do dataset de cada voz (MODEL_CARD) — varia de CC0 a NC/restrita",
       "como_integrar": "Conferir voz escolhida",
       "sinalizacao": "⚠️ Engine MIT; verificar a licença de cada voz antes de uso comercial/redistribuição",
-      "rea": false
+      "rea": false,
+      "estrelas": 11362,
+      "forks": 1147,
+      "ultimo_push": "2026-12-29T12:56:39Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 60,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 34.4,
+        "forks": 9.8,
+        "atividade": 0.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "bark",
@@ -1967,7 +3800,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 39424,
+      "forks": 4651,
+      "ultimo_push": "2026-12-30T00:55:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 11.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "musicgen-audiocraft-meta",
@@ -1980,7 +3826,19 @@
       "licenca_ou_condicoes": "Código MIT; pesos CC-BY-NC (não comercial)",
       "como_integrar": "Só não comercial nos pesos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 60,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "rembg",
@@ -1993,7 +3851,20 @@
       "licenca_ou_condicoes": "MIT (modelos Apache/MIT conforme)",
       "como_integrar": "Dependência/CLI",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 26484,
+      "forks": 2637,
+      "ultimo_push": "2026-12-30T05:00:43Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.6,
+        "forks": 10.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "real-esrgan",
@@ -2006,7 +3877,18 @@
       "licenca_ou_condicoes": "BSD-3-Clause",
       "como_integrar": "Dependência/pesos",
       "sinalizacao": "✅ Código aberto — BSD-3-Clause",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "gfpgan",
@@ -2019,7 +3901,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (exceto tqdm, MIT/MPL-2.0)",
       "como_integrar": "Conferir LICENSE/pesos",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 37739,
+      "forks": 6282,
+      "ultimo_push": "2026-12-30T01:27:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.9,
+        "forks": 12.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -2032,7 +3927,19 @@
       "licenca_ou_condicoes": "Proprietário/SaaS, termos e direitos de saída variam",
       "como_integrar": "API oficial ou só referência",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "qwen3-tts",
@@ -2045,7 +3952,20 @@
       "licenca_ou_condicoes": "Apache-2.0 (código e pesos)",
       "como_integrar": "Pacote qwen-tts ou vLLM; pesos via Hugging Face/ModelScope",
       "sinalizacao": "✅ Código aberto — Apache-2.0; clonagem de voz exige consentimento do titular",
-      "rea": false
+      "rea": false,
+      "estrelas": 15584,
+      "forks": 1993,
+      "ultimo_push": "2026-12-30T04:41:34Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 35.6,
+        "forks": 10.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "public-apis-public-apis",
@@ -2058,7 +3978,20 @@
       "licenca_ou_condicoes": "MIT (lista); APIs individuais variam",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT (lista)",
-      "rea": false
+      "rea": false,
+      "estrelas": 507189,
+      "forks": 58031,
+      "ultimo_push": "2026-12-30T05:04:12Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 15,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "brasilapi",
@@ -2071,7 +4004,19 @@
       "licenca_ou_condicoes": "Projeto comunitário open source; sem chave, rate limit",
       "como_integrar": "API oficial",
       "sinalizacao": "✅ Uso via API; ⚠️ sem SLA — ter plano B",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "ibge-servico-de-dados",
@@ -2084,7 +4029,19 @@
       "licenca_ou_condicoes": "Dados públicos oficiais; citar fonte",
       "como_integrar": "API oficial",
       "sinalizacao": "✅ Dados públicos — atribuir IBGE",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "banco-central-dados-abertos-sgs",
@@ -2097,7 +4054,19 @@
       "licenca_ou_condicoes": "Dados públicos oficiais",
       "como_integrar": "API oficial",
       "sinalizacao": "✅ Dados públicos — citar BCB",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "dados-gov-br",
@@ -2110,7 +4079,19 @@
       "licenca_ou_condicoes": "Dados abertos com licença por conjunto nos metadados (ex.: CC BY, ODbL); termos adicionais podem valer por conjunto",
       "como_integrar": "API/catálogo",
       "sinalizacao": "⚠️ Verificar a licença de cada conjunto nos metadados",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "viacep",
@@ -2123,7 +4104,19 @@
       "licenca_ou_condicoes": "Serviço gratuito, termos próprios",
       "como_integrar": "API oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "openstreetmap-nominatim",
@@ -2136,7 +4129,19 @@
       "licenca_ou_condicoes": "Dados ODbL (atribuição + share-alike de bases derivadas); Nominatim com limite 1 req/s e User-Agent",
       "como_integrar": "API com limites ou self-host",
       "sinalizacao": "✅ Dados abertos — ODbL; respeitar política de uso",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "open-meteo",
@@ -2149,7 +4154,19 @@
       "licenca_ou_condicoes": "Grátis p/ uso não comercial; comercial = plano pago",
       "como_integrar": "API oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "open-library-gutendex",
@@ -2162,7 +4179,19 @@
       "licenca_ou_condicoes": "Metadados Open Library em domínio público/CC0; Gutendex MIT; direitos dos textos variam por obra/jurisdição",
       "como_integrar": "API oficial",
       "sinalizacao": "⚠️ Metadados livres (CC0/MIT); verificar direitos de cada obra antes de reproduzir o texto",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "met-museum-open-access-art-institute-of-chicago",
@@ -2175,7 +4204,19 @@
       "licenca_ou_condicoes": "CC0 apenas nas imagens/dados marcados Open Access/CC0 (Met e AIC); demais obras restritas, licenciar à parte",
       "como_integrar": "API filtrando direitos",
       "sinalizacao": "⚠️ CC0 só no que estiver marcado Open Access/CC0; verificar cada obra",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "jsonplaceholder",
@@ -2188,7 +4229,19 @@
       "licenca_ou_condicoes": "MIT (repositório typicode/jsonplaceholder); API hospedada gratuita p/ testes, sem garantia",
       "como_integrar": "API de teste",
       "sinalizacao": "✅ Código aberto — MIT; ⚠️ não usar como produção",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "coingecko",
@@ -2201,7 +4254,19 @@
       "licenca_ou_condicoes": "API com chave/limites e planos",
       "como_integrar": "API oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "hugging-face-hub-datasets",
@@ -2214,7 +4279,19 @@
       "licenca_ou_condicoes": "Licença por modelo/dataset, declarada no card do repositório; pode ser restritiva ou customizada",
       "como_integrar": "API/download com licença do item",
       "sinalizacao": "⚠️ Verificar licença de cada item no card; fixar revisão",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "kaggle-datasets",
@@ -2227,7 +4304,19 @@
       "licenca_ou_condicoes": "Licença por dataset, escolhida por quem publica (CC0 a NC/Other); conferir na página de cada dataset",
       "como_integrar": "Download conforme licença",
       "sinalizacao": "⚠️ Verificar licença de cada dataset; evitar NC/Other/Unknown em uso comercial",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "awesome-public-datasets",
@@ -2240,7 +4329,18 @@
       "licenca_ou_condicoes": "MIT (lista); cada dataset linkado tem licença própria",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "markitdown",
@@ -2253,7 +4353,20 @@
       "licenca_ou_condicoes": "MIT (rotas Azure opcionais são pagas, termos próprios)",
       "como_integrar": "pip install 'markitdown[all]', CLI ou API Python; sanitizar entrada não confiável",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 205423,
+      "forks": 15847,
+      "ultimo_push": "2026-12-30T05:07:27Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 98,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 13.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "playwright",
@@ -2266,7 +4379,19 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "vitest",
@@ -2279,7 +4404,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "testing-library",
@@ -2292,7 +4429,19 @@
       "licenca_ou_condicoes": "MIT nos pacotes principais (dom, react, jest-dom, user-event); outros pacotes da org, conferir individualmente",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT (pacotes principais)",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "eslint-typescript-eslint",
@@ -2305,7 +4454,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "prettier",
@@ -2318,7 +4479,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "biome",
@@ -2331,7 +4504,19 @@
       "licenca_ou_condicoes": "Licença dual MIT ou Apache-2.0, à escolha de quem usa",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "axe-core",
@@ -2344,7 +4529,20 @@
       "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo)",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MPL-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 8101,
+      "forks": 1052,
+      "ultimo_push": "2026-12-30T03:55:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.2,
+        "forks": 9.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "pa11y",
@@ -2357,7 +4555,19 @@
       "licenca_ou_condicoes": "LGPL-3.0",
       "como_integrar": "CLI dev",
       "sinalizacao": "✅ Código aberto — LGPL-3.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "lighthouse-lighthouse-ci",
@@ -2370,7 +4580,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "CLI/CI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 7210,
+      "forks": 749,
+      "ultimo_push": "2026-12-30T02:58:14Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.8,
+        "forks": 9.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "storybook-2",
@@ -2383,7 +4606,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "style-dictionary",
@@ -2396,7 +4631,19 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência dev",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "gitleaks",
@@ -2409,7 +4656,18 @@
       "licenca_ou_condicoes": "MIT (CLI); Action pode exigir licença em org",
       "como_integrar": "CLI/pre-commit/CI",
       "sinalizacao": "✅ MIT (CLI); ⚠️ checar Action",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 76,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 9.0,
+        "integracao": 10.0,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "semgrep",
@@ -2422,7 +4680,19 @@
       "licenca_ou_condicoes": "Engine LGPL-2.1; regras oficiais sob Semgrep Rules License v1.0 (uso interno, sem redistribuir); plataforma comercial à parte",
       "como_integrar": "CLI em CI",
       "sinalizacao": "⚠️ Parcial — engine LGPL-2.1; não redistribuir as regras oficiais",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "trivy-osv-scanner",
@@ -2435,7 +4705,20 @@
       "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "CLI/CI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 41504,
+      "forks": 1150,
+      "ultimo_push": "2026-12-30T04:55:47Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.2,
+        "forks": 9.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      }
     },
     {
       "id": "renovate",
@@ -2448,7 +4731,20 @@
       "licenca_ou_condicoes": "AGPL-3.0",
       "como_integrar": "App/self-host",
       "sinalizacao": "✅ Código aberto — AGPL-3.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 23684,
+      "forks": 3561,
+      "ultimo_push": "2026-12-30T01:30:23Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.1,
+        "forks": 11.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "dependabot-github",
@@ -2461,7 +4757,19 @@
       "licenca_ou_condicoes": "Recurso da plataforma GitHub",
       "como_integrar": "Ativar no repo",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 44,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "docusaurus",
@@ -2474,7 +4782,19 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "wcag-wai-aria-authoring-practices",
@@ -2487,7 +4807,19 @@
       "licenca_ou_condicoes": "Documentos W3C com termos próprios",
       "como_integrar": "Link/checklist próprio",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (referenciar, não copiar integral)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 56,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "oxc-oxlint-oxfmt",
@@ -2500,7 +4832,20 @@
       "licenca_ou_condicoes": "MIT (há THIRD-PARTY-LICENSE p/ código portado)",
       "como_integrar": "npx oxlint@latest/npx oxfmt@latest, devDependencies e CI; fixar versão do Oxfmt (pré-1.0)",
       "sinalizacao": "✅ Código aberto — MIT; ⚠️ Oxfmt pré-1.0 pode mudar entre releases",
-      "rea": false
+      "rea": false,
+      "estrelas": 24089,
+      "forks": 1606,
+      "ultimo_push": "2026-12-30T04:38:32Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 37.2,
+        "forks": 10.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      }
     },
     {
       "id": "sindresorhus-awesome",
@@ -2513,7 +4858,18 @@
       "licenca_ou_condicoes": "Domínio público/CC0 segundo meta-listas",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — CC0/domínio público",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "0ex-more-awesome",
@@ -2526,7 +4882,20 @@
       "licenca_ou_condicoes": "AGPL-3.0",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — AGPL-3.0",
-      "rea": false
+      "rea": false,
+      "estrelas": 123,
+      "forks": 19,
+      "ultimo_push": "2026-12-25T09:08:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 58,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 17.8,
+        "forks": 4.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "fluyeporlaweb-awesome-design-stack",
@@ -2539,7 +4908,20 @@
       "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados têm licenças próprias",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — CC0-1.0 (lista); ⚠️ verificar cada recurso linkado",
-      "rea": false
+      "rea": false,
+      "estrelas": 71,
+      "forks": 20,
+      "ultimo_push": "2026-12-29T23:33:24Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 56,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 15.8,
+        "forks": 4.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "awesome-design-resources-bryntay",
@@ -2552,7 +4934,18 @@
       "licenca_ou_condicoes": "GPL-3.0 (lista, copyleft); recursos linkados têm licenças próprias",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 15.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "awwwards",
@@ -2565,7 +4958,19 @@
       "licenca_ou_condicoes": "Galeria/conteúdo de terceiros",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "land-book-lapa-ninja",
@@ -2578,7 +4983,19 @@
       "licenca_ou_condicoes": "Galeria; free tier",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "godly-recent",
@@ -2591,7 +5008,19 @@
       "licenca_ou_condicoes": "Galeria",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "siteinspire",
@@ -2604,7 +5033,19 @@
       "licenca_ou_condicoes": "Galeria",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "mobbin",
@@ -2617,7 +5058,19 @@
       "licenca_ou_condicoes": "Freemium/pago; screenshots de terceiros",
       "como_integrar": "Inspiração de padrões; não copiar telas",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "refero",
@@ -2630,7 +5083,19 @@
       "licenca_ou_condicoes": "Pago/freemium",
       "como_integrar": "Inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "dribbble-behance",
@@ -2643,7 +5108,19 @@
       "licenca_ou_condicoes": "Conteúdo dos autores",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "css-design-awards-the-fwa",
@@ -2656,7 +5133,19 @@
       "licenca_ou_condicoes": "Galeria",
       "como_integrar": "Apenas inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "one-page-love",
@@ -2669,7 +5158,19 @@
       "licenca_ou_condicoes": "Galeria/templates com termos próprios",
       "como_integrar": "Inspiração/link",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      }
     },
     {
       "id": "voltagent-awesome-design-md",
@@ -2682,7 +5183,18 @@
       "licenca_ou_condicoes": "MIT (repositório/documentos); marcas e identidades visuais pertencem aos sites de origem, sem transferência de direitos",
       "como_integrar": "Referência; não reproduzir identidade alheia",
       "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
-      "rea": false
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 58,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 9.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     },
     {
       "id": "dukeluo-awesome-awesome-ai",
@@ -2695,7 +5207,20 @@
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false
+      "rea": false,
+      "estrelas": 140,
+      "forks": 19,
+      "ultimo_push": "2026-12-18T18:55:44Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 58,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 18.2,
+        "forks": 4.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      }
     },
     {
       "id": "vostoklabs-ui-catalogue",
@@ -2708,7 +5233,18 @@
       "licenca_ou_condicoes": "Repositório sob GPL-3.0, mas o próprio README diz que nada ali é do autor nem do catálogo original: cada design pertence ao seu criador e cada tela à empresa do app, com crédito e link à fonte",
       "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
-      "rea": true
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 58,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 9.0,
+        "integracao": 5.5,
+        "renormalizado_sem_metricas": true
+      }
     }
   ]
 }

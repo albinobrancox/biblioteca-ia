@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Regenera data/catalogo.json, data/catalogo.jsonl e docs/data.json a partir de catalogo.md."""
-import json, re, pathlib, unicodedata
+import json, re, pathlib, sys, unicodedata
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from pontuar import pontuar, carregar_metricas
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -50,8 +52,13 @@ def main():
         base = it['id']; n = seen.get(base, 0); seen[base] = n + 1
         if n:
             it['id'] = f"{base}-{n+1}"
+    metricas = carregar_metricas()
+    items = [pontuar(it, metricas) for it in items]
     cats = sorted({it['categoria_id']: it['categoria'] for it in items}.items())
+    playbooks = sorted(f.stem for f in (ROOT / 'playbooks').glob('*.md')) if (ROOT / 'playbooks').exists() else []
     data = {
+        'versao_schema': 2,
+        'playbooks': playbooks,
         'titulo': 'Biblioteca de recursos para projetos desenvolvidos por IA/agentes',
         'descricao': 'Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.',
         'total': len(items),

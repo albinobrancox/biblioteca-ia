@@ -141,6 +141,11 @@
     border-radius:999px;padding:4px 12px}
   .tag.open{color:var(--green);background:var(--green-bg)} .tag.rea{color:var(--red);background:var(--red-bg)}
   .tag.check{color:var(--amber);background:var(--amber-bg)}
+  .tags{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .score{font-family:var(--mono);font-size:.8rem;font-weight:700;color:var(--muted);
+    border:1px solid var(--border-strong);border-radius:999px;padding:3px 11px}
+  .score b{color:var(--ink);font-size:.92rem}
+  .tag.nicho{color:var(--accent);background:var(--surface2)}
   .empty{color:var(--muted);text-align:center;padding:80px 0;font-size:1.08rem}
   .sentinel{display:flex;align-items:center;justify-content:center;gap:12px;padding:34px 0 54px;color:var(--muted);
     font-family:var(--mono);font-size:.88rem}
@@ -169,7 +174,7 @@
 
 <div class="topbar"><div class="wrap in">
   <a class="brand" href="#"><span class="mark">IA</span>Biblioteca IA</a>
-  <nav><a href="#vitrine">Conceitos</a><a href="#agentes">Para agentes</a><a href="#acervo">Acervo</a></nav>
+  <nav><a href="#playbooks">Playbooks</a><a href="#vitrine">Conceitos</a><a href="#agentes">Para agentes</a><a href="#acervo">Acervo</a></nav>
   <span class="sp"></span>
   <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro"><span id="themeLabel">Tema do sistema</span></button>
 </div></div>
@@ -192,13 +197,25 @@
   </div>
 </section>
 
+<section id="playbooks" aria-labelledby="playbooks-title" style="padding-top:34px">
+  <div class="sec-head"><span class="no">02</span><h2 class="sec" id="playbooks-title">Playbooks</h2></div>
+  <div class="chips" style="margin-top:18px">
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/landing-premium.md" rel="noopener noreferrer">Landing premium</a>
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/saas-login-pagamento.md" rel="noopener noreferrer">SaaS com login e pagamento</a>
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/video-de-produto.md" rel="noopener noreferrer">Vídeo de produto</a>
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/agente-mcp-skills.md" rel="noopener noreferrer">Agente com MCP e skills</a>
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/app-ia-generativa.md" rel="noopener noreferrer">App de IA generativa</a>
+    <a class="chip" href="https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/site-conteudo-seo.md" rel="noopener noreferrer">Site de conteúdo e SEO</a>
+  </div>
+</section>
+
 <section id="agentes" aria-labelledby="agent-title">
   <div class="agent-box">
     <div>
-      <div class="sec-head"><span class="no">02</span><h2 class="sec" id="agent-title">Para agentes</h2></div>
+      <div class="sec-head"><span class="no">03</span><h2 class="sec" id="agent-title">Para agentes</h2></div>
       
     </div>
-    <details style="margin:16px 0"><summary style="cursor:pointer;color:var(--muted);font-weight:600">Ver o prompt</summary><div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.</div></details>
+    <details style="margin:16px 0"><summary style="cursor:pointer;color:var(--muted);font-weight:600">Ver o prompt</summary><div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar. Ao recomendar, apresente a maior nota, uma alternativa de estilo diferente e um curinga de nicho; não repita sempre os mesmos itens entre projetos.</div></details>
     <div class="actions">
       <button class="btn primary" id="copy-prompt" type="button">Copiar prompt</button>
       <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt" rel="noopener noreferrer">llms.txt</a>
@@ -217,6 +234,8 @@
         <kbd aria-hidden="true">/</kbd>
       </div>
       <select id="sort" aria-label="Ordenar resultados">
+        <option value="score">Ordenar: pontuação</option>
+        <option value="descobrir">Descobrir (variar)</option>
         <option value="cat">Ordenar: categoria</option>
         <option value="az">Ordenar: nome A–Z</option>
         <option value="status">Ordenar: sinalização</option>
@@ -227,6 +246,13 @@
       <button class="seg" type="button" data-st="open" aria-pressed="false">Código aberto</button>
       <button class="seg" type="button" data-st="rea" aria-pressed="false">REA</button>
       <button class="seg" type="button" data-st="check" aria-pressed="false">Verificar por item</button>
+    </div>
+    <div class="segmented" id="faixa" role="group" aria-label="Filtrar por faixa de pontuação">
+      <button class="seg" type="button" data-fx="" aria-pressed="true">Todas as faixas</button>
+      <button class="seg" type="button" data-fx="destaque" aria-pressed="false">Destaque</button>
+      <button class="seg" type="button" data-fx="sólido" aria-pressed="false">Sólido</button>
+      <button class="seg" type="button" data-fx="nicho" aria-pressed="false">Nicho</button>
+      <button class="seg" type="button" data-fx="experimental" aria-pressed="false">Experimental</button>
     </div>
     <div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div>
   </div>
@@ -270,7 +296,7 @@ const $=id=>document.getElementById(id);
 const grid=$('grid'),count=$('count'),q=$('q'),sortSel=$('sort'),catsEl=$('cats'),
       statsEl=$('stats'),empty=$('empty'),sentinel=$('sentinel'),dlg=$('detail');
 const PAGE=36, CAT_COLORS=['#1d4ed8','#7c3aed','#15803d','#db2777','#b45309','#0891b2','#ea580c','#65a30d','#9333ea','#475569'];
-let items=[],activeCat=0,activeStatus='',shown=PAGE,current=null;
+let items=[],activeCat=0,activeStatus='',activeFaixa='',shown=PAGE,current=null,descobrirSeed=Math.random();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function tagOf(it){
@@ -289,13 +315,19 @@ function filtered(){
   let list=items.filter(it=>{
     if(activeCat&&it.categoria_id!==activeCat)return false;
     if(activeStatus&&tagOf(it)[0]!==activeStatus)return false;
+    if(activeFaixa&&it.faixa!==activeFaixa)return false;
     if(term){
       const hay=(it.nome+' '+it.descricao+' '+it.licenca_ou_condicoes+' '+it.categoria+' '+it.como_integrar).toLowerCase();
       if(!term.split(/\s+/).every(w=>hay.includes(w)))return false;
     }
     return true;
   });
-  if(sortSel.value==='az')list.sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR'));
+  if(sortSel.value==='score')list.sort((a,b)=>(b.score||0)-(a.score||0)||a.nome.localeCompare(b.nome,'pt-BR'));
+  else if(sortSel.value==='descobrir'){
+    const chave=it=>{let x=Math.sin(descobrirSeed*9973+it.nome.length*131+(it.score||0))*10000;return (x-Math.floor(x))*0.75+((it.score||0)/100)*0.25};
+    list.sort((a,b)=>chave(b)-chave(a));
+  }
+  else if(sortSel.value==='az')list.sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR'));
   else if(sortSel.value==='status'){
     const rank={open:0,check:1,rea:2};
     list.sort((a,b)=>rank[tagOf(a)[0]]-rank[tagOf(b)[0]]||a.nome.localeCompare(b.nome,'pt-BR'));
@@ -314,7 +346,11 @@ function card(it){
     a.addEventListener('click',e=>e.stopPropagation());h.append(a)}
   else h.textContent=it.nome;
   c.append(h);
-  const[cls,label]=tagOf(it);c.append(el('span','tag '+cls,label));
+  const[cls,label]=tagOf(it);
+  const tags=el('div','tags');tags.append(el('span','tag '+cls,label));
+  if(it.score!=null){const s=el('span','score');s.append(el('b','',String(it.score)),document.createTextNode(' · '+it.faixa));tags.append(s);}
+  if(it.faixa==='nicho'||it.faixa==='experimental')tags.append(el('span','tag nicho','curinga'));
+  c.append(tags);
   c.append(el('p','desc',it.descricao));
   const meta=el('div','meta');
   const lic=it.licenca_ou_condicoes.length>90?it.licenca_ou_condicoes.slice(0,90).trimEnd()+'…':it.licenca_ou_condicoes;
@@ -401,7 +437,7 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-5').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+fetch('data.json?v=2026-12-30-v2').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
@@ -433,7 +469,12 @@ fetch('data.json?v=2026-12-30-5').then(r=>{if(!r.ok)throw new Error(r.status);re
     render();
   });
   q.addEventListener('input',()=>render());
-  sortSel.addEventListener('change',()=>render());
+  sortSel.addEventListener('change',()=>{if(sortSel.value==='descobrir')descobrirSeed=Math.random();render()});
+  for(const b of $('faixa').children)b.addEventListener('click',()=>{
+    activeFaixa=b.dataset.fx;
+    for(const x of $('faixa').children)x.setAttribute('aria-pressed',String(x===b));
+    render();
+  });
   render();
 }).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
 </script>

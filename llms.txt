@@ -2,7 +2,7 @@
 
 > Acervo categorizado de recursos para projetos desenvolvidos por IA/agentes: skills, efeitos de frontend/página/vídeo, bancos de mídia/assets, ferramentas, dados e boas práticas. Agentes devem consultar este acervo antes de iniciar um projeto e respeitar a licença/sinalização de cada item.
 >
-> Catálogo: 205 recursos em 10 categorias — 139 ✅ código aberto, 49 REA, 17 ⚠️ verificar por item. Licenças conferidas na fonte oficial em 2026-12-30.
+> Catálogo v2: 205 recursos em 10 categorias — 139 ✅ código aberto, 49 REA, 17 ⚠️ verificar por item. Cada item tem score 0–100 transparente (estrelas/forks/atividade/licença/integração; ver scripts/pontuar.py) e faixa: destaque, sólido, nicho ou experimental. Licenças e métricas conferidas em 2026-12-30.
 
 ## Para agentes
 
@@ -10,6 +10,8 @@
 - [Catálogo JSON](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json): todos os itens estruturados (nome, URL oficial, categoria, descrição, código aberto, licença, como integrar, sinalização, rea).
 - [Catálogo JSONL](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.jsonl): um item por linha, para scripts e busca.
 - [Catálogo completo em Markdown](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md): resumo, prioridades por categoria, tabelas completas, estrutura proposta e próximos passos.
+- [Playbooks](https://github.com/albinobrancox/biblioteca-ia/tree/main/playbooks): receitas por resultado — landing-premium, saas-login-pagamento, video-de-produto, agente-mcp-skills, app-ia-generativa, site-conteudo-seo.
+- [Servidor MCP da biblioteca](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/mcp/biblioteca_mcp.py): buscar_recursos, recomendar (maior nota + alternativa + curinga), listar_playbooks.
 - [Checklist de licenças e segurança](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/checklists/licencas-e-seguranca.md): o que conferir antes de integrar qualquer item.
 
 ## Categorias
@@ -28,6 +30,10 @@
 ## Interface web
 
 - [Biblioteca IA na web](https://albinobrancox.github.io/biblioteca-ia/): busca e filtros por categoria e sinalização.
+
+## Anti-monocultura
+
+A lista é grande de propósito. Ao recomendar: 1 maior nota + 1 alternativa de estilo diferente + 1 curinga de nicho. Não repita sempre os mesmos itens entre projetos. Nicho é diversidade, não demérito.
 
 ## Sinalização
 
