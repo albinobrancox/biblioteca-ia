@@ -288,6 +288,9 @@ fetch('data.json?v=2026-12-30-8').then(r=>{if(!r.ok)throw new Error(String(r.sta
     for(const x of /** @type {HTMLCollectionOf<HTMLElement>} */(tagsEl.children))x.setAttribute('aria-pressed',String(x.dataset.tag===activeTag));}
   if(params.get('sort'))sortSel.value=params.get('sort')||'score';
   render();
+  /* Se a pessoa já digitou em "Montar meu projeto" antes do catálogo chegar,
+     a seleção monta agora, sem ela precisar clicar em nada. */
+  if(/** @type {HTMLTextAreaElement} */($('montar-prompt')).value.trim().length>=3)rodarLocal(false);
 }).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
 
 /* ===== Montar meu projeto =====
@@ -328,7 +331,9 @@ function pontuaFrente(it,f,texto){
 /** @param {string} prompt @returns {{frentes:{frente:Frente,escolhas:Escolha[]}[],playbooks:[string,string][]}} */
 function recomendarLocal(prompt){
   const texto=norm(prompt);
-  const ativas=FRENTES.map(f=>({f,hit:f.keys.some(k=>texto.includes(norm(k)))}))
+  /* Fronteira de palavra: "pagamento" não pode ativar a frente de "game". */
+  const casa=/** @param {string} k */ k=>new RegExp('(^|[^a-z0-9])'+norm(k).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z0-9]|$)').test(texto);
+  const ativas=FRENTES.map(f=>({f,hit:f.keys.some(casa)}))
     .filter(x=>x.hit).map(x=>x.f).slice(0,4);
   const frentesUsadas=ativas.length?ativas:[{id:'geral',label:'Base do projeto',keys:[],tags:['agentes','design-system','qualidade'],cats:[1,3]}];
   const usados=new Set();
@@ -393,17 +398,34 @@ function promptDaSelecao(){
     'específico antes de usar.';
 }
 function montarStatus(/** @type {string} */ t){$('montar-status').textContent=t}
-function rodarLocal(){
+function limparSelecao(){
+  montarSelecao=[];montarPrompt='';
+  $('montar-result').replaceChildren();
+  $('montar-copy').hidden=true;
+  montarStatus('');
+}
+/** @param {boolean} [explicito] clique no botão/exemplo; ao digitar, sem erro nem roubo de foco */
+function rodarLocal(explicito){
   /** @type {HTMLTextAreaElement} */ const ta=$('montar-prompt');
   montarPrompt=ta.value.trim();
-  if(!montarPrompt){montarStatus('Descreva o projeto em uma frase.');ta.focus();return null;}
-  if(!items.length){montarStatus('Catálogo ainda carregando — tente de novo em segundos.');return null;}
+  if(montarPrompt.length<3){
+    limparSelecao();
+    if(explicito){montarStatus('Descreva o projeto em uma frase.');ta.focus();}
+    return null;
+  }
+  if(!items.length){montarStatus('Carregando o catálogo… a seleção monta sozinha em segundos.');return null;}
   const r=recomendarLocal(montarPrompt);
   mostrarSelecao(r);
   montarStatus(montarSelecao.length+' ferramentas selecionadas do acervo.');
   return r;
 }
-$('montar-go').addEventListener('click',rodarLocal);
+$('montar-go').addEventListener('click',()=>rodarLocal(true));
+/* Seleção ao vivo: digitar já filtra, sem precisar clicar no botão. */
+/** @type {ReturnType<typeof setTimeout>} */ let montarDeb;
+$('montar-prompt').addEventListener('input',()=>{
+  clearTimeout(montarDeb);
+  montarDeb=setTimeout(()=>rodarLocal(false),250);
+});
 $('montar-copy').addEventListener('click',e=>copyText(promptDaSelecao(),/** @type {HTMLElement} */(e.currentTarget)));
 for(const ex of ['Landing para vender meu curso, com vídeo e animação','Loja online com login e pagamento','Agente de atendimento no WhatsApp','App que gera imagens com IA']){
   const b=el('button','chip',ex);b.type='button';
