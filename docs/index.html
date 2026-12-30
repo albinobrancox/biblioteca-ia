@@ -261,6 +261,16 @@
   .montar-preview{margin-top:16px;border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px}
   .montar-preview summary{cursor:pointer;font-weight:650}
   .montar-preview pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:var(--text-sm);color:var(--muted);margin:12px 0 4px;max-height:420px;overflow:auto}
+
+  /* Voltar ao topo: aparece só depois de descer a página */
+  .to-top{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:50;
+    appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;
+    min-height:var(--touch);padding:10px 18px;font:inherit;font-weight:650;cursor:pointer;box-shadow:var(--shadow-hover)}
+  .to-top[hidden]{display:none}
+  .to-top:hover{transform:translateY(-2px)}
+  .to-top:active{transform:scale(.98)}
+  .to-top:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px}
+  @media (hover:none){.to-top:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -386,6 +396,8 @@
 </footer>
 </div>
 
+<button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo da página" hidden>↑ Topo</button>
+
 <dialog id="detail" aria-labelledby="dlg-title">
   <div class="dlg">
     <button class="btn close" id="dlg-close" type="button">Fechar</button>
@@ -405,6 +417,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=2026-12-30-3" defer></script>
+<script src="app.js?v=2026-12-30-4" defer></script>
 </body>
 </html>

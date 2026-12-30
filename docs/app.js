@@ -566,3 +566,14 @@ for(const ex of ['Landing para vender meu curso, com vídeo e animação','Loja 
   b.addEventListener('click',()=>{/** @type {HTMLTextAreaElement} */($('montar-prompt')).value=ex;rodarLocal();});
   $('montar-ex').append(b);
 }
+
+/* Voltar ao topo: botão fixo no canto inferior direito, visível só
+   depois de descer a página; clique rola de volta ao início. */
+const toTopBtn=/** @type {HTMLButtonElement} */($('toTop'));
+function atualizarToTop(){toTopBtn.hidden=window.scrollY<=400;}
+window.addEventListener('scroll',atualizarToTop,{passive:true});
+atualizarToTop();
+toTopBtn.addEventListener('click',()=>{
+  const semMovimento=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({top:0,behavior:semMovimento?'auto':'smooth'});
+});
