@@ -1,0 +1,9 @@
+name = "biblioteca-ia-ia"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+workers_dev = true
+
+# Workers AI: modelo hospedado na Cloudflare, sem chave de provedor externo.
+# Tier gratuito: 10.000 Neurons/dia; estourou, retorna erro (sem cobranca).
+[ai]
+binding = "AI"

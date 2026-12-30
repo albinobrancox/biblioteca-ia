@@ -23,6 +23,11 @@
  * @typedef {'open'|'rea'|'check'} Status
  */
 "use strict";
+/* Servidor de IA (Cloudflare Worker, ver worker/README.md). Cole aqui a URL
+   publicada no deploy, ex.: "https://biblioteca-ia-ia.<subdominio>.workers.dev".
+   Vazio = botão "Refinar com IA" avisa que ainda não foi conectado e a
+   seleção local segue funcionando. Nenhuma chave mora neste site. */
+const IA_WORKER_URL="";
 /** @template {HTMLElement} T @param {string} id @returns {T} */
 const $=id=>/** @type {T} */(document.getElementById(id));
 const grid=$('grid'),count=$('count'),statsEl=$('stats'),empty=$('empty'),sentinel=$('sentinel'),catsEl=$('cats');
@@ -384,6 +389,7 @@ function mostrarSelecao(r){
     box.append(p);
   }
   $('montar-copy').hidden=montarSelecao.length===0;
+  $('montar-ia').hidden=montarSelecao.length===0;
 }
 /** @returns {string} */
 function promptDaSelecao(){
@@ -402,6 +408,7 @@ function limparSelecao(){
   montarSelecao=[];montarPrompt='';
   $('montar-result').replaceChildren();
   $('montar-copy').hidden=true;
+  $('montar-ia').hidden=true;
   montarStatus('');
 }
 /** @param {boolean} [explicito] clique no botão/exemplo; ao digitar, sem erro nem roubo de foco */
@@ -427,6 +434,34 @@ $('montar-prompt').addEventListener('input',()=>{
   montarDeb=setTimeout(()=>rodarLocal(false),250);
 });
 $('montar-copy').addEventListener('click',e=>copyText(promptDaSelecao(),/** @type {HTMLElement} */(e.currentTarget)));
+/* Refinar com IA: chama o Worker (a chave/conta fica lá, nunca aqui).
+   Sem Worker configurado ou com erro, a seleção local permanece. */
+async function refinarComIA(){
+  if(!IA_WORKER_URL){montarStatus('IA ainda não conectada — seleção local mantida.');return;}
+  if(montarPrompt.length<3||!montarSelecao.length)return;
+  const btn=/** @type {HTMLButtonElement} */($('montar-ia'));
+  btn.disabled=true;montarStatus('Refinando com IA…');
+  try{
+    const r=await fetch(IA_WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({prompt:montarPrompt})});
+    if(!r.ok)throw new Error(String(r.status));
+    const dados=/** @type {{selecao?:{id:string,papel:string,motivo:string}[]}} */(await r.json());
+    const porId=new Map(items.map(it=>[it.id,it]));
+    /** @type {Escolha[]} */ const escolhas=[];
+    for(const e of dados.selecao||[]){
+      const item=porId.get(e.id);if(!item)continue; // id fora do acervo: ignora
+      escolhas.push({item,papel:['Maior nota','Alternativa','Curinga de nicho'].includes(e.papel)?e.papel:'Alternativa',
+        motivo:String(e.motivo||'').slice(0,160)});
+    }
+    if(!escolhas.length)throw new Error('vazio');
+    const playbooks=recomendarLocal(montarPrompt).playbooks;
+    mostrarSelecao({frentes:[{frente:{id:'ia',label:'Seleção refinada pela IA',keys:[],tags:[],cats:[]},escolhas}],playbooks});
+    montarStatus(escolhas.length+' ferramentas selecionadas pela IA.');
+  }catch{
+    montarStatus('IA indisponível agora — seleção local mantida.');
+  }finally{btn.disabled=false;}
+}
+$('montar-ia').addEventListener('click',refinarComIA);
 for(const ex of ['Landing para vender meu curso, com vídeo e animação','Loja online com login e pagamento','Agente de atendimento no WhatsApp','App que gera imagens com IA']){
   const b=el('button','chip',ex);b.type='button';
   b.addEventListener('click',()=>{/** @type {HTMLTextAreaElement} */($('montar-prompt')).value=ex;rodarLocal();});
