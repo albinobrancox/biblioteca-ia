@@ -78,10 +78,10 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Especificação SKILL.md (instruções+scripts+recursos, progressive disclosure)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Padrão aberto citado nas listas; conferir LICENSE do repo da spec",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código do repo da spec) e CC-BY-4.0 (documentação/spec, exige atribuição)",
       "como_integrar": "Referência + validador",
-      "sinalizacao": "⚠️ Verificar licença da spec/SDK antes de copiar",
+      "sinalizacao": "✅ Padrão aberto — Apache-2.0 (código) e CC-BY-4.0 (documentação)",
       "rea": false
     },
     {
@@ -91,11 +91,11 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Skills oficiais de referência (docx/pdf/pptx/xlsx, frontend-design, skill-creator, mcp-builder)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Pesquisa indica sem arquivo LICENSE claro",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Sem LICENSE na raiz; 18 das 19 skills têm LICENSE.txt Apache-2.0 na própria pasta (doc-coauthoring sem arquivo de licença)",
       "como_integrar": "Apenas link/referência e estudo",
-      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "sinalizacao": "⚠️ Parcial — Apache-2.0 por skill; conferir o LICENSE.txt da pasta antes de copiar",
+      "rea": false
     },
     {
       "id": "morluto-rea",
@@ -221,10 +221,10 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Lista + skills de workflows SaaS via Composio",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Sem LICENSE claro na pesquisa; plataforma SaaS",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Apache-2.0 declarado no README, sem arquivo LICENSE na raiz; agrega skills de terceiros e promove a plataforma SaaS Composio (termos próprios)",
       "como_integrar": "Apenas link/referência",
-      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+      "sinalizacao": "⚠️ Apache-2.0 declarado no README, sem LICENSE; conferir origem/licença de cada skill",
       "rea": true
     },
     {
@@ -273,10 +273,10 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Biblioteca comunitária de prompts (ex-Awesome ChatGPT Prompts)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE do repo",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (código/site) e CC0 1.0 (prompts/dados em domínio público)",
       "como_integrar": "Link; copiar só itens com licença clara",
-      "sinalizacao": "⚠️ Verificar antes de copiar prompts",
+      "sinalizacao": "✅ Código aberto — MIT (código) e CC0 (prompts)",
       "rea": false
     },
     {
@@ -286,10 +286,10 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Framework de prompts modulares (“patterns”) p/ tarefas",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote/link",
-      "sinalizacao": "⚠️ Verificar licença exata",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -312,10 +312,10 @@
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Maior lista comunitária de MCP servers por categoria",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE da lista; itens variam",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (lista); cada server listado tem licença própria",
       "como_integrar": "Índice/link",
-      "sinalizacao": "⚠️ Verificar; auditar cada server (segurança) antes de instalar",
+      "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ auditar cada server (segurança/licença) antes de instalar",
       "rea": false
     },
     {
@@ -508,9 +508,9 @@
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Framework TS de agentes/workflows/RAG",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Apache-2.0, exceto pastas ee/ (source-available)",
+      "licenca_ou_condicoes": "Apache-2.0 fora das pastas ee/; ee/ é source-available enterprise (produção só com acordo/chave, sem redistribuir)",
       "como_integrar": "Dependência evitando ee/",
-      "sinalizacao": "⚠️ Parcial — verificar pastas enterprise",
+      "sinalizacao": "⚠️ Parcial — Apache-2.0; evitar pastas ee/ sem licença enterprise",
       "rea": false
     },
     {
@@ -624,10 +624,10 @@
       "categoria_id": 2,
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Agentes stateful com memória (ex-MemGPT)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Fontes divergem MIT vs Apache-2.0",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência após conferir LICENSE",
-      "sinalizacao": "⚠️ Verificar licença exata",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false
     },
     {
@@ -638,9 +638,9 @@
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Observabilidade/evals/prompt management self-host",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "MIT core + diretório enterprise",
+      "licenca_ou_condicoes": "MIT (core open-core); pastas ee/ sob licença enterprise comercial (uso real exige licença válida, sem redistribuir)",
       "como_integrar": "Self-host core",
-      "sinalizacao": "⚠️ Parcial — evitar código enterprise sem licença",
+      "sinalizacao": "⚠️ Parcial — MIT (core); evitar ee/ sem licença enterprise",
       "rea": false
     },
     {
@@ -651,10 +651,10 @@
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Testes/evals/red-teaming de prompts em CI",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Open-core (conferir)",
+      "licenca_ou_condicoes": "MIT (repositório inteiro, CLI/biblioteca); edições Enterprise/On-Premise e Cloud são comerciais, com termos próprios",
       "como_integrar": "Dependência/CLI",
-      "sinalizacao": "⚠️ Verificar parte open vs comercial",
-      "rea": false
+      "sinalizacao": "✅ MIT (repo); REA p/ Enterprise/Cloud comercial",
+      "rea": true
     },
     {
       "id": "inspect-ai",
@@ -702,10 +702,10 @@
       "categoria_id": 2,
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Guardrails programáveis p/ conversação",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE do repo",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar licença exata",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false
     },
     {
@@ -884,10 +884,10 @@
       "categoria_id": 3,
       "categoria": "Frontend",
       "descricao": "Framework CSS/componentes clássico",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE (historicamente MIT)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte antes de popular",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -897,10 +897,10 @@
       "categoria_id": 3,
       "categoria": "Frontend",
       "descricao": "Componentes sobre Tailwind",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -923,10 +923,10 @@
       "categoria_id": 3,
       "categoria": "Frontend",
       "descricao": "Tabelas e data-fetching headless",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir por pacote",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT nos dois pacotes (TanStack/table e TanStack/query)",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar licença por pacote",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -936,10 +936,10 @@
       "categoria_id": 3,
       "categoria": "Frontend",
       "descricao": "Gráficos React (base dos charts do shadcn)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -988,10 +988,10 @@
       "categoria_id": 4,
       "categoria": "Efeitos de página e animação web",
       "descricao": "Three.js declarativo em React",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no React Three Fiber e no drei",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -1079,10 +1079,10 @@
       "categoria_id": 4,
       "categoria": "Efeitos de página e animação web",
       "descricao": "Partículas/confetti em canvas",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -1144,10 +1144,10 @@
       "categoria_id": 4,
       "categoria": "Efeitos de página e animação web",
       "descricao": "Transições de página",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (repo oficial barbajs/barba)",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -1157,11 +1157,11 @@
       "categoria_id": 4,
       "categoria": "Efeitos de página e animação web",
       "descricao": "Biblioteca de funções shader reutilizáveis",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir por arquivo",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "Prosperity Public License 3.0.0 (source-available): uso não comercial gratuito; uso comercial só em trial de 30 dias, fora disso exige licença comercial do autor",
       "como_integrar": "Copiar função com licença",
-      "sinalizacao": "⚠️ Verificar na fonte",
-      "rea": false
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial restrito)",
+      "rea": true
     },
     {
       "id": "gsap-demos-showcase",
@@ -1418,9 +1418,9 @@
       "categoria": "Bancos de mídia e assets",
       "descricao": "Kits 3D low-poly",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "CC0 ou licença própria por pack — checar",
+      "licenca_ou_condicoes": "Por kit: CC0 ou QAL v1.0 (Quaternius Asset License) — uso comercial sem crédito; QAL proíbe redistribuir/revender os assets isolados",
       "como_integrar": "Copiar após checar pack",
-      "sinalizacao": "⚠️ Verificar por pack",
+      "sinalizacao": "⚠️ Verificar a licença de cada kit (CC0 × QAL) antes de redistribuir",
       "rea": false
     },
     {
@@ -1574,9 +1574,9 @@
       "categoria": "Bancos de mídia e assets",
       "descricao": "Busca de mídia CC/domínio público + API",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Licença por obra (CC0/CC BY/CC BY-SA…)",
+      "licenca_ou_condicoes": "Licença Creative Commons ou domínio público por obra (inclui variantes NC/ND); o Openverse não garante a exatidão — conferir na fonte",
       "como_integrar": "API filtrando licença",
-      "sinalizacao": "⚠️ Verificar cada obra; preferir CC0/CC BY",
+      "sinalizacao": "⚠️ Verificar cada obra; preferir CC0/CC BY e conferir na fonte",
       "rea": false
     },
     {
@@ -1587,9 +1587,9 @@
       "categoria": "Bancos de mídia e assets",
       "descricao": "Mídia livre histórica/científica + API",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Por arquivo (PD/CC BY/CC BY-SA)",
+      "licenca_ou_condicoes": "Somente licenças livres ou domínio público, por arquivo (CC BY/CC BY-SA/CC0 etc., sem NC/ND); atribuição/share-alike conforme o arquivo",
       "como_integrar": "API/download com atribuição quando exigida",
-      "sinalizacao": "⚠️ Verificar cada arquivo",
+      "sinalizacao": "⚠️ Verificar cada arquivo (atribuição/share-alike)",
       "rea": false
     },
     {
@@ -1639,9 +1639,9 @@
       "categoria": "Bancos de mídia e assets",
       "descricao": "SFX/ambiences",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Por som: CC0/CC BY/CC BY-NC",
+      "licenca_ou_condicoes": "Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial",
       "como_integrar": "Filtrar CC0/CC BY; conta p/ baixar",
-      "sinalizacao": "⚠️ Verificar cada som; evitar NC em uso comercial",
+      "sinalizacao": "⚠️ Verificar cada som; evitar NC/Sampling+ em uso comercial",
       "rea": false
     },
     {
@@ -1652,9 +1652,9 @@
       "categoria": "Bancos de mídia e assets",
       "descricao": "Arte/áudio/música p/ jogos",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Por item: CC0/CC BY/CC BY-SA/GPL",
+      "licenca_ou_condicoes": "Por item: CC0, OGA-BY, CC-BY, CC-BY-SA ou GPL — todas permitem uso comercial; crédito e copyleft conforme o item",
       "como_integrar": "Filtrar licença",
-      "sinalizacao": "⚠️ Verificar cada item (copyleft/NC)",
+      "sinalizacao": "⚠️ Verificar cada item (crédito/copyleft)",
       "rea": false
     },
     {
@@ -1743,9 +1743,9 @@
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "CreativeML OpenRAIL++-M: comercial permitido com restrições de uso",
+      "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
       "como_integrar": "Pesos via HF/ComfyUI",
-      "sinalizacao": "⚠️ Licença própria com restrições — ler antes",
+      "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
       "rea": false
     },
     {
@@ -1834,9 +1834,9 @@
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "TTS offline leve",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Código/vozes variam (fontes citam MIT e GPL-3.0; voz por corpus)",
+      "licenca_ou_condicoes": "Engine MIT; vozes sob a licença do dataset de cada voz (MODEL_CARD) — varia de CC0 a NC/restrita",
       "como_integrar": "Conferir voz escolhida",
-      "sinalizacao": "⚠️ Verificar licença da voz",
+      "sinalizacao": "⚠️ Engine MIT; verificar a licença de cada voz antes de uso comercial/redistribuição",
       "rea": false
     },
     {
@@ -1898,10 +1898,10 @@
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Restauração de rostos",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Fontes divergem Apache-2.0 vs licença Tencent",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (exceto tqdm, MIT/MPL-2.0)",
       "como_integrar": "Conferir LICENSE/pesos",
-      "sinalizacao": "⚠️ Verificar antes de uso comercial",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false
     },
     {
@@ -1977,9 +1977,9 @@
       "categoria": "Dados e APIs",
       "descricao": "Catálogo nacional de dados abertos",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Licença varia por conjunto",
+      "licenca_ou_condicoes": "Dados abertos com licença por conjunto nos metadados (ex.: CC BY, ODbL); termos adicionais podem valer por conjunto",
       "como_integrar": "API/catálogo",
-      "sinalizacao": "⚠️ Verificar licença de cada dataset",
+      "sinalizacao": "⚠️ Verificar a licença de cada conjunto nos metadados",
       "rea": false
     },
     {
@@ -2029,9 +2029,9 @@
       "categoria": "Dados e APIs",
       "descricao": "Metadados de livros / catálogo Gutenberg",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Conferir termos; obras variam",
+      "licenca_ou_condicoes": "Metadados Open Library em domínio público/CC0; Gutendex MIT; direitos dos textos variam por obra/jurisdição",
       "como_integrar": "API oficial",
-      "sinalizacao": "⚠️ Verificar termos/direitos das obras",
+      "sinalizacao": "⚠️ Metadados livres (CC0/MIT); verificar direitos de cada obra antes de reproduzir o texto",
       "rea": false
     },
     {
@@ -2042,9 +2042,9 @@
       "categoria": "Dados e APIs",
       "descricao": "Arte de museus via API",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Open access por item (muitos CC0)",
+      "licenca_ou_condicoes": "CC0 apenas nas imagens/dados marcados Open Access/CC0 (Met e AIC); demais obras restritas, licenciar à parte",
       "como_integrar": "API filtrando direitos",
-      "sinalizacao": "⚠️ Verificar direitos por obra",
+      "sinalizacao": "⚠️ CC0 só no que estiver marcado Open Access/CC0; verificar cada obra",
       "rea": false
     },
     {
@@ -2054,10 +2054,10 @@
       "categoria_id": 8,
       "categoria": "Dados e APIs",
       "descricao": "API fake p/ protótipos/testes",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir termos",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (repositório typicode/jsonplaceholder); API hospedada gratuita p/ testes, sem garantia",
       "como_integrar": "API de teste",
-      "sinalizacao": "⚠️ Verificar; não usar como produção",
+      "sinalizacao": "✅ Código aberto — MIT; ⚠️ não usar como produção",
       "rea": false
     },
     {
@@ -2081,9 +2081,9 @@
       "categoria": "Dados e APIs",
       "descricao": "Modelos e datasets",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Licença por modelo/dataset",
+      "licenca_ou_condicoes": "Licença por modelo/dataset, declarada no card do repositório; pode ser restritiva ou customizada",
       "como_integrar": "API/download com licença do item",
-      "sinalizacao": "⚠️ Verificar cada item; fixar revisão",
+      "sinalizacao": "⚠️ Verificar licença de cada item no card; fixar revisão",
       "rea": false
     },
     {
@@ -2094,9 +2094,9 @@
       "categoria": "Dados e APIs",
       "descricao": "Datasets variados",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Licença por dataset; conta p/ baixar",
+      "licenca_ou_condicoes": "Licença por dataset, escolhida por quem publica (CC0 a NC/Other); conferir na página de cada dataset",
       "como_integrar": "Download conforme licença",
-      "sinalizacao": "⚠️ Verificar cada dataset",
+      "sinalizacao": "⚠️ Verificar licença de cada dataset; evitar NC/Other/Unknown em uso comercial",
       "rea": false
     },
     {
@@ -2106,10 +2106,10 @@
       "categoria_id": 8,
       "categoria": "Dados e APIs",
       "descricao": "Lista de datasets públicos",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE da lista",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (lista); cada dataset linkado tem licença própria",
       "como_integrar": "Índice/link",
-      "sinalizacao": "⚠️ Verificar",
+      "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
       "rea": false
     },
     {
@@ -2145,10 +2145,10 @@
       "categoria_id": 9,
       "categoria": "Qualidade de projeto",
       "descricao": "Testes orientados ao usuário",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir por pacote",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT nos pacotes principais (dom, react, jest-dom, user-event); outros pacotes da org, conferir individualmente",
       "como_integrar": "Dependência dev",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT (pacotes principais)",
       "rea": false
     },
     {
@@ -2184,10 +2184,10 @@
       "categoria_id": 9,
       "categoria": "Qualidade de projeto",
       "descricao": "Lint+format rápido",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Licença dual MIT ou Apache-2.0, à escolha de quem usa",
       "como_integrar": "Dependência dev",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
       "rea": false
     },
     {
@@ -2276,9 +2276,9 @@
       "categoria": "Qualidade de projeto",
       "descricao": "SAST por regras",
       "codigo_aberto": "parcial",
-      "licenca_ou_condicoes": "Engine LGPL-2.1; regras mantidas sob licença própria; plataforma comercial",
+      "licenca_ou_condicoes": "Engine LGPL-2.1; regras oficiais sob Semgrep Rules License v1.0 (uso interno, sem redistribuir); plataforma comercial à parte",
       "como_integrar": "CLI em CI",
-      "sinalizacao": "⚠️ Parcial — verificar regras usadas",
+      "sinalizacao": "⚠️ Parcial — engine LGPL-2.1; não redistribuir as regras oficiais",
       "rea": false
     },
     {
@@ -2327,10 +2327,10 @@
       "categoria_id": 9,
       "categoria": "Qualidade de projeto",
       "descricao": "Sites de documentação",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
-      "sinalizacao": "⚠️ Verificar na fonte",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -2379,10 +2379,10 @@
       "categoria_id": 10,
       "categoria": "Curadorias e meta-recursos",
       "descricao": "Recursos de design verificados (inspiração, sistemas, skills)",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados têm licenças próprias",
       "como_integrar": "Índice/link",
-      "sinalizacao": "⚠️ Verificar",
+      "sinalizacao": "✅ Código aberto — CC0-1.0 (lista); ⚠️ verificar cada recurso linkado",
       "rea": false
     },
     {
@@ -2392,10 +2392,10 @@
       "categoria_id": 10,
       "categoria": "Curadorias e meta-recursos",
       "descricao": "Ferramentas/inspiração de design",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "GPL-3.0 (lista, copyleft); recursos linkados têm licenças próprias",
       "como_integrar": "Índice/link",
-      "sinalizacao": "⚠️ Verificar",
+      "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
       "rea": false
     },
     {
@@ -2522,11 +2522,11 @@
       "categoria_id": 10,
       "categoria": "Curadorias e meta-recursos",
       "descricao": "Análises DESIGN.md de sistemas de sites p/ agentes",
-      "codigo_aberto": "verificar",
-      "licenca_ou_condicoes": "Conferir LICENSE; marcas/designs de terceiros",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT (repositório/documentos); marcas e identidades visuais pertencem aos sites de origem, sem transferência de direitos",
       "como_integrar": "Referência; não reproduzir identidade alheia",
-      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-      "rea": true
+      "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
+      "rea": false
     },
     {
       "id": "dukeluo-awesome-awesome-ai",

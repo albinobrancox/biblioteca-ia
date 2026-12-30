@@ -1,6 +1,8 @@
 # Biblioteca IA
 
 > Acervo categorizado de recursos para projetos desenvolvidos por IA/agentes: skills, efeitos de frontend/página/vídeo, bancos de mídia/assets, ferramentas, dados e boas práticas. Agentes devem consultar este acervo antes de iniciar um projeto e respeitar a licença/sinalização de cada item.
+>
+> Catálogo: 193 recursos em 10 categorias — 128 ✅ código aberto, 49 REA, 16 ⚠️ verificar por item. Licenças dos itens ⚠️ conferidas na fonte oficial em 2026-12-30.
 
 ## Para agentes
 
@@ -31,4 +33,4 @@
 
 - ✅ código aberto, com licença indicada.
 - REA: item não aberto/restritivo, candidato a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
-- ⚠️ verificar a licença na fonte oficial antes de integrar.
+- ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial: conferir a licença do item específico (obra, arquivo, skill, voz, dataset ou pasta enterprise) antes de integrar.
