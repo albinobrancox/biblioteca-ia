@@ -12,7 +12,7 @@
 const ORIGEM_PERMITIDA = "https://albinobrancox.github.io";
 const CATALOGO_URL =
   "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json";
-const MODELO = "@cf/meta/llama-3.1-8b-instruct"; // JSON Mode + cota gratuita
+const MODELO = "@cf/google/gemma-4-26b-a4b-it"; // catalogo atual; llama-3.1-8b foi descontinuado em 2026-05-30
 const MAX_PROMPT = 600;
 const MAX_CANDIDATOS = 40;
 const MAX_ESCOLHAS = 9;
@@ -106,7 +106,10 @@ function candidatos(itens, prompt) {
 
 function extrairJson(resposta) {
   if (resposta && typeof resposta === "object" && Array.isArray(resposta.selecao)) return resposta;
-  const texto = typeof resposta === "string" ? resposta : resposta?.response;
+  if (resposta?.response && Array.isArray(resposta.response.selecao)) return resposta.response;
+  const texto = typeof resposta === "string" ? resposta
+    : typeof resposta?.response === "string" ? resposta.response
+    : resposta?.choices?.[0]?.message?.content;
   if (typeof texto !== "string") return null;
   try { return JSON.parse(texto); } catch { /* tenta recortar */ }
   const ini = texto.indexOf("{"), fim = texto.lastIndexOf("}");
@@ -159,27 +162,7 @@ export default {
         ],
         max_tokens: 700,
         temperature: 0.3,
-        response_format: {
-          type: "json_schema",
-          json_schema: {
-            type: "object",
-            properties: {
-              selecao: {
-                type: "array", maxItems: MAX_ESCOLHAS,
-                items: {
-                  type: "object",
-                  properties: {
-                    id: { type: "string" },
-                    papel: { type: "string", enum: PAPEIS },
-                    motivo: { type: "string", maxLength: 160 },
-                  },
-                  required: ["id", "papel", "motivo"],
-                },
-              },
-            },
-            required: ["selecao"],
-          },
-        },
+        chat_template_kwargs: { enable_thinking: false },
       });
     } catch {
       // Cota diaria esgotada ou modelo indisponivel: o site mantem a selecao local.
