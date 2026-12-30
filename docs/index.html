@@ -215,6 +215,19 @@
     .backdrop{position:fixed;inset:0;z-index:55;background:rgba(10,10,8,.5)}
     .layout.side-open .backdrop{display:block}
   }
+
+  /* Container fluido (container-fluid): usa a largura toda, gutter responsivo */
+  .wrap{max-width:none;width:100%;margin:0;padding-inline:clamp(14px,2.6vw,44px)}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr))}
+  .showcase{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+  .concept:nth-child(1),.concept:nth-child(4){grid-column:auto}
+  @media (min-width:1500px){.layout{grid-template-columns:288px minmax(0,1fr)}}
+  @media (max-width:640px){
+    .controls .row{flex-wrap:wrap}
+    .controls .search{flex:1 1 100%;order:3}
+    .controls select{flex:1}
+    header{padding-top:36px}
+  }
 </style>
 </head>
 <body>
@@ -494,7 +507,7 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-6').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+fetch('data.json?v=2026-12-30-7').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
