@@ -1,0 +1,22 @@
+# Segredos — nunca commitar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*
+*secret*
+.token
+.npmrc
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/
+*.log
+__pycache__/
+node_modules/

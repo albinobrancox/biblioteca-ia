@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="Biblioteca de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos, assets, ferramentas e boas práticas categorizados, com licença e sinalização.">
+<title>Biblioteca IA — recursos para projetos com agentes</title>
+<style>
+  :root{--bg:#0b1020;--panel:#131a30;--panel2:#18213c;--text:#eef1ff;--muted:#a7b0d0;--accent:#7c9cff;--accent2:#3ddc97;--warn:#ffcf6b;--rea:#ff9d7c;--border:#263258;--radius:16px}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#22306b 0,transparent 60%),var(--bg);color:var(--text);line-height:1.55}
+  header{max-width:1180px;margin:0 auto;padding:56px 20px 10px}
+  h1{font-size:clamp(2rem,5vw,3.4rem);margin:0 0 10px;letter-spacing:-.02em}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--muted);max-width:760px;font-size:1.08rem;margin:0}
+  .badges{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px}
+  .badge{background:var(--panel);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--muted)}
+  .badge b{color:var(--text)}
+  main{max-width:1180px;margin:0 auto;padding:18px 20px 70px}
+  .controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:16px 0;z-index:5;display:grid;gap:12px}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  input[type=search]{flex:1 1 280px;background:var(--panel);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:13px 16px;font-size:1rem}
+  input[type=search]:focus{outline:2px solid var(--accent);outline-offset:1px}
+  select{background:var(--panel);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:13px 14px;font-size:1rem}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{background:var(--panel);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:.92rem}
+  .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0b1020;font-weight:600}
+  #count{color:var(--muted);font-size:.95rem;margin:6px 2px 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:9px}
+  .card h2{font-size:1.06rem;margin:0;line-height:1.35}
+  .card h2 a{color:var(--text);text-decoration:none}
+  .card h2 a:hover{color:var(--accent);text-decoration:underline}
+  .cat{font-size:.8rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+  .desc{color:var(--muted);font-size:.94rem;margin:0;flex:1}
+  .meta{font-size:.86rem;color:var(--muted);border-top:1px solid var(--border);padding-top:10px;display:grid;gap:4px}
+  .meta b{color:var(--text);font-weight:600}
+  .tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;width:fit-content}
+  .tag.open{background:rgba(61,220,151,.15);color:var(--accent2)}
+  .tag.rea{background:rgba(255,157,124,.15);color:var(--rea)}
+  .tag.check{background:rgba(255,207,107,.15);color:var(--warn)}
+  .empty{color:var(--muted);text-align:center;padding:60px 0}
+  footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.92rem}
+  footer a{color:var(--accent)}
+  code{background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:.88em}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Biblioteca <span>IA</span></h1>
+  <p class="sub">Acervo categorizado de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos de frontend, página e vídeo, bancos de mídia e assets, ferramentas e boas práticas — com licença e sinalização de cada item.</p>
+  <div class="badges" id="badges"></div>
+</header>
+<main>
+  <div class="controls">
+    <div class="row">
+      <input type="search" id="q" placeholder="Buscar por nome, descrição, licença…" aria-label="Buscar no acervo">
+      <select id="status" aria-label="Filtrar por sinalização">
+        <option value="">Todas as sinalizações</option>
+        <option value="open">✅ Código aberto</option>
+        <option value="rea">REA</option>
+        <option value="check">⚠️ Verificar</option>
+      </select>
+    </div>
+    <div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
+</main>
+<footer>
+  <p>Para agentes: leia <code>llms.txt</code> e <code>AGENTS.md</code> no repositório e consuma <code>data/catalogo.json</code> — tudo público, sem login nem chave.
+  Itens <b>REA</b> são candidatos a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
+  Cada recurso pertence aos seus autores e segue a licença indicada.</p>
+  <p><a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório no GitHub</a> · <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo completo em Markdown</a> · <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">Catálogo JSON</a></p>
+</footer>
+<script>
+"use strict";
+const grid=document.getElementById('grid'),count=document.getElementById('count'),
+q=document.getElementById('q'),statusSel=document.getElementById('status'),
+catsEl=document.getElementById('cats'),badges=document.getElementById('badges'),
+empty=document.getElementById('empty');
+let items=[],activeCat=0;
+function tagOf(it){
+  if(it.sinalizacao.includes('✅')&&!it.rea)return['open','✅ Código aberto'];
+  if(it.rea)return['rea','REA'];
+  return['check','⚠️ Verificar'];
+}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+function render(){
+  const term=q.value.trim().toLowerCase(),st=statusSel.value;
+  const list=items.filter(it=>{
+    if(activeCat&&it.categoria_id!==activeCat)return false;
+    if(st&&tagOf(it)[0]!==st)return false;
+    if(term){const hay=(it.nome+' '+it.descricao+' '+it.licenca_ou_condicoes+' '+it.categoria).toLowerCase();if(!hay.includes(term))return false}
+    return true;
+  });
+  count.textContent=list.length+' de '+items.length+' recursos';
+  empty.hidden=list.length>0;
+  grid.replaceChildren(...list.map(it=>{
+    const card=el('article','card');
+    card.append(el('div','cat',it.categoria_id+'. '+it.categoria));
+    const h=el('h2');
+    if(it.url){const a=el('a','',it.nome);a.href=it.url;a.target='_blank';a.rel='noopener noreferrer';h.append(a)}
+    else h.textContent=it.nome;
+    card.append(h);
+    const[cls,label]=tagOf(it);card.append(el('span','tag '+cls,label));
+    card.append(el('p','desc',it.descricao));
+    const meta=el('div','meta');
+    const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(it.licenca_ou_condicoes));
+    const l2=el('div');l2.append(el('b','','Como integrar: '),document.createTextNode(it.como_integrar));
+    meta.append(l1,l2);card.append(meta);
+    return card;
+  }));
+}
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+  items=data.itens;
+  const open=items.filter(i=>tagOf(i)[0]==='open').length,
+        rea=items.filter(i=>tagOf(i)[0]==='rea').length;
+  badges.replaceChildren(
+    ...[[items.length,'recursos'],[data.categorias.length,'categorias'],[open,'código aberto ✅'],[rea,'sinalizados REA']]
+    .map(([n,label])=>{const b=el('span','badge');b.append(el('b','',String(n)),document.createTextNode(' '+label));return b}));
+  const all=el('button','chip','Todas');all.type='button';all.setAttribute('aria-pressed','true');
+  all.onclick=()=>{activeCat=0;syncChips();render()};
+  catsEl.append(all);
+  for(const c of data.categorias){
+    const b=el('button','chip',c.id+'. '+c.nome);b.type='button';b.dataset.cat=c.id;b.setAttribute('aria-pressed','false');
+    b.onclick=()=>{activeCat=activeCat===c.id?0:c.id;syncChips();render()};
+    catsEl.append(b);
+  }
+  function syncChips(){for(const b of catsEl.children){const id=Number(b.dataset.cat||0);b.setAttribute('aria-pressed',String(id===activeCat))}}
+  q.addEventListener('input',render);statusSel.addEventListener('change',render);
+  render();
+}).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
+</script>
+</body>
+</html>

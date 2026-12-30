@@ -1,0 +1,34 @@
+# Biblioteca IA
+
+> Acervo categorizado de recursos para projetos desenvolvidos por IA/agentes: skills, efeitos de frontend/página/vídeo, bancos de mídia/assets, ferramentas, dados e boas práticas. Agentes devem consultar este acervo antes de iniciar um projeto e respeitar a licença/sinalização de cada item.
+
+## Para agentes
+
+- [Instruções para agentes](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md): como consultar o acervo, campos do catálogo e regras de licença/REA.
+- [Catálogo JSON](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json): todos os itens estruturados (nome, URL oficial, categoria, descrição, código aberto, licença, como integrar, sinalização, rea).
+- [Catálogo JSONL](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.jsonl): um item por linha, para scripts e busca.
+- [Catálogo completo em Markdown](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md): resumo, prioridades por categoria, tabelas completas, estrutura proposta e próximos passos.
+- [Checklist de licenças e segurança](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/checklists/licencas-e-seguranca.md): o que conferir antes de integrar qualquer item.
+
+## Categorias
+
+1. Skills para agentes de IA e sua usabilidade
+2. Boas práticas e infraestrutura para agentes/IA
+3. Frontend
+4. Efeitos de página e animação web
+5. Efeitos de vídeo e motion
+6. Bancos de mídia e assets
+7. IA generativa aplicada a projetos
+8. Dados e APIs
+9. Qualidade de projeto
+10. Curadorias e meta-recursos
+
+## Interface web
+
+- [Biblioteca IA na web](https://albinobrancox.github.io/biblioteca-ia/): busca e filtros por categoria e sinalização.
+
+## Sinalização
+
+- ✅ código aberto, com licença indicada.
+- REA: item não aberto/restritivo, candidato a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
+- ⚠️ verificar a licença na fonte oficial antes de integrar.
