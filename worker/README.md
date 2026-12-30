@@ -17,6 +17,10 @@ a autenticação é a conta Cloudflare. Nenhum segredo neste repositório.
 
 Sem deploy, o site segue com a seleção local instantânea ao digitar.
 
+Nota: a conexão Cloudflare da Muse é somente leitura (sem
+`workers-scripts.write` nem `page.write`), então ela não consegue fazer
+este deploy; o passo manual acima é o caminho.
+
 ## Proteções
 
 - Só aceita chamadas da origem `https://albinobrancox.github.io` (CORS).
