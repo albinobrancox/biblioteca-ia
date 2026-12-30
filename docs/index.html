@@ -5,152 +5,204 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Biblioteca de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos, assets, ferramentas e boas práticas categorizados, com licença e sinalização.">
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem("biblioteca-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <title>Biblioteca IA — recursos para projetos com agentes</title>
 <style>
-  /* Ficha catalográfica: papel, tinta e carimbo. Sem gradiente, sem vidro, sem brilho. */
+  /* Design system em tokens (shadcn/ui + Tailwind), componentes (Radix), motion (Motion/GSAP)
+     e direção anti-template (taste-skill/impeccable) — conceitos do acervo, código próprio. */
   :root{
-    --paper:#f3eee1;--paper2:#fbf8ef;--ink:#201d16;--muted:#5d574a;--faint:#8a8271;
-    --rule:#d8d0ba;--rule-dark:#201d16;--red:#b3401e;--blue:#274b9f;--green:#1e6b4a;--amber:#9a6a00;
-    --serif:Georgia,"Times New Roman",Times,serif;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --bg:#f6f6f3;--surface:#ffffff;--surface2:#efefe9;--ink:#171713;--muted:#5c5c54;--faint:#8b8b80;
+    --border:#e2e2d8;--border-strong:#c9c9ba;--accent:#1d4ed8;--accent-ink:#ffffff;--lime:#65a30d;
+    --green:#15803d;--green-bg:#e7f6ec;--red:#c2410c;--red-bg:#fdeee4;--amber:#b45309;--amber-bg:#fdf3e0;
+    --shadow:0 1px 2px rgba(23,23,19,.05),0 10px 30px -18px rgba(23,23,19,.25);
+    --shadow-hover:0 2px 4px rgba(23,23,19,.06),0 22px 44px -20px rgba(23,23,19,.35);
+    --radius:18px;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#75756a;
+      --border:#2b2b27;--border-strong:#3d3d37;--accent:#7aa2ff;--accent-ink:#0b1226;--lime:#a3e635;
+      --green:#4ade80;--green-bg:#12291a;--red:#fb923c;--red-bg:#2e1a0e;--amber:#fbbf24;--amber-bg:#2c2210;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
+      --shadow-hover:0 2px 6px rgba(0,0,0,.45),0 24px 48px -20px rgba(0,0,0,.85);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#75756a;
+    --border:#2b2b27;--border-strong:#3d3d37;--accent:#7aa2ff;--accent-ink:#0b1226;--lime:#a3e635;
+    --green:#4ade80;--green-bg:#12291a;--red:#fb923c;--red-bg:#2e1a0e;--amber:#fbbf24;--amber-bg:#2c2210;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
+    --shadow-hover:0 2px 6px rgba(0,0,0,.45),0 24px 48px -20px rgba(0,0,0,.85);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55;
-    background-image:repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(32,29,22,.028) 32px)}
-  ::selection{background:#e8d98a}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-  header{padding:34px 0 0}
-  .masthead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:3px solid var(--ink);
-    border-bottom:1px solid var(--ink);padding:9px 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-  .masthead .r{color:var(--red);font-weight:700}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,9vw,6.8rem);line-height:.95;letter-spacing:-.02em;margin:38px 0 6px}
-  h1 em{font-style:italic;color:var(--red)}
-  .deck{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.8fr);gap:34px;align-items:end;
-    border-bottom:1px solid var(--ink);padding-bottom:26px}
-  .sub{font-family:var(--serif);font-size:clamp(1.12rem,2.2vw,1.42rem);line-height:1.45;margin:0;max-width:720px}
-  .sub b{font-weight:700}
-  .note{font-size:.93rem;color:var(--muted);border-left:3px solid var(--red);padding-left:14px;margin:0}
-  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-bottom:3px double var(--ink)}
-  .stat{padding:18px 16px 16px;border-left:1px solid var(--rule)}
-  .stat:first-child{border-left:0;padding-left:0}
-  .stat .n{font-family:var(--serif);font-size:2.5rem;line-height:1}
-  .stat .l{font-family:var(--mono);font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-top:7px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;
+    -webkit-font-smoothing:antialiased;transition:background .25s ease,color .25s ease}
+  ::selection{background:var(--lime);color:#101408}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+  .topbar{position:sticky;top:0;z-index:40;backdrop-filter:saturate(1.4) blur(12px);
+    background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--border)}
+  .topbar .in{display:flex;align-items:center;gap:18px;padding:13px 0}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.02em;font-size:1.05rem;color:var(--ink);text-decoration:none}
+  .brand .mark{width:32px;height:32px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center;
+    font-family:var(--mono);font-size:.8rem;font-weight:700}
+  .topbar nav{display:flex;gap:4px;margin-left:8px}
+  .topbar nav a{color:var(--muted);text-decoration:none;font-size:.94rem;font-weight:550;padding:7px 12px;border-radius:999px}
+  .topbar nav a:hover{color:var(--ink);background:var(--surface2)}
+  .topbar .sp{flex:1}
+  .theme-btn{appearance:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border-strong);
+    background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 15px;font-size:.9rem;font-weight:600;cursor:pointer}
+  .theme-btn:hover{border-color:var(--ink)}
+  .theme-btn svg{width:16px;height:16px}
+  header{padding:64px 0 8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.78rem;letter-spacing:.09em;
+    text-transform:uppercase;color:var(--muted);border:1px solid var(--border-strong);border-radius:999px;padding:6px 14px;background:var(--surface)}
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--lime);display:inline-block}
+  h1{font-size:clamp(2.9rem,7.5vw,5.4rem);line-height:1.02;letter-spacing:-.04em;font-weight:800;margin:26px 0 18px;max-width:900px}
+  h1 .hl{position:relative;white-space:nowrap}
+  h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:var(--lime);opacity:.45;z-index:-1;border-radius:3px}
+  .sub{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);max-width:760px;margin:0}
+  .sub b{color:var(--ink)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:40px 0 6px}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .stat .n{font-size:2.4rem;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+  .stat .l{color:var(--muted);font-size:.92rem;margin-top:8px}
   .stat.open .n{color:var(--green)} .stat.rea .n{color:var(--red)} .stat.check .n{color:var(--amber)}
-  section{padding:42px 0 4px}
-  .sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:8px;margin-bottom:0}
-  .sec-head .no{font-family:var(--mono);color:var(--red);font-size:.85rem}
-  h2.sec{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.6vw,2.5rem);margin:0;letter-spacing:-.015em}
-  .sec-sub{color:var(--muted);max-width:760px;margin:14px 0 0}
-  .showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px;border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
-  .concept{padding:20px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:rgba(251,248,239,.55)}
-  .concept .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
-  .concept h3{font-family:var(--serif);font-weight:400;font-size:1.28rem;margin:9px 0 7px}
-  .concept p{margin:0;color:var(--muted);font-size:.94rem}
-  .concept a{color:var(--blue);text-underline-offset:3px}
-  .agent-box{margin-top:22px;border:1.5px solid var(--ink);background:var(--paper2);padding:26px;box-shadow:7px 7px 0 rgba(32,29,22,.9)}
-  .prompt{font-family:var(--mono);font-size:.9rem;line-height:1.65;background:#fffdf6;border:1px dashed var(--faint);
-    padding:18px;white-space:pre-wrap;word-break:break-word;margin:16px 0}
-  .actions{display:flex;gap:9px;flex-wrap:wrap}
-  .btn{appearance:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;
-    padding:10px 18px;font-size:.95rem;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;gap:8px;
-    transition:background .15s ease,color .15s ease,transform .15s ease}
-  .btn:hover{background:var(--ink);color:var(--paper2);transform:translate(-1px,-1px)}
-  .btn.primary{background:var(--red);border-color:var(--red);color:#fff8ec}
-  .btn.primary:hover{background:#96330f}
-  .btn:focus-visible,.chip:focus-visible,.seg:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2.5px solid var(--blue);outline-offset:2px}
-  .controls{position:sticky;top:0;z-index:20;margin-top:34px;padding:16px 0 13px;background:rgba(243,238,225,.96);
-    border-top:3px solid var(--ink);border-bottom:1px solid var(--ink)}
+  section{padding:52px 0 4px}
+  .sec-head{display:flex;align-items:center;gap:14px}
+  .sec-head .no{font-family:var(--mono);font-size:.82rem;color:var(--accent-ink);background:var(--accent);
+    border-radius:8px;padding:3px 10px;font-weight:700}
+  h2.sec{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.03em;font-weight:800;margin:0}
+  .sec-sub{color:var(--muted);max-width:780px;margin:14px 0 0;font-size:1.02rem}
+  .showcase{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+  .concept{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease}
+  .concept:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+  .concept:nth-child(1){grid-column:span 2}
+  .concept:nth-child(4){grid-column:span 2}
+  .concept .k{font-family:var(--mono);font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+  .concept h3{font-size:1.22rem;letter-spacing:-.02em;margin:10px 0 8px}
+  .concept p{margin:0;color:var(--muted);font-size:.96rem}
+  .concept a{color:var(--accent);text-underline-offset:3px;font-weight:600}
+  .swatches{display:flex;gap:7px;margin-top:16px}
+  .swatches i{width:30px;height:30px;border-radius:9px;border:1px solid var(--border)}
+  .agent-box{margin-top:26px;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+  .prompt{font-family:var(--mono);font-size:.9rem;line-height:1.65;background:var(--surface2);border:1px solid var(--border);
+    border-radius:14px;padding:20px;white-space:pre-wrap;word-break:break-word;margin:18px 0}
+  .actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{appearance:none;border:1px solid var(--border-strong);background:var(--surface);color:var(--ink);border-radius:999px;
+    padding:11px 20px;font-size:.96rem;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;gap:8px;
+    transition:transform .15s ease,background .15s ease,border-color .15s ease}
+  .btn:hover{transform:translateY(-1px);border-color:var(--ink)}
+  .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .btn:focus-visible,.chip:focus-visible,.seg:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,.theme-btn:focus-visible{
+    outline:2.5px solid var(--accent);outline-offset:2px}
+  .controls{position:sticky;top:59px;z-index:30;margin-top:38px;padding:16px 0 14px;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--border)}
   .row{display:flex;gap:10px;flex-wrap:wrap}
-  .search{flex:1 1 300px;position:relative}
-  .search input{width:100%;background:#fffdf6;border:1.5px solid var(--ink);border-radius:0;color:var(--ink);
-    padding:14px 52px 14px 16px;font-size:1rem;font-family:var(--sans)}
-  .search input::placeholder{color:var(--faint);font-style:italic;font-family:var(--serif)}
-  .search kbd{position:absolute;right:13px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.8rem;
-    border:1px solid var(--faint);border-bottom-width:2.5px;border-radius:3px;padding:0 7px;color:var(--muted);background:var(--paper)}
-  select{background:#fffdf6;border:1.5px solid var(--ink);border-radius:0;color:var(--ink);padding:14px;font-size:1rem}
-  .segmented{display:flex;gap:0;flex-wrap:wrap;margin-top:13px}
-  .seg{appearance:none;border:1.5px solid var(--ink);border-left:0;background:transparent;color:var(--muted);
-    padding:8px 16px;cursor:pointer;font-size:.93rem;font-weight:650}
-  .seg:first-child{border-left:1.5px solid var(--ink)}
-  .seg[aria-pressed=true]{background:var(--ink);color:var(--paper2)}
-  .seg:hover{color:var(--ink)} .seg[aria-pressed=true]:hover{color:var(--paper2)}
-  .chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
-  .chip{appearance:none;background:transparent;border:1px solid var(--faint);color:var(--muted);border-radius:999px;
-    padding:6px 12px;cursor:pointer;font-size:.88rem}
-  .chip small{opacity:.65;font-family:var(--mono);font-size:.78em;margin-left:5px}
-  .chip:hover{border-color:var(--ink);color:var(--ink)}
-  .chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#f4f1e6;font-weight:700}
-  #count{font-family:var(--mono);font-size:.86rem;color:var(--muted);margin:18px 0 14px;letter-spacing:.03em}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(335px,1fr));gap:18px;padding-bottom:26px}
-  .card{position:relative;background:var(--paper2);border:1px solid #c9c0a4;padding:22px 20px 18px;cursor:pointer;
-    display:flex;flex-direction:column;gap:10px;box-shadow:3px 3px 0 rgba(32,29,22,.16);
-    background-image:repeating-linear-gradient(0deg,transparent,transparent 27px,rgba(39,75,159,.07) 28px);
-    transition:transform .18s ease,box-shadow .18s ease}
-  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--cat,var(--red))}
-  .card:hover{transform:translate(-2px,-2px) rotate(-.25deg);box-shadow:6px 6px 0 rgba(32,29,22,.22)}
-  .card h3{font-family:var(--serif);font-weight:400;font-size:1.32rem;margin:0;line-height:1.25}
+  .search{flex:1 1 320px;position:relative}
+  .search input{width:100%;background:var(--surface);border:1px solid var(--border-strong);border-radius:14px;color:var(--ink);
+    padding:15px 54px 15px 18px;font-size:1rem;font-family:var(--sans);box-shadow:var(--shadow)}
+  .search input::placeholder{color:var(--faint)}
+  .search input:focus{border-color:var(--accent)}
+  .search kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.8rem;
+    border:1px solid var(--border-strong);border-bottom-width:2.5px;border-radius:6px;padding:0 8px;color:var(--muted);background:var(--surface2)}
+  select{background:var(--surface);border:1px solid var(--border-strong);border-radius:14px;color:var(--ink);padding:15px;font-size:1rem}
+  .segmented{display:inline-flex;gap:4px;flex-wrap:wrap;margin-top:14px;background:var(--surface2);border:1px solid var(--border);
+    border-radius:999px;padding:4px}
+  .seg{appearance:none;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:8px 17px;cursor:pointer;
+    font-size:.94rem;font-weight:650;transition:background .15s ease,color .15s ease}
+  .seg:hover{color:var(--ink)}
+  .seg[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+  .chip{appearance:none;background:var(--surface);border:1px solid var(--border-strong);color:var(--muted);border-radius:999px;
+    padding:7px 14px;cursor:pointer;font-size:.9rem;font-weight:550;transition:all .15s ease}
+  .chip small{opacity:.65;font-family:var(--mono);font-size:.78em;margin-left:6px}
+  .chip:hover{color:var(--ink);border-color:var(--ink);transform:translateY(-1px)}
+  .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700}
+  #count{font-family:var(--mono);font-size:.88rem;color:var(--muted);margin:22px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;padding-bottom:10px}
+  .card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;cursor:pointer;
+    display:flex;flex-direction:column;gap:11px;box-shadow:var(--shadow);overflow:hidden;
+    opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease,box-shadow .2s ease,border-color .2s ease}
+  .card.in{opacity:1;transform:none}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--cat,var(--accent))}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--border-strong)}
+  .card h3{font-size:1.22rem;letter-spacing:-.02em;margin:0;line-height:1.3}
   .card h3 a{color:var(--ink);text-decoration:none}
-  .card h3 a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
-  .cat{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cat,var(--red));font-weight:700}
-  .desc{color:#403b30;font-size:.95rem;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-  .meta{font-size:.86rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:11px;display:grid;gap:5px}
+  .card h3 a:hover{color:var(--accent)}
+  .cat{font-family:var(--mono);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--cat,var(--accent));font-weight:700}
+  .desc{color:var(--muted);font-size:.96rem;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{font-size:.88rem;color:var(--muted);border-top:1px solid var(--border);padding-top:12px;display:grid;gap:5px}
   .meta b{color:var(--ink)}
-  .tag{display:inline-block;width:fit-content;font-family:var(--mono);font-size:.74rem;font-weight:700;letter-spacing:.06em;
-    text-transform:uppercase;border:1.5px solid currentColor;border-radius:2px;padding:2px 9px;transform:rotate(-1.2deg)}
-  .tag.open{color:var(--green)} .tag.rea{color:var(--red)} .tag.check{color:var(--amber)}
-  .empty{color:var(--muted);text-align:center;padding:70px 0;font-family:var(--serif);font-style:italic;font-size:1.15rem}
-  .more{display:block;margin:4px auto 44px}
-  dialog{border:2px solid var(--ink);background:var(--paper2);color:var(--ink);border-radius:0;padding:0;
-    max-width:min(680px,92vw);width:100%;box-shadow:10px 10px 0 rgba(32,29,22,.85)}
-  dialog::backdrop{background:rgba(32,29,22,.55)}
-  .dlg{padding:30px;display:grid;gap:14px}
-  .dlg h3{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0;line-height:1.15}
+  .tag{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:.8rem;font-weight:700;
+    border-radius:999px;padding:4px 12px}
+  .tag.open{color:var(--green);background:var(--green-bg)} .tag.rea{color:var(--red);background:var(--red-bg)}
+  .tag.check{color:var(--amber);background:var(--amber-bg)}
+  .empty{color:var(--muted);text-align:center;padding:80px 0;font-size:1.08rem}
+  .sentinel{display:flex;align-items:center;justify-content:center;gap:12px;padding:34px 0 54px;color:var(--muted);
+    font-family:var(--mono);font-size:.88rem}
+  .sentinel .dots{display:inline-flex;gap:5px}
+  .sentinel .dots i{width:7px;height:7px;border-radius:50%;background:var(--faint);animation:pulse 1s ease-in-out infinite}
+  .sentinel .dots i:nth-child(2){animation-delay:.15s}.sentinel .dots i:nth-child(3){animation-delay:.3s}
+  @keyframes pulse{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+  dialog{border:1px solid var(--border-strong);background:var(--surface);color:var(--ink);border-radius:22px;padding:0;
+    max-width:min(680px,92vw);width:100%;box-shadow:var(--shadow-hover)}
+  dialog::backdrop{background:rgba(10,10,8,.55);backdrop-filter:blur(4px)}
+  .dlg{padding:32px;display:grid;gap:15px}
+  .dlg h3{font-size:1.9rem;letter-spacing:-.03em;margin:0;line-height:1.15}
   .dlg .desc{-webkit-line-clamp:unset}
-  .dlg .close{justify-self:end;margin:-8px -8px 0 0}
-  footer{padding:30px 0 56px;color:var(--muted);font-size:.93rem;border-top:3px double var(--ink);margin-top:18px}
-  footer a{color:var(--blue)}
-  code{font-family:var(--mono);background:rgba(32,29,22,.06);border:1px solid var(--rule);padding:1px 6px;font-size:.88em}
-  @media (max-width:760px){.deck{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.controls{position:static}.stat{border-left:0;padding-left:0}}
-  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+  .dlg .close{justify-self:end;margin:-10px -10px 0 0}
+  footer{padding:34px 0 60px;color:var(--muted);font-size:.94rem;border-top:1px solid var(--border);margin-top:10px}
+  footer a{color:var(--accent)}
+  code{font-family:var(--mono);background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:.88em}
+  @media (max-width:900px){.showcase{grid-template-columns:1fr 1fr}.concept:nth-child(1),.concept:nth-child(4){grid-column:span 2}}
+  @media (max-width:640px){.showcase{grid-template-columns:1fr}.concept:nth-child(1),.concept:nth-child(4){grid-column:span 1}
+    .grid{grid-template-columns:1fr}.topbar nav{display:none}.controls{top:58px}header{padding-top:44px}}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .card{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
+<div class="topbar"><div class="wrap in">
+  <a class="brand" href="#"><span class="mark">IA</span>Biblioteca IA</a>
+  <nav><a href="#vitrine">Conceitos</a><a href="#agentes">Para agentes</a><a href="#acervo">Acervo</a></nav>
+  <span class="sp"></span>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro"><span id="themeLabel">Tema do sistema</span></button>
+</div></div>
 <div class="wrap">
 <header>
-  <div class="masthead"><span>Acervo para projetos com agentes</span><span>Edição de 30 dez. 2026</span><span class="r">Licenças verificadas</span></div>
-  <h1>Biblioteca <em>IA</em></h1>
-  <div class="deck">
-    <p class="sub">Um fichário de <b>skills, efeitos, assets, ferramentas e boas práticas</b> para consultar antes de começar qualquer projeto — com a licença de cada item conferida na fonte.</p>
-    <p class="note"><b>Como ler os carimbos:</b> ✅ pode reutilizar seguindo a licença · REA não copiar, estudar e reimaginar · ⚠️ a licença muda por item, confira o seu.</p>
-  </div>
+  <span class="eyebrow"><i></i> Acervo para agentes · licenças verificadas</span>
+  <h1>Tudo que um agente precisa, <span class="hl">antes de começar.</span></h1>
+  <p class="sub"><b>Skills, efeitos de frontend, página e vídeo, bancos de mídia, ferramentas e boas práticas</b> — cada item com a licença conferida na fonte e sinalização clara: o que pode reutilizar, o que estudar com o REA e o que verificar por item.</p>
   <div class="stats" id="stats" aria-label="Totais do catálogo"></div>
 </header>
 
-<section aria-labelledby="showcase-title">
-  <div class="sec-head"><span class="no">§ 1</span><h2 class="sec" id="showcase-title">Esta página usa a própria biblioteca</h2></div>
-  <p class="sec-sub">Nada de tema pronto: a página foi refeita como um fichário de biblioteca — papel pautado, tinta e carimbo — aplicando conceitos do acervo, sem dependências externas e sem copiar código de terceiros.</p>
+<section id="vitrine" aria-labelledby="showcase-title">
+  <div class="sec-head"><span class="no">01</span><h2 class="sec" id="showcase-title">Esta página usa a própria biblioteca</h2></div>
+  <p class="sec-sub">A página é a vitrine: design system em tokens, componentes, motion e tema que segue o seu sistema — conceitos das bibliotecas de frontend do próprio acervo, implementados do zero, sem dependências externas e sem copiar código de terceiros.</p>
   <div class="showcase">
-    <article class="concept"><div class="k">Categoria 1 · Skills</div><h3>Contra a cara de template</h3>
-      <p>Serifada, papel e carimbo no lugar do degradê roxo com vidro fosco — na linha da <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener noreferrer">taste-skill</a> e do vocabulário de polish do <a href="https://github.com/pbakaus/impeccable" rel="noopener noreferrer">impeccable</a>.</p></article>
-    <article class="concept"><div class="k">Categoria 3 · Frontend</div><h3>Sistema, não enfeite</h3>
-      <p>Poucas cores, regras claras e componentes consistentes, como no <a href="https://ui.shadcn.com/" rel="noopener noreferrer">shadcn/ui</a> e no design system sob medida do <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer">ui-ux-pro-max</a>.</p></article>
-    <article class="concept"><div class="k">Categoria 4 · Animação web</div><h3>Movimento discreto</h3>
-      <p>A ficha levanta um milímetro ao passar o mouse e os números contam até o total. Só isso — e desliga com <code>prefers-reduced-motion</code>.</p></article>
+    <article class="concept"><div class="k">Categoria 1 · Skills</div><h3>Direção anti-template</h3>
+      <p>Nada de degradê roxo com vidro fosco: cor contida, tipografia forte e um acento só — na linha da <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener noreferrer">taste-skill</a> e do vocabulário de polish do <a href="https://github.com/pbakaus/impeccable" rel="noopener noreferrer">impeccable</a>.</p></article>
+    <article class="concept"><div class="k">Categoria 3 · Frontend</div><h3>Design system em tokens</h3>
+      <p>Cores, raios, sombras e espaçamentos como tokens, com tema claro e escuro trocando as variáveis — como no <a href="https://ui.shadcn.com/" rel="noopener noreferrer">shadcn/ui</a> e no design system sob medida do <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer">ui-ux-pro-max</a>.</p></article>
+    <article class="concept"><div class="k">Categoria 4 · Animação web</div><h3>Motion e rolagem</h3>
+      <p>Cards entram ao rolar, contadores animam e o acervo carrega sozinho conforme você chega ao fim da página — na linha de Motion/GSAP e do <code>IntersectionObserver</code>, respeitando <code>prefers-reduced-motion</code>.</p></article>
     <article class="concept"><div class="k">Categorias 2 e 9 · Agentes e qualidade</div><h3>Feita para agentes e humanos</h3>
-      <p>Busca instantânea, filtros por licença, detalhe por item e prompt pronto para colar no próximo projeto — com acessibilidade, foco visível e CSP restritiva.</p></article>
+      <p>Tema que identifica o modo claro/escuro do Windows (e de qualquer sistema), busca com atalho <code>/</code>, filtros por licença, detalhe por item e prompt pronto para colar no próximo projeto.</p></article>
   </div>
 </section>
 
-<section aria-labelledby="agent-title">
+<section id="agentes" aria-labelledby="agent-title">
   <div class="agent-box">
     <div>
-      <div class="sec-head"><span class="no">§ 2</span><h2 class="sec" id="agent-title">Para agentes</h2></div>
+      <div class="sec-head"><span class="no">02</span><h2 class="sec" id="agent-title">Para agentes</h2></div>
       <p class="sec-sub" style="margin-bottom:0">Cole este prompt no início de qualquer projeto. O agente lê o índice, as instruções e o catálogo estruturado — tudo público, sem login nem chave.</p>
     </div>
-    <div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: ✅ reutilizar seguindo a licença; REA não copiar, estudar/reimaginar dentro da lei; ⚠️ conferir a licença do item específico antes de usar.</div>
+    <div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.</div>
     <div class="actions">
       <button class="btn primary" id="copy-prompt" type="button">Copiar prompt</button>
       <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt" rel="noopener noreferrer">llms.txt</a>
@@ -161,7 +213,7 @@
   </div>
 </section>
 
-<main>
+<main id="acervo">
   <div class="controls">
     <div class="row">
       <div class="search">
@@ -176,9 +228,9 @@
     </div>
     <div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
       <button class="seg" type="button" data-st="" aria-pressed="true">Todas</button>
-      <button class="seg" type="button" data-st="open" aria-pressed="false">✅ Código aberto</button>
+      <button class="seg" type="button" data-st="open" aria-pressed="false">Código aberto</button>
       <button class="seg" type="button" data-st="rea" aria-pressed="false">REA</button>
-      <button class="seg" type="button" data-st="check" aria-pressed="false">⚠️ Verificar por item</button>
+      <button class="seg" type="button" data-st="check" aria-pressed="false">Verificar por item</button>
     </div>
     <div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div>
   </div>
@@ -186,12 +238,12 @@
   <p id="count" aria-live="polite">Carregando o catálogo…</p>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
-  <button class="btn more" id="more" type="button" hidden>Mostrar mais</button>
+  <div class="sentinel" id="sentinel" aria-live="polite"></div>
 </main>
 
 <footer>
   <p>Itens <b>REA</b> são candidatos a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
-  Itens <b>⚠️</b> têm licença confirmada como variável por item/arquivo/pasta/pacote — confira o item específico antes de usar.
+  Itens de <b>verificação por item</b> têm licença confirmada como variável por item/arquivo/pasta/pacote — confira o item específico antes de usar.
   Cada recurso pertence aos seus autores e segue a licença indicada.</p>
   <p><a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório no GitHub</a> ·
      <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo completo em Markdown</a> ·
@@ -201,7 +253,7 @@
 
 <dialog id="detail" aria-labelledby="dlg-title">
   <div class="dlg">
-    <button class="btn close" id="dlg-close" type="button">Fechar ✕</button>
+    <button class="btn close" id="dlg-close" type="button">Fechar</button>
     <div class="cat" id="dlg-cat"></div>
     <h3 id="dlg-title"></h3>
     <span class="tag" id="dlg-tag"></span>
@@ -222,15 +274,15 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const grid=$('grid'),count=$('count'),q=$('q'),sortSel=$('sort'),catsEl=$('cats'),
-      statsEl=$('stats'),empty=$('empty'),moreBtn=$('more'),dlg=$('detail');
-const PAGE=48, CAT_COLORS=['#b3401e','#274b9f','#1e6b4a','#8a4b8f','#9a6a00','#16697a','#c2185b','#4a6b1e','#6d4c41','#455a64'];
+      statsEl=$('stats'),empty=$('empty'),sentinel=$('sentinel'),dlg=$('detail');
+const PAGE=36, CAT_COLORS=['#1d4ed8','#7c3aed','#15803d','#db2777','#b45309','#0891b2','#ea580c','#65a30d','#9333ea','#475569'];
 let items=[],activeCat=0,activeStatus='',shown=PAGE,current=null;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function tagOf(it){
-  if(it.sinalizacao.includes('✅')&&!it.rea)return['open','✅ Código aberto'];
+  if(it.sinalizacao.includes('✅')&&!it.rea)return['open','Código aberto'];
   if(it.rea)return['rea','REA'];
-  return['check','⚠️ Verificar por item'];
+  return['check','Verificar por item'];
 }
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 
@@ -277,20 +329,34 @@ function card(it){
   const open=()=>showDetail(it);
   c.addEventListener('click',open);
   c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
-  c.classList.add('in');
+  if(io)io.observe(c);else c.classList.add('in');
   return c;
 }
 
 function render(reset=true){
   if(reset)shown=PAGE;
   const list=filtered();
-  count.textContent=list.length+' de '+items.length+' recursos';
+  count.textContent=Math.min(shown,list.length)+' de '+list.length+' recursos'+(list.length!==items.length?' (filtrado de '+items.length+')':'');
   empty.hidden=list.length>0;
   grid.replaceChildren(...list.slice(0,shown).map(card));
-  moreBtn.hidden=list.length<=shown;
-  if(!moreBtn.hidden)moreBtn.textContent='Mostrar mais ('+(list.length-shown)+' restantes)';
+  if(shown<list.length){sentinel.innerHTML='';const d=el('span','dots');
+    d.innerHTML='<i></i><i></i><i></i>';
+    sentinel.append(d,document.createTextNode('carregando mais ao rolar…'));}
+  else sentinel.textContent=list.length?'— fim do acervo —':'';
 }
-moreBtn.addEventListener('click',()=>{shown+=PAGE;render(false)});
+new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)&&shown<filtered().length){
+  shown+=PAGE;render(false);}},{rootMargin:'700px 0px'}).observe(sentinel);
+/* Tema: segue o sistema (Windows/macOS/Android); o botão fixa a escolha. */
+const mq=matchMedia('(prefers-color-scheme: dark)');
+function themeLabel(){const t=document.documentElement.dataset.theme;
+  $('themeLabel').textContent=t==='dark'?'Tema escuro':t==='light'?'Tema claro':'Tema do sistema';}
+$('themeBtn').addEventListener('click',()=>{
+  const cur=document.documentElement.dataset.theme||(mq.matches?'dark':'light');
+  const next=cur==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem('biblioteca-tema',next);}catch(e){}
+  themeLabel();});
+mq.addEventListener('change',themeLabel);themeLabel();
 
 function showDetail(it){
   current=it;
@@ -312,7 +378,7 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
 async function copyText(text,btn){
   const old=btn.textContent;
-  try{await navigator.clipboard.writeText(text);btn.textContent='Copiado ✓'}
+  try{await navigator.clipboard.writeText(text);btn.textContent='Copiado'}
   catch{btn.textContent='Selecione e copie manualmente'}
   setTimeout(()=>btn.textContent=old,2200);
 }
@@ -340,13 +406,13 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-3').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+fetch('data.json?v=2026-12-30-4').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
   const stats=[[items.length,'recursos catalogados',''],[data.categorias.length,'categorias',''],
-               [by.open,'código aberto ✅','open'],[by.rea,'sinalizados REA','rea'],
-               [by.check,'⚠️ verificar por item','check']];
+               [by.open,'código aberto','open'],[by.rea,'sinalizados REA','rea'],
+               [by.check,'verificar por item','check']];
   statsEl.replaceChildren(...stats.map(([n,label,cls])=>{
     const s=el('div','stat '+cls),num=el('div','n','0');
     s.append(num,el('div','l',label));animateCount(num,n);return s;
