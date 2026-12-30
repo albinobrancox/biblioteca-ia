@@ -271,6 +271,47 @@
   .to-top:active{transform:scale(.98)}
   .to-top:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px}
   @media (hover:none){.to-top:hover{transform:none}}
+
+  /* Comparar ferramentas: seleção nos cards, barra fixa e painel lado a lado */
+  .meta-row{flex-wrap:wrap}
+  .meta-row>div:first-child{flex:1 1 160px}
+  .compare-btn,.trocar-btn{appearance:none;border:1px solid var(--border-strong);background:var(--surface);
+    color:var(--ink);border-radius:999px;min-height:40px;padding:7px 14px;font:inherit;font-size:var(--text-sm);
+    font-weight:650;cursor:pointer}
+  .compare-btn:hover,.trocar-btn:hover{border-color:var(--ink)}
+  .compare-btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .compare-btn:focus-visible,.trocar-btn:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}
+  .compare-bar{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));
+    z-index:49;max-width:min(620px,calc(100vw - 170px));display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--radius);
+    padding:10px 12px;box-shadow:var(--shadow-hover)}
+  .compare-bar[hidden]{display:none}
+  .compare-bar .rotulo{font-weight:700;font-size:var(--text-sm)}
+  .compare-chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface2);
+    border:1px solid var(--border);border-radius:999px;padding:4px 6px 4px 12px;font-size:var(--text-sm);
+    max-width:220px}
+  .compare-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .compare-chip button{appearance:none;border:0;background:transparent;color:var(--muted);cursor:pointer;
+    min-width:32px;min-height:32px;border-radius:999px;font:inherit;font-weight:700}
+  .compare-chip button:hover{color:var(--ink);background:var(--surface)}
+  .compare-chip button:focus-visible{outline:2.5px solid var(--accent);outline-offset:1px}
+  .compare-aviso{flex-basis:100%;color:var(--red);font-size:var(--text-sm);font-weight:650}
+  .compare-aviso:empty{display:none}
+  @media (max-width:640px){.compare-bar{max-width:calc(100vw - 36px);bottom:76px}}
+  .compare-panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:clamp(16px,3vw,26px);box-shadow:var(--shadow);margin:18px 0 6px}
+  .compare-panel[hidden]{display:none}
+  .compare-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .compare-head h3{margin:0;font-size:var(--text-lg);letter-spacing:-.02em}
+  .compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:16px}
+  .compare-col{border:1px solid var(--border);border-radius:var(--radius);padding:18px;background:var(--bg);
+    display:flex;flex-direction:column;gap:10px;min-width:0}
+  .compare-col h4{margin:0;font-size:1.05rem;letter-spacing:-.01em;overflow-wrap:anywhere}
+  .compare-col h4 a{color:var(--ink);text-underline-offset:3px}
+  .compare-col dl{margin:0;display:grid;gap:9px;font-size:var(--text-sm)}
+  .compare-col dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint)}
+  .compare-col dd{margin:2px 0 0;color:var(--muted);overflow-wrap:anywhere}
+  .compare-col dd b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -376,10 +417,25 @@
       <button class="seg" type="button" data-fx="nicho" aria-pressed="false">Nicho</button>
       <button class="seg" type="button" data-fx="experimental" aria-pressed="false">Experimental</button>
     </div></div>
+      <div class="side-sec"><h3 class="side-title">Atalhos</h3><div class="segmented" role="group" aria-label="Atalhos de filtro">
+      <button class="seg" type="button" id="onlyOpen" aria-pressed="false">Só código aberto</button>
+    </div></div>
+      <div class="side-sec"><h3 class="side-title">Nota mínima</h3><div class="segmented" id="scoreMin" role="group" aria-label="Filtrar por nota mínima">
+      <button class="seg" type="button" data-min="0" aria-pressed="true">Qualquer</button>
+      <button class="seg" type="button" data-min="65" aria-pressed="false">65 ou mais</button>
+      <button class="seg" type="button" data-min="85" aria-pressed="false">85 ou mais</button>
+    </div></div>
       <div class="side-sec"><h3 class="side-title">Categoria</h3><div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div></div>
       <div class="side-sec"><h3 class="side-title">Tags</h3><div class="chips" id="tags" role="group" aria-label="Filtrar por tag"></div></div>
     </aside>
     <div class="content">
+      <section class="compare-panel" id="comparePanel" aria-labelledby="compareTitle" hidden>
+        <div class="compare-head">
+          <h3 id="compareTitle">Comparando</h3>
+          <button class="btn" id="compareClear" type="button">Limpar comparação</button>
+        </div>
+        <div class="compare-grid" id="compareGrid"></div>
+      </section>
       <p id="count" aria-live="polite">Carregando o catálogo…</p>
       <div class="grid" id="grid"></div>
       <p class="empty" id="empty" hidden>Nenhum item com esses filtros. <button class="details-btn" id="emptyClear" type="button">Limpar filtros</button></p>
@@ -394,6 +450,14 @@
      <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo</a> ·
      <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">JSON</a></p>
 </footer>
+</div>
+
+<div class="compare-bar" id="compareBar" hidden>
+  <span class="rotulo" id="compareRotulo">Comparar</span>
+  <span id="compareChips" style="display:contents"></span>
+  <button class="btn" id="compareGo" type="button">Ver lado a lado</button>
+  <button class="btn" id="compareBarClear" type="button">Limpar</button>
+  <span class="compare-aviso" id="compareAviso" aria-live="polite"></span>
 </div>
 
 <button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo da página" hidden>↑ Topo</button>
@@ -417,6 +481,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=2026-12-30-4" defer></script>
+<script src="app.js?v=2026-12-30-5" defer></script>
 </body>
 </html>
