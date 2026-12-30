@@ -41,3 +41,4 @@ A lista é grande de propósito. Ao recomendar: 1 maior nota + 1 alternativa de 
 - ✅ código aberto, com licença indicada.
 - REA: item não aberto/restritivo, candidato a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
 - ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial: conferir a licença do item específico (obra, arquivo, skill, voz, dataset ou pasta enterprise) antes de integrar.
+- Design system da interface (tokens, estados, checklist): docs/design-system.md

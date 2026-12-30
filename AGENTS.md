@@ -61,3 +61,4 @@ A lista é grande de propósito: reduzir o acervo faria tudo que nasce dele fica
 - Ao recomendar, apresente **1 opção de maior nota + 1 alternativa de estilo/categoria diferente + 1 curinga de nicho** (`faixa` nicho/experimental) quando fizer sentido.
 - Não repita sempre os mesmos itens entre projetos; varie a direção estética e a stack.
 - Nicho não é demérito: é diversidade. Item de nicho bem escolhido vale mais que o destaque óbvio repetido.
+8. `docs/design-system.md` — tokens, estados e checklist da interface; siga ao mexer no site.

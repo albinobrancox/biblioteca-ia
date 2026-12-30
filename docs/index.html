@@ -7,30 +7,15 @@
 <meta name="description" content="Biblioteca de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos, assets, ferramentas e boas práticas categorizados, com licença e sinalização.">
 <meta name="color-scheme" content="light dark">
 <script>(function(){try{var t=localStorage.getItem("biblioteca-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}})();
-/* Sidebar recolhível: desktop esconde/mostra, mobile vira drawer. Escolha salva. */
-(function(){
-  const layout=$('layout'),btn=$('sideToggle'),mobile=matchMedia('(max-width: 900px)');
-  function sync(){const open=mobile.matches?layout.classList.contains('side-open'):!layout.classList.contains('no-side');
-    btn.setAttribute('aria-expanded',String(open));}
-  try{if(localStorage.getItem('biblioteca-filtros')==='fechado'&&!mobile.matches)layout.classList.add('no-side');}catch(e){}
-  btn.addEventListener('click',()=>{
-    if(mobile.matches)layout.classList.toggle('side-open');
-    else{layout.classList.toggle('no-side');
-      try{localStorage.setItem('biblioteca-filtros',layout.classList.contains('no-side')?'fechado':'aberto');}catch(e){}}
-    sync();});
-  $('backdrop').addEventListener('click',()=>{layout.classList.remove('side-open');sync();});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){layout.classList.remove('side-open');sync();}});
-  mobile.addEventListener('change',sync);sync();
-})();
 </script>
 <title>Biblioteca IA — recursos para projetos com agentes</title>
 <style>
   /* Design system em tokens (shadcn/ui + Tailwind), componentes (Radix), motion (Motion/GSAP)
      e direção anti-template (taste-skill/impeccable) — conceitos do acervo, código próprio. */
   :root{
-    --bg:#f6f6f3;--surface:#ffffff;--surface2:#efefe9;--ink:#171713;--muted:#5c5c54;--faint:#8b8b80;
+    --bg:#f6f6f3;--surface:#ffffff;--surface2:#efefe9;--ink:#171713;--muted:#5c5c54;--faint:#6b6b5f;
     --border:#e2e2d8;--border-strong:#c9c9ba;--accent:#1d4ed8;--accent-ink:#ffffff;--lime:#65a30d;
-    --green:#15803d;--green-bg:#e7f6ec;--red:#c2410c;--red-bg:#fdeee4;--amber:#b45309;--amber-bg:#fdf3e0;
+    --green:#166534;--green-bg:#e7f6ec;--red:#c2410c;--red-bg:#fdeee4;--amber:#b45309;--amber-bg:#fdf3e0;
     --shadow:0 1px 2px rgba(23,23,19,.05),0 10px 30px -18px rgba(23,23,19,.25);
     --shadow-hover:0 2px 4px rgba(23,23,19,.06),0 22px 44px -20px rgba(23,23,19,.35);
     --radius:18px;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -38,7 +23,7 @@
   }
   @media (prefers-color-scheme:dark){
     :root:not([data-theme="light"]){
-      --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#75756a;
+      --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#8f8f82;
       --border:#2b2b27;--border-strong:#3d3d37;--accent:#7aa2ff;--accent-ink:#0b1226;--lime:#a3e635;
       --green:#4ade80;--green-bg:#12291a;--red:#fb923c;--red-bg:#2e1a0e;--amber:#fbbf24;--amber-bg:#2c2210;
       --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
@@ -46,7 +31,7 @@
     }
   }
   :root[data-theme="dark"]{
-    --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#75756a;
+    --bg:#101010;--surface:#191917;--surface2:#21211e;--ink:#f2f2ec;--muted:#a8a89c;--faint:#8f8f82;
     --border:#2b2b27;--border-strong:#3d3d37;--accent:#7aa2ff;--accent-ink:#0b1226;--lime:#a3e635;
     --green:#4ade80;--green-bg:#12291a;--red:#fb923c;--red-bg:#2e1a0e;--amber:#fbbf24;--amber-bg:#2c2210;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -18px rgba(0,0,0,.7);
@@ -228,9 +213,37 @@
     .controls select{flex:1}
     header{padding-top:36px}
   }
+
+  /* Auditoria ui-ux-pro-max: acessibilidade, toque, estados, motion */
+  :root{--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;
+    --text-xs:.78rem;--text-sm:.9rem;--text-base:1rem;--text-lg:1.22rem;--touch:44px;--topbar-h:59px}
+  .skip{position:absolute;left:-9999px;top:0;z-index:80;background:var(--ink);color:var(--bg);
+    padding:12px 18px;border-radius:0 0 12px 0;font-weight:700}
+  .skip:focus{left:0}
+  section,main{scroll-margin-top:calc(var(--topbar-h) + 76px)}
+  .btn,.theme-btn{min-height:var(--touch)}
+  .topbar nav a{display:inline-flex;align-items:center;min-height:40px}
+  .sidebar .seg,.sidebar .chip{min-height:40px}
+  .seg:active,.chip:active,.btn:active{transform:scale(.98)}
+  .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+  .card:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px}
+  .cat{color:var(--cat-l,var(--accent));color:light-dark(var(--cat-l,var(--accent)),var(--cat-d,var(--accent)))}
+  .card::before{background:var(--cat-l,var(--accent));background:light-dark(var(--cat-l,var(--accent)),var(--cat-d,var(--accent)))}
+  .details-btn{appearance:none;border:0;background:transparent;color:var(--accent);font:inherit;font-weight:700;
+    font-size:var(--text-sm);cursor:pointer;padding:8px 0;min-height:40px;text-align:left}
+  .details-btn:hover{text-decoration:underline;text-underline-offset:3px}
+  .meta-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  #clearFilters[hidden]{display:none}
+  #sideToggle .n{font-family:var(--mono);font-size:.78rem;background:var(--ink);color:var(--bg);
+    border-radius:999px;padding:1px 8px;margin-left:2px}
+  #sideToggle .n[hidden]{display:none}
+  dialog{max-height:min(88dvh,760px);overflow-y:auto}
+  @media (hover:none){.card:hover,.concept:hover,.chip:hover,.btn:hover{transform:none}}
+  @media (max-width:640px){.dlg{padding:22px}.dlg h3{font-size:1.5rem}}
 </style>
 </head>
 <body>
+<a class="skip" href="#acervo">Ir para o acervo</a>
 
 <div class="topbar"><div class="wrap in">
   <a class="brand" href="#"><span class="mark">IA</span>Biblioteca IA</a>
@@ -289,7 +302,7 @@
 <main id="acervo">
   <div class="controls">
     <div class="row">
-      <button class="btn" id="sideToggle" type="button" aria-expanded="true" aria-controls="sidebar">Filtros</button>
+      <button class="btn" id="sideToggle" type="button" aria-expanded="true" aria-controls="sidebar">Filtros<span class="n" id="filterCount" hidden>0</span></button>
       <div class="search">
         <input type="search" id="q" placeholder="Buscar por nome, descrição, licença…" aria-label="Buscar no acervo">
         <kbd aria-hidden="true">/</kbd>
@@ -301,31 +314,32 @@
         <option value="az">Ordenar: nome A–Z</option>
         <option value="status">Ordenar: sinalização</option>
       </select>
+      <button class="btn" id="clearFilters" type="button" hidden>Limpar</button>
     </div>
   </div>
   <div class="layout" id="layout">
     <div class="backdrop" id="backdrop"></div>
     <aside class="sidebar" id="sidebar" aria-label="Filtros">
-      <div class="side-sec"><p class="side-title">Licença</p><div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
+      <div class="side-sec"><h3 class="side-title">Licença</h3><div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
       <button class="seg" type="button" data-st="" aria-pressed="true">Todas</button>
       <button class="seg" type="button" data-st="open" aria-pressed="false">Código aberto</button>
       <button class="seg" type="button" data-st="rea" aria-pressed="false">REA</button>
       <button class="seg" type="button" data-st="check" aria-pressed="false">Verificar por item</button>
     </div></div>
-      <div class="side-sec"><p class="side-title">Faixa</p><div class="segmented" id="faixa" role="group" aria-label="Filtrar por faixa de pontuação">
+      <div class="side-sec"><h3 class="side-title">Faixa</h3><div class="segmented" id="faixa" role="group" aria-label="Filtrar por faixa de pontuação">
       <button class="seg" type="button" data-fx="" aria-pressed="true">Todas as faixas</button>
       <button class="seg" type="button" data-fx="destaque" aria-pressed="false">Destaque</button>
       <button class="seg" type="button" data-fx="sólido" aria-pressed="false">Sólido</button>
       <button class="seg" type="button" data-fx="nicho" aria-pressed="false">Nicho</button>
       <button class="seg" type="button" data-fx="experimental" aria-pressed="false">Experimental</button>
     </div></div>
-      <div class="side-sec"><p class="side-title">Categoria</p><div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div></div>
-      <div class="side-sec"><p class="side-title">Tags</p><div class="chips" id="tags" role="group" aria-label="Filtrar por tag"></div></div>
+      <div class="side-sec"><h3 class="side-title">Categoria</h3><div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div></div>
+      <div class="side-sec"><h3 class="side-title">Tags</h3><div class="chips" id="tags" role="group" aria-label="Filtrar por tag"></div></div>
     </aside>
     <div class="content">
       <p id="count" aria-live="polite">Carregando o catálogo…</p>
       <div class="grid" id="grid"></div>
-      <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
+      <p class="empty" id="empty" hidden>Nenhum item com esses filtros. <button class="details-btn" id="emptyClear" type="button">Limpar filtros</button></p>
       <div class="sentinel" id="sentinel" aria-live="polite"></div>
     </div>
   </div>
@@ -363,7 +377,7 @@
 const $=id=>document.getElementById(id);
 const grid=$('grid'),count=$('count'),q=$('q'),sortSel=$('sort'),catsEl=$('cats'),
       statsEl=$('stats'),empty=$('empty'),sentinel=$('sentinel'),dlg=$('detail');
-const PAGE=36, CAT_COLORS=['#1d4ed8','#7c3aed','#15803d','#db2777','#b45309','#0891b2','#ea580c','#65a30d','#9333ea','#475569'];
+const PAGE=36, CAT_COLORS=[['#1d4ed8','#7aa2ff'],['#6d28d9','#c4b5fd'],['#166534','#4ade80'],['#be185d','#f9a8d4'],['#92400e','#fbbf24'],['#0e7490','#67e8f9'],['#c2410c','#fdba74'],['#3f6212','#a3e635'],['#7e22ce','#d8b4fe'],['#334155','#cbd5e1']];
 let items=[],activeCat=0,activeStatus='',activeFaixa='',activeTag='',shown=PAGE,current=null,descobrirSeed=Math.random();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -406,9 +420,7 @@ function filtered(){
 
 function card(it){
   const c=el('article','card');
-  c.style.setProperty('--cat',CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length]);
-  c.tabIndex=0;c.setAttribute('role','button');
-  c.setAttribute('aria-label','Detalhes de '+it.nome);
+  const cc=CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length];c.style.setProperty('--cat-l',cc[0]);c.style.setProperty('--cat-d',cc[1]);
   c.append(el('div','cat',it.categoria_id+'. '+it.categoria));
   const h=el('h3');
   if(it.url){const a=el('a','',it.nome);a.href=it.url;a.target='_blank';a.rel='noopener noreferrer';
@@ -425,19 +437,48 @@ function card(it){
   const meta=el('div','meta');
   const lic=it.licenca_ou_condicoes.length>90?it.licenca_ou_condicoes.slice(0,90).trimEnd()+'…':it.licenca_ou_condicoes;
   const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(lic));
-  meta.append(l1);c.append(meta);
   const open=()=>showDetail(it);
+  const det=el('button','details-btn','Detalhes');det.type='button';
+  det.setAttribute('aria-label','Detalhes de '+it.nome);
+  det.addEventListener('click',e=>{e.stopPropagation();open()});
+  const row=el('div','meta-row');row.append(l1,det);meta.append(row);c.append(meta);
   c.addEventListener('click',open);
-  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
   if(io)io.observe(c);else c.classList.add('in');
   return c;
 }
+
+
+function activeCount(){return (activeCat?1:0)+(activeStatus?1:0)+(activeFaixa?1:0)+(activeTag?1:0)+(q.value.trim()?1:0)}
+function syncUrl(){
+  const p=new URLSearchParams();
+  if(q.value.trim())p.set('q',q.value.trim());
+  if(activeCat)p.set('cat',activeCat);
+  if(activeStatus)p.set('status',activeStatus);
+  if(activeFaixa)p.set('faixa',activeFaixa);
+  if(activeTag)p.set('tag',activeTag);
+  if(sortSel.value!=='score')p.set('sort',sortSel.value);
+  history.replaceState(null,'',p.toString()?'?'+p:location.pathname);
+  const n=activeCount(),badge=$('filterCount');
+  badge.hidden=n===0;badge.textContent=n;
+  $('clearFilters').hidden=n===0;
+}
+function clearFilters(){
+  activeCat=0;activeStatus='';activeFaixa='';activeTag='';q.value='';
+  for(const b of $('status').children)b.setAttribute('aria-pressed',String(b.dataset.st===''));
+  for(const b of $('faixa').children)b.setAttribute('aria-pressed',String(b.dataset.fx===''));
+  for(const b of catsEl.children)b.setAttribute('aria-pressed',String(Number(b.dataset.cat)===0));
+  for(const b of $('tags').children)b.setAttribute('aria-pressed','false');
+  render();
+}
+$('clearFilters').addEventListener('click',clearFilters);
+$('emptyClear').addEventListener('click',clearFilters);
 
 function render(reset=true){
   if(reset)shown=PAGE;
   const list=filtered();
   count.textContent=Math.min(shown,list.length)+' de '+list.length+' recursos'+(list.length!==items.length?' (filtrado de '+items.length+')':'');
   empty.hidden=list.length>0;
+  syncUrl();
   grid.replaceChildren(...list.slice(0,shown).map(card));
   if(shown<list.length){sentinel.innerHTML='';const d=el('span','dots');
     d.innerHTML='<i></i><i></i><i></i>';
@@ -461,7 +502,7 @@ mq.addEventListener('change',themeLabel);themeLabel();
 function showDetail(it){
   current=it;
   $('dlg-cat').textContent=it.categoria_id+'. '+it.categoria;
-  $('dlg-cat').style.color=CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length];
+  const cc=CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length];$('dlg-cat').style.setProperty('--cat-l',cc[0]);$('dlg-cat').style.setProperty('--cat-d',cc[1]);$('dlg-cat').style.color='';
   $('dlg-title').textContent=it.nome;
   const[cls,label]=tagOf(it),tag=$('dlg-tag');
   tag.className='tag '+cls;tag.textContent=label;
@@ -507,7 +548,23 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-7').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+/* Sidebar recolhível: desktop esconde/mostra, mobile vira drawer. Escolha salva. */
+(function(){
+  const layout=$('layout'),btn=$('sideToggle'),mobile=matchMedia('(max-width: 900px)');
+  function sync(){const open=mobile.matches?layout.classList.contains('side-open'):!layout.classList.contains('no-side');
+    btn.setAttribute('aria-expanded',String(open));}
+  try{if(localStorage.getItem('biblioteca-filtros')==='fechado'&&!mobile.matches)layout.classList.add('no-side');}catch(e){}
+  btn.addEventListener('click',()=>{
+    if(mobile.matches)layout.classList.toggle('side-open');
+    else{layout.classList.toggle('no-side');
+      try{localStorage.setItem('biblioteca-filtros',layout.classList.contains('no-side')?'fechado':'aberto');}catch(e){}}
+    sync();});
+  $('backdrop').addEventListener('click',()=>{layout.classList.remove('side-open');sync();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){layout.classList.remove('side-open');sync();}});
+  mobile.addEventListener('change',sync);sync();
+})();
+
+fetch('data.json?v=2026-12-30-8').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
@@ -550,13 +607,24 @@ fetch('data.json?v=2026-12-30-7').then(r=>{if(!r.ok)throw new Error(r.status);re
     for(const x of $('status').children)x.setAttribute('aria-pressed',String(x===b));
     render();
   });
-  q.addEventListener('input',()=>render());
+  let deb; q.addEventListener('input',()=>{clearTimeout(deb);deb=setTimeout(()=>render(),120)});
   sortSel.addEventListener('change',()=>{if(sortSel.value==='descobrir')descobrirSeed=Math.random();render()});
   for(const b of $('faixa').children)b.addEventListener('click',()=>{
     activeFaixa=b.dataset.fx;
     for(const x of $('faixa').children)x.setAttribute('aria-pressed',String(x===b));
     render();
   });
+
+  const params=new URLSearchParams(location.search);
+  if(params.get('q'))q.value=params.get('q');
+  if(params.get('cat')){activeCat=Number(params.get('cat'))||0;syncChips();}
+  if(params.get('status')){activeStatus=params.get('status');
+    for(const x of $('status').children)x.setAttribute('aria-pressed',String(x.dataset.st===activeStatus));}
+  if(params.get('faixa')){activeFaixa=params.get('faixa');
+    for(const x of $('faixa').children)x.setAttribute('aria-pressed',String(x.dataset.fx===activeFaixa));}
+  if(params.get('tag')){activeTag=params.get('tag');
+    for(const x of tagsEl.children)x.setAttribute('aria-pressed',String(x.dataset.tag===activeTag));}
+  if(params.get('sort'))sortSel.value=params.get('sort');
   render();
 }).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
 </script>
