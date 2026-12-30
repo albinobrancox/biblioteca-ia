@@ -3,6 +3,8 @@
 import json, re, pathlib, sys, unicodedata
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from pontuar import pontuar, carregar_metricas
+from tags import tags_de, autor_de
+import collections, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -54,10 +56,15 @@ def main():
             it['id'] = f"{base}-{n+1}"
     metricas = carregar_metricas()
     items = [pontuar(it, metricas) for it in items]
+    hoje = datetime.date.today().isoformat()
+    for it in items:
+        it['tags'] = tags_de(it)
+        it['autor'] = autor_de(it)
+        it['verificado_em'] = hoje
     cats = sorted({it['categoria_id']: it['categoria'] for it in items}.items())
     playbooks = sorted(f.stem for f in (ROOT / 'playbooks').glob('*.md')) if (ROOT / 'playbooks').exists() else []
     data = {
-        'versao_schema': 2,
+        'versao_schema': 3,
         'playbooks': playbooks,
         'titulo': 'Biblioteca de recursos para projetos desenvolvidos por IA/agentes',
         'descricao': 'Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.',
@@ -70,7 +77,40 @@ def main():
     (ROOT / 'docs/data.json').write_text(payload, encoding='utf-8')
     (ROOT / 'data/catalogo.jsonl').write_text(
         '\n'.join(json.dumps(it, ensure_ascii=False) for it in items) + '\n', encoding='utf-8')
-    print(f'{len(items)} itens regenerados.')
+    # Índices derivados para leitura parcial por agentes (não editar à mão).
+    def grava(rel, obj):
+        destino = ROOT / rel
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    grava('data/stats.json', {
+        'total': len(items), 'gerado_em': hoje,
+        'por_categoria': {str(k): v for k, v in sorted(collections.Counter(i['categoria_id'] for i in items).items())},
+        'por_faixa': dict(collections.Counter(i['faixa'] for i in items)),
+        'codigo_aberto': sum(1 for i in items if '✅' in i['sinalizacao'] and not i['rea']),
+        'rea': sum(1 for i in items if i['rea']),
+        'verificar': sum(1 for i in items if '✅' not in i['sinalizacao'] and not i['rea']),
+        'com_metricas_github': sum(1 for i in items if i.get('estrelas') is not None),
+    })
+    grava('data/taxonomia.json', {
+        str(cid): {'nome': nome, 'total': sum(1 for i in items if i['categoria_id'] == cid),
+                   'tags': dict(collections.Counter(t for i in items if i['categoria_id'] == cid for t in i['tags']).most_common())}
+        for cid, nome in cats})
+    tags_idx = {}
+    for it in items:
+        for t in it['tags']:
+            tags_idx.setdefault(t, []).append(it['id'])
+    grava('data/tags.json', {t: {'count': len(v), 'ids': v} for t, v in
+                             sorted(tags_idx.items(), key=lambda kv: -len(kv[1]))})
+    autores = {}
+    for it in items:
+        if it['autor']:
+            autores.setdefault(it['autor'], []).append(it['id'])
+    grava('data/autores.json', {a: {'count': len(v), 'ids': v} for a, v in sorted(autores.items())})
+    for cid, nome in cats:
+        grava(f'data/por-categoria/{cid}.json',
+              {'categoria_id': cid, 'categoria': nome,
+               'itens': [i for i in items if i['categoria_id'] == cid]})
+    print(f'{len(items)} itens regenerados + índices derivados.')
 
 if __name__ == '__main__':
     main()

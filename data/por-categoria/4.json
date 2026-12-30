@@ -1,0 +1,599 @@
+{
+ "categoria_id": 4,
+ "categoria": "Efeitos de página e animação web",
+ "itens": [
+  {
+   "id": "motion",
+   "nome": "Motion",
+   "url": "https://motion.dev/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação React/JS/Vue (ex-Framer Motion), springs/scroll/layout",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT; Motion+ pago opcional",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 66,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "react",
+    "scroll",
+    "vue"
+   ],
+   "autor": "motion.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "gsap",
+   "nome": "GSAP",
+   "url": "https://gsap.com/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Timelines, ScrollTrigger, SplitText, MorphSVG etc.",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença própria gratuita incl. comercial; não é OSS; limites anti-concorrência Webflow",
+   "como_integrar": "Dependência instalada pelo usuário; não vendorizar fonte",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 44,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "gsap.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "three-js-exemplos",
+   "nome": "Three.js + exemplos",
+   "url": "https://threejs.org/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL/3D, shaders, pós-processamento",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (assets de exemplos podem variar)",
+   "como_integrar": "Dependência; copiar exemplos com aviso, não assets sem checar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "threejs.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "react-three-fiber-drei",
+   "nome": "React Three Fiber + drei",
+   "url": "https://github.com/pmndrs/react-three-fiber",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no React Three Fiber e no drei",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 34790,
+   "forks": 2261,
+   "ultimo_push": "2026-12-30T04:39:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.6,
+    "forks": 10.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "react"
+   ],
+   "autor": "pmndrs",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "lenis",
+   "nome": "Lenis",
+   "url": "https://lenis.darkroom.engineering/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Smooth scroll leve",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "lenis.darkroom.engineering",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "anime-js",
+   "nome": "Anime.js",
+   "url": "https://animejs.com/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Engine de animação JS leve, timelines/SVG",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (editor pode ter licença separada)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 66,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "animejs.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "codrops",
+   "nome": "Codrops",
+   "url": "https://tympanus.net/codrops/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Tutoriais/demos de scroll, hover, WebGL, transições, tipografia",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Demos de código MIT (página de licenciamento); freebies de design não redistribuíveis; alguns repos antigos sem LICENSE",
+   "como_integrar": "Copiar demo com atribuição MIT; preferir repo com LICENSE",
+   "sinalizacao": "✅ Demos MIT com atribuição; ⚠️ checar cada repo",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 63,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "fontes",
+    "scroll"
+   ],
+   "autor": "tympanus.net",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "shadertoy",
+   "nome": "Shadertoy",
+   "url": "https://www.shadertoy.com/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Galeria de fragment shaders (noise, SDF, pós-FX)",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Padrão CC BY-NC-SA 3.0 salvo declaração do autor",
+   "como_integrar": "Inspiração; só usar shader com licença permissiva declarada",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "shadertoy.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "codepen",
+   "nome": "CodePen",
+   "url": "https://codepen.io/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Pens/experimentos CSS/JS/canvas",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença por pen/autor",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "codepen.io",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "vanta-js",
+   "nome": "Vanta.js",
+   "url": "https://github.com/tengbao/vanta",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Backgrounds WebGL animados prontos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 7651,
+   "forks": 1154,
+   "ultimo_push": "2026-12-30T00:23:11Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.0,
+    "forks": 9.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "tengbao",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "tsparticles",
+   "nome": "tsParticles",
+   "url": "https://github.com/tsparticles/tsparticles",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Partículas/confetti em canvas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 9207,
+   "forks": 967,
+   "ultimo_push": "2026-12-30T04:47:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.7,
+    "forks": 9.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "tsparticles",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "animate-css",
+   "nome": "Animate.css",
+   "url": "https://animate.style/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animações CSS prontas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Hippocratic-2.1 segundo comparativo (não é MIT)",
+   "como_integrar": "Dependência após ler termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 60,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "animate.style",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "autoanimate",
+   "nome": "AutoAnimate",
+   "url": "https://auto-animate.formkit.com/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação automática de DOM",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "auto-animate.formkit.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "react-spring",
+   "nome": "React Spring",
+   "url": "https://www.react-spring.dev/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Física/spring em React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "react"
+   ],
+   "autor": "react-spring.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "aos",
+   "nome": "AOS",
+   "url": "https://github.com/michalsnik/aos",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Reveal on scroll simples",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (segundo guias)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 28049,
+   "forks": 2620,
+   "ultimo_push": "2026-12-30T02:11:07Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.8,
+    "forks": 10.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "michalsnik",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "barba-js",
+   "nome": "Barba.js",
+   "url": "https://barba.js.org/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Transições de página",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repo oficial barbajs/barba)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "barba.js.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "lygia",
+   "nome": "Lygia",
+   "url": "https://github.com/patriciogonzalezvivo/lygia",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Biblioteca de funções shader reutilizáveis",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Prosperity Public License 3.0.0 (source-available): uso não comercial gratuito; uso comercial só em trial de 30 dias, fora disso exige licença comercial do autor",
+   "como_integrar": "Copiar função com licença",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial restrito)",
+   "rea": true,
+   "estrelas": 3708,
+   "forks": 241,
+   "ultimo_push": "2026-12-30T03:27:49Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 63,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 30.3,
+    "forks": 7.6,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "animacao"
+   ],
+   "autor": "patriciogonzalezvivo",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "gsap-demos-showcase",
+   "nome": "GSAP Demos/Showcase",
+   "url": "https://gsap.com/demos/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Catálogo oficial de efeitos GSAP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Conteúdo do site; código dos demos sujeito aos termos GSAP",
+   "como_integrar": "Inspiração/link + dependência GSAP",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "curadoria"
+   ],
+   "autor": "gsap.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "paper-shaders",
+   "nome": "Paper Shaders",
+   "url": "https://shaders.paper.design/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Shaders de canvas zero-dependência prontos (mesh gradient, grain, dithering, liquid metal, god rays) p/ fundos animados sem escrever GLSL",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 nas versões atuais (antigas ≤0.0.47 eram PolyForm Shield)",
+   "como_integrar": "npm i @paper-design/shaders-react ou vanilla; fixar versão exata (0.0.x)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (versões atuais)",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "react"
+   ],
+   "autor": "shaders.paper.design",
+   "verificado_em": "2026-12-30"
+  }
+ ]
+}

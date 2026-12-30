@@ -16,17 +16,19 @@ def carregar():
 def resumo(it):
     return {k: it.get(k) for k in
             ('nome', 'url', 'categoria', 'descricao', 'licenca_ou_condicoes',
-             'como_integrar', 'sinalizacao', 'score', 'faixa', 'estrelas')}
+             'como_integrar', 'sinalizacao', 'score', 'faixa', 'estrelas', 'tags', 'autor')}
 
-def buscar(termo='', categoria=None, licenca=None, limite=10):
+def buscar(termo='', categoria=None, licenca=None, limite=10, tag=None):
     itens = carregar()['itens']
     termos = termo.lower().split()
     def ok(it):
-        texto = (it['nome'] + ' ' + it['descricao'] + ' ' + it['categoria']).lower()
+        texto = (it['nome'] + ' ' + it['descricao'] + ' ' + it['categoria'] + ' ' + ' '.join(it.get('tags') or [])).lower()
         if termos and not all(t in texto for t in termos):
             return False
         if categoria and categoria.lower() not in it['categoria'].lower() \
                 and str(categoria) != str(it['categoria_id']):
+            return False
+        if tag and tag.lower() not in (it.get('tags') or []):
             return False
         if licenca and licenca.lower() not in it['licenca_ou_condicoes'].lower() \
                 and licenca.lower() != it['codigo_aberto']:
@@ -59,10 +61,10 @@ def playbooks():
             for f in sorted(pasta.glob('*.md'))]
 
 FERRAMENTAS = [
-    {'name': 'buscar_recursos', 'description': 'Busca recursos do acervo por termo, categoria e licença.',
+    {'name': 'buscar_recursos', 'description': 'Busca recursos do acervo por termo, categoria, licença e tag (vocabulário em data/tags.json).',
      'inputSchema': {'type': 'object', 'properties': {
          'termo': {'type': 'string'}, 'categoria': {'type': 'string'},
-         'licenca': {'type': 'string'}, 'limite': {'type': 'integer'}}}},
+         'licenca': {'type': 'string'}, 'tag': {'type': 'string'}, 'limite': {'type': 'integer'}}}},
     {'name': 'recomendar', 'description': 'Recomenda para um objetivo: maior nota + alternativa de estilo diferente + curinga de nicho.',
      'inputSchema': {'type': 'object', 'properties': {'objetivo': {'type': 'string'}},
                      'required': ['objetivo']}},
@@ -73,7 +75,7 @@ FERRAMENTAS = [
 def chamar(nome, args):
     if nome == 'buscar_recursos':
         return buscar(args.get('termo', ''), args.get('categoria'),
-                      args.get('licenca'), args.get('limite', 10))
+                      args.get('licenca'), args.get('limite', 10), args.get('tag'))
     if nome == 'recomendar':
         return recomendar(args.get('objetivo', ''))
     if nome == 'listar_playbooks':

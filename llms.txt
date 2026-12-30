@@ -2,13 +2,14 @@
 
 > Acervo categorizado de recursos para projetos desenvolvidos por IA/agentes: skills, efeitos de frontend/página/vídeo, bancos de mídia/assets, ferramentas, dados e boas práticas. Agentes devem consultar este acervo antes de iniciar um projeto e respeitar a licença/sinalização de cada item.
 >
-> Catálogo v2: 205 recursos em 10 categorias — 139 ✅ código aberto, 49 REA, 17 ⚠️ verificar por item. Cada item tem score 0–100 transparente (estrelas/forks/atividade/licença/integração; ver scripts/pontuar.py) e faixa: destaque, sólido, nicho ou experimental. Licenças e métricas conferidas em 2026-12-30.
+> Catálogo v2: 205 recursos em 10 categorias — 138 ✅ código aberto, 49 REA, 17 ⚠️ verificar por item. Cada item tem score 0–100 transparente (estrelas/forks/atividade/licença/integração; ver scripts/pontuar.py) e faixa: destaque, sólido, nicho ou experimental. Licenças e métricas conferidas em 2026-12-30.
 
 ## Para agentes
 
 - [Instruções para agentes](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md): como consultar o acervo, campos do catálogo e regras de licença/REA.
 - [Catálogo JSON](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json): todos os itens estruturados (nome, URL oficial, categoria, descrição, código aberto, licença, como integrar, sinalização, rea).
 - [Catálogo JSONL](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.jsonl): um item por linha, para scripts e busca.
+- [Índices derivados](https://github.com/albinobrancox/biblioteca-ia/tree/main/data): stats.json (totais), taxonomia.json, tags.json (tag → ids), autores.json e por-categoria/<id>.json para leitura parcial. Campos e receitas em data/README.md. Cada item tem tags de vocabulário controlado, autor/fonte e verificado_em (schema v3).
 - [Catálogo completo em Markdown](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md): resumo, prioridades por categoria, tabelas completas, estrutura proposta e próximos passos.
 - [Playbooks](https://github.com/albinobrancox/biblioteca-ia/tree/main/playbooks): receitas por resultado — landing-premium, saas-login-pagamento, video-de-produto, agente-mcp-skills, app-ia-generativa, site-conteudo-seo.
 - [Servidor MCP da biblioteca](https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/mcp/biblioteca_mcp.py): buscar_recursos, recomendar (maior nota + alternativa + curinga), listar_playbooks.

@@ -1,0 +1,494 @@
+{
+ "categoria_id": 10,
+ "categoria": "Curadorias e meta-recursos",
+ "itens": [
+  {
+   "id": "sindresorhus-awesome",
+   "nome": "sindresorhus/awesome",
+   "url": "https://github.com/sindresorhus/awesome",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Lista de awesome lists",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Domínio público/CC0 segundo meta-listas",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — CC0/domínio público",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 15.0,
+    "integracao": 5.5,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "sindresorhus",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "0ex-more-awesome",
+   "nome": "0ex/more-awesome",
+   "url": "https://github.com/0ex/more-awesome",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Meta-lista extensa de awesome lists",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "estrelas": 123,
+   "forks": 19,
+   "ultimo_push": "2026-12-25T09:08:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 58,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 17.8,
+    "forks": 4.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "0ex",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "fluyeporlaweb-awesome-design-stack",
+   "nome": "fluyeporlaweb/awesome-design-stack",
+   "url": "https://github.com/fluyeporlaweb/awesome-design-stack",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Recursos de design verificados (inspiração, sistemas, skills)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados têm licenças próprias",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista); ⚠️ verificar cada recurso linkado",
+   "rea": false,
+   "estrelas": 71,
+   "forks": 20,
+   "ultimo_push": "2026-12-29T23:33:24Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 56,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 15.8,
+    "forks": 4.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "curadoria",
+    "skills"
+   ],
+   "autor": "fluyeporlaweb",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "awesome-design-resources-bryntay",
+   "nome": "awesome-design-resources (bryntay)",
+   "url": "https://github.com/bryntay/Awesome-Design-Resources-List",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Ferramentas/inspiração de design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (lista, copyleft); recursos linkados têm licenças próprias",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 15.0,
+    "integracao": 5.5,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "bryntay",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "awwwards",
+   "nome": "Awwwards",
+   "url": "https://www.awwwards.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Sites premiados, filtros por tecnologia/estilo",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria/conteúdo de terceiros",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "awwwards.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "land-book-lapa-ninja",
+   "nome": "Land-book / Lapa Ninja",
+   "url": "https://land-book.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Galerias de landing pages",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria; free tier",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria",
+    "landing"
+   ],
+   "autor": "land-book.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "godly-recent",
+   "nome": "Godly / Recent",
+   "url": "https://godly.website/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria de sites de alto padrão visual/motion",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "animacao",
+    "curadoria"
+   ],
+   "autor": "godly.website",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "siteinspire",
+   "nome": "SiteInspire",
+   "url": "https://www.siteinspire.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Showcase curado por estilo/tipo/tema",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "siteinspire.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "mobbin",
+   "nome": "Mobbin",
+   "url": "https://mobbin.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Telas/fluxos reais de apps web/mobile",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Freemium/pago; screenshots de terceiros",
+   "como_integrar": "Inspiração de padrões; não copiar telas",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "mobbin.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "refero",
+   "nome": "Refero",
+   "url": "https://refero.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Screenshots de produtos reais por componente/página",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Pago/freemium",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "refero.design",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "dribbble-behance",
+   "nome": "Dribbble / Behance",
+   "url": "https://dribbble.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Portfólios/conceitos/case studies",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Conteúdo dos autores",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "dribbble.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "css-design-awards-the-fwa",
+   "nome": "CSS Design Awards / The FWA",
+   "url": "https://www.cssdesignawards.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Prêmios/galerias de design digital",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "css",
+    "curadoria"
+   ],
+   "autor": "cssdesignawards.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "one-page-love",
+   "nome": "One Page Love",
+   "url": "https://onepagelove.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Sites de página única",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria/templates com termos próprios",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "onepagelove.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "voltagent-awesome-design-md",
+   "nome": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Análises DESIGN.md de sistemas de sites p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (repositório/documentos); marcas e identidades visuais pertencem aos sites de origem, sem transferência de direitos",
+   "como_integrar": "Referência; não reproduzir identidade alheia",
+   "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 58,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 9.0,
+    "integracao": 5.5,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "VoltAgent",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "dukeluo-awesome-awesome-ai",
+   "nome": "dukeluo/awesome-awesome-ai",
+   "url": "https://github.com/dukeluo/awesome-awesome-ai",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Meta-lista de listas de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 140,
+   "forks": 19,
+   "ultimo_push": "2026-12-18T18:55:44Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 58,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 18.2,
+    "forks": 4.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "dukeluo",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "vostoklabs-ui-catalogue",
+   "nome": "vostoklabs/ui-catalogue",
+   "url": "https://github.com/vostoklabs/ui-catalogue",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Catálogo de interface de usuário para agentes: espelho aberto de um catálogo de design com milhares de designs e apps — sites, elementos de UI, motion, gráficos, anúncios e telas reais de apps — organizado por seção/categoria, tags e criadores, com índices JSON/JSONL, AGENTS.md com receitas de busca e llms.txt, pensado para o agente filtrar referências (ex.: dashboards fintech dark) e abrir só as imagens relevantes; clone completo é grande por causa dos vídeos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Repositório sob GPL-3.0, mas o próprio README diz que nada ali é do autor nem do catálogo original: cada design pertence ao seu criador e cada tela à empresa do app, com crédito e link à fonte",
+   "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 58,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 9.0,
+    "integracao": 5.5,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "curadoria",
+    "imagem",
+    "video"
+   ],
+   "autor": "vostoklabs",
+   "verificado_em": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "categoria_id": 9,
+ "categoria": "Qualidade de projeto",
+ "itens": [
+  {
+   "id": "playwright",
+   "nome": "Playwright",
+   "url": "https://playwright.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes E2E e automação de browser",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "playwright.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "vitest",
+   "nome": "Vitest",
+   "url": "https://vitest.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes unitários/componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "design-system",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "vitest.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "testing-library",
+   "nome": "Testing Library",
+   "url": "https://testing-library.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes orientados ao usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT nos pacotes principais (dom, react, jest-dom, user-event); outros pacotes da org, conferir individualmente",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT (pacotes principais)",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "testing-library.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "eslint-typescript-eslint",
+   "nome": "ESLint + typescript-eslint",
+   "url": "https://eslint.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Lint JS/TS",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade",
+    "typescript"
+   ],
+   "autor": "eslint.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "prettier",
+   "nome": "Prettier",
+   "url": "https://prettier.io/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Formatação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "prettier.io",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "biome",
+   "nome": "Biome",
+   "url": "https://biomejs.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Lint+format rápido",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Licença dual MIT ou Apache-2.0, à escolha de quem usa",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "biomejs.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "axe-core",
+   "nome": "axe-core",
+   "url": "https://github.com/dequelabs/axe-core",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Regras de acessibilidade automatizadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo)",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "estrelas": 8101,
+   "forks": 1052,
+   "ultimo_push": "2026-12-30T03:55:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.2,
+    "forks": 9.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "dequelabs",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "pa11y",
+   "nome": "Pa11y",
+   "url": "https://pa11y.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Acessibilidade via CLI/CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "LGPL-3.0",
+   "como_integrar": "CLI dev",
+   "sinalizacao": "✅ Código aberto — LGPL-3.0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "pa11y.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "lighthouse-lighthouse-ci",
+   "nome": "Lighthouse / Lighthouse CI",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Auditoria performance/a11y/SEO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 7210,
+   "forks": 749,
+   "ultimo_push": "2026-12-30T02:58:14Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.8,
+    "forks": 9.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "performance",
+    "qualidade",
+    "seo"
+   ],
+   "autor": "GoogleChrome",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "storybook-2",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Docs/testes/a11y de componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "storybook.js.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "style-dictionary",
+   "nome": "Style Dictionary",
+   "url": "https://styledictionary.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Design tokens → CSS/iOS/Android",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "css",
+    "qualidade"
+   ],
+   "autor": "styledictionary.com",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "gitleaks",
+   "nome": "Gitleaks",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Detecção de segredos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (CLI); Action pode exigir licença em org",
+   "como_integrar": "CLI/pre-commit/CI",
+   "sinalizacao": "✅ MIT (CLI); ⚠️ checar Action",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 76,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 9.0,
+    "integracao": 10.0,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "gitleaks",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "semgrep",
+   "nome": "Semgrep",
+   "url": "https://semgrep.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "SAST por regras",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Engine LGPL-2.1; regras oficiais sob Semgrep Rules License v1.0 (uso interno, sem redistribuir); plataforma comercial à parte",
+   "como_integrar": "CLI em CI",
+   "sinalizacao": "⚠️ Parcial — engine LGPL-2.1; não redistribuir as regras oficiais",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "semgrep.dev",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "trivy-osv-scanner",
+   "nome": "Trivy / OSV-Scanner",
+   "url": "https://github.com/aquasecurity/trivy",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Vulnerabilidades em deps/containers",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 41504,
+   "forks": 1150,
+   "ultimo_push": "2026-12-30T04:55:47Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 89,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.2,
+    "forks": 9.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "aquasecurity",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "renovate",
+   "nome": "Renovate",
+   "url": "https://github.com/renovatebot/renovate",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "PRs de atualização de dependências",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0",
+   "como_integrar": "App/self-host",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "estrelas": 23684,
+   "forks": 3561,
+   "ultimo_push": "2026-12-30T01:30:23Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 85,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.1,
+    "forks": 11.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "renovatebot",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "dependabot-github",
+   "nome": "Dependabot (GitHub)",
+   "url": null,
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Alertas/PRs de dependências",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Recurso da plataforma GitHub",
+   "como_integrar": "Ativar no repo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 44,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": null,
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "docusaurus",
+   "nome": "Docusaurus",
+   "url": "https://docusaurus.io/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Sites de documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "docusaurus.io",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "wcag-wai-aria-authoring-practices",
+   "nome": "WCAG / WAI-ARIA Authoring Practices",
+   "url": "https://www.w3.org/WAI/ARIA/apg/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Referência oficial de acessibilidade/padrões",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Documentos W3C com termos próprios",
+   "como_integrar": "Link/checklist próprio",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (referenciar, não copiar integral)",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 56,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "w3.org",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "oxc-oxlint-oxfmt",
+   "nome": "Oxc (Oxlint + Oxfmt)",
+   "url": "https://github.com/oxc-project/oxc",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Linter JS/TS em Rust compatível com regras ESLint (Oxlint 1.0) e formatador compatível com Prettier (Oxfmt)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (há THIRD-PARTY-LICENSE p/ código portado)",
+   "como_integrar": "npx oxlint@latest/npx oxfmt@latest, devDependencies e CI; fixar versão do Oxfmt (pré-1.0)",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ Oxfmt pré-1.0 pode mudar entre releases",
+   "rea": false,
+   "estrelas": 24089,
+   "forks": 1606,
+   "ultimo_push": "2026-12-30T04:38:32Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 37.2,
+    "forks": 10.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "oxc-project",
+   "verificado_em": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "0ex": {
+  "count": 1,
+  "ids": [
+   "0ex-more-awesome"
+  ]
+ },
+ "AUTOMATIC1111": {
+  "count": 1,
+  "ids": [
+   "automatic1111-sd-webui"
+  ]
+ },
+ "ChromeDevTools": {
+  "count": 1,
+  "ids": [
+   "chromedevtools-chrome-devtools-mcp"
+  ]
+ },
+ "Comfy-Org": {
+  "count": 1,
+  "ids": [
+   "comfyui"
+  ]
+ },
+ "ComposioHQ": {
+  "count": 1,
+  "ids": [
+   "composiohq-awesome-claude-skills"
+  ]
+ },
+ "GoogleChrome": {
+  "count": 1,
+  "ids": [
+   "lighthouse-lighthouse-ci"
+  ]
+ },
+ "Leonxlnx": {
+  "count": 1,
+  "ids": [
+   "leonxlnx-taste-skill"
+  ]
+ },
+ "Mcp-Brasil": {
+  "count": 1,
+  "ids": [
+   "mcp-brasil-mcp-brasil"
+  ]
+ },
+ "NVIDIA": {
+  "count": 1,
+  "ids": [
+   "nemo-guardrails"
+  ]
+ },
+ "OpenCut-app": {
+  "count": 1,
+  "ids": [
+   "opencut"
+  ]
+ },
+ "PatrickJS": {
+  "count": 1,
+  "ids": [
+   "patrickjs-awesome-cursorrules"
+  ]
+ },
+ "QwenLM": {
+  "count": 1,
+  "ids": [
+   "qwen3-tts"
+  ]
+ },
+ "Sagargupta16": {
+  "count": 1,
+  "ids": [
+   "sagargupta16-awesome-skills"
+  ]
+ },
+ "TencentARC": {
+  "count": 1,
+  "ids": [
+   "gfpgan"
+  ]
+ },
+ "UKGovernmentBEIS": {
+  "count": 1,
+  "ids": [
+   "inspect-ai"
+  ]
+ },
+ "VoltAgent": {
+  "count": 2,
+  "ids": [
+   "voltagent-awesome-agent-skills",
+   "voltagent-awesome-design-md"
+  ]
+ },
+ "Wan-Video": {
+  "count": 1,
+  "ids": [
+   "wan-2-1-2-2"
+  ]
+ },
+ "Zulko": {
+  "count": 1,
+  "ids": [
+   "moviepy"
+  ]
+ },
+ "a2aproject": {
+  "count": 1,
+  "ids": [
+   "a2aproject-a2a"
+  ]
+ },
+ "addyosmani": {
+  "count": 1,
+  "ids": [
+   "addyosmani-agent-skills"
+  ]
+ },
+ "agents.md": {
+  "count": 1,
+  "ids": [
+   "agents-md"
+  ]
+ },
+ "agentskills.io": {
+  "count": 1,
+  "ids": [
+   "agent-skills-agentskills-io"
+  ]
+ },
+ "agno-agi": {
+  "count": 1,
+  "ids": [
+   "agno"
+  ]
+ },
+ "airbnb": {
+  "count": 1,
+  "ids": [
+   "lottie-lottie-web"
+  ]
+ },
+ "ambientcg.com": {
+  "count": 1,
+  "ids": [
+   "ambientcg"
+  ]
+ },
+ "animate.style": {
+  "count": 1,
+  "ids": [
+   "animate-css"
+  ]
+ },
+ "animejs.com": {
+  "count": 1,
+  "ids": [
+   "anime-js"
+  ]
+ },
+ "ant.design": {
+  "count": 1,
+  "ids": [
+   "ant-design"
+  ]
+ },
+ "anthropics": {
+  "count": 1,
+  "ids": [
+   "anthropics-skills"
+  ]
+ },
+ "api.bcb.gov.br": {
+  "count": 1,
+  "ids": [
+   "banco-central-dados-abertos-sgs"
+  ]
+ },
+ "aquasecurity": {
+  "count": 1,
+  "ids": [
+   "trivy-osv-scanner"
+  ]
+ },
+ "auto-animate.formkit.com": {
+  "count": 1,
+  "ids": [
+   "autoanimate"
+  ]
+ },
+ "awesomedata": {
+  "count": 1,
+  "ids": [
+   "awesome-public-datasets"
+  ]
+ },
+ "awwwards.com": {
+  "count": 1,
+  "ids": [
+   "awwwards"
+  ]
+ },
+ "barba.js.org": {
+  "count": 1,
+  "ids": [
+   "barba-js"
+  ]
+ },
+ "base-ui.com": {
+  "count": 1,
+  "ids": [
+   "base-ui"
+  ]
+ },
+ "biomejs.dev": {
+  "count": 1,
+  "ids": [
+   "biome"
+  ]
+ },
+ "black-forest-labs": {
+  "count": 1,
+  "ids": [
+   "flux-1-schnell"
+  ]
+ },
+ "brasilapi.com.br": {
+  "count": 1,
+  "ids": [
+   "brasilapi"
+  ]
+ },
+ "bryntay": {
+  "count": 1,
+  "ids": [
+   "awesome-design-resources-bryntay"
+  ]
+ },
+ "chakra-ui.com": {
+  "count": 1,
+  "ids": [
+   "chakra-ui"
+  ]
+ },
+ "codepen.io": {
+  "count": 1,
+  "ids": [
+   "codepen"
+  ]
+ },
+ "coingecko.com": {
+  "count": 1,
+  "ids": [
+   "coingecko"
+  ]
+ },
+ "commons.wikimedia.org": {
+  "count": 1,
+  "ids": [
+   "wikimedia-commons"
+  ]
+ },
+ "crewAIInc": {
+  "count": 1,
+  "ids": [
+   "crewai"
+  ]
+ },
+ "cssdesignawards.com": {
+  "count": 1,
+  "ids": [
+   "css-design-awards-the-fwa"
+  ]
+ },
+ "dados.gov.br": {
+  "count": 1,
+  "ids": [
+   "dados-gov-br"
+  ]
+ },
+ "daisyui.com": {
+  "count": 1,
+  "ids": [
+   "daisyui"
+  ]
+ },
+ "danielgatis": {
+  "count": 1,
+  "ids": [
+   "rembg"
+  ]
+ },
+ "danielmiessler": {
+  "count": 1,
+  "ids": [
+   "fabric"
+  ]
+ },
+ "deepset-ai": {
+  "count": 1,
+  "ids": [
+   "haystack"
+  ]
+ },
+ "dequelabs": {
+  "count": 1,
+  "ids": [
+   "axe-core"
+  ]
+ },
+ "docusaurus.io": {
+  "count": 1,
+  "ids": [
+   "docusaurus"
+  ]
+ },
+ "dribbble.com": {
+  "count": 1,
+  "ids": [
+   "dribbble-behance"
+  ]
+ },
+ "dukeluo": {
+  "count": 1,
+  "ids": [
+   "dukeluo-awesome-awesome-ai"
+  ]
+ },
+ "e2b-dev": {
+  "count": 1,
+  "ids": [
+   "e2b-dev-e2b"
+  ]
+ },
+ "eslint.org": {
+  "count": 1,
+  "ids": [
+   "eslint-typescript-eslint"
+  ]
+ },
+ "explodinggradients": {
+  "count": 1,
+  "ids": [
+   "ragas-deepeval"
+  ]
+ },
+ "f": {
+  "count": 1,
+  "ids": [
+   "prompts-chat"
+  ]
+ },
+ "ffmpeg.org": {
+  "count": 1,
+  "ids": [
+   "ffmpeg"
+  ]
+ },
+ "fluyeporlaweb": {
+  "count": 1,
+  "ids": [
+   "fluyeporlaweb-awesome-design-stack"
+  ]
+ },
+ "fonts.google.com": {
+  "count": 2,
+  "ids": [
+   "material-symbols",
+   "google-fonts"
+  ]
+ },
+ "fontsource.org": {
+  "count": 1,
+  "ids": [
+   "fontsource"
+  ]
+ },
+ "freesound.org": {
+  "count": 1,
+  "ids": [
+   "freesound"
+  ]
+ },
+ "getbootstrap.com": {
+  "count": 1,
+  "ids": [
+   "bootstrap"
+  ]
+ },
+ "ggml-org": {
+  "count": 1,
+  "ids": [
+   "whisper-cpp"
+  ]
+ },
+ "github": {
+  "count": 2,
+  "ids": [
+   "github-github-mcp-server",
+   "github-spec-kit"
+  ]
+ },
+ "github.com": {
+  "count": 1,
+  "ids": [
+   "github-mcp-registry-docker-mcp-catalog"
+  ]
+ },
+ "gitleaks": {
+  "count": 1,
+  "ids": [
+   "gitleaks"
+  ]
+ },
+ "godly.website": {
+  "count": 1,
+  "ids": [
+   "godly-recent"
+  ]
+ },
+ "google": {
+  "count": 1,
+  "ids": [
+   "google-adk"
+  ]
+ },
+ "gsap.com": {
+  "count": 2,
+  "ids": [
+   "gsap",
+   "gsap-demos-showcase"
+  ]
+ },
+ "guardrails-ai": {
+  "count": 1,
+  "ids": [
+   "guardrails-ai"
+  ]
+ },
+ "heroicons.com": {
+  "count": 1,
+  "ids": [
+   "heroicons"
+  ]
+ },
+ "hexgrad": {
+  "count": 1,
+  "ids": [
+   "kokoro"
+  ]
+ },
+ "heygen-com": {
+  "count": 1,
+  "ids": [
+   "hyperframes"
+  ]
+ },
+ "huggingface": {
+  "count": 2,
+  "ids": [
+   "smolagents",
+   "hugging-face-diffusers"
+  ]
+ },
+ "huggingface.co": {
+  "count": 1,
+  "ids": [
+   "hugging-face-hub-datasets"
+  ]
+ },
+ "iconify": {
+  "count": 1,
+  "ids": [
+   "iconify"
+  ]
+ },
+ "infiniflow": {
+  "count": 1,
+  "ids": [
+   "ragflow"
+  ]
+ },
+ "invoke-ai": {
+  "count": 1,
+  "ids": [
+   "invokeai"
+  ]
+ },
+ "jsonplaceholder.typicode.com": {
+  "count": 1,
+  "ids": [
+   "jsonplaceholder"
+  ]
+ },
+ "kaggle.com": {
+  "count": 1,
+  "ids": [
+   "kaggle-datasets"
+  ]
+ },
+ "kenney.nl": {
+  "count": 1,
+  "ids": [
+   "kenney"
+  ]
+ },
+ "land-book.com": {
+  "count": 1,
+  "ids": [
+   "land-book-lapa-ninja"
+  ]
+ },
+ "langchain-ai": {
+  "count": 2,
+  "ids": [
+   "langgraph",
+   "langchain"
+  ]
+ },
+ "langfuse": {
+  "count": 1,
+  "ids": [
+   "langfuse"
+  ]
+ },
+ "langgenius": {
+  "count": 1,
+  "ids": [
+   "dify"
+  ]
+ },
+ "lenis.darkroom.engineering": {
+  "count": 1,
+  "ids": [
+   "lenis"
+  ]
+ },
+ "letta-ai": {
+  "count": 1,
+  "ids": [
+   "letta"
+  ]
+ },
+ "llmstxt.org": {
+  "count": 1,
+  "ids": [
+   "llms-txt"
+  ]
+ },
+ "lottiefiles.com": {
+  "count": 1,
+  "ids": [
+   "lottiefiles"
+  ]
+ },
+ "lucide.dev": {
+  "count": 1,
+  "ids": [
+   "lucide"
+  ]
+ },
+ "magicui.design": {
+  "count": 1,
+  "ids": [
+   "magic-ui"
+  ]
+ },
+ "manim.community": {
+  "count": 1,
+  "ids": [
+   "manim"
+  ]
+ },
+ "mantine.dev": {
+  "count": 1,
+  "ids": [
+   "mantine"
+  ]
+ },
+ "mastra-ai": {
+  "count": 1,
+  "ids": [
+   "mastra"
+  ]
+ },
+ "mattpocock": {
+  "count": 1,
+  "ids": [
+   "mattpocock-skills"
+  ]
+ },
+ "mem0ai": {
+  "count": 1,
+  "ids": [
+   "mem0"
+  ]
+ },
+ "metmuseum.org": {
+  "count": 1,
+  "ids": [
+   "met-museum-open-access-art-institute-of-chicago"
+  ]
+ },
+ "michalsnik": {
+  "count": 1,
+  "ids": [
+   "aos"
+  ]
+ },
+ "microsoft": {
+  "count": 4,
+  "ids": [
+   "microsoft-playwright-mcp",
+   "microsoft-agent-framework",
+   "autogen",
+   "markitdown"
+  ]
+ },
+ "mifi": {
+  "count": 2,
+  "ids": [
+   "editly",
+   "losslesscut"
+  ]
+ },
+ "mobbin.com": {
+  "count": 1,
+  "ids": [
+   "mobbin"
+  ]
+ },
+ "modelcontextprotocol": {
+  "count": 1,
+  "ids": [
+   "modelcontextprotocol-servers"
+  ]
+ },
+ "morluto": {
+  "count": 1,
+  "ids": [
+   "morluto-rea"
+  ]
+ },
+ "motion.dev": {
+  "count": 1,
+  "ids": [
+   "motion"
+  ]
+ },
+ "motioncanvas.io": {
+  "count": 1,
+  "ids": [
+   "motion-canvas"
+  ]
+ },
+ "mui.com": {
+  "count": 1,
+  "ids": [
+   "material-ui-mui"
+  ]
+ },
+ "nextlevelbuilder": {
+  "count": 1,
+  "ids": [
+   "nextlevelbuilder-ui-ux-pro-max-skill"
+  ]
+ },
+ "obra": {
+  "count": 1,
+  "ids": [
+   "obra-superpowers"
+  ]
+ },
+ "onepagelove.com": {
+  "count": 1,
+  "ids": [
+   "one-page-love"
+  ]
+ },
+ "open-meteo.com": {
+  "count": 1,
+  "ids": [
+   "open-meteo"
+  ]
+ },
+ "openai": {
+  "count": 2,
+  "ids": [
+   "openai-agents-sdk",
+   "whisper"
+  ]
+ },
+ "openfilm": {
+  "count": 1,
+  "ids": [
+   "openfilm"
+  ]
+ },
+ "opengameart.org": {
+  "count": 1,
+  "ids": [
+   "opengameart"
+  ]
+ },
+ "openlibrary.org": {
+  "count": 1,
+  "ids": [
+   "open-library-gutendex"
+  ]
+ },
+ "openpeeps.com": {
+  "count": 1,
+  "ids": [
+   "open-peeps-humaaans"
+  ]
+ },
+ "openstreetmap.org": {
+  "count": 1,
+  "ids": [
+   "openstreetmap-nominatim"
+  ]
+ },
+ "openverse.org": {
+  "count": 1,
+  "ids": [
+   "openverse"
+  ]
+ },
+ "oxc-project": {
+  "count": 1,
+  "ids": [
+   "oxc-oxlint-oxfmt"
+  ]
+ },
+ "pa11y.org": {
+  "count": 1,
+  "ids": [
+   "pa11y"
+  ]
+ },
+ "patriciogonzalezvivo": {
+  "count": 1,
+  "ids": [
+   "lygia"
+  ]
+ },
+ "pbakaus": {
+  "count": 1,
+  "ids": [
+   "pbakaus-impeccable"
+  ]
+ },
+ "pexels.com": {
+  "count": 1,
+  "ids": [
+   "pexels"
+  ]
+ },
+ "phosphoricons.com": {
+  "count": 1,
+  "ids": [
+   "phosphor-icons"
+  ]
+ },
+ "pixabay.com": {
+  "count": 1,
+  "ids": [
+   "pixabay"
+  ]
+ },
+ "playwright.dev": {
+  "count": 1,
+  "ids": [
+   "playwright"
+  ]
+ },
+ "pmndrs": {
+  "count": 1,
+  "ids": [
+   "react-three-fiber-drei"
+  ]
+ },
+ "polyhaven.com": {
+  "count": 1,
+  "ids": [
+   "poly-haven"
+  ]
+ },
+ "prettier.io": {
+  "count": 1,
+  "ids": [
+   "prettier"
+  ]
+ },
+ "primevue.org": {
+  "count": 1,
+  "ids": [
+   "primevue-primereact"
+  ]
+ },
+ "promptfoo": {
+  "count": 1,
+  "ids": [
+   "promptfoo"
+  ]
+ },
+ "public-apis": {
+  "count": 1,
+  "ids": [
+   "public-apis-public-apis"
+  ]
+ },
+ "punkpeye": {
+  "count": 1,
+  "ids": [
+   "punkpeye-awesome-mcp-servers"
+  ]
+ },
+ "pydantic": {
+  "count": 1,
+  "ids": [
+   "pydantic-ai"
+  ]
+ },
+ "quaternius.com": {
+  "count": 1,
+  "ids": [
+   "quaternius"
+  ]
+ },
+ "radix-ui.com": {
+  "count": 1,
+  "ids": [
+   "radix-ui"
+  ]
+ },
+ "react-spring.dev": {
+  "count": 1,
+  "ids": [
+   "react-spring"
+  ]
+ },
+ "reactbits.dev": {
+  "count": 1,
+  "ids": [
+   "react-bits"
+  ]
+ },
+ "recharts.org": {
+  "count": 1,
+  "ids": [
+   "recharts"
+  ]
+ },
+ "redotvideo": {
+  "count": 1,
+  "ids": [
+   "revideo"
+  ]
+ },
+ "refero.design": {
+  "count": 1,
+  "ids": [
+   "refero"
+  ]
+ },
+ "registry.modelcontextprotocol.io": {
+  "count": 1,
+  "ids": [
+   "official-mcp-registry"
+  ]
+ },
+ "remocn.dev": {
+  "count": 1,
+  "ids": [
+   "remocn"
+  ]
+ },
+ "remotion.dev": {
+  "count": 1,
+  "ids": [
+   "remotion"
+  ]
+ },
+ "renovatebot": {
+  "count": 1,
+  "ids": [
+   "renovate"
+  ]
+ },
+ "rhasspy": {
+  "count": 1,
+  "ids": [
+   "piper"
+  ]
+ },
+ "run-llama": {
+  "count": 1,
+  "ids": [
+   "llamaindex"
+  ]
+ },
+ "semgrep.dev": {
+  "count": 1,
+  "ids": [
+   "semgrep"
+  ]
+ },
+ "servicodados.ibge.gov.br": {
+  "count": 1,
+  "ids": [
+   "ibge-servico-de-dados"
+  ]
+ },
+ "shaders.paper.design": {
+  "count": 1,
+  "ids": [
+   "paper-shaders"
+  ]
+ },
+ "shadertoy.com": {
+  "count": 1,
+  "ids": [
+   "shadertoy"
+  ]
+ },
+ "shotstack.io": {
+  "count": 1,
+  "ids": [
+   "shotstack-creatomate-json2video"
+  ]
+ },
+ "simpleicons.org": {
+  "count": 1,
+  "ids": [
+   "simple-icons"
+  ]
+ },
+ "sindresorhus": {
+  "count": 1,
+  "ids": [
+   "sindresorhus-awesome"
+  ]
+ },
+ "siteinspire.com": {
+  "count": 1,
+  "ids": [
+   "siteinspire"
+  ]
+ },
+ "skillmatic-ai": {
+  "count": 1,
+  "ids": [
+   "skillmatic-ai-awesome-agent-skills"
+  ]
+ },
+ "storybook.js.org": {
+  "count": 2,
+  "ids": [
+   "storybook",
+   "storybook-2"
+  ]
+ },
+ "storyset.com": {
+  "count": 1,
+  "ids": [
+   "storyset"
+  ]
+ },
+ "styledictionary.com": {
+  "count": 1,
+  "ids": [
+   "style-dictionary"
+  ]
+ },
+ "suno-ai": {
+  "count": 1,
+  "ids": [
+   "bark"
+  ]
+ },
+ "tabler.io": {
+  "count": 1,
+  "ids": [
+   "tabler-icons"
+  ]
+ },
+ "tailwindcss.com": {
+  "count": 2,
+  "ids": [
+   "tailwind-css",
+   "tailwind-plus"
+  ]
+ },
+ "tanstack.com": {
+  "count": 1,
+  "ids": [
+   "tanstack-table-query"
+  ]
+ },
+ "tengbao": {
+  "count": 1,
+  "ids": [
+   "vanta-js"
+  ]
+ },
+ "testing-library.com": {
+  "count": 1,
+  "ids": [
+   "testing-library"
+  ]
+ },
+ "threejs.org": {
+  "count": 1,
+  "ids": [
+   "three-js-exemplos"
+  ]
+ },
+ "tsparticles": {
+  "count": 1,
+  "ids": [
+   "tsparticles"
+  ]
+ },
+ "tt-a1i": {
+  "count": 1,
+  "ids": [
+   "tt-a1i-archify"
+  ]
+ },
+ "tympanus.net": {
+  "count": 1,
+  "ids": [
+   "codrops"
+  ]
+ },
+ "ui.aceternity.com": {
+  "count": 1,
+  "ids": [
+   "aceternity-ui"
+  ]
+ },
+ "ui.shadcn.com": {
+  "count": 1,
+  "ids": [
+   "shadcn-ui"
+  ]
+ },
+ "undraw.co": {
+  "count": 1,
+  "ids": [
+   "undraw"
+  ]
+ },
+ "unsplash.com": {
+  "count": 1,
+  "ids": [
+   "unsplash"
+  ]
+ },
+ "upstash": {
+  "count": 1,
+  "ids": [
+   "context7-upstash-context7"
+  ]
+ },
+ "vercel": {
+  "count": 1,
+  "ids": [
+   "vercel-ai-sdk"
+  ]
+ },
+ "vercel-labs": {
+  "count": 1,
+  "ids": [
+   "vercel-labs-skills"
+  ]
+ },
+ "viacep.com.br": {
+  "count": 1,
+  "ids": [
+   "viacep"
+  ]
+ },
+ "vitest.dev": {
+  "count": 1,
+  "ids": [
+   "vitest"
+  ]
+ },
+ "vostoklabs": {
+  "count": 1,
+  "ids": [
+   "vostoklabs-ui-catalogue"
+  ]
+ },
+ "vuetifyjs.com": {
+  "count": 1,
+  "ids": [
+   "vuetify"
+  ]
+ },
+ "w3.org": {
+  "count": 1,
+  "ids": [
+   "wcag-wai-aria-authoring-practices"
+  ]
+ },
+ "xinntao": {
+  "count": 1,
+  "ids": [
+   "real-esrgan"
+  ]
+ },
+ "zai-org": {
+  "count": 1,
+  "ids": [
+   "cogvideox-ltx-video"
+  ]
+ }
+}
