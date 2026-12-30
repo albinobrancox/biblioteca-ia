@@ -1,7 +1,7 @@
 # Servidor de IA da Biblioteca IA
 
 Worker gratuito na Cloudflare que refina a seleção do "Montar meu projeto".
-Usa **Workers AI** (modelo `@cf/meta/llama-3.1-8b-instruct`, cota gratuita de
+Usa **Workers AI** (modelo `@cf/google/gemma-4-26b-a4b-it`, cota gratuita de
 10.000 Neurons/dia). **Nenhuma chave** de DeepSeek/OpenAI/outro provedor:
 a autenticação é a conta Cloudflare. Nenhum segredo neste repositório.
 
@@ -11,7 +11,7 @@ a autenticação é a conta Cloudflare. Nenhum segredo neste repositório.
    para o plano Workers Free).
 2. Na pasta `worker/`: `npx wrangler login` e depois `npx wrangler deploy`.
 3. Copie a URL publicada (algo como
-   `https://biblioteca-ia-ia.<seu-subdominio>.workers.dev`).
+   `https://biblioteca-ia.<seu-subdominio>.workers.dev`).
 4. Cole essa URL na constante `IA_WORKER_URL` no topo de `docs/app.js`
    e publique o site. Pronto: o botão "Refinar com IA" passa a funcionar.
 

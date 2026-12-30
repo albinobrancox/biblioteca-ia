@@ -24,7 +24,7 @@
  */
 "use strict";
 /* Servidor de IA (Cloudflare Worker, ver worker/README.md). Cole aqui a URL
-   publicada no deploy, ex.: "https://biblioteca-ia-ia.<subdominio>.workers.dev".
+   publicada no deploy, ex.: "https://biblioteca-ia.<subdominio>.workers.dev".
    Vazio = botão "Refinar com IA" avisa que ainda não foi conectado e a
    seleção local segue funcionando. Nenhuma chave mora neste site. */
 const IA_WORKER_URL="https://biblioteca-ia.albinobrancox.workers.dev/";
