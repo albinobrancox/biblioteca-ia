@@ -134,7 +134,7 @@
   .card h3 a{color:var(--ink);text-decoration:none}
   .card h3 a:hover{color:var(--accent)}
   .cat{font-family:var(--mono);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--cat,var(--accent));font-weight:700}
-  .desc{color:var(--muted);font-size:.96rem;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .desc{color:var(--muted);font-size:.96rem;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .meta{font-size:.88rem;color:var(--muted);border-top:1px solid var(--border);padding-top:12px;display:grid;gap:5px}
   .meta b{color:var(--ink)}
   .tag{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:.8rem;font-weight:700;
@@ -177,22 +177,18 @@
 <header>
   <span class="eyebrow"><i></i> Acervo para agentes · licenças verificadas</span>
   <h1>Tudo que um agente precisa, <span class="hl">antes de começar.</span></h1>
-  <p class="sub"><b>Skills, efeitos de frontend, página e vídeo, bancos de mídia, ferramentas e boas práticas</b> — cada item com a licença conferida na fonte e sinalização clara: o que pode reutilizar, o que estudar com o REA e o que verificar por item.</p>
+  <p class="sub">Skills, efeitos, assets e ferramentas para o seu próximo projeto. Licença de cada item já conferida.</p>
+  <div class="actions" style="margin-top:26px"><a class="btn primary" href="#acervo">Explorar o acervo</a><button class="btn" id="copy-prompt-hero" type="button">Copiar prompt para o agente</button></div>
   <div class="stats" id="stats" aria-label="Totais do catálogo"></div>
 </header>
 
-<section id="vitrine" aria-labelledby="showcase-title">
-  <div class="sec-head"><span class="no">01</span><h2 class="sec" id="showcase-title">Esta página usa a própria biblioteca</h2></div>
-  <p class="sec-sub">A página é a vitrine: design system em tokens, componentes, motion e tema que segue o seu sistema — conceitos das bibliotecas de frontend do próprio acervo, implementados do zero, sem dependências externas e sem copiar código de terceiros.</p>
+<section id="vitrine" aria-labelledby="showcase-title" style="padding-top:34px">
+  <div class="sec-head"><span class="no">01</span><h2 class="sec" id="showcase-title">Feita com a própria biblioteca</h2></div>
   <div class="showcase">
-    <article class="concept"><div class="k">Categoria 1 · Skills</div><h3>Direção anti-template</h3>
-      <p>Nada de degradê roxo com vidro fosco: cor contida, tipografia forte e um acento só — na linha da <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener noreferrer">taste-skill</a> e do vocabulário de polish do <a href="https://github.com/pbakaus/impeccable" rel="noopener noreferrer">impeccable</a>.</p></article>
-    <article class="concept"><div class="k">Categoria 3 · Frontend</div><h3>Design system em tokens</h3>
-      <p>Cores, raios, sombras e espaçamentos como tokens, com tema claro e escuro trocando as variáveis — como no <a href="https://ui.shadcn.com/" rel="noopener noreferrer">shadcn/ui</a> e no design system sob medida do <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer">ui-ux-pro-max</a>.</p></article>
-    <article class="concept"><div class="k">Categoria 4 · Animação web</div><h3>Motion e rolagem</h3>
-      <p>Cards entram ao rolar, contadores animam e o acervo carrega sozinho conforme você chega ao fim da página — na linha de Motion/GSAP e do <code>IntersectionObserver</code>, respeitando <code>prefers-reduced-motion</code>.</p></article>
-    <article class="concept"><div class="k">Categorias 2 e 9 · Agentes e qualidade</div><h3>Feita para agentes e humanos</h3>
-      <p>Tema que identifica o modo claro/escuro do Windows (e de qualquer sistema), busca com atalho <code>/</code>, filtros por licença, detalhe por item e prompt pronto para colar no próximo projeto.</p></article>
+    <article class="concept"><div class="k">Skills</div><h3>Anti-template</h3><p><a href="https://github.com/Leonxlnx/taste-skill" rel="noopener noreferrer">taste-skill</a> · <a href="https://github.com/pbakaus/impeccable" rel="noopener noreferrer">impeccable</a></p></article>
+    <article class="concept"><div class="k">Frontend</div><h3>Design system</h3><p><a href="https://ui.shadcn.com/" rel="noopener noreferrer">shadcn/ui</a> · tokens · claro/escuro</p><div class="swatches" aria-hidden="true"><i style="background:var(--ink)"></i><i style="background:var(--accent)"></i><i style="background:var(--lime)"></i><i style="background:var(--surface2)"></i></div></article>
+    <article class="concept"><div class="k">Animação</div><h3>Motion</h3><p>Entrada ao rolar · rolagem infinita</p></article>
+    <article class="concept"><div class="k">Agentes</div><h3>Pronta para usar</h3><p>Busca <code>/</code> · filtros · prompt em 1 clique</p></article>
   </div>
 </section>
 
@@ -200,9 +196,9 @@
   <div class="agent-box">
     <div>
       <div class="sec-head"><span class="no">02</span><h2 class="sec" id="agent-title">Para agentes</h2></div>
-      <p class="sec-sub" style="margin-bottom:0">Cole este prompt no início de qualquer projeto. O agente lê o índice, as instruções e o catálogo estruturado — tudo público, sem login nem chave.</p>
+      
     </div>
-    <div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.</div>
+    <details style="margin:16px 0"><summary style="cursor:pointer;color:var(--muted);font-weight:600">Ver o prompt</summary><div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.</div></details>
     <div class="actions">
       <button class="btn primary" id="copy-prompt" type="button">Copiar prompt</button>
       <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt" rel="noopener noreferrer">llms.txt</a>
@@ -242,12 +238,10 @@
 </main>
 
 <footer>
-  <p>Itens <b>REA</b> são candidatos a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
-  Itens de <b>verificação por item</b> têm licença confirmada como variável por item/arquivo/pasta/pacote — confira o item específico antes de usar.
-  Cada recurso pertence aos seus autores e segue a licença indicada.</p>
-  <p><a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório no GitHub</a> ·
-     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo completo em Markdown</a> ·
-     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">Catálogo JSON</a></p>
+  <p>REA = estudar e reimaginar, não copiar. Cada item segue a licença indicada. ·
+     <a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">GitHub</a> ·
+     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo</a> ·
+     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">JSON</a></p>
 </footer>
 </div>
 
@@ -323,9 +317,9 @@ function card(it){
   const[cls,label]=tagOf(it);c.append(el('span','tag '+cls,label));
   c.append(el('p','desc',it.descricao));
   const meta=el('div','meta');
-  const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(it.licenca_ou_condicoes));
-  const l2=el('div');l2.append(el('b','','Como integrar: '),document.createTextNode(it.como_integrar));
-  meta.append(l1,l2);c.append(meta);
+  const lic=it.licenca_ou_condicoes.length>90?it.licenca_ou_condicoes.slice(0,90).trimEnd()+'…':it.licenca_ou_condicoes;
+  const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(lic));
+  meta.append(l1);c.append(meta);
   const open=()=>showDetail(it);
   c.addEventListener('click',open);
   c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
@@ -383,6 +377,7 @@ async function copyText(text,btn){
   setTimeout(()=>btn.textContent=old,2200);
 }
 $('copy-prompt').addEventListener('click',e=>copyText($('agent-prompt').textContent.trim(),e.currentTarget));
+$('copy-prompt-hero').addEventListener('click',e=>copyText($('agent-prompt').textContent.trim(),e.currentTarget));
 $('dlg-copy').addEventListener('click',e=>{
   if(!current)return;
   copyText('Considere usar "'+current.nome+'" ('+(current.url||'sem URL')+') da Biblioteca IA. '+
@@ -406,7 +401,7 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-4').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+fetch('data.json?v=2026-12-30-5').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
