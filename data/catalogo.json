@@ -1,7 +1,7 @@
 {
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 193,
+  "total": 205,
   "categorias": [
     {
       "id": 1,
@@ -397,6 +397,32 @@
       "rea": true
     },
     {
+      "id": "vercel-labs-skills",
+      "nome": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "CLI npx skills que instala/atualiza Agent Skills (SKILL.md) de qualquer repo Git em 70+ agentes; skills.sh é o diretório de descoberta",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (CLI); cada skill instalada tem licença própria; telemetria anônima com opt-out DISABLE_TELEMETRY=1",
+      "como_integrar": "npx skills add <owner/repo>; revisar cada skill antes de instalar",
+      "sinalizacao": "✅ Código aberto — MIT (CLI); ⚠️ conferir licença/segurança de cada skill",
+      "rea": false
+    },
+    {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "nome": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "MCP oficial do Chrome DevTools p/ agente controlar/inspecionar Chrome real: performance, console/rede, screenshots e debug",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "BSD-3-Clause (desde v1.17.0, dez/2026; antes Apache-2.0)",
+      "como_integrar": "Config MCP npx -y chrome-devtools-mcp@latest; usar perfil sem contas/dados pessoais e --no-usage-statistics se quiser sem telemetria",
+      "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+      "rea": false
+    },
+    {
       "id": "langgraph",
       "nome": "LangGraph",
       "url": "https://github.com/langchain-ai/langgraph",
@@ -709,6 +735,45 @@
       "rea": false
     },
     {
+      "id": "github-spec-kit",
+      "nome": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Toolkit oficial do GitHub p/ spec-driven development com agentes: constituição, spec, plano, tarefas e implementação em Markdown versionado",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "uv tool install specify-cli e specify init; revisar extensões comunitárias antes de instalar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false
+    },
+    {
+      "id": "a2aproject-a2a",
+      "nome": "a2aproject/A2A",
+      "url": "https://github.com/a2aproject/A2A",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Protocolo Agent2Agent (Linux Foundation): agentes de frameworks diferentes se descobrem via Agent Cards e colaboram; complementa o MCP",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "SDKs oficiais (Python/JS/Go/Java/.NET/Rust); tratar agente externo como não confiável",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false
+    },
+    {
+      "id": "e2b-dev-e2b",
+      "nome": "e2b-dev/E2B",
+      "url": "https://github.com/e2b-dev/e2b",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Sandboxes isolados (microVMs) p/ agente executar código gerado com segurança, com code interpreter e desktop",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Apache-2.0 (SDKs/runtime, self-hostável); nuvem hospedada é serviço pago com termos próprios",
+      "como_integrar": "pip install e2b/npm i e2b com chave própria ou self-host; nunca embutir a chave em código/repo",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (SDK/runtime); REA p/ a nuvem comercial",
+      "rea": true
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -939,6 +1004,19 @@
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false
+    },
+    {
+      "id": "base-ui",
+      "nome": "Base UI",
+      "url": "https://base-ui.com",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Primitivos React sem estilo e acessíveis (dialog, menu, combobox, toast), dos criadores de Radix/Floating UI/MUI; base p/ design system próprio",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i @base-ui/react; estilizar com Tailwind/CSS",
       "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
@@ -1177,6 +1255,19 @@
       "rea": true
     },
     {
+      "id": "paper-shaders",
+      "nome": "Paper Shaders",
+      "url": "https://shaders.paper.design/",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Shaders de canvas zero-dependência prontos (mesh gradient, grain, dithering, liquid metal, god rays) p/ fundos animados sem escrever GLSL",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 nas versões atuais (antigas ≤0.0.47 eram PolyForm Shield)",
+      "como_integrar": "npm i @paper-design/shaders-react ou vanilla; fixar versão exata (0.0.x)",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (versões atuais)",
+      "rea": false
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -1370,6 +1461,19 @@
       "como_integrar": "API oficial",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
       "rea": true
+    },
+    {
+      "id": "openfilm",
+      "nome": "OpenFilm",
+      "url": "https://github.com/openfilm/openfilm",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Transforma agente de código em agente de vídeo: filme como pasta HTML/CSS/JS editável por agente e humano, com timeline/canvas e exportação",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (nome/logo são marcas; assets de terceiros mantêm licenças próprias)",
+      "como_integrar": "Skill do agente, plugin, MCP ou app desktop (Node 22.2+ e ffmpeg); revisar antes de usar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false
     },
     {
       "id": "kenney",
@@ -1658,6 +1762,19 @@
       "rea": false
     },
     {
+      "id": "iconify",
+      "nome": "Iconify",
+      "url": "https://github.com/iconify/iconify",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Framework unificado de ícones SVG: 200+ conjuntos/~300 mil ícones numa sintaxe só, com componentes React/Vue/Svelte e web component",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Código MIT; a licença não cobre os ícones — cada conjunto tem a sua (MIT/Apache-2.0/CC BY etc.)",
+      "como_integrar": "Dependência/componente ou API; registrar a licença do conjunto usado",
+      "sinalizacao": "⚠️ MIT no código; licença varia por conjunto de ícones — conferir antes de usar, inclusive atribuição",
+      "rea": false
+    },
+    {
       "id": "comfyui",
       "nome": "ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
@@ -1918,6 +2035,19 @@
       "rea": true
     },
     {
+      "id": "qwen3-tts",
+      "nome": "Qwen3-TTS",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "TTS multilíngue (inclui português) com clonagem de voz, desenho de voz por descrição e controle por instrução; variantes 0.6B/1.7B",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código e pesos)",
+      "como_integrar": "Pacote qwen-tts ou vLLM; pesos via Hugging Face/ModelScope",
+      "sinalizacao": "✅ Código aberto — Apache-2.0; clonagem de voz exige consentimento do titular",
+      "rea": false
+    },
+    {
       "id": "public-apis-public-apis",
       "nome": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
@@ -2110,6 +2240,19 @@
       "licenca_ou_condicoes": "MIT (lista); cada dataset linkado tem licença própria",
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
+      "rea": false
+    },
+    {
+      "id": "markitdown",
+      "nome": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Converte PDF, Office, HTML, imagens, áudio e ZIP para Markdown pronto p/ LLM/RAG",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (rotas Azure opcionais são pagas, termos próprios)",
+      "como_integrar": "pip install 'markitdown[all]', CLI ou API Python; sanitizar entrada não confiável",
+      "sinalizacao": "✅ Código aberto — MIT",
       "rea": false
     },
     {
@@ -2345,6 +2488,19 @@
       "como_integrar": "Link/checklist próprio",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (referenciar, não copiar integral)",
       "rea": true
+    },
+    {
+      "id": "oxc-oxlint-oxfmt",
+      "nome": "Oxc (Oxlint + Oxfmt)",
+      "url": "https://github.com/oxc-project/oxc",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Linter JS/TS em Rust compatível com regras ESLint (Oxlint 1.0) e formatador compatível com Prettier (Oxfmt)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (há THIRD-PARTY-LICENSE p/ código portado)",
+      "como_integrar": "npx oxlint@latest/npx oxfmt@latest, devDependencies e CI; fixar versão do Oxfmt (pré-1.0)",
+      "sinalizacao": "✅ Código aberto — MIT; ⚠️ Oxfmt pré-1.0 pode mudar entre releases",
+      "rea": false
     },
     {
       "id": "sindresorhus-awesome",

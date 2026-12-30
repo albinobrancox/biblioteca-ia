@@ -2,11 +2,11 @@
 
 > **Etapa:** pesquisar, listar, categorizar e verificar licenças. Nada foi baixado, copiado, clonado ou integrado.
 > **Data:** 2026-12-30 · **Idioma:** pt-BR · Pesquisa na internet priorizando repositórios e sites oficiais. Em 2026-12-30, os 41 itens que estavam como ⚠️/verificar foram conferidos um a um na fonte oficial (arquivo `LICENSE` ou página oficial de licenças/termos): os confirmados abertos viraram ✅, um restritivo (Lygia) virou REA e os de licença por item/pasta/pacote seguem ⚠️ com a regra confirmada. Mesmo assim, antes de integrar, reconfirmar a licença da versão exata.
-> **Sinalização (193 itens):** ✅ código aberto confirmado, com licença (128) · **REA** item não aberto/restritivo, candidato a estudo com o [REA — Reverse Engineer Anything](https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria, sempre dentro da lei e dos termos aplicáveis; não copiar código, assets ou conteúdo protegido sem permissão (49) · ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial — conferir o item específico antes de usar (16).
+> **Sinalização (205 itens):** ✅ código aberto confirmado, com licença (139) · **REA** item não aberto/restritivo, candidato a estudo com o [REA — Reverse Engineer Anything](https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria, sempre dentro da lei e dos termos aplicáveis; não copiar código, assets ou conteúdo protegido sem permissão (49) · ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial — conferir o item específico antes de usar (17).
 
 ## Resumo
 
-Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados) em 10 categorias (skills/MCP, infraestrutura de agentes, frontend, animação web, vídeo/motion, mídia/assets, IA generativa, dados/APIs, qualidade, curadorias). O padrão mais útil para agentes em 2026 é: **Agent Skills (`SKILL.md`) + `AGENTS.md` + MCP + `llms.txt`/Context7** para contexto; **shadcn/ui + registries compatíveis (Magic UI, React Bits) + Motion/GSAP/Three.js** para frontend com efeito; **HyperFrames/Motion Canvas/Revideo (abertos) vs. Remotion (source-available)** para vídeo programático; **CC0 (Kenney, Poly Haven, ambientCG) e licenças próprias permissivas (Unsplash/Pexels/Pixabay)** para assets; e **ComfyUI (GPL-3.0) com pesos cuja licença varia por modelo** — o maior risco jurídico está nos **pesos de modelos** e em bibliotecas “grátis mas não abertas” (GSAP, Remotion, Aceternity, Tailwind Plus, React Bits/Commons Clause).
+Foram listadas **205 linhas de recursos** (algumas agrupam projetos relacionados) em 10 categorias (skills/MCP, infraestrutura de agentes, frontend, animação web, vídeo/motion, mídia/assets, IA generativa, dados/APIs, qualidade, curadorias). O padrão mais útil para agentes em 2026 é: **Agent Skills (`SKILL.md`) + `AGENTS.md` + MCP + `llms.txt`/Context7** para contexto; **shadcn/ui + registries compatíveis (Magic UI, React Bits) + Motion/GSAP/Three.js** para frontend com efeito; **HyperFrames/Motion Canvas/Revideo (abertos) vs. Remotion (source-available)** para vídeo programático; **CC0 (Kenney, Poly Haven, ambientCG) e licenças próprias permissivas (Unsplash/Pexels/Pixabay)** para assets; e **ComfyUI (GPL-3.0) com pesos cuja licença varia por modelo** — o maior risco jurídico está nos **pesos de modelos** e em bibliotecas “grátis mas não abertas” (GSAP, Remotion, Aceternity, Tailwind Plus, React Bits/Commons Clause).
 
 ### Prioridades para popular primeiro (top por categoria)
 
@@ -56,6 +56,8 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | MCP oficial do GitHub (issues, PRs, Actions) | Sim | MIT; exige auth GitHub | Pacote/MCP remoto oficial | ✅ Código aberto — MIT |
 | [Mcp-Brasil/mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil) | MCP p/ dezenas de APIs públicas brasileiras | Sim | MIT; algumas fontes exigem chave gratuita | Pacote MCP | ✅ Código aberto — MIT |
 | [GitHub MCP Registry](https://github.com/mcp) / [Docker MCP Catalog](https://hub.docker.com/mcp) | Catálogos curados/containerizados de MCP servers | Não | Serviços de catálogo | Apenas link/instalação oficial | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | CLI `npx skills` que instala/atualiza Agent Skills (`SKILL.md`) de qualquer repo Git em 70+ agentes; skills.sh é o diretório de descoberta | Sim | MIT (CLI); cada skill instalada tem licença própria; telemetria anônima com opt-out `DISABLE_TELEMETRY=1` | `npx skills add <owner/repo>`; revisar cada skill antes de instalar | ✅ Código aberto — MIT (CLI); ⚠️ conferir licença/segurança de cada skill |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP oficial do Chrome DevTools p/ agente controlar/inspecionar Chrome real: performance, console/rede, screenshots e debug | Sim | BSD-3-Clause (desde v1.17.0, dez/2026; antes Apache-2.0) | Config MCP `npx -y chrome-devtools-mcp@latest`; usar perfil sem contas/dados pessoais e `--no-usage-statistics` se quiser sem telemetria | ✅ Código aberto — BSD-3-Clause |
 
 ## 2. Boas práticas e infraestrutura para agentes/IA
 
@@ -85,6 +87,9 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Ragas](https://github.com/explodinggradients/ragas) / [DeepEval](https://github.com/confident-ai/deepeval) | Métricas/testes de RAG e LLM apps | Sim | Apache-2.0 | Dependência | ✅ Código aberto — Apache-2.0 |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validadores de entrada/saída | Sim | Apache-2.0 | Dependência | ✅ Código aberto — Apache-2.0 |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | Guardrails programáveis p/ conversação | Sim | Apache-2.0 | Dependência | ✅ Código aberto — Apache-2.0 |
+| [github/spec-kit](https://github.com/github/spec-kit) | Toolkit oficial do GitHub p/ spec-driven development com agentes: constituição, spec, plano, tarefas e implementação em Markdown versionado | Sim | MIT | `uv tool install specify-cli` e `specify init`; revisar extensões comunitárias antes de instalar | ✅ Código aberto — MIT |
+| [a2aproject/A2A](https://github.com/a2aproject/A2A) | Protocolo Agent2Agent (Linux Foundation): agentes de frameworks diferentes se descobrem via Agent Cards e colaboram; complementa o MCP | Sim | Apache-2.0 | SDKs oficiais (Python/JS/Go/Java/.NET/Rust); tratar agente externo como não confiável | ✅ Código aberto — Apache-2.0 |
+| [e2b-dev/E2B](https://github.com/e2b-dev/e2b) | Sandboxes isolados (microVMs) p/ agente executar código gerado com segurança, com code interpreter e desktop | Parcial | Apache-2.0 (SDKs/runtime, self-hostável); nuvem hospedada é serviço pago com termos próprios | `pip install e2b`/`npm i e2b` com chave própria ou self-host; nunca embutir a chave em código/repo | ✅ Código aberto — Apache-2.0 (SDK/runtime); REA p/ a nuvem comercial |
 
 ## 3. Frontend
 
@@ -108,6 +113,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Storybook](https://storybook.js.org/) | Workshop/docs/testes de componentes (ver cat. 9) | Sim | MIT | Dependência dev | ✅ Código aberto — MIT |
 | [TanStack Table/Query](https://tanstack.com/) | Tabelas e data-fetching headless | Sim | MIT nos dois pacotes (TanStack/table e TanStack/query) | Dependência | ✅ Código aberto — MIT |
 | [Recharts](https://recharts.org/) | Gráficos React (base dos charts do shadcn) | Sim | MIT | Dependência | ✅ Código aberto — MIT |
+| [Base UI](https://base-ui.com) | Primitivos React sem estilo e acessíveis (dialog, menu, combobox, toast), dos criadores de Radix/Floating UI/MUI; base p/ design system próprio | Sim | MIT | `npm i @base-ui/react`; estilizar com Tailwind/CSS | ✅ Código aberto — MIT |
 
 ## 4. Efeitos de página e animação web
 
@@ -131,6 +137,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Barba.js](https://barba.js.org/) | Transições de página | Sim | MIT (repo oficial barbajs/barba) | Dependência | ✅ Código aberto — MIT |
 | [Lygia](https://github.com/patriciogonzalezvivo/lygia) | Biblioteca de funções shader reutilizáveis | Não | Prosperity Public License 3.0.0 (source-available): uso não comercial gratuito; uso comercial só em trial de 30 dias, fora disso exige licença comercial do autor | Copiar função com licença | REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial restrito) |
 | [GSAP Demos/Showcase](https://gsap.com/demos/) | Catálogo oficial de efeitos GSAP | Não | Conteúdo do site; código dos demos sujeito aos termos GSAP | Inspiração/link + dependência GSAP | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** |
+| [Paper Shaders](https://shaders.paper.design/) | Shaders de canvas zero-dependência prontos (mesh gradient, grain, dithering, liquid metal, god rays) p/ fundos animados sem escrever GLSL | Sim | Apache-2.0 nas versões atuais (antigas ≤0.0.47 eram PolyForm Shield) | `npm i @paper-design/shaders-react` ou vanilla; fixar versão exata (0.0.x) | ✅ Código aberto — Apache-2.0 (versões atuais) |
 
 ## 5. Efeitos de vídeo e motion
 
@@ -151,6 +158,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Editor de vídeo open source (reescrita em curso) | Sim | MIT | Self-host/referência | ✅ Código aberto — MIT |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | Corte sem perda via FFmpeg (GUI) | Sim | GPL-2.0 | Ferramenta, não embutir sem copyleft | ✅ Código aberto — GPL-2.0 |
 | [Shotstack](https://shotstack.io/) / [Creatomate](https://creatomate.com/) / JSON2Video | APIs hospedadas de renderização de vídeo | Não | SaaS pago por uso | API oficial | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Transforma agente de código em agente de vídeo: filme como pasta HTML/CSS/JS editável por agente e humano, com timeline/canvas e exportação | Sim | MIT (nome/logo são marcas; assets de terceiros mantêm licenças próprias) | Skill do agente, plugin, MCP ou app desktop (Node 22.2+ e ffmpeg); revisar antes de usar | ✅ Código aberto — MIT |
 
 ## 6. Bancos de mídia e assets
 
@@ -178,6 +186,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Open Peeps / Humaaans](https://www.openpeeps.com/) | Personagens ilustrados combináveis | Sim | CC0 | Copiar assets | ✅ Código aberto — CC0 |
 | [Freesound](https://freesound.org/) | SFX/ambiences | Parcial | Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial | Filtrar CC0/CC BY; conta p/ baixar | ⚠️ Verificar cada som; evitar NC/Sampling+ em uso comercial |
 | [OpenGameArt](https://opengameart.org/) | Arte/áudio/música p/ jogos | Parcial | Por item: CC0, OGA-BY, CC-BY, CC-BY-SA ou GPL — todas permitem uso comercial; crédito e copyleft conforme o item | Filtrar licença | ⚠️ Verificar cada item (crédito/copyleft) |
+| [Iconify](https://github.com/iconify/iconify) | Framework unificado de ícones SVG: 200+ conjuntos/~300 mil ícones numa sintaxe só, com componentes React/Vue/Svelte e web component | Parcial | Código MIT; a licença não cobre os ícones — cada conjunto tem a sua (MIT/Apache-2.0/CC BY etc.) | Dependência/componente ou API; registrar a licença do conjunto usado | ⚠️ MIT no código; licença varia por conjunto de ícones — conferir antes de usar, inclusive atribuição |
 
 ## 7. IA generativa aplicada a projetos
 
@@ -203,6 +212,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Upscaling imagem/vídeo | Sim | BSD-3-Clause | Dependência/pesos | ✅ Código aberto — BSD-3-Clause |
 | [GFPGAN](https://github.com/TencentARC/GFPGAN) | Restauração de rostos | Sim | Apache-2.0 (exceto tqdm, MIT/MPL-2.0) | Conferir LICENSE/pesos | ✅ Código aberto — Apache-2.0 |
 | Midjourney / Runway / ElevenLabs / Suno (referência) | Geração imagem/vídeo/voz/música hospedada | Não | Proprietário/SaaS, termos e direitos de saída variam | API oficial ou só referência | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** |
+| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | TTS multilíngue (inclui português) com clonagem de voz, desenho de voz por descrição e controle por instrução; variantes 0.6B/1.7B | Sim | Apache-2.0 (código e pesos) | Pacote `qwen-tts` ou vLLM; pesos via Hugging Face/ModelScope | ✅ Código aberto — Apache-2.0; clonagem de voz exige consentimento do titular |
 
 ## 8. Dados e APIs
 
@@ -223,6 +233,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | [Hugging Face Hub/Datasets](https://huggingface.co/datasets) | Modelos e datasets | Parcial | Licença por modelo/dataset, declarada no card do repositório; pode ser restritiva ou customizada | API/download com licença do item | ⚠️ Verificar licença de cada item no card; fixar revisão |
 | [Kaggle Datasets](https://www.kaggle.com/datasets) | Datasets variados | Parcial | Licença por dataset, escolhida por quem publica (CC0 a NC/Other); conferir na página de cada dataset | Download conforme licença | ⚠️ Verificar licença de cada dataset; evitar NC/Other/Unknown em uso comercial |
 | [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) | Lista de datasets públicos | Sim | MIT (lista); cada dataset linkado tem licença própria | Índice/link | ✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset |
+| [MarkItDown](https://github.com/microsoft/markitdown) | Converte PDF, Office, HTML, imagens, áudio e ZIP para Markdown pronto p/ LLM/RAG | Sim | MIT (rotas Azure opcionais são pagas, termos próprios) | `pip install 'markitdown[all]'`, CLI ou API Python; sanitizar entrada não confiável | ✅ Código aberto — MIT |
 
 ## 9. Qualidade de projeto
 
@@ -246,6 +257,7 @@ Foram listadas **193 linhas de recursos** (algumas agrupam projetos relacionados
 | Dependabot (GitHub) | Alertas/PRs de dependências | Não | Recurso da plataforma GitHub | Ativar no repo | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** (serviço) |
 | [Docusaurus](https://docusaurus.io/) | Sites de documentação | Sim | MIT | Dependência | ✅ Código aberto — MIT |
 | [WCAG / WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) | Referência oficial de acessibilidade/padrões | Parcial | Documentos W3C com termos próprios | Link/checklist próprio | **REA — verificar licença/uso antes de integrar; não copiar sem permissão** (referenciar, não copiar integral) |
+| [Oxc (Oxlint + Oxfmt)](https://github.com/oxc-project/oxc) | Linter JS/TS em Rust compatível com regras ESLint (Oxlint 1.0) e formatador compatível com Prettier (Oxfmt) | Sim | MIT (há `THIRD-PARTY-LICENSE` p/ código portado) | `npx oxlint@latest`/`npx oxfmt@latest`, devDependencies e CI; fixar versão do Oxfmt (pré-1.0) | ✅ Código aberto — MIT; ⚠️ Oxfmt pré-1.0 pode mudar entre releases |
 
 ## 10. Curadorias e meta-recursos
 
