@@ -627,6 +627,71 @@
    ],
    "autor": "webpro-nl",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "ossf-scorecard",
+   "nome": "ossf/scorecard",
+   "url": "https://github.com/ossf/scorecard",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "OpenSSF Scorecard: checks pontuados (0–10) de práticas de segurança de repositórios — agente julga dependência antes de adotar",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (dados da REST API sob CDLA Permissive 2.0)",
+   "como_integrar": "GitHub Action, CLI/Docker, REST API ou MCP scorecard mcp",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 5981,
+   "forks": 852,
+   "ultimo_push": "2026-12-30T04:14:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.1,
+    "forks": 9.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "qualidade"
+   ],
+   "autor": "ossf",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "zizmorcore-zizmor",
+   "nome": "zizmorcore/zizmor",
+   "url": "https://github.com/zizmorcore/zizmor",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Análise estática de segurança de CI/CD (GitHub Actions, Dependabot, pre-commit): template injection, credenciais vazadas/persistidas e permissões excessivas, com autocorreção",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI, hook pre-commit ou GitHub Action oficial no CI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 7408,
+   "forks": 314,
+   "ultimo_push": "2026-12-30T17:15:29Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.9,
+    "forks": 8.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "zizmorcore",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

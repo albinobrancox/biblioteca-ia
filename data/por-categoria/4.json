@@ -659,6 +659,76 @@
    ],
    "autor": "UXCentury",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "processing-p5-js",
+   "nome": "processing/p5.js",
+   "url": "https://github.com/processing/p5.js",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Creative coding no navegador (sketch setup/draw, canvas 2D/WebGL): arte generativa, visualizações e fundos interativos fora do padrão Three.js",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "LGPL-2.1 (biblioteca); Reference/Examples CC BY-NC-SA 4.0 — não copiar exemplos sem checar",
+   "como_integrar": "npm i p5 em modo instância ou CDN; agente escreve o sketch",
+   "sinalizacao": "✅ Código aberto — LGPL-2.1",
+   "rea": false,
+   "estrelas": 24659,
+   "forks": 4010,
+   "ultimo_push": "2026-12-30T09:22:23Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 89,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.3,
+    "forks": 11.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "ia-generativa"
+   ],
+   "autor": "processing",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "davidhdev-canvas-ui",
+   "nome": "DavidHDev/canvas-ui",
+   "url": "https://github.com/DavidHDev/canvas-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componentes criativos em canvas (fluido, vidro, glitch, ASCII) sobre HTML real interativo, builds WebGL/WebGPU p/ React, Vue, Svelte e vanilla",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT + Commons Clause: usar em produto próprio sim; vender/redistribuir os componentes não",
+   "como_integrar": "Registry compatível com shadcn (copy-paste); efeitos plenos pedem Chrome recente, com fallback",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (Commons Clause)",
+   "rea": true,
+   "estrelas": 6204,
+   "forks": 314,
+   "ultimo_push": "2026-12-30T19:01:14Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 71,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.2,
+    "forks": 8.0,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "DavidHDev",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

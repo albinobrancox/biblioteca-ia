@@ -1,53 +1,56 @@
 {
  "1": {
   "nome": "Skills para agentes de IA e sua usabilidade",
-  "total": 31,
+  "total": 35,
   "tags": {
-   "agentes": 31,
-   "skills": 31,
-   "mcp": 11,
+   "agentes": 35,
+   "skills": 35,
+   "mcp": 14,
    "curadoria": 9,
+   "documentacao": 3,
    "qualidade": 3,
    "fontes": 3,
+   "prompts": 3,
    "api": 3,
-   "documentacao": 2,
+   "dados": 3,
    "video": 2,
+   "acessibilidade": 2,
+   "ia-generativa": 2,
    "performance": 2,
-   "prompts": 2,
-   "dados": 2,
    "testes": 1,
    "design-system": 1,
    "landing": 1,
    "imagem": 1,
-   "acessibilidade": 1,
    "animacao": 1,
-   "ia-generativa": 1,
    "saas": 1
   }
  },
  "2": {
   "nome": "Boas práticas e infraestrutura para agentes/IA",
-  "total": 28,
+  "total": 31,
   "tags": {
-   "agentes": 28,
-   "ia-generativa": 3,
-   "mcp": 3,
+   "agentes": 31,
+   "mcp": 6,
+   "ia-generativa": 4,
    "prompts": 2,
    "testes": 2,
    "curadoria": 1,
    "dados": 1,
    "documentacao": 1,
-   "skills": 1
+   "skills": 1,
+   "login": 1,
+   "typescript": 1,
+   "imagem": 1
   }
  },
  "3": {
   "nome": "Frontend",
-  "total": 21,
+  "total": 24,
   "tags": {
-   "design-system": 13,
-   "css": 8,
-   "react": 7,
-   "vue": 2,
+   "design-system": 16,
+   "css": 11,
+   "react": 9,
+   "vue": 3,
    "animacao": 2,
    "landing": 2,
    "documentacao": 2,
@@ -55,118 +58,132 @@
    "dados": 1,
    "testes": 1,
    "agentes": 1,
-   "curadoria": 1
+   "curadoria": 1,
+   "acessibilidade": 1,
+   "svelte": 1
   }
  },
  "4": {
   "nome": "Efeitos de página e animação web",
-  "total": 21,
+  "total": 23,
   "tags": {
-   "animacao": 21,
+   "animacao": 23,
+   "3d": 7,
+   "react": 5,
    "scroll": 5,
-   "3d": 5,
-   "react": 4,
+   "vue": 2,
    "css": 2,
-   "vue": 1,
+   "agentes": 2,
    "fontes": 1,
    "curadoria": 1,
-   "agentes": 1,
-   "mcp": 1
+   "mcp": 1,
+   "ia-generativa": 1,
+   "design-system": 1,
+   "svelte": 1
   }
  },
  "5": {
   "nome": "Efeitos de vídeo e motion",
-  "total": 17,
+  "total": 19,
   "tags": {
-   "animacao": 17,
-   "video": 17,
-   "agentes": 3,
+   "animacao": 19,
+   "video": 19,
+   "agentes": 4,
    "css": 2,
    "api": 2,
+   "mcp": 2,
+   "skills": 2,
    "react": 1,
    "design-system": 1,
-   "mcp": 1,
-   "skills": 1,
-   "prompts": 1
+   "prompts": 1,
+   "audio": 1,
+   "typescript": 1
   }
  },
  "6": {
   "nome": "Bancos de mídia e assets",
-  "total": 24,
+  "total": 26,
   "tags": {
-   "api": 7,
-   "imagem": 6,
+   "api": 9,
+   "imagem": 7,
    "icones": 5,
-   "3d": 3,
+   "3d": 4,
    "audio": 3,
    "fontes": 3,
-   "ia-generativa": 2,
+   "ia-generativa": 3,
    "video": 2,
+   "animacao": 2,
    "css": 1,
-   "animacao": 1,
    "design-system": 1,
    "react": 1,
    "svelte": 1,
-   "vue": 1
+   "vue": 1,
+   "mcp": 1,
+   "dados": 1
   }
  },
  "7": {
   "nome": "IA generativa aplicada a projetos",
-  "total": 22,
+  "total": 24,
   "tags": {
-   "ia-generativa": 22,
-   "audio": 9,
-   "imagem": 9,
+   "ia-generativa": 24,
+   "audio": 10,
+   "imagem": 10,
    "video": 7,
    "api": 2,
-   "qualidade": 1
+   "qualidade": 1,
+   "prompts": 1
   }
  },
  "8": {
   "nome": "Dados e APIs",
-  "total": 17,
+  "total": 19,
   "tags": {
-   "api": 17,
-   "dados": 17,
+   "api": 19,
+   "dados": 19,
    "curadoria": 4,
    "ia-generativa": 2,
+   "imagem": 2,
+   "mcp": 2,
    "login": 1,
    "qualidade": 1,
    "testes": 1,
    "audio": 1,
-   "imagem": 1,
    "agentes": 1
   }
  },
  "9": {
   "nome": "Qualidade de projeto",
-  "total": 20,
+  "total": 22,
   "tags": {
-   "qualidade": 20,
+   "qualidade": 22,
    "acessibilidade": 5,
    "testes": 4,
    "design-system": 2,
    "documentacao": 2,
+   "agentes": 2,
+   "mcp": 2,
    "typescript": 1,
    "performance": 1,
    "seo": 1,
    "css": 1,
-   "agentes": 1,
-   "mcp": 1
+   "api": 1
   }
  },
  "10": {
   "nome": "Curadorias e meta-recursos",
-  "total": 16,
+  "total": 18,
   "tags": {
-   "curadoria": 16,
+   "curadoria": 18,
    "animacao": 2,
    "agentes": 2,
    "skills": 1,
    "landing": 1,
    "css": 1,
    "imagem": 1,
-   "video": 1
+   "video": 1,
+   "dados": 1,
+   "saas": 1
   }
  }
 }

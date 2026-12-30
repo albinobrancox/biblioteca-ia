@@ -1033,6 +1033,142 @@
    ],
    "autor": "K-Dense-AI",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "vercel-labs-agent-desktop",
+   "nome": "vercel-labs/agent-desktop",
+   "url": "https://github.com/vercel-labs/agent-desktop",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "CLI, skill e MCP de computer use: agente observa e opera apps desktop pela árvore de acessibilidade do SO, sem screenshots/coordenadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install -g agent-desktop, skill via npx skills add ou MCP agent-desktop mcp (aceita --read-only); snapshots/clipboard podem conter dados privados",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 29751,
+   "forks": 2238,
+   "ultimo_push": "2026-12-30T12:59:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 89,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.0,
+    "forks": 10.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "vercel-labs",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "trailofbits-skills",
+   "nome": "trailofbits/skills",
+   "url": "https://github.com/trailofbits/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Marketplace de skills de segurança (auditoria, CodeQL/Semgrep, fuzzing, contratos, supply chain) p/ agente revisar código com método",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC-BY-SA-4.0 (atribuição + share-alike; ferramentas externas têm licenças próprias)",
+   "como_integrar": "Marketplace de plugins do agente, só os necessários; revisar scripts/hooks antes de usar",
+   "sinalizacao": "✅ Aberto — CC-BY-SA-4.0",
+   "rea": false,
+   "estrelas": 9226,
+   "forks": 825,
+   "ultimo_push": "2026-12-30T07:11:55Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.7,
+    "forks": 9.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "trailofbits",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "deusdata-codebase-memory-mcp",
+   "nome": "DeusData/codebase-memory-mcp",
+   "url": "https://github.com/DeusData/codebase-memory-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP local que indexa código, docs e infra num grafo persistente p/ o agente consultar símbolos, chamadas, dependências e impacto sem reler arquivos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Binário nativo com 17 ferramentas MCP ou CLI; revisar instalador/scripts antes de executar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 50497,
+   "forks": 4208,
+   "ultimo_push": "2026-12-30T19:14:37Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.9,
+    "forks": 11.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "documentacao",
+    "mcp",
+    "skills"
+   ],
+   "autor": "DeusData",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "nvidia-skillspector",
+   "nome": "NVIDIA/SkillSpector",
+   "url": "https://github.com/NVIDIA/SkillSpector",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Scanner de segurança de skills/MCP antes de instalar: prompt injection, exfiltração, escalação, supply chain e tool poisoning, com score de risco",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI Python/Docker local, saída JSON/Markdown/SARIF p/ CI; --no-llm p/ varredura só estática, sem enviar arquivos a provedor",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 31244,
+   "forks": 2881,
+   "ultimo_push": "2026-12-30T19:21:40Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 89,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.2,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "NVIDIA",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

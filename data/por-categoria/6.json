@@ -731,6 +731,73 @@
    ],
    "autor": "fontshare.com",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "dicebear-dicebear",
+   "nome": "dicebear/dicebear",
+   "url": "https://github.com/dicebear/dicebear",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Avatares SVG determinísticos por seed em 69 estilos (22 animados) p/ placeholder de usuário/personagem, com MCP oficial",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; estilos por artista (maioria CC0, alguns CC BY 4.0 ou termos próprios); API hospedada só p/ uso não comercial",
+   "como_integrar": "Biblioteca local JS/Python/etc. ou CLI; em produto comercial não usar a API hospedada",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença do estilo escolhido",
+   "rea": false,
+   "estrelas": 10402,
+   "forks": 458,
+   "ultimo_push": "2026-12-30T13:03:50Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.1,
+    "forks": 8.5,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "api",
+    "mcp"
+   ],
+   "autor": "dicebear",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "smithsonian-open-access",
+   "nome": "Smithsonian Open Access",
+   "url": "https://www.si.edu/openaccess/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Milhões de itens de museus em imagens 2D e modelos 3D (glTF/GLB/OBJ): assets reais, históricos e científicos fora do banco de stock",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Só itens com selo CC0 são livres (inclusive comercial); sem selo, condições próprias sem uso comercial sem permissão; marcas/privacidade ficam fora do CC0",
+   "como_integrar": "Busca, API pública, IIIF e dados JSON; filtrar pelo selo CC0 item a item",
+   "sinalizacao": "⚠️ Conferir o selo CC0 de cada item antes de usar",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "si.edu",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

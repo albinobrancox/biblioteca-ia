@@ -35,6 +35,18 @@
     "estrelas": 82481,
     "forks": 10652
   },
+  "DavidHDev/canvas-ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:01:14Z",
+    "estrelas": 6204,
+    "forks": 314
+  },
+  "DeusData/codebase-memory-mcp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:14:37Z",
+    "estrelas": 50497,
+    "forks": 4208
+  },
   "GoogleChrome/lighthouse-ci": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T02:58:14Z",
@@ -64,6 +76,12 @@
     "atualizado_em": "2026-12-29T18:10:08Z",
     "estrelas": 1914,
     "forks": 301
+  },
+  "NVIDIA/SkillSpector": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:21:40Z",
+    "estrelas": 31244,
+    "forks": 2881
   },
   "OpenMontageInc/OpenMontage": {
     "arquivado": false,
@@ -95,6 +113,12 @@
     "estrelas": 37739,
     "forks": 6282
   },
+  "Tongyi-MAI/Z-Image": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:08:56Z",
+    "estrelas": 12353,
+    "forks": 855
+  },
   "UKGovernmentBEIS/inspect_ai": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T04:59:08Z",
@@ -106,6 +130,12 @@
     "atualizado_em": "2026-12-29T13:55:58Z",
     "estrelas": 102,
     "forks": 19
+  },
+  "Vanilagy/mediabunny": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T11:20:32Z",
+    "estrelas": 7722,
+    "forks": 379
   },
   "VoltAgent/awesome-design-md": {
     "arquivado": false,
@@ -137,6 +167,18 @@
     "estrelas": 127465,
     "forks": 13270
   },
+  "adobe/react-spectrum": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:24:16Z",
+    "estrelas": 16185,
+    "forks": 1721
+  },
+  "ag-ui-protocol/ag-ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:17:02Z",
+    "estrelas": 24112,
+    "forks": 2046
+  },
   "agno-agi/agno": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T04:26:20Z",
@@ -160,6 +202,12 @@
     "atualizado_em": "2026-12-30T04:55:47Z",
     "estrelas": 41504,
     "forks": 1150
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:31:08Z",
+    "estrelas": 351473,
+    "forks": 16311
   },
   "awesomedata/awesome-public-datasets": {
     "arquivado": false,
@@ -203,6 +251,18 @@
     "estrelas": 8101,
     "forks": 1052
   },
+  "dicebear/dicebear": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:03:50Z",
+    "estrelas": 10402,
+    "forks": 458
+  },
+  "docling-project/docling": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:27:39Z",
+    "estrelas": 72595,
+    "forks": 5854
+  },
   "duckdb/duckdb": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T06:58:21Z",
@@ -232,6 +292,18 @@
     "atualizado_em": "2026-12-29T23:33:24Z",
     "estrelas": 71,
     "forks": 20
+  },
+  "getopenscreen/openscreen": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:27:25Z",
+    "estrelas": 10280,
+    "forks": 760
+  },
+  "getzep/graphiti": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:30:02Z",
+    "estrelas": 34055,
+    "forks": 3550
   },
   "ggml-org/whisper.cpp": {
     "arquivado": false,
@@ -431,6 +503,12 @@
     "estrelas": 175957,
     "forks": 18200
   },
+  "nuxt/ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T14:43:23Z",
+    "estrelas": 7176,
+    "forks": 1181
+  },
   "obra/superpowers": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T05:07:15Z",
@@ -455,6 +533,18 @@
     "estrelas": 12227,
     "forks": 1258
   },
+  "opensandbox-group/OpenSandbox": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T18:53:17Z",
+    "estrelas": 18707,
+    "forks": 1916
+  },
+  "ossf/scorecard": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:14:02Z",
+    "estrelas": 5981,
+    "forks": 852
+  },
   "oxc-project/oxc": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T04:38:32Z",
@@ -473,6 +563,12 @@
     "estrelas": 133204,
     "forks": 8159
   },
+  "piotrkulpinski/open-source-alternatives": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T14:27:31Z",
+    "estrelas": 7007,
+    "forks": 352
+  },
   "pixijs/pixijs": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T06:41:21Z",
@@ -484,6 +580,12 @@
     "atualizado_em": "2026-12-30T04:39:26Z",
     "estrelas": 34790,
     "forks": 2261
+  },
+  "processing/p5.js": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T09:22:23Z",
+    "estrelas": 24659,
+    "forks": 4010
   },
   "promptfoo/promptfoo": {
     "arquivado": false,
@@ -539,6 +641,12 @@
     "estrelas": 561018,
     "forks": 39429
   },
+  "skeletonlabs/skeleton": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-28T01:27:02Z",
+    "estrelas": 6105,
+    "forks": 392
+  },
   "skillmatic-ai/awesome-agent-skills": {
     "arquivado": false,
     "atualizado_em": "2026-12-29T00:39:23Z",
@@ -557,6 +665,12 @@
     "estrelas": 7651,
     "forks": 1154
   },
+  "trailofbits/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:11:55Z",
+    "estrelas": 9226,
+    "forks": 825
+  },
   "tsparticles/tsparticles": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T04:47:02Z",
@@ -574,6 +688,12 @@
     "atualizado_em": "2026-12-30T04:34:04Z",
     "estrelas": 67139,
     "forks": 3444
+  },
+  "vercel-labs/agent-desktop": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T12:59:10Z",
+    "estrelas": 29751,
+    "forks": 2238
   },
   "vercel-labs/skills": {
     "arquivado": false,
@@ -598,5 +718,11 @@
     "atualizado_em": "2026-12-30T07:34:04Z",
     "estrelas": 38504,
     "forks": 4664
+  },
+  "zizmorcore/zizmor": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T17:15:29Z",
+    "estrelas": 7408,
+    "forks": 314
   }
 }

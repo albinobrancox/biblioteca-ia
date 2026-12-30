@@ -35,6 +35,18 @@
    "composiohq-awesome-claude-skills"
   ]
  },
+ "DavidHDev": {
+  "count": 1,
+  "ids": [
+   "davidhdev-canvas-ui"
+  ]
+ },
+ "DeusData": {
+  "count": 1,
+  "ids": [
+   "deusdata-codebase-memory-mcp"
+  ]
+ },
  "GoogleChrome": {
   "count": 1,
   "ids": [
@@ -66,8 +78,9 @@
   ]
  },
  "NVIDIA": {
-  "count": 1,
+  "count": 2,
   "ids": [
+   "nvidia-skillspector",
    "nemo-guardrails"
   ]
  },
@@ -107,6 +120,12 @@
    "gfpgan"
   ]
  },
+ "Tongyi-MAI": {
+  "count": 1,
+  "ids": [
+   "tongyi-mai-z-image"
+  ]
+ },
  "UKGovernmentBEIS": {
   "count": 1,
   "ids": [
@@ -117,6 +136,12 @@
   "count": 1,
   "ids": [
    "uxcentury-open-bone"
+  ]
+ },
+ "Vanilagy": {
+  "count": 1,
+  "ids": [
+   "vanilagy-mediabunny"
   ]
  },
  "VoltAgent": {
@@ -148,6 +173,18 @@
   "count": 1,
   "ids": [
    "addyosmani-agent-skills"
+  ]
+ },
+ "adobe": {
+  "count": 1,
+  "ids": [
+   "adobe-react-spectrum"
+  ]
+ },
+ "ag-ui-protocol": {
+  "count": 1,
+  "ids": [
+   "ag-ui-protocol-ag-ui"
   ]
  },
  "agents.md": {
@@ -222,6 +259,12 @@
    "autoanimate"
   ]
  },
+ "awesome-selfhosted": {
+  "count": 1,
+  "ids": [
+   "awesome-selfhosted-awesome-selfhosted"
+  ]
+ },
  "awesomedata": {
   "count": 1,
   "ids": [
@@ -244,6 +287,12 @@
   "count": 1,
   "ids": [
    "base-ui"
+  ]
+ },
+ "basedosdados.org": {
+  "count": 1,
+  "ids": [
+   "base-dos-dados"
   ]
  },
  "biomejs.dev": {
@@ -342,6 +391,18 @@
    "axe-core"
   ]
  },
+ "dicebear": {
+  "count": 1,
+  "ids": [
+   "dicebear-dicebear"
+  ]
+ },
+ "docling-project": {
+  "count": 1,
+  "ids": [
+   "docling-project-docling"
+  ]
+ },
  "docusaurus.io": {
   "count": 1,
   "ids": [
@@ -433,6 +494,18 @@
    "bootstrap"
   ]
  },
+ "getopenscreen": {
+  "count": 1,
+  "ids": [
+   "getopenscreen-openscreen"
+  ]
+ },
+ "getzep": {
+  "count": 1,
+  "ids": [
+   "getzep-graphiti"
+  ]
+ },
  "ggml-org": {
   "count": 1,
   "ids": [
@@ -500,6 +573,12 @@
   "count": 1,
   "ids": [
    "hyperframes"
+  ]
+ },
+ "hf.co": {
+  "count": 1,
+  "ids": [
+   "magenta-realtime-3"
   ]
  },
  "huggingface": {
@@ -718,6 +797,12 @@
    "nextlevelbuilder-ui-ux-pro-max-skill"
   ]
  },
+ "nuxt": {
+  "count": 1,
+  "ids": [
+   "nuxt-ui"
+  ]
+ },
  "obra": {
   "count": 1,
   "ids": [
@@ -767,6 +852,12 @@
    "open-peeps-humaaans"
   ]
  },
+ "opensandbox-group": {
+  "count": 1,
+  "ids": [
+   "opensandbox-group-opensandbox"
+  ]
+ },
  "openstreetmap.org": {
   "count": 1,
   "ids": [
@@ -777,6 +868,12 @@
   "count": 1,
   "ids": [
    "openverse"
+  ]
+ },
+ "ossf": {
+  "count": 1,
+  "ids": [
+   "ossf-scorecard"
   ]
  },
  "oxc-project": {
@@ -813,6 +910,12 @@
   "count": 1,
   "ids": [
    "phosphor-icons"
+  ]
+ },
+ "piotrkulpinski": {
+  "count": 1,
+  "ids": [
+   "piotrkulpinski-open-source-alternatives"
   ]
  },
  "pixabay.com": {
@@ -855,6 +958,12 @@
   "count": 1,
   "ids": [
    "primevue-primereact"
+  ]
+ },
+ "processing": {
+  "count": 1,
+  "ids": [
+   "processing-p5-js"
   ]
  },
  "promptfoo": {
@@ -995,6 +1104,12 @@
    "shotstack-creatomate-json2video"
   ]
  },
+ "si.edu": {
+  "count": 1,
+  "ids": [
+   "smithsonian-open-access"
+  ]
+ },
  "simpleicons.org": {
   "count": 1,
   "ids": [
@@ -1011,6 +1126,12 @@
   "count": 1,
   "ids": [
    "siteinspire"
+  ]
+ },
+ "skeletonlabs": {
+  "count": 1,
+  "ids": [
+   "skeletonlabs-skeleton"
   ]
  },
  "skillmatic-ai": {
@@ -1081,6 +1202,12 @@
    "three-js-exemplos"
   ]
  },
+ "trailofbits": {
+  "count": 1,
+  "ids": [
+   "trailofbits-skills"
+  ]
+ },
  "tsparticles": {
   "count": 1,
   "ids": [
@@ -1136,9 +1263,10 @@
   ]
  },
  "vercel-labs": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "vercel-labs-skills"
+   "vercel-labs-skills",
+   "vercel-labs-agent-desktop"
   ]
  },
  "viacep.com.br": {
@@ -1187,6 +1315,12 @@
   "count": 1,
   "ids": [
    "cogvideox-ltx-video"
+  ]
+ },
+ "zizmorcore": {
+  "count": 1,
+  "ids": [
+   "zizmorcore-zizmor"
   ]
  }
 }

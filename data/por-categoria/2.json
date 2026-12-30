@@ -879,6 +879,106 @@
    ],
    "autor": "Graphify-Labs",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "ag-ui-protocol-ag-ui",
+   "nome": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Protocolo aberto de eventos agente↔interface (streaming, tool calls, estado compartilhado, aprovação humana); complementa MCP (ferramentas) e A2A (agente↔agente)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "SDKs TypeScript/Python/.NET ou integração com LangGraph/CrewAI/ADK/Mastra; autenticação fica com a aplicação",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 24112,
+   "forks": 2046,
+   "ultimo_push": "2026-12-30T13:17:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.2,
+    "forks": 10.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "login",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "ag-ui-protocol",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "getzep-graphiti",
+   "nome": "getzep/graphiti",
+   "url": "https://github.com/getzep/graphiti",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de agente em grafo temporal: fatos com janela de validade e proveniência, busca semântica/palavra-chave/grafo",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 (framework); Zep gerenciado e backend de grafo/LLM escolhidos têm termos próprios",
+   "como_integrar": "pip install graphiti-core com banco de grafo, LLM e embedder próprios; MCP/REST de referência no repo",
+   "sinalizacao": "✅ Framework Apache-2.0; REA p/ o Zep gerenciado",
+   "rea": true,
+   "estrelas": 34055,
+   "forks": 3550,
+   "ultimo_push": "2026-12-30T13:30:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 38.5,
+    "forks": 11.3,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp"
+   ],
+   "autor": "getzep",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "opensandbox-group-opensandbox",
+   "nome": "opensandbox-group/OpenSandbox",
+   "url": "https://github.com/opensandbox-group/OpenSandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox auto-hospedado p/ agentes executarem código, comandos, navegador e desktop isolados, sobre Docker ou Kubernetes, com credenciais fora do workload",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código)",
+   "como_integrar": "Servidor uvx opensandbox-server, SDKs e MCP; fixar versão/digest das imagens",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 18707,
+   "forks": 1916,
+   "ultimo_push": "2026-12-30T18:53:17Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 87,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 36.3,
+    "forks": 10.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "imagem",
+    "mcp"
+   ],
+   "autor": "opensandbox-group",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

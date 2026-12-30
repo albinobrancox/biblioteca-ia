@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 217,
+  "total": 241,
   "categorias": [
     {
       "id": 1,
@@ -1087,6 +1087,142 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "vercel-labs-agent-desktop",
+      "nome": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "CLI, skill e MCP de computer use: agente observa e opera apps desktop pela árvore de acessibilidade do SO, sem screenshots/coordenadas",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npm install -g agent-desktop, skill via npx skills add ou MCP agent-desktop mcp (aceita --read-only); snapshots/clipboard podem conter dados privados",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 29751,
+      "forks": 2238,
+      "ultimo_push": "2026-12-30T12:59:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.0,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "agentes",
+        "dados",
+        "mcp",
+        "skills"
+      ],
+      "autor": "vercel-labs",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "trailofbits-skills",
+      "nome": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Marketplace de skills de segurança (auditoria, CodeQL/Semgrep, fuzzing, contratos, supply chain) p/ agente revisar código com método",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC-BY-SA-4.0 (atribuição + share-alike; ferramentas externas têm licenças próprias)",
+      "como_integrar": "Marketplace de plugins do agente, só os necessários; revisar scripts/hooks antes de usar",
+      "sinalizacao": "✅ Aberto — CC-BY-SA-4.0",
+      "rea": false,
+      "estrelas": 9226,
+      "forks": 825,
+      "ultimo_push": "2026-12-30T07:11:55Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.7,
+        "forks": 9.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "trailofbits",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "deusdata-codebase-memory-mcp",
+      "nome": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "MCP local que indexa código, docs e infra num grafo persistente p/ o agente consultar símbolos, chamadas, dependências e impacto sem reler arquivos",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Binário nativo com 17 ferramentas MCP ou CLI; revisar instalador/scripts antes de executar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 50497,
+      "forks": 4208,
+      "ultimo_push": "2026-12-30T19:14:37Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.9,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "documentacao",
+        "mcp",
+        "skills"
+      ],
+      "autor": "DeusData",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "nvidia-skillspector",
+      "nome": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Scanner de segurança de skills/MCP antes de instalar: prompt injection, exfiltração, escalação, supply chain e tool poisoning, com score de risco",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "CLI Python/Docker local, saída JSON/Markdown/SARIF p/ CI; --no-llm p/ varredura só estática, sem enviar arquivos a provedor",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 31244,
+      "forks": 2881,
+      "ultimo_push": "2026-12-30T19:21:40Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.2,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "ia-generativa",
+        "mcp",
+        "prompts",
+        "skills"
+      ],
+      "autor": "NVIDIA",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "langgraph",
       "nome": "LangGraph",
       "url": "https://github.com/langchain-ai/langgraph",
@@ -1965,6 +2101,106 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "ag-ui-protocol-ag-ui",
+      "nome": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Protocolo aberto de eventos agente↔interface (streaming, tool calls, estado compartilhado, aprovação humana); complementa MCP (ferramentas) e A2A (agente↔agente)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "SDKs TypeScript/Python/.NET ou integração com LangGraph/CrewAI/ADK/Mastra; autenticação fica com a aplicação",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 24112,
+      "forks": 2046,
+      "ultimo_push": "2026-12-30T13:17:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.2,
+        "forks": 10.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "login",
+        "mcp",
+        "typescript"
+      ],
+      "autor": "ag-ui-protocol",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "getzep-graphiti",
+      "nome": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Memória de agente em grafo temporal: fatos com janela de validade e proveniência, busca semântica/palavra-chave/grafo",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Apache-2.0 (framework); Zep gerenciado e backend de grafo/LLM escolhidos têm termos próprios",
+      "como_integrar": "pip install graphiti-core com banco de grafo, LLM e embedder próprios; MCP/REST de referência no repo",
+      "sinalizacao": "✅ Framework Apache-2.0; REA p/ o Zep gerenciado",
+      "rea": true,
+      "estrelas": 34055,
+      "forks": 3550,
+      "ultimo_push": "2026-12-30T13:30:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 38.5,
+        "forks": 11.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "ia-generativa",
+        "mcp"
+      ],
+      "autor": "getzep",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "opensandbox-group-opensandbox",
+      "nome": "opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Sandbox auto-hospedado p/ agentes executarem código, comandos, navegador e desktop isolados, sobre Docker ou Kubernetes, com credenciais fora do workload",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código)",
+      "como_integrar": "Servidor uvx opensandbox-server, SDKs e MCP; fixar versão/digest das imagens",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 18707,
+      "forks": 1916,
+      "ultimo_push": "2026-12-30T18:53:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.3,
+        "forks": 10.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "imagem",
+        "mcp"
+      ],
+      "autor": "opensandbox-group",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -2612,6 +2848,107 @@
         "design-system"
       ],
       "autor": "shoelace-style",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "adobe-react-spectrum",
+      "nome": "adobe/react-spectrum",
+      "url": "https://github.com/adobe/react-spectrum",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "React Aria: primitivas React sem estilo (50+) com acessibilidade WAI-ARIA, i18n 30+ idiomas, RTL e calendários — base enterprise p/ design system próprio",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npm install react-aria-components e estilizar com CSS/Tailwind",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 16185,
+      "forks": 1721,
+      "ultimo_push": "2026-12-30T03:24:16Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.7,
+        "forks": 10.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "css",
+        "design-system",
+        "react"
+      ],
+      "autor": "adobe",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "nuxt-ui",
+      "nome": "nuxt/ui",
+      "url": "https://github.com/nuxt/ui",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Componentes Vue/Nuxt acessíveis e tipados sobre Reka UI + Tailwind CSS; módulo Nuxt ou plugin Vite em Vue puro",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm install @nuxt/ui tailwindcss + módulo Nuxt ou plugin Vite",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 7176,
+      "forks": 1181,
+      "ultimo_push": "2026-12-30T14:43:23Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.7,
+        "forks": 9.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "css",
+        "design-system",
+        "vue"
+      ],
+      "autor": "nuxt",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "skeletonlabs-skeleton",
+      "nome": "skeletonlabs/skeleton",
+      "url": "https://github.com/skeletonlabs/skeleton",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Design system sobre Tailwind CSS, Svelte-first (pacotes Svelte/React) com temas geráveis; alternativa de stack ao React/shadcn",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (biblioteca; templates/sponsorship com termos próprios)",
+      "como_integrar": "npm install @skeletonlabs/skeleton + pacote da stack (Svelte ou React)",
+      "sinalizacao": "✅ Código aberto — MIT (biblioteca)",
+      "rea": false,
+      "estrelas": 6105,
+      "forks": 392,
+      "ultimo_push": "2026-12-28T01:27:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.1,
+        "forks": 8.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "css",
+        "design-system",
+        "react",
+        "svelte"
+      ],
+      "autor": "skeletonlabs",
       "verificado_em": "2026-12-30"
     },
     {
@@ -3273,6 +3610,76 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "processing-p5-js",
+      "nome": "processing/p5.js",
+      "url": "https://github.com/processing/p5.js",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Creative coding no navegador (sketch setup/draw, canvas 2D/WebGL): arte generativa, visualizações e fundos interativos fora do padrão Three.js",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "LGPL-2.1 (biblioteca); Reference/Examples CC BY-NC-SA 4.0 — não copiar exemplos sem checar",
+      "como_integrar": "npm i p5 em modo instância ou CDN; agente escreve o sketch",
+      "sinalizacao": "✅ Código aberto — LGPL-2.1",
+      "rea": false,
+      "estrelas": 24659,
+      "forks": 4010,
+      "ultimo_push": "2026-12-30T09:22:23Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.3,
+        "forks": 11.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "animacao",
+        "ia-generativa"
+      ],
+      "autor": "processing",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "davidhdev-canvas-ui",
+      "nome": "DavidHDev/canvas-ui",
+      "url": "https://github.com/DavidHDev/canvas-ui",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Componentes criativos em canvas (fluido, vidro, glitch, ASCII) sobre HTML real interativo, builds WebGL/WebGPU p/ React, Vue, Svelte e vanilla",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT + Commons Clause: usar em produto próprio sim; vender/redistribuir os componentes não",
+      "como_integrar": "Registry compatível com shadcn (copy-paste); efeitos plenos pedem Chrome recente, com fallback",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (Commons Clause)",
+      "rea": true,
+      "estrelas": 6204,
+      "forks": 314,
+      "ultimo_push": "2026-12-30T19:01:14Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 71,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.2,
+        "forks": 8.0,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "3d",
+        "animacao",
+        "design-system",
+        "react",
+        "svelte",
+        "vue"
+      ],
+      "autor": "DavidHDev",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -3815,6 +4222,75 @@
         "video"
       ],
       "autor": "OpenMontageInc",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "vanilagy-mediabunny",
+      "nome": "Vanilagy/mediabunny",
+      "url": "https://github.com/Vanilagy/mediabunny",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Toolkit TypeScript zero-dependência p/ ler/escrever/converter vídeo e áudio no navegador via WebCodecs (MP4/WebM/MKV/HLS), sem servidor nem FFmpeg.wasm",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo; uso comercial/fechado ok)",
+      "como_integrar": "npm install mediabunny; CanvasSource grava canvas em MP4; servidor via @mediabunny/server",
+      "sinalizacao": "✅ Código aberto — MPL-2.0",
+      "rea": false,
+      "estrelas": 7722,
+      "forks": 379,
+      "ultimo_push": "2026-12-30T11:20:32Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 81,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.0,
+        "forks": 8.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "audio",
+        "typescript",
+        "video"
+      ],
+      "autor": "Vanilagy",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "getopenscreen-openscreen",
+      "nome": "getopenscreen/openscreen",
+      "url": "https://github.com/getopenscreen/openscreen",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Gravador de tela que vira vídeo demo de produto: zoom automático no cursor, webcam PiP, legendas on-device e edição por transcrição",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "App desktop; p/ agentes, CLI headless, MCP e skill openscreen-demo (formato ainda pode mudar)",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 10280,
+      "forks": 760,
+      "ultimo_push": "2026-12-30T19:27:25Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.1,
+        "forks": 9.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "mcp",
+        "skills",
+        "video"
+      ],
+      "autor": "getopenscreen",
       "verificado_em": "2026-12-30"
     },
     {
@@ -4548,6 +5024,73 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "dicebear-dicebear",
+      "nome": "dicebear/dicebear",
+      "url": "https://github.com/dicebear/dicebear",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Avatares SVG determinísticos por seed em 69 estilos (22 animados) p/ placeholder de usuário/personagem, com MCP oficial",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Código MIT; estilos por artista (maioria CC0, alguns CC BY 4.0 ou termos próprios); API hospedada só p/ uso não comercial",
+      "como_integrar": "Biblioteca local JS/Python/etc. ou CLI; em produto comercial não usar a API hospedada",
+      "sinalizacao": "⚠️ MIT no código; conferir a licença do estilo escolhido",
+      "rea": false,
+      "estrelas": 10402,
+      "forks": 458,
+      "ultimo_push": "2026-12-30T13:03:50Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.1,
+        "forks": 8.5,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "api",
+        "mcp"
+      ],
+      "autor": "dicebear",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "smithsonian-open-access",
+      "nome": "Smithsonian Open Access",
+      "url": "https://www.si.edu/openaccess/faq",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Milhões de itens de museus em imagens 2D e modelos 3D (glTF/GLB/OBJ): assets reais, históricos e científicos fora do banco de stock",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Só itens com selo CC0 são livres (inclusive comercial); sem selo, condições próprias sem uso comercial sem permissão; marcas/privacidade ficam fora do CC0",
+      "como_integrar": "Busca, API pública, IIIF e dados JSON; filtrar pelo selo CC0 item a item",
+      "sinalizacao": "⚠️ Conferir o selo CC0 de cada item antes de usar",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "3d",
+        "api",
+        "dados",
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "si.edu",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "comfyui",
       "nome": "ComfyUI",
       "url": "https://github.com/Comfy-Org/ComfyUI",
@@ -5250,6 +5793,70 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "magenta-realtime-3",
+      "nome": "Magenta RealTime 3",
+      "url": "https://hf.co/google/magenta-realtime-3",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Acompanhamento musical ao vivo no dispositivo (Google DeepMind): baixo/bateria guiados por áudio de entrada + prompt de estilo, estéreo 48 kHz",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Código Apache-2.0, pesos CC BY 4.0 (atribuição); não gerar conteúdo que infrinja direitos de terceiros",
+      "como_integrar": "Repo magenta-realtime (Python/C++/MLX) + pesos via Hugging Face; tempo real pede Mac Pro/Max recente",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (código) e CC BY 4.0 (pesos)",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "audio",
+        "ia-generativa",
+        "prompts"
+      ],
+      "autor": "hf.co",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "tongyi-mai-z-image",
+      "nome": "Tongyi-MAI/Z-Image",
+      "url": "https://github.com/Tongyi-MAI/Z-Image",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo de imagem 6B destilado (Z-Image-Turbo, 8 passos) que roda em GPU de 16 GB: geração rápida/local com bom texto em imagem",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos do Turbo (conferir o checkpoint exato)",
+      "como_integrar": "Diffusers ZImagePipeline, ComfyUI ou inferência do repo; pesos no Hugging Face",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos Turbo)",
+      "rea": false,
+      "estrelas": 12353,
+      "forks": 855,
+      "ultimo_push": "2026-12-30T19:08:56Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.7,
+        "forks": 9.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "Tongyi-MAI",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "public-apis-public-apis",
       "nome": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
@@ -5790,6 +6397,72 @@
         "dados"
       ],
       "autor": "duckdb",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "docling-project-docling",
+      "nome": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Converte PDF/Office/HTML/e-mail/imagens em Markdown/JSON estruturado (layout, tabelas, ordem de leitura) p/ ingestão RAG local, mais profundo que o MarkItDown",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT no código; modelos baixados têm licenças próprias",
+      "como_integrar": "pip install docling, CLI, API Python, docling-serve ou MCP próprio",
+      "sinalizacao": "⚠️ MIT no código; conferir a licença de cada modelo antes de redistribuir",
+      "rea": false,
+      "estrelas": 72595,
+      "forks": 5854,
+      "ultimo_push": "2026-12-30T13:27:39Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.3,
+        "forks": 12.0,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "dados",
+        "imagem",
+        "mcp"
+      ],
+      "autor": "docling-project",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "base-dos-dados",
+      "nome": "Base dos Dados",
+      "url": "https://basedosdados.org/",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Datalake público brasileiro tratado (IBGE, TSE, saúde, educação) consultável por SQL, pacotes Python/R e MCP próprio, sem baixar CSV cru",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Licença varia por repositório (sdk MIT, backend GPL-3.0) e por conjunto de dados/fonte original; BigQuery usa projeto Google Cloud próprio",
+      "como_integrar": "pip install basedosdados + SQL no BigQuery ou MCP basedosdados/mcp",
+      "sinalizacao": "⚠️ Conferir licença do dataset e do repo antes de reusar",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "dados",
+        "mcp"
+      ],
+      "autor": "basedosdados.org",
       "verificado_em": "2026-12-30"
     },
     {
@@ -6419,6 +7092,71 @@
       "verificado_em": "2026-12-30"
     },
     {
+      "id": "ossf-scorecard",
+      "nome": "ossf/scorecard",
+      "url": "https://github.com/ossf/scorecard",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "OpenSSF Scorecard: checks pontuados (0–10) de práticas de segurança de repositórios — agente julga dependência antes de adotar",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (dados da REST API sob CDLA Permissive 2.0)",
+      "como_integrar": "GitHub Action, CLI/Docker, REST API ou MCP scorecard mcp",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 5981,
+      "forks": 852,
+      "ultimo_push": "2026-12-30T04:14:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.1,
+        "forks": 9.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "mcp",
+        "qualidade"
+      ],
+      "autor": "ossf",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "zizmorcore-zizmor",
+      "nome": "zizmorcore/zizmor",
+      "url": "https://github.com/zizmorcore/zizmor",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Análise estática de segurança de CI/CD (GitHub Actions, Dependabot, pre-commit): template injection, credenciais vazadas/persistidas e permissões excessivas, com autocorreção",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "CLI, hook pre-commit ou GitHub Action oficial no CI",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 7408,
+      "forks": 314,
+      "ultimo_push": "2026-12-30T17:15:29Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 81,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.9,
+        "forks": 8.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "qualidade"
+      ],
+      "autor": "zizmorcore",
+      "verificado_em": "2026-12-30"
+    },
+    {
       "id": "sindresorhus-awesome",
       "nome": "sindresorhus/awesome",
       "url": "https://github.com/sindresorhus/awesome",
@@ -6908,6 +7646,70 @@
         "video"
       ],
       "autor": "vostoklabs",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "awesome-selfhosted-awesome-selfhosted",
+      "nome": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Lista curada de software livre self-hostable por categoria: substitutos abertos e hospedáveis p/ SaaS ao montar stack própria",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC BY-SA 3.0 (lista); cada app listado tem licença própria",
+      "como_integrar": "Consulta ao README/site ou dados legíveis por máquina no repo awesome-selfhosted-data",
+      "sinalizacao": "✅ Aberto — CC BY-SA 3.0 (lista); ⚠️ conferir a licença de cada app",
+      "rea": false,
+      "estrelas": 351473,
+      "forks": 16311,
+      "ultimo_push": "2026-12-30T13:31:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 13.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "curadoria",
+        "dados",
+        "saas"
+      ],
+      "autor": "awesome-selfhosted",
+      "verificado_em": "2026-12-30"
+    },
+    {
+      "id": "piotrkulpinski-open-source-alternatives",
+      "nome": "piotrkulpinski/open-source-alternatives",
+      "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Curadoria de alternativas open source a software proprietário por categoria, com licença e estrelas (site OpenAlternative)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+      "como_integrar": "Consulta ao README/site ao escolher ferramenta, filtrando por licença",
+      "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+      "rea": false,
+      "estrelas": 7007,
+      "forks": 352,
+      "ultimo_push": "2026-12-30T14:27:31Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.7,
+        "forks": 8.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "curadoria"
+      ],
+      "autor": "piotrkulpinski",
       "verificado_em": "2026-12-30"
     }
   ]

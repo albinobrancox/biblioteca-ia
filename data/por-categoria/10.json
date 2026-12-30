@@ -493,6 +493,70 @@
    ],
    "autor": "vostoklabs",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "awesome-selfhosted-awesome-selfhosted",
+   "nome": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Lista curada de software livre self-hostable por categoria: substitutos abertos e hospedáveis p/ SaaS ao montar stack própria",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC BY-SA 3.0 (lista); cada app listado tem licença própria",
+   "como_integrar": "Consulta ao README/site ou dados legíveis por máquina no repo awesome-selfhosted-data",
+   "sinalizacao": "✅ Aberto — CC BY-SA 3.0 (lista); ⚠️ conferir a licença de cada app",
+   "rea": false,
+   "estrelas": 351473,
+   "forks": 16311,
+   "ultimo_push": "2026-12-30T13:31:08Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 95,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 45,
+    "forks": 13.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "curadoria",
+    "dados",
+    "saas"
+   ],
+   "autor": "awesome-selfhosted",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "piotrkulpinski-open-source-alternatives",
+   "nome": "piotrkulpinski/open-source-alternatives",
+   "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria de alternativas open source a software proprietário por categoria, com licença e estrelas (site OpenAlternative)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consulta ao README/site ao escolher ferramenta, filtrando por licença",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "estrelas": 7007,
+   "forks": 352,
+   "ultimo_push": "2026-12-30T14:27:31Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.7,
+    "forks": 8.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "piotrkulpinski",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

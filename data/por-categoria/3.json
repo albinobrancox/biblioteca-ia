@@ -651,6 +651,107 @@
    ],
    "autor": "shoelace-style",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "adobe-react-spectrum",
+   "nome": "adobe/react-spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "React Aria: primitivas React sem estilo (50+) com acessibilidade WAI-ARIA, i18n 30+ idiomas, RTL e calendários — base enterprise p/ design system próprio",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install react-aria-components e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 16185,
+   "forks": 1721,
+   "ultimo_push": "2026-12-30T03:24:16Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.7,
+    "forks": 10.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "react"
+   ],
+   "autor": "adobe",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "nuxt-ui",
+   "nome": "nuxt/ui",
+   "url": "https://github.com/nuxt/ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes Vue/Nuxt acessíveis e tipados sobre Reka UI + Tailwind CSS; módulo Nuxt ou plugin Vite em Vue puro",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @nuxt/ui tailwindcss + módulo Nuxt ou plugin Vite",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 7176,
+   "forks": 1181,
+   "ultimo_push": "2026-12-30T14:43:23Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.7,
+    "forks": 9.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "css",
+    "design-system",
+    "vue"
+   ],
+   "autor": "nuxt",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "skeletonlabs-skeleton",
+   "nome": "skeletonlabs/skeleton",
+   "url": "https://github.com/skeletonlabs/skeleton",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design system sobre Tailwind CSS, Svelte-first (pacotes Svelte/React) com temas geráveis; alternativa de stack ao React/shadcn",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca; templates/sponsorship com termos próprios)",
+   "como_integrar": "npm install @skeletonlabs/skeleton + pacote da stack (Svelte ou React)",
+   "sinalizacao": "✅ Código aberto — MIT (biblioteca)",
+   "rea": false,
+   "estrelas": 6105,
+   "forks": 392,
+   "ultimo_push": "2026-12-28T01:27:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.1,
+    "forks": 8.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "css",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "skeletonlabs",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

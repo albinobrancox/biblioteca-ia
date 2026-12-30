@@ -546,6 +546,75 @@
    ],
    "autor": "OpenMontageInc",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "vanilagy-mediabunny",
+   "nome": "Vanilagy/mediabunny",
+   "url": "https://github.com/Vanilagy/mediabunny",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Toolkit TypeScript zero-dependência p/ ler/escrever/converter vídeo e áudio no navegador via WebCodecs (MP4/WebM/MKV/HLS), sem servidor nem FFmpeg.wasm",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo; uso comercial/fechado ok)",
+   "como_integrar": "npm install mediabunny; CanvasSource grava canvas em MP4; servidor via @mediabunny/server",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "estrelas": 7722,
+   "forks": 379,
+   "ultimo_push": "2026-12-30T11:20:32Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.0,
+    "forks": 8.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "audio",
+    "typescript",
+    "video"
+   ],
+   "autor": "Vanilagy",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "getopenscreen-openscreen",
+   "nome": "getopenscreen/openscreen",
+   "url": "https://github.com/getopenscreen/openscreen",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Gravador de tela que vira vídeo demo de produto: zoom automático no cursor, webcam PiP, legendas on-device e edição por transcrição",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "App desktop; p/ agentes, CLI headless, MCP e skill openscreen-demo (formato ainda pode mudar)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 10280,
+   "forks": 760,
+   "ultimo_push": "2026-12-30T19:27:25Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 83,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.1,
+    "forks": 9.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "getopenscreen",
+   "verificado_em": "2026-12-30"
   }
  ]
 }

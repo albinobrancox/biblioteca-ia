@@ -703,6 +703,70 @@
    ],
    "autor": "ACE-Music",
    "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "magenta-realtime-3",
+   "nome": "Magenta RealTime 3",
+   "url": "https://hf.co/google/magenta-realtime-3",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Acompanhamento musical ao vivo no dispositivo (Google DeepMind): baixo/bateria guiados por áudio de entrada + prompt de estilo, estéreo 48 kHz",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos CC BY 4.0 (atribuição); não gerar conteúdo que infrinja direitos de terceiros",
+   "como_integrar": "Repo magenta-realtime (Python/C++/MLX) + pesos via Hugging Face; tempo real pede Mac Pro/Max recente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código) e CC BY 4.0 (pesos)",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "prompts"
+   ],
+   "autor": "hf.co",
+   "verificado_em": "2026-12-30"
+  },
+  {
+   "id": "tongyi-mai-z-image",
+   "nome": "Tongyi-MAI/Z-Image",
+   "url": "https://github.com/Tongyi-MAI/Z-Image",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de imagem 6B destilado (Z-Image-Turbo, 8 passos) que roda em GPU de 16 GB: geração rápida/local com bom texto em imagem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos do Turbo (conferir o checkpoint exato)",
+   "como_integrar": "Diffusers ZImagePipeline, ComfyUI ou inferência do repo; pesos no Hugging Face",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos Turbo)",
+   "rea": false,
+   "estrelas": 12353,
+   "forks": 855,
+   "ultimo_push": "2026-12-30T19:08:56Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.7,
+    "forks": 9.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Tongyi-MAI",
+   "verificado_em": "2026-12-30"
   }
  ]
 }
