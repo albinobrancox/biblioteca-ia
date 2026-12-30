@@ -447,9 +447,7 @@ async function refinarComIA(){
     if(!r.ok){
       const erro=await r.json().catch(()=>null);
       if(r.status===429&&erro&&erro.erro==='cota_esgotada'){
-        const volta=new Date();volta.setUTCHours(24,0,0,0); // reset 00:00 UTC
-        const hora=volta.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
-        montarStatus('Cota gratuita de IA de hoje acabou — volta às '+hora+'. Seleção local mantida.');
+        montarStatus('Cota de IA de hoje acabou — volta às 21h. Utilize seleção local.');
         return;
       }
       throw new Error(String(r.status));
