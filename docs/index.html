@@ -7,131 +7,390 @@
 <meta name="description" content="Biblioteca de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos, assets, ferramentas e boas práticas categorizados, com licença e sinalização.">
 <title>Biblioteca IA — recursos para projetos com agentes</title>
 <style>
-  :root{--bg:#0b1020;--panel:#131a30;--panel2:#18213c;--text:#eef1ff;--muted:#a7b0d0;--accent:#7c9cff;--accent2:#3ddc97;--warn:#ffcf6b;--rea:#ff9d7c;--border:#263258;--radius:16px}
+  /* Design system próprio, inspirado nos conceitos catalogados:
+     tokens/componentes (shadcn/ui), direção anti-genérica (taste-skill),
+     polish/audit (impeccable) e design system sob medida (ui-ux-pro-max). */
+  :root{
+    --bg:#070a14;--bg2:#0b1020;--panel:rgba(19,26,48,.72);--panel-solid:#131a30;
+    --text:#eef1ff;--muted:#a7b0d0;--faint:#7c87ad;
+    --accent:#7c9cff;--accent2:#3ddc97;--violet:#b388ff;--pink:#ff8fb2;
+    --warn:#ffcf6b;--rea:#ff9d7c;--border:rgba(124,156,255,.18);
+    --radius:18px;--shadow:0 24px 60px rgba(0,0,0,.45);
+    --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  }
   *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#22306b 0,transparent 60%),var(--bg);color:var(--text);line-height:1.55}
-  header{max-width:1180px;margin:0 auto;padding:56px 20px 10px}
-  h1{font-size:clamp(2rem,5vw,3.4rem);margin:0 0 10px;letter-spacing:-.02em}
-  h1 span{color:var(--accent)}
-  .sub{color:var(--muted);max-width:760px;font-size:1.08rem;margin:0}
-  .badges{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px}
-  .badge{background:var(--panel);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--muted)}
-  .badge b{color:var(--text)}
-  main{max-width:1180px;margin:0 auto;padding:18px 20px 70px}
-  .controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:16px 0;z-index:5;display:grid;gap:12px}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;overflow-x:hidden}
+  ::selection{background:rgba(124,156,255,.4)}
+
+  /* Aurora animada + grade: efeito de página (categoria 4) em CSS puro */
+  .aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
+    radial-gradient(1000px 560px at 85% -10%,rgba(124,156,255,.28),transparent 60%),
+    radial-gradient(820px 520px at -10% 18%,rgba(179,136,255,.20),transparent 60%),
+    radial-gradient(760px 520px at 55% 115%,rgba(61,220,151,.14),transparent 60%),
+    linear-gradient(180deg,var(--bg2),var(--bg))}
+  .aurora::before,.aurora::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+  .aurora::before{width:520px;height:520px;left:-140px;top:-160px;background:radial-gradient(circle,#4f6bff,transparent 65%)}
+  .aurora::after{width:460px;height:460px;right:-120px;top:22%;background:radial-gradient(circle,#8a4fff,transparent 65%);animation-delay:-9s}
+  @keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(90px,60px,0) scale(1.18)}}
+  .grid-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background-image:linear-gradient(rgba(124,156,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(124,156,255,.055) 1px,transparent 1px);
+    background-size:56px 56px;
+    mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
+
+  .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+  header{padding:84px 0 8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);
+    border:1px solid rgba(61,220,151,.35);background:rgba(61,220,151,.08);border-radius:999px;padding:6px 14px}
+  .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 12px var(--accent2);animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  h1{font-size:clamp(2.9rem,8vw,5.6rem);line-height:.98;margin:26px 0 18px;letter-spacing:-.035em;font-weight:850}
+  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--violet) 48%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);max-width:780px;font-size:clamp(1.02rem,2vw,1.22rem);margin:0}
+  .sub b{color:var(--text)}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:40px 0 8px}
+  .stat{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px;backdrop-filter:blur(12px)}
+  .stat .n{font-size:2.15rem;font-weight:850;letter-spacing:-.03em;line-height:1}
+  .stat .l{color:var(--muted);font-size:.9rem;margin-top:6px}
+  .stat.open .n{color:var(--accent2)} .stat.rea .n{color:var(--rea)} .stat.check .n{color:var(--warn)}
+
+  section{padding:34px 0 6px}
+  h2.sec{font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.025em;margin:0 0 8px}
+  .sec-sub{color:var(--muted);max-width:820px;margin:0 0 20px}
+  .showcase{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .concept{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:20px;backdrop-filter:blur(12px);transition:transform .25s ease,border-color .25s ease}
+  .concept:hover{transform:translateY(-4px);border-color:rgba(124,156,255,.5)}
+  .concept .k{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .concept h3{margin:8px 0 6px;font-size:1.05rem}
+  .concept p{margin:0;color:var(--muted);font-size:.94rem}
+  .concept a{color:var(--text);text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .concept a:hover{color:var(--accent)}
+
+  .agent-box{background:linear-gradient(135deg,rgba(124,156,255,.14),rgba(179,136,255,.10));border:1px solid var(--border);
+    border-radius:22px;padding:26px;display:grid;gap:16px}
+  .prompt{font-family:var(--mono);font-size:.92rem;background:rgba(5,8,18,.72);border:1px solid var(--border);border-radius:14px;padding:18px;white-space:pre-wrap;word-break:break-word;color:#dbe4ff}
+  .actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{appearance:none;border:1px solid var(--border);background:var(--panel-solid);color:var(--text);border-radius:999px;
+    padding:11px 20px;font-size:.96rem;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+  .btn:hover{transform:translateY(-2px);border-color:rgba(124,156,255,.6)}
+  .btn.primary{background:linear-gradient(92deg,var(--accent),var(--violet));border-color:transparent;color:#0a0f22}
+  .btn:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+
+  .controls{position:sticky;top:0;z-index:20;margin-top:26px;padding:16px 0 12px;
+    background:linear-gradient(180deg,rgba(7,10,20,.92),rgba(7,10,20,.78));backdrop-filter:blur(14px)}
   .row{display:flex;gap:10px;flex-wrap:wrap}
-  input[type=search]{flex:1 1 280px;background:var(--panel);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:13px 16px;font-size:1rem}
-  input[type=search]:focus{outline:2px solid var(--accent);outline-offset:1px}
-  select{background:var(--panel);border:1px solid var(--border);border-radius:12px;color:var(--text);padding:13px 14px;font-size:1rem}
-  .chips{display:flex;gap:8px;flex-wrap:wrap}
-  .chip{background:var(--panel);border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:.92rem}
-  .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0b1020;font-weight:600}
-  #count{color:var(--muted);font-size:.95rem;margin:6px 2px 14px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
-  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:9px}
-  .card h2{font-size:1.06rem;margin:0;line-height:1.35}
-  .card h2 a{color:var(--text);text-decoration:none}
-  .card h2 a:hover{color:var(--accent);text-decoration:underline}
-  .cat{font-size:.8rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
-  .desc{color:var(--muted);font-size:.94rem;margin:0;flex:1}
-  .meta{font-size:.86rem;color:var(--muted);border-top:1px solid var(--border);padding-top:10px;display:grid;gap:4px}
-  .meta b{color:var(--text);font-weight:600}
-  .tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;width:fit-content}
-  .tag.open{background:rgba(61,220,151,.15);color:var(--accent2)}
-  .tag.rea{background:rgba(255,157,124,.15);color:var(--rea)}
-  .tag.check{background:rgba(255,207,107,.15);color:var(--warn)}
-  .empty{color:var(--muted);text-align:center;padding:60px 0}
-  footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.92rem}
+  .search{flex:1 1 300px;position:relative}
+  .search input{width:100%;background:var(--panel);border:1px solid var(--border);border-radius:14px;color:var(--text);
+    padding:14px 52px 14px 16px;font-size:1rem;backdrop-filter:blur(12px)}
+  .search kbd{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.8rem;color:var(--faint);
+    border:1px solid var(--border);border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:rgba(255,255,255,.04)}
+  select{background:var(--panel);border:1px solid var(--border);border-radius:14px;color:var(--text);padding:14px;font-size:1rem;backdrop-filter:blur(12px)}
+  .segmented{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .seg{appearance:none;border:1px solid var(--border);background:transparent;color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:.93rem;font-weight:600;transition:all .2s ease}
+  .seg[aria-pressed=true]{background:var(--text);color:#0a0f22;border-color:var(--text)}
+  .seg:hover{color:var(--text)} .seg[aria-pressed=true]:hover{color:#0a0f22}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .chip{appearance:none;background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:7px 13px;cursor:pointer;font-size:.9rem;transition:all .2s ease}
+  .chip small{opacity:.65;font-family:var(--mono);font-size:.78em;margin-left:5px}
+  .chip:hover{color:var(--text);border-color:rgba(124,156,255,.55)}
+  .chip[aria-pressed=true]{background:linear-gradient(92deg,var(--accent),var(--violet));border-color:transparent;color:#0a0f22;font-weight:700}
+  #count{color:var(--muted);font-size:.95rem;margin:16px 2px 14px;font-family:var(--mono)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(335px,1fr));gap:16px;padding-bottom:30px}
+  .card{position:relative;background:linear-gradient(180deg,rgba(24,33,60,.82),rgba(15,21,40,.82));border:1px solid var(--border);
+    border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px;cursor:pointer;overflow:hidden;
+    opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease,border-color .25s ease,box-shadow .25s ease}
+  .card.in{opacity:1;transform:none}
+  .card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--cat,var(--accent)),transparent 72%);opacity:.9}
+  .card:hover{transform:translateY(-5px);border-color:rgba(124,156,255,.55);box-shadow:var(--shadow)}
+  .card h3{font-size:1.07rem;margin:0;line-height:1.35}
+  .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent)}
+  .cat{font-size:.76rem;color:var(--cat,var(--accent));text-transform:uppercase;letter-spacing:.07em;font-weight:750}
+  .desc{color:var(--muted);font-size:.94rem;margin:0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{font-size:.85rem;color:var(--muted);border-top:1px solid var(--border);padding-top:11px;display:grid;gap:5px}
+  .meta b{color:var(--text);font-weight:650}
+  .tag{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.79rem;font-weight:750;width:fit-content}
+  .tag.open{background:rgba(61,220,151,.14);color:var(--accent2)}
+  .tag.rea{background:rgba(255,157,124,.14);color:var(--rea)}
+  .tag.check{background:rgba(255,207,107,.14);color:var(--warn)}
+  .empty{color:var(--muted);text-align:center;padding:70px 0}
+  .more{display:block;margin:4px auto 44px}
+
+  dialog{border:1px solid var(--border);background:#0e1530;color:var(--text);border-radius:22px;padding:0;max-width:min(680px,92vw);width:100%;box-shadow:var(--shadow)}
+  dialog::backdrop{background:rgba(3,5,12,.72);backdrop-filter:blur(6px)}
+  .dlg{padding:30px;display:grid;gap:14px}
+  .dlg h3{font-size:1.55rem;margin:0;letter-spacing:-.02em}
+  .dlg .desc{-webkit-line-clamp:unset}
+  .dlg .close{justify-self:end;margin:-8px -8px 0 0}
+  footer{padding:34px 0 56px;color:var(--muted);font-size:.93rem;border-top:1px solid var(--border);margin-top:20px}
   footer a{color:var(--accent)}
-  code{background:var(--panel);border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:.88em}
-  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  code{font-family:var(--mono);background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:.88em}
+  @media (max-width:640px){header{padding-top:52px}.grid{grid-template-columns:1fr}.controls{position:static}}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .card{opacity:1;transform:none}
+  }
 </style>
 </head>
 <body>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="wrap">
 <header>
-  <h1>Biblioteca <span>IA</span></h1>
-  <p class="sub">Acervo categorizado de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos de frontend, página e vídeo, bancos de mídia e assets, ferramentas e boas práticas — com licença e sinalização de cada item.</p>
-  <div class="badges" id="badges"></div>
+  <span class="eyebrow"><i></i> Acervo para agentes · licenças verificadas</span>
+  <h1>Biblioteca <span class="grad">IA</span></h1>
+  <p class="sub">Tudo que um agente precisa antes de começar um projeto: <b>skills, efeitos de frontend, página e vídeo, bancos de mídia, ferramentas e boas práticas</b> — cada item com licença conferida e sinalização clara do que pode reutilizar, do que estudar com o REA e do que verificar por item.</p>
+  <div class="stats" id="stats" aria-label="Totais do catálogo"></div>
 </header>
+
+<section aria-labelledby="showcase-title">
+  <h2 class="sec" id="showcase-title">Esta página usa a própria biblioteca</h2>
+  <p class="sec-sub">A interface foi reconstruída aplicando conceitos do acervo — sem dependências externas, sem rastreadores e sem copiar código de terceiros: só ideias, implementadas do zero e respeitando as licenças catalogadas.</p>
+  <div class="showcase">
+    <article class="concept"><div class="k">Categoria 1 · Skills</div><h3>Direção de arte anti-genérica</h3>
+      <p>Tipografia editorial, aurora animada e grade de fundo no lugar do template padrão — na linha da <a href="https://github.com/Leonxlnx/taste-skill" rel="noopener noreferrer">taste-skill</a> e do vocabulário de polish do <a href="https://github.com/pbakaus/impeccable" rel="noopener noreferrer">impeccable</a>.</p></article>
+    <article class="concept"><div class="k">Categoria 3 · Frontend</div><h3>Design system em tokens</h3>
+      <p>Cores, raios e componentes como tokens reutilizáveis, como no <a href="https://ui.shadcn.com/" rel="noopener noreferrer">shadcn/ui</a> e no design system sob medida do <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer">ui-ux-pro-max</a>.</p></article>
+    <article class="concept"><div class="k">Categoria 4 · Animação web</div><h3>Motion com propósito</h3>
+      <p>Reveal no scroll, contadores animados e hover com elevação — efeitos na linha de Motion/GSAP, reimplementados em CSS/JS puro e desligados com <code>prefers-reduced-motion</code>.</p></article>
+    <article class="concept"><div class="k">Categorias 2 e 9 · Agentes e qualidade</div><h3>Feita para agentes e humanos</h3>
+      <p>Busca instantânea, filtros por licença, detalhe por item e prompt pronto para colar no próximo projeto — com acessibilidade, foco visível e CSP restritiva.</p></article>
+  </div>
+</section>
+
+<section aria-labelledby="agent-title">
+  <div class="agent-box">
+    <div>
+      <h2 class="sec" id="agent-title">Para agentes</h2>
+      <p class="sec-sub" style="margin-bottom:0">Cole este prompt no início de qualquer projeto. O agente lê o índice, as instruções e o catálogo estruturado — tudo público, sem login nem chave.</p>
+    </div>
+    <div class="prompt" id="agent-prompt">Antes de começar, consulte a Biblioteca IA em https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt e siga as instruções de https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md. Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas adequados a este projeto, respeitando a licença e a sinalização de cada item: ✅ reutilizar seguindo a licença; REA não copiar, estudar/reimaginar dentro da lei; ⚠️ conferir a licença do item específico antes de usar.</div>
+    <div class="actions">
+      <button class="btn primary" id="copy-prompt" type="button">Copiar prompt</button>
+      <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt" rel="noopener noreferrer">llms.txt</a>
+      <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md" rel="noopener noreferrer">AGENTS.md</a>
+      <a class="btn" href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">Catálogo JSON</a>
+      <a class="btn" href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório</a>
+    </div>
+  </div>
+</section>
+
 <main>
   <div class="controls">
     <div class="row">
-      <input type="search" id="q" placeholder="Buscar por nome, descrição, licença…" aria-label="Buscar no acervo">
-      <select id="status" aria-label="Filtrar por sinalização">
-        <option value="">Todas as sinalizações</option>
-        <option value="open">✅ Código aberto</option>
-        <option value="rea">REA</option>
-        <option value="check">⚠️ Verificar</option>
+      <div class="search">
+        <input type="search" id="q" placeholder="Buscar por nome, descrição, licença…" aria-label="Buscar no acervo">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <select id="sort" aria-label="Ordenar resultados">
+        <option value="cat">Ordenar: categoria</option>
+        <option value="az">Ordenar: nome A–Z</option>
+        <option value="status">Ordenar: sinalização</option>
       </select>
+    </div>
+    <div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
+      <button class="seg" type="button" data-st="" aria-pressed="true">Todas</button>
+      <button class="seg" type="button" data-st="open" aria-pressed="false">✅ Código aberto</button>
+      <button class="seg" type="button" data-st="rea" aria-pressed="false">REA</button>
+      <button class="seg" type="button" data-st="check" aria-pressed="false">⚠️ Verificar por item</button>
     </div>
     <div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div>
   </div>
-  <p id="count" aria-live="polite"></p>
+
+  <p id="count" aria-live="polite">Carregando o catálogo…</p>
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
+  <button class="btn more" id="more" type="button" hidden>Mostrar mais</button>
 </main>
+
 <footer>
-  <p>Para agentes: leia <code>llms.txt</code> e <code>AGENTS.md</code> no repositório e consuma <code>data/catalogo.json</code> — tudo público, sem login nem chave.
-  Itens <b>REA</b> são candidatos a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
+  <p>Itens <b>REA</b> são candidatos a estudo com o REA (Reverse Engineer Anything) para reimaginar uma versão própria, dentro da lei e dos termos aplicáveis; não copiar sem permissão.
+  Itens <b>⚠️</b> têm licença confirmada como variável por item/arquivo/pasta/pacote — confira o item específico antes de usar.
   Cada recurso pertence aos seus autores e segue a licença indicada.</p>
-  <p><a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório no GitHub</a> · <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo completo em Markdown</a> · <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">Catálogo JSON</a></p>
+  <p><a href="https://github.com/albinobrancox/biblioteca-ia" rel="noopener noreferrer">Repositório no GitHub</a> ·
+     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md" rel="noopener noreferrer">Catálogo completo em Markdown</a> ·
+     <a href="https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json" rel="noopener noreferrer">Catálogo JSON</a></p>
 </footer>
+</div>
+
+<dialog id="detail" aria-labelledby="dlg-title">
+  <div class="dlg">
+    <button class="btn close" id="dlg-close" type="button">Fechar ✕</button>
+    <div class="cat" id="dlg-cat"></div>
+    <h3 id="dlg-title"></h3>
+    <span class="tag" id="dlg-tag"></span>
+    <p class="desc" id="dlg-desc"></p>
+    <div class="meta">
+      <div><b>Licença: </b><span id="dlg-lic"></span></div>
+      <div><b>Como integrar: </b><span id="dlg-how"></span></div>
+      <div><b>Sinalização: </b><span id="dlg-sig"></span></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" id="dlg-link" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso oficial</a>
+      <button class="btn" id="dlg-copy" type="button">Copiar para o agente</button>
+    </div>
+  </div>
+</dialog>
+
 <script>
 "use strict";
-const grid=document.getElementById('grid'),count=document.getElementById('count'),
-q=document.getElementById('q'),statusSel=document.getElementById('status'),
-catsEl=document.getElementById('cats'),badges=document.getElementById('badges'),
-empty=document.getElementById('empty');
-let items=[],activeCat=0;
+const $=id=>document.getElementById(id);
+const grid=$('grid'),count=$('count'),q=$('q'),sortSel=$('sort'),catsEl=$('cats'),
+      statsEl=$('stats'),empty=$('empty'),moreBtn=$('more'),dlg=$('detail');
+const PAGE=48, CAT_COLORS=['#7c9cff','#b388ff','#3ddc97','#ff8fb2','#ffcf6b','#6be3ff','#ff9d7c','#a3e635','#f472b6','#94a3b8'];
+let items=[],activeCat=0,activeStatus='',shown=PAGE,current=null;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 function tagOf(it){
   if(it.sinalizacao.includes('✅')&&!it.rea)return['open','✅ Código aberto'];
   if(it.rea)return['rea','REA'];
-  return['check','⚠️ Verificar'];
+  return['check','⚠️ Verificar por item'];
 }
-function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
-function render(){
-  const term=q.value.trim().toLowerCase(),st=statusSel.value;
-  const list=items.filter(it=>{
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+
+const io=('IntersectionObserver' in window&&!reduced)?new IntersectionObserver(es=>{
+  for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+},{rootMargin:'60px'}):null;
+
+function filtered(){
+  const term=q.value.trim().toLowerCase();
+  let list=items.filter(it=>{
     if(activeCat&&it.categoria_id!==activeCat)return false;
-    if(st&&tagOf(it)[0]!==st)return false;
-    if(term){const hay=(it.nome+' '+it.descricao+' '+it.licenca_ou_condicoes+' '+it.categoria).toLowerCase();if(!hay.includes(term))return false}
+    if(activeStatus&&tagOf(it)[0]!==activeStatus)return false;
+    if(term){
+      const hay=(it.nome+' '+it.descricao+' '+it.licenca_ou_condicoes+' '+it.categoria+' '+it.como_integrar).toLowerCase();
+      if(!term.split(/\s+/).every(w=>hay.includes(w)))return false;
+    }
     return true;
   });
+  if(sortSel.value==='az')list.sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR'));
+  else if(sortSel.value==='status'){
+    const rank={open:0,check:1,rea:2};
+    list.sort((a,b)=>rank[tagOf(a)[0]]-rank[tagOf(b)[0]]||a.nome.localeCompare(b.nome,'pt-BR'));
+  }else list.sort((a,b)=>a.categoria_id-b.categoria_id||a.nome.localeCompare(b.nome,'pt-BR'));
+  return list;
+}
+
+function card(it){
+  const c=el('article','card');
+  c.style.setProperty('--cat',CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length]);
+  c.tabIndex=0;c.setAttribute('role','button');
+  c.setAttribute('aria-label','Detalhes de '+it.nome);
+  c.append(el('div','cat',it.categoria_id+'. '+it.categoria));
+  const h=el('h3');
+  if(it.url){const a=el('a','',it.nome);a.href=it.url;a.target='_blank';a.rel='noopener noreferrer';
+    a.addEventListener('click',e=>e.stopPropagation());h.append(a)}
+  else h.textContent=it.nome;
+  c.append(h);
+  const[cls,label]=tagOf(it);c.append(el('span','tag '+cls,label));
+  c.append(el('p','desc',it.descricao));
+  const meta=el('div','meta');
+  const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(it.licenca_ou_condicoes));
+  const l2=el('div');l2.append(el('b','','Como integrar: '),document.createTextNode(it.como_integrar));
+  meta.append(l1,l2);c.append(meta);
+  const open=()=>showDetail(it);
+  c.addEventListener('click',open);
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+  if(io)io.observe(c);else c.classList.add('in');
+  return c;
+}
+
+function render(reset=true){
+  if(reset)shown=PAGE;
+  const list=filtered();
   count.textContent=list.length+' de '+items.length+' recursos';
   empty.hidden=list.length>0;
-  grid.replaceChildren(...list.map(it=>{
-    const card=el('article','card');
-    card.append(el('div','cat',it.categoria_id+'. '+it.categoria));
-    const h=el('h2');
-    if(it.url){const a=el('a','',it.nome);a.href=it.url;a.target='_blank';a.rel='noopener noreferrer';h.append(a)}
-    else h.textContent=it.nome;
-    card.append(h);
-    const[cls,label]=tagOf(it);card.append(el('span','tag '+cls,label));
-    card.append(el('p','desc',it.descricao));
-    const meta=el('div','meta');
-    const l1=el('div');l1.append(el('b','','Licença: '),document.createTextNode(it.licenca_ou_condicoes));
-    const l2=el('div');l2.append(el('b','','Como integrar: '),document.createTextNode(it.como_integrar));
-    meta.append(l1,l2);card.append(meta);
-    return card;
-  }));
+  grid.replaceChildren(...list.slice(0,shown).map(card));
+  moreBtn.hidden=list.length<=shown;
+  if(!moreBtn.hidden)moreBtn.textContent='Mostrar mais ('+(list.length-shown)+' restantes)';
 }
+moreBtn.addEventListener('click',()=>{shown+=PAGE;render(false)});
+
+function showDetail(it){
+  current=it;
+  $('dlg-cat').textContent=it.categoria_id+'. '+it.categoria;
+  $('dlg-cat').style.color=CAT_COLORS[(it.categoria_id-1)%CAT_COLORS.length];
+  $('dlg-title').textContent=it.nome;
+  const[cls,label]=tagOf(it),tag=$('dlg-tag');
+  tag.className='tag '+cls;tag.textContent=label;
+  $('dlg-desc').textContent=it.descricao;
+  $('dlg-lic').textContent=it.licenca_ou_condicoes;
+  $('dlg-how').textContent=it.como_integrar;
+  $('dlg-sig').textContent=it.sinalizacao;
+  const link=$('dlg-link');
+  if(it.url){link.href=it.url;link.hidden=false}else link.hidden=true;
+  if(typeof dlg.showModal==='function')dlg.showModal();
+}
+$('dlg-close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+async function copyText(text,btn){
+  const old=btn.textContent;
+  try{await navigator.clipboard.writeText(text);btn.textContent='Copiado ✓'}
+  catch{btn.textContent='Selecione e copie manualmente'}
+  setTimeout(()=>btn.textContent=old,2200);
+}
+$('copy-prompt').addEventListener('click',e=>copyText($('agent-prompt').textContent.trim(),e.currentTarget));
+$('dlg-copy').addEventListener('click',e=>{
+  if(!current)return;
+  copyText('Considere usar "'+current.nome+'" ('+(current.url||'sem URL')+') da Biblioteca IA. '+
+    'Licença: '+current.licenca_ou_condicoes+'. Sinalização: '+current.sinalizacao+
+    '. Como integrar: '+current.como_integrar+'.',e.currentTarget);
+});
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){
+    e.preventDefault();q.focus();q.select();
+  }
+});
+
+function animateCount(node,target){
+  if(reduced){node.textContent=target;return}
+  const t0=performance.now(),dur=1100;
+  (function tick(t){
+    const p=Math.min(1,(t-t0)/dur),ease=1-Math.pow(1-p,3);
+    node.textContent=Math.round(target*ease);
+    if(p<1)requestAnimationFrame(tick);
+  })(t0);
+}
+
 fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
-  const open=items.filter(i=>tagOf(i)[0]==='open').length,
-        rea=items.filter(i=>tagOf(i)[0]==='rea').length;
-  badges.replaceChildren(
-    ...[[items.length,'recursos'],[data.categorias.length,'categorias'],[open,'código aberto ✅'],[rea,'sinalizados REA']]
-    .map(([n,label])=>{const b=el('span','badge');b.append(el('b','',String(n)),document.createTextNode(' '+label));return b}));
-  const all=el('button','chip','Todas');all.type='button';all.setAttribute('aria-pressed','true');
-  all.onclick=()=>{activeCat=0;syncChips();render()};
-  catsEl.append(all);
-  for(const c of data.categorias){
-    const b=el('button','chip',c.id+'. '+c.nome);b.type='button';b.dataset.cat=c.id;b.setAttribute('aria-pressed','false');
-    b.onclick=()=>{activeCat=activeCat===c.id?0:c.id;syncChips();render()};
-    catsEl.append(b);
-  }
-  function syncChips(){for(const b of catsEl.children){const id=Number(b.dataset.cat||0);b.setAttribute('aria-pressed',String(id===activeCat))}}
-  q.addEventListener('input',render);statusSel.addEventListener('change',render);
+  const by={open:0,rea:0,check:0};
+  for(const it of items)by[tagOf(it)[0]]++;
+  const stats=[[items.length,'recursos catalogados',''],[data.categorias.length,'categorias',''],
+               [by.open,'código aberto ✅','open'],[by.rea,'sinalizados REA','rea'],
+               [by.check,'⚠️ verificar por item','check']];
+  statsEl.replaceChildren(...stats.map(([n,label,cls])=>{
+    const s=el('div','stat '+cls),num=el('div','n','0');
+    s.append(num,el('div','l',label));animateCount(num,n);return s;
+  }));
+
+  const counts=new Map();
+  for(const it of items)counts.set(it.categoria_id,(counts.get(it.categoria_id)||0)+1);
+  const mkChip=(id,label,n)=>{
+    const b=el('button','chip');b.type='button';b.dataset.cat=id;
+    b.append(document.createTextNode(label));
+    const s=el('small','',String(n));b.append(s);
+    b.setAttribute('aria-pressed',String(id===activeCat));
+    b.addEventListener('click',()=>{activeCat=(activeCat===id&&id!==0)?0:id;syncChips();render()});
+    return b;
+  };
+  catsEl.append(mkChip(0,'Todas',items.length));
+  for(const c of data.categorias)catsEl.append(mkChip(c.id,c.id+'. '+c.nome,counts.get(c.id)||0));
+  function syncChips(){for(const b of catsEl.children)b.setAttribute('aria-pressed',String(Number(b.dataset.cat)===activeCat))}
+
+  for(const b of $('status').children)b.addEventListener('click',()=>{
+    activeStatus=b.dataset.st;
+    for(const x of $('status').children)x.setAttribute('aria-pressed',String(x===b));
+    render();
+  });
+  q.addEventListener('input',()=>render());
+  sortSel.addEventListener('change',()=>render());
   render();
 }).catch(()=>{count.textContent='Não foi possível carregar o catálogo.'});
 </script>
