@@ -6,7 +6,23 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="description" content="Biblioteca de recursos para projetos desenvolvidos por IA e agentes: skills, efeitos, assets, ferramentas e boas práticas categorizados, com licença e sinalização.">
 <meta name="color-scheme" content="light dark">
-<script>(function(){try{var t=localStorage.getItem("biblioteca-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem("biblioteca-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}})();
+/* Sidebar recolhível: desktop esconde/mostra, mobile vira drawer. Escolha salva. */
+(function(){
+  const layout=$('layout'),btn=$('sideToggle'),mobile=matchMedia('(max-width: 900px)');
+  function sync(){const open=mobile.matches?layout.classList.contains('side-open'):!layout.classList.contains('no-side');
+    btn.setAttribute('aria-expanded',String(open));}
+  try{if(localStorage.getItem('biblioteca-filtros')==='fechado'&&!mobile.matches)layout.classList.add('no-side');}catch(e){}
+  btn.addEventListener('click',()=>{
+    if(mobile.matches)layout.classList.toggle('side-open');
+    else{layout.classList.toggle('no-side');
+      try{localStorage.setItem('biblioteca-filtros',layout.classList.contains('no-side')?'fechado':'aberto');}catch(e){}}
+    sync();});
+  $('backdrop').addEventListener('click',()=>{layout.classList.remove('side-open');sync();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){layout.classList.remove('side-open');sync();}});
+  mobile.addEventListener('change',sync);sync();
+})();
+</script>
 <title>Biblioteca IA — recursos para projetos com agentes</title>
 <style>
   /* Design system em tokens (shadcn/ui + Tailwind), componentes (Radix), motion (Motion/GSAP)
@@ -168,6 +184,37 @@
     .grid{grid-template-columns:1fr}.topbar nav{display:none}.controls{top:58px}header{padding-top:44px}}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
     .card{opacity:1;transform:none}}
+
+  /* Sidebar de filtros (padrão shadcn/ui sidebar + Radix): recolhível, drawer no mobile */
+  .layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:26px;align-items:start}
+  .layout.no-side{grid-template-columns:minmax(0,1fr)}
+  .layout.no-side .sidebar{display:none}
+  .sidebar{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow-y:auto;overscroll-behavior:contain;
+    background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 14px;box-shadow:var(--shadow);
+    scrollbar-width:thin}
+  .side-sec{margin-bottom:20px}
+  .side-sec:last-child{margin-bottom:2px}
+  .side-title{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
+    margin:0 8px 9px}
+  .sidebar .segmented{display:flex;flex-direction:column;align-items:stretch;gap:2px;margin:0;background:transparent;border:0;border-radius:0;padding:0}
+  .sidebar .seg{text-align:left;border-radius:10px;padding:8px 11px;font-size:.93rem}
+  .sidebar .seg[aria-pressed=true]{background:var(--surface2);box-shadow:none;color:var(--ink)}
+  .sidebar .chips{flex-direction:column;align-items:stretch;gap:2px;margin:0}
+  .sidebar .chip{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;
+    border:0;background:transparent;border-radius:10px;padding:8px 11px;font-size:.93rem}
+  .sidebar .chip:hover{background:var(--surface2);transform:none}
+  .sidebar .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+  .sidebar .chip small{margin:0}
+  .backdrop{display:none}
+  @media (max-width:900px){
+    .layout{grid-template-columns:minmax(0,1fr)}
+    .sidebar{position:fixed;top:0;left:0;bottom:0;z-index:60;width:min(300px,86vw);max-height:none;border-radius:0;
+      transform:translateX(-105%);transition:transform .25s ease}
+    .layout.side-open .sidebar{display:block;transform:none}
+    .layout.no-side .sidebar{display:block}
+    .backdrop{position:fixed;inset:0;z-index:55;background:rgba(10,10,8,.5)}
+    .layout.side-open .backdrop{display:block}
+  }
 </style>
 </head>
 <body>
@@ -229,6 +276,7 @@
 <main id="acervo">
   <div class="controls">
     <div class="row">
+      <button class="btn" id="sideToggle" type="button" aria-expanded="true" aria-controls="sidebar">Filtros</button>
       <div class="search">
         <input type="search" id="q" placeholder="Buscar por nome, descrição, licença…" aria-label="Buscar no acervo">
         <kbd aria-hidden="true">/</kbd>
@@ -241,27 +289,33 @@
         <option value="status">Ordenar: sinalização</option>
       </select>
     </div>
-    <div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
+  </div>
+  <div class="layout" id="layout">
+    <div class="backdrop" id="backdrop"></div>
+    <aside class="sidebar" id="sidebar" aria-label="Filtros">
+      <div class="side-sec"><p class="side-title">Licença</p><div class="segmented" id="status" role="group" aria-label="Filtrar por sinalização">
       <button class="seg" type="button" data-st="" aria-pressed="true">Todas</button>
       <button class="seg" type="button" data-st="open" aria-pressed="false">Código aberto</button>
       <button class="seg" type="button" data-st="rea" aria-pressed="false">REA</button>
       <button class="seg" type="button" data-st="check" aria-pressed="false">Verificar por item</button>
-    </div>
-    <div class="segmented" id="faixa" role="group" aria-label="Filtrar por faixa de pontuação">
+    </div></div>
+      <div class="side-sec"><p class="side-title">Faixa</p><div class="segmented" id="faixa" role="group" aria-label="Filtrar por faixa de pontuação">
       <button class="seg" type="button" data-fx="" aria-pressed="true">Todas as faixas</button>
       <button class="seg" type="button" data-fx="destaque" aria-pressed="false">Destaque</button>
       <button class="seg" type="button" data-fx="sólido" aria-pressed="false">Sólido</button>
       <button class="seg" type="button" data-fx="nicho" aria-pressed="false">Nicho</button>
       <button class="seg" type="button" data-fx="experimental" aria-pressed="false">Experimental</button>
+    </div></div>
+      <div class="side-sec"><p class="side-title">Categoria</p><div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div></div>
+      <div class="side-sec"><p class="side-title">Tags</p><div class="chips" id="tags" role="group" aria-label="Filtrar por tag"></div></div>
+    </aside>
+    <div class="content">
+      <p id="count" aria-live="polite">Carregando o catálogo…</p>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
+      <div class="sentinel" id="sentinel" aria-live="polite"></div>
     </div>
-    <div class="chips" id="cats" role="group" aria-label="Filtrar por categoria"></div>
-    <div class="chips" id="tags" role="group" aria-label="Filtrar por tag"></div>
   </div>
-
-  <p id="count" aria-live="polite">Carregando o catálogo…</p>
-  <div class="grid" id="grid"></div>
-  <p class="empty" id="empty" hidden>Nenhum item encontrado com esses filtros.</p>
-  <div class="sentinel" id="sentinel" aria-live="polite"></div>
 </main>
 
 <footer>
@@ -440,7 +494,7 @@ function animateCount(node,target){
   })(t0);
 }
 
-fetch('data.json?v=2026-12-30-v3').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+fetch('data.json?v=2026-12-30-6').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
   items=data.itens;
   const by={open:0,rea:0,check:0};
   for(const it of items)by[tagOf(it)[0]]++;
