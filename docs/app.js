@@ -27,7 +27,7 @@
    publicada no deploy, ex.: "https://biblioteca-ia-ia.<subdominio>.workers.dev".
    Vazio = botão "Refinar com IA" avisa que ainda não foi conectado e a
    seleção local segue funcionando. Nenhuma chave mora neste site. */
-const IA_WORKER_URL="";
+const IA_WORKER_URL="https://biblioteca-ia.albinobrancox.workers.dev/";
 /** @template {HTMLElement} T @param {string} id @returns {T} */
 const $=id=>/** @type {T} */(document.getElementById(id));
 const grid=$('grid'),count=$('count'),statsEl=$('stats'),empty=$('empty'),sentinel=$('sentinel'),catsEl=$('cats');
