@@ -258,6 +258,9 @@
   .montar-card .role{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
   .montar-card .motivo{margin:0;color:var(--muted);font-size:var(--text-sm)}
   .montar-play{margin-top:22px}
+  .montar-preview{margin-top:16px;border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px}
+  .montar-preview summary{cursor:pointer;font-weight:650}
+  .montar-preview pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:var(--text-sm);color:var(--muted);margin:12px 0 4px;max-height:420px;overflow:auto}
 </style>
 </head>
 <body>
@@ -291,6 +294,10 @@
       <button class="btn" id="montar-copy" type="button" hidden>Copiar prompt para o agente</button>
     </div>
     <p class="montar-status" id="montar-status" aria-live="polite"></p>
+    <details class="montar-preview" id="montar-preview" hidden>
+      <summary>Ver o prompt gerado</summary>
+      <pre id="montar-preview-texto"></pre>
+    </details>
     <div id="montar-result" aria-live="polite"></div>
   </div>
 </section>

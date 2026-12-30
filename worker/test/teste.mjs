@@ -12,6 +12,13 @@ globalThis.fetch = async () => new Response(JSON.stringify(catalogo), { status: 
 const env = {
   AI: {
     async run(modelo, entrada) {
+      if (entrada.messages[0].content.includes("escrever prompts")) {
+        const ferramentas = JSON.parse(entrada.messages[1].content.split("Ferramentas sugeridas pela plataforma:\n")[1]);
+        return { response: "Objetivo\nCriar um jogo no navegador.\n\nStack e ferramentas\n" +
+          ferramentas.map((f) => "- " + f.nome + " (" + f.url + ") — " + f.papel + ", licenca: " + f.licenca).join("\n") +
+          "\n\nCriterios de aceite e testes\nTestar cada funcionalidade exercitando o comportamento real. " +
+          "Design sem cara de IA, acessibilidade, performance e seguranca sem expor chaves." };
+      }
       const lista = JSON.parse(entrada.messages[1].content.split("Candidatos:\n")[1]);
       const nicho = lista.find((c) => c.faixa === "nicho" || c.faixa === "experimental");
       const selecao = [
@@ -71,5 +78,19 @@ const r5 = await chamarComErro(Object.assign(
 confere("cota esgotada: 429 cota_esgotada", r5.status === 429 && (await r5.json()).erro === "cota_esgotada", "status " + r5.status);
 const r6 = await chamarComErro(new Error("modelo fora do ar"));
 confere("outro erro: 502 generico", r6.status === 502, "status " + r6.status);
+
+// 7. Modo prompt: ids reais validados, inventado fora, prompt com ferramentas.
+const reais = catalogo.itens.slice(0, 3);
+const r7 = await chamar({ modo: "prompt", prompt: "criar um jogo no navegador",
+  ferramentas: [...reais.map((i, ix) => ({ id: i.id, papel: ["Maior nota","Alternativa","Curinga de nicho"][ix], motivo: "mock" })),
+    { id: "item-inventado-xyz", papel: "Maior nota", motivo: "fora" }] });
+const d7 = await r7.json();
+confere("modo prompt: 200", r7.status === 200, "status " + r7.status);
+confere("prompt contem objetivo e ferramentas reais",
+  d7.prompt_melhorado?.includes("jogo no navegador") && reais.every((i) => d7.prompt_melhorado.includes(i.nome)),
+  (d7.prompt_melhorado || "").slice(0, 120).replace(/\n/g, " | "));
+confere("prompt sem id inventado", !(d7.prompt_melhorado || "").includes("item-inventado-xyz"));
+const r8 = await chamar({ modo: "prompt", prompt: "criar um jogo", ferramentas: [{ id: "item-inventado-xyz" }] });
+confere("modo prompt sem ferramenta valida: 400", r8.status === 400, "status " + r8.status);
 
 process.exit(falhas ? 1 : 0);

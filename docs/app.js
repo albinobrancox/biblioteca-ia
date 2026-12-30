@@ -391,17 +391,25 @@ function mostrarSelecao(r){
   $('montar-copy').hidden=montarSelecao.length===0;
   $('montar-ia').hidden=montarSelecao.length===0;
 }
-/** @returns {string} */
+/** Prompt local bem montado (fallback sem IA): mesmo esqueleto do gerado. @returns {string} */
 function promptDaSelecao(){
   const linhas=montarSelecao.map(e=>'- '+e.item.nome+' ('+(e.item.url||'sem URL')+') — '+e.papel.toLowerCase()+
     ', nota '+e.item.score+'/'+e.item.faixa+'. Licença: '+e.item.licenca_ou_condicoes+
-    '. Sinalização: '+e.item.sinalizacao+'. Como integrar: '+e.item.como_integrar+'.');
-  return 'Projeto: '+montarPrompt+'\n\nAntes de começar, consulte a Biblioteca IA '+
-    '(https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt) e siga o AGENTS.md. '+
-    'Ferramentas selecionadas do acervo para este projeto:\n'+linhas.join('\n')+
-    '\n\nRespeite a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; '+
-    'REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item '+
-    'específico antes de usar.';
+    '. Sinalização: '+e.item.sinalizacao+'. Papel no projeto: '+e.motivo+
+    ' Como integrar: '+e.item.como_integrar+'.');
+  return 'Objetivo\n'+montarPrompt+'\n\n'+
+    'Antes de começar, consulte a Biblioteca IA '+
+    '(https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt) e siga o AGENTS.md.\n\n'+
+    'Stack e ferramentas (sugeridas pela plataforma)\n'+linhas.join('\n')+'\n\n'+
+    'Regras\n'+
+    '- Respeite a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; '+
+    'REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.\n'+
+    '- Design com sistema visual próprio, sem cara de IA: nada de degradê roxo, glassmorphism, glow ou template genérico. Pouco texto na tela, ação imediata.\n'+
+    '- Acessibilidade e performance: contraste, foco visível, teclado, alvos de toque, responsivo e rápido.\n'+
+    '- Segurança: nunca exponha chaves, tokens ou senhas no cliente nem em repositório público; segredo só em servidor/variável de ambiente.\n\n'+
+    'Critérios de aceite e testes\n'+
+    '- Implemente em passos pequenos e ordenados.\n'+
+    '- Teste cada funcionalidade exercitando o comportamento real após implementar, não só sintaxe/tipos, e relate a evidência.';
 }
 function montarStatus(/** @type {string} */ t){$('montar-status').textContent=t}
 function limparSelecao(){
@@ -409,6 +417,7 @@ function limparSelecao(){
   $('montar-result').replaceChildren();
   $('montar-copy').hidden=true;
   $('montar-ia').hidden=true;
+  $('montar-preview').hidden=true;
   montarStatus('');
 }
 /** @param {boolean} [explicito] clique no botão/exemplo; ao digitar, sem erro nem roubo de foco */
@@ -433,7 +442,42 @@ $('montar-prompt').addEventListener('input',()=>{
   clearTimeout(montarDeb);
   montarDeb=setTimeout(()=>rodarLocal(false),250);
 });
-$('montar-copy').addEventListener('click',e=>copyText(promptDaSelecao(),/** @type {HTMLElement} */(e.currentTarget)));
+/* Copiar prompt: a IA escreve um prompt completo a partir da ideia +
+   ferramentas sugeridas. Cota/erro/Worker antigo: copia o fallback local. */
+async function copiarPromptGerado(){
+  if(montarPrompt.length<3||!montarSelecao.length)return;
+  const btn=/** @type {HTMLButtonElement} */($('montar-copy'));
+  btn.disabled=true;montarStatus('Gerando prompt com IA…');
+  let texto='',aviso='';
+  try{
+    if(!IA_WORKER_URL)throw new Error('sem worker');
+    const r=await fetch(IA_WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({modo:'prompt',prompt:montarPrompt,
+        ferramentas:montarSelecao.map(e=>({id:e.item.id,papel:e.papel,motivo:e.motivo}))})});
+    if(!r.ok){
+      const erro=await r.json().catch(()=>null);
+      if(r.status===429&&erro&&erro.erro==='cota_esgotada')
+        aviso='Cota de IA de hoje acabou — volta às 21h. Utilize seleção local.';
+      throw new Error(String(r.status));
+    }
+    const dados=/** @type {{prompt_melhorado?:string}} */(await r.json());
+    if(!dados.prompt_melhorado||dados.prompt_melhorado.length<200)throw new Error('vazio');
+    texto=dados.prompt_melhorado;
+  }catch{
+    texto=promptDaSelecao();
+    if(!aviso)aviso='IA indisponível agora — prompt local copiado.';
+  }
+  $('montar-preview-texto').textContent=texto;
+  $('montar-preview').hidden=false;
+  try{
+    await navigator.clipboard.writeText(texto);
+    montarStatus(aviso||'Prompt gerado e copiado. Cole no seu agente.');
+  }catch{
+    /** @type {HTMLDetailsElement} */($('montar-preview')).open=true;
+    montarStatus((aviso?aviso+' ':'')+'Copiar automático falhou — copie da prévia abaixo.');
+  }finally{btn.disabled=false;}
+}
+$('montar-copy').addEventListener('click',copiarPromptGerado);
 /* Refinar com IA: chama o Worker (a chave/conta fica lá, nunca aqui).
    Sem Worker configurado ou com erro, a seleção local permanece. */
 async function refinarComIA(){
