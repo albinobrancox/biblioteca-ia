@@ -87,8 +87,10 @@ const buscaCasou=new Map();
 function relevancia(it,tokens){
   const nome=norm(it.nome),desc=norm(it.descricao),cat=norm(it.categoria),
     resto=norm(it.licenca_ou_condicoes+' '+it.como_integrar+' '+(it.autor||'')),
-    tags=(it.tags||[]).map(norm);
-  /* Fronteira de palavra: "auth" não casa "author". */
+    tags=(it.tags||[]).map(norm),idNome=nome+' '+norm(it.id)+' '+norm(it.autor||'');
+  /* Fronteira de palavra nos textos: "auth" não casa "author".
+     No nome/id/autor e nas tags, vale pedaço da palavra: digitar
+     "hyper" acha HyperFrames, "pixi" acha PixiJS. */
   const contem=(/** @type {string} */ texto,/** @type {string} */ exp)=>
     new RegExp('(^|[^a-z0-9])'+exp.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(s)?([^a-z0-9]|$)').test(texto);
   let total=0;
@@ -96,10 +98,15 @@ function relevancia(it,tokens){
   const casou=[];
   for(const tok of tokens){
     let melhor=0;
-    for(const exp of [tok,...(SINONIMOS[tok]||[])]){
+    /* Sinônimo também por começo da palavra: "jog" expande como "jogo". */
+    const sinonimos=new Set(SINONIMOS[tok]||[]);
+    if(tok.length>=3)for(const chave of Object.keys(SINONIMOS))
+      if(chave.startsWith(tok))for(const s of SINONIMOS[chave])sinonimos.add(s);
+    for(const exp of [tok,...sinonimos]){
       const peso=exp===tok?1:0.65;
       if(contem(nome,exp))melhor=Math.max(melhor,8*peso);
-      if(tags.includes(exp)){melhor=Math.max(melhor,6*peso);
+      else if(exp.length>=2&&idNome.includes(exp))melhor=Math.max(melhor,7*peso);
+      if(tags.includes(exp)||(exp.length>=3&&tags.some(t=>t.startsWith(exp)))){melhor=Math.max(melhor,6*peso);
         if(exp!==tok&&!casou.includes(exp))casou.push(exp);}
       if(contem(cat,exp))melhor=Math.max(melhor,4*peso);
       if(contem(desc,exp))melhor=Math.max(melhor,3*peso);
