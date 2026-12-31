@@ -1,6 +1,6 @@
 {
  "tag": "curadoria",
- "total": 35,
+ "total": 36,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -110,6 +110,28 @@
     "skills"
    ],
    "autor": "f"
+  },
+  {
+   "id": "sickn33-agentic-awesome-skills",
+   "nome": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+   "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "sickn33"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",

@@ -829,6 +829,39 @@
    ],
    "autor": "cgbookcase.com",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "cleveland-museum-of-art-open-access",
+   "nome": "Cleveland Museum of Art Open Access",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu)",
+   "como_integrar": "API REST sem chave filtrando cc0/share_license_status=CC0, ou dataset completo no GitHub",
+   "sinalizacao": "⚠️ CC0 por item designado — filtrar antes de usar",
+   "rea": false,
+   "estrelas": 107,
+   "forks": 12,
+   "ultimo_push": "2026-12-14T17:21:38Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 55,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 17.3,
+    "forks": 3.6,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "dados",
+    "imagem"
+   ],
+   "autor": "ClevelandMuseumArt",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

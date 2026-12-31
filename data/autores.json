@@ -35,6 +35,12 @@
    "chromedevtools-chrome-devtools-mcp"
   ]
  },
+ "ClevelandMuseumArt": {
+  "count": 1,
+  "ids": [
+   "cleveland-museum-of-art-open-access"
+  ]
+ },
  "Comfy-Org": {
   "count": 1,
   "ids": [
@@ -87,6 +93,12 @@
   "count": 1,
   "ids": [
    "graphify-labs-graphify"
+  ]
+ },
+ "Jakubantalik": {
+  "count": 1,
+  "ids": [
+   "jakubantalik-transitions-dev"
   ]
  },
  "K-Dense-AI": {
@@ -162,6 +174,12 @@
    "gfpgan"
   ]
  },
+ "TencentCloud": {
+  "count": 1,
+  "ids": [
+   "tencentcloud-cubesandbox"
+  ]
+ },
  "Tongyi-MAI": {
   "count": 1,
   "ids": [
@@ -184,6 +202,12 @@
   "count": 1,
   "ids": [
    "vanilagy-mediabunny"
+  ]
+ },
+ "VelornLabs": {
+  "count": 1,
+  "ids": [
+   "velornlabs-velorn"
   ]
  },
  "VoltAgent": {
@@ -395,6 +419,18 @@
   "count": 1,
   "ids": [
    "chakra-ui"
+  ]
+ },
+ "chenglou": {
+  "count": 1,
+  "ids": [
+   "chenglou-pretext"
+  ]
+ },
+ "cloudflare": {
+  "count": 1,
+  "ids": [
+   "cloudflare-security-audit-skill"
   ]
  },
  "codepen.io": {
@@ -616,6 +652,12 @@
    "google-adk"
   ]
  },
+ "googleanalytics": {
+  "count": 1,
+  "ids": [
+   "googleanalytics-google-analytics-mcp"
+  ]
+ },
  "gsap.com": {
   "count": 2,
   "ids": [
@@ -654,10 +696,11 @@
   ]
  },
  "huggingface": {
-  "count": 2,
+  "count": 3,
   "ids": [
    "smolagents",
-   "hugging-face-diffusers"
+   "hugging-face-diffusers",
+   "huggingface-diffusers-js"
   ]
  },
  "huggingface.co": {
@@ -874,6 +917,12 @@
   "count": 1,
   "ids": [
    "motion-canvas"
+  ]
+ },
+ "mswjs": {
+  "count": 1,
+  "ids": [
+   "mswjs-msw-mock-service-worker"
   ]
  },
  "mui.com": {
@@ -1225,6 +1274,12 @@
    "smithsonian-open-access"
   ]
  },
+ "sickn33": {
+  "count": 1,
+  "ids": [
+   "sickn33-agentic-awesome-skills"
+  ]
+ },
  "simpleicons.org": {
   "count": 1,
   "ids": [
@@ -1315,6 +1370,12 @@
   "count": 1,
   "ids": [
    "testing-library"
+  ]
+ },
+ "thedotmack": {
+  "count": 1,
+  "ids": [
+   "thedotmack-claude-mem"
   ]
  },
  "thesysdev": {
@@ -1448,6 +1509,12 @@
   "count": 1,
   "ids": [
    "real-esrgan"
+  ]
+ },
+ "xyflow": {
+  "count": 1,
+  "ids": [
+   "xyflow-react-flow-svelte-flow-vue-flow"
   ]
  },
  "zai-org": {

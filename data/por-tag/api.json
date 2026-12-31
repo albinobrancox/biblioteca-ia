@@ -1,6 +1,6 @@
 {
  "tag": "api",
- "total": 42,
+ "total": 45,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -245,6 +245,28 @@
    "autor": "upstash"
   },
   {
+   "id": "mswjs-msw-mock-service-worker",
+   "nome": "mswjs/msw (Mock Service Worker)",
+   "url": "https://github.com/mswjs/msw",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Mock de APIs (REST, GraphQL, SSE, WebSocket) na camada de rede: mesmos handlers p/ testes, Storybook e dev local — agente testa erro/latência/vazio antes de o backend existir",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i -D msw; setupServer no Node (Vitest) e setupWorker no navegador; v3 é ESM-only (Node ≥ 22.12)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "mswjs"
+  },
+  {
    "id": "ossf-scorecard",
    "nome": "ossf/scorecard",
    "url": "https://github.com/ossf/scorecard",
@@ -287,6 +309,30 @@
     "imagem"
    ],
    "autor": "baidu"
+  },
+  {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics"
   },
   {
    "id": "chakra-ui-ark",
@@ -727,6 +773,27 @@
     "dados"
    ],
    "autor": "kaggle.com"
+  },
+  {
+   "id": "cleveland-museum-of-art-open-access",
+   "nome": "Cleveland Museum of Art Open Access",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu)",
+   "como_integrar": "API REST sem chave filtrando cc0/share_license_status=CC0, ou dataset completo no GitHub",
+   "sinalizacao": "⚠️ CC0 por item designado — filtrar antes de usar",
+   "rea": false,
+   "score": 55,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "imagem"
+   ],
+   "autor": "ClevelandMuseumArt"
   },
   {
    "id": "lottiefiles",

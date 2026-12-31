@@ -1,6 +1,6 @@
 {
  "tag": "skills",
- "total": 47,
+ "total": 51,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -244,6 +244,48 @@
     "skills"
    ],
    "autor": "f"
+  },
+  {
+   "id": "cloudflare-security-audit-skill",
+   "nome": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill oficial da Cloudflare p/ auditoria de segurança multifase por agente de código, com achados verificados de forma independente e legíveis por máquina (evidência reproduzível)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar a skill no agente (exige subagentes, Node.js 18+ e git); revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "cloudflare"
+  },
+  {
+   "id": "sickn33-agentic-awesome-skills",
+   "nome": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+   "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "sickn33"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -721,6 +763,30 @@
    "autor": "trailofbits"
   },
   {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics"
+  },
+  {
    "id": "agent-skills-agentskills-io",
    "nome": "Agent Skills (agentskills.io)",
    "url": "https://agentskills.io/",
@@ -872,6 +938,29 @@
     "skills"
    ],
    "autor": "Mcp-Brasil"
+  },
+  {
+   "id": "jakubantalik-transitions-dev",
+   "nome": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "66 transições de UI prontas (CSS/React, com guarda prefers-reduced-motion) + skill de agente e CLI p/ auditar/polir a animação do projeto — microinteração sem runtime de animação",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Transições/skills livres p/ projetos pessoais e comerciais ilimitados, proibido redistribuir a coleção como kit concorrente; parte Pro paga; tooling MIT; design/logo do site fora das licenças",
+   "como_integrar": "Copiar snippet CSS ou npx skills add Jakubantalik/transitions.dev; revisar a skill antes de usar",
+   "sinalizacao": "⚠️ Livre p/ usar em projetos, sem redistribuir a coleção; parte Pro paga",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "Jakubantalik"
   },
   {
    "id": "agents-md",

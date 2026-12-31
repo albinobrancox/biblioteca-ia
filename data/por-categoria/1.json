@@ -1268,6 +1268,108 @@
    ],
    "autor": "mvanhorn",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "sickn33-agentic-awesome-skills",
+   "nome": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+   "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+   "rea": false,
+   "estrelas": 56106,
+   "forks": 8052,
+   "ultimo_push": "2026-12-31T13:34:51Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 93,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.3,
+    "forks": 12.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "sickn33",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "cloudflare-security-audit-skill",
+   "nome": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill oficial da Cloudflare p/ auditoria de segurança multifase por agente de código, com achados verificados de forma independente e legíveis por máquina (evidência reproduzível)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar a skill no agente (exige subagentes, Node.js 18+ e git); revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 91483,
+   "forks": 6338,
+   "ultimo_push": "2026-12-31T13:26:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 94,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.1,
+    "forks": 12.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "cloudflare",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 4076,
+   "forks": 840,
+   "ultimo_push": "2026-12-31T12:17:57Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.7,
+    "forks": 9.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

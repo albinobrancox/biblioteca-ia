@@ -1,6 +1,6 @@
 {
  "tag": "video",
- "total": 33,
+ "total": 35,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -537,6 +537,29 @@
    "autor": "remocn.dev"
   },
   {
+   "id": "velornlabs-velorn",
+   "nome": "VelornLabs/velorn",
+   "url": "https://github.com/VelornLabs/velorn",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios",
+   "como_integrar": "Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação)",
+   "sinalizacao": "✅ Código aberto — GPL-3.0",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "login",
+    "mcp",
+    "video"
+   ],
+   "autor": "VelornLabs"
+  },
+  {
    "id": "vostoklabs-ui-catalogue",
    "nome": "vostoklabs/ui-catalogue",
    "url": "https://github.com/vostoklabs/ui-catalogue",
@@ -558,6 +581,28 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "huggingface-diffusers-js",
+   "nome": "huggingface/diffusers.js",
+   "url": "https://github.com/huggingface/diffusers.js",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelos de difusão (imagem, edição, upscale, vídeo, música, imagem→3D) rodando localmente no navegador via WebGPU, sem servidor nem chave; checkpoints reais do Hub (safetensors/GGUF)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Biblioteca Apache-2.0 (decodificadores GGUF MIT); cada modelo/adapter tem licença própria — há de Apache/MIT a não comercial/gated",
+   "como_integrar": "npm install --save-exact @huggingface/diffusers@preview (preview: fixar versão); exige HTTPS/localhost + WebGPU; escolher checkpoint pela licença",
+   "sinalizacao": "⚠️ Biblioteca Apache-2.0; conferir a licença de cada modelo",
+   "rea": false,
+   "score": 61,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "huggingface"
   },
   {
    "id": "lottiefiles",

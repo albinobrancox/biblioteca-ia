@@ -1,6 +1,6 @@
 {
  "tag": "design-system",
- "total": 25,
+ "total": 26,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -92,6 +92,30 @@
     "react"
    ],
    "autor": "meta"
+  },
+  {
+   "id": "xyflow-react-flow-svelte-flow-vue-flow",
+   "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
+   "url": "https://github.com/xyflow/xyflow",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal)",
+   "como_integrar": "npm install @xyflow/react (ou @xyflow/svelte/@xyflow/vue) + CSS do pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "xyflow"
   },
   {
    "id": "copilotkit-copilotkit",

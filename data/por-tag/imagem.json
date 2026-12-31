@@ -1,6 +1,6 @@
 {
  "tag": "imagem",
- "total": 25,
+ "total": 28,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -299,6 +299,30 @@
    "autor": "baidu"
   },
   {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics"
+  },
+  {
    "id": "smithsonian-open-access",
    "nome": "Smithsonian Open Access",
    "url": "https://www.si.edu/openaccess/faq",
@@ -363,6 +387,49 @@
     "imagem"
    ],
    "autor": null
+  },
+  {
+   "id": "huggingface-diffusers-js",
+   "nome": "huggingface/diffusers.js",
+   "url": "https://github.com/huggingface/diffusers.js",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelos de difusão (imagem, edição, upscale, vídeo, música, imagem→3D) rodando localmente no navegador via WebGPU, sem servidor nem chave; checkpoints reais do Hub (safetensors/GGUF)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Biblioteca Apache-2.0 (decodificadores GGUF MIT); cada modelo/adapter tem licença própria — há de Apache/MIT a não comercial/gated",
+   "como_integrar": "npm install --save-exact @huggingface/diffusers@preview (preview: fixar versão); exige HTTPS/localhost + WebGPU; escolher checkpoint pela licença",
+   "sinalizacao": "⚠️ Biblioteca Apache-2.0; conferir a licença de cada modelo",
+   "rea": false,
+   "score": 61,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "huggingface"
+  },
+  {
+   "id": "cleveland-museum-of-art-open-access",
+   "nome": "Cleveland Museum of Art Open Access",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu)",
+   "como_integrar": "API REST sem chave filtrando cc0/share_license_status=CC0, ou dataset completo no GitHub",
+   "sinalizacao": "⚠️ CC0 por item designado — filtrar antes de usar",
+   "rea": false,
+   "score": 55,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "imagem"
+   ],
+   "autor": "ClevelandMuseumArt"
   },
   {
    "id": "unsplash",

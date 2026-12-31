@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 265,
+  "total": 277,
   "categorias": [
     {
       "id": 1,
@@ -1322,6 +1322,108 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "sickn33-agentic-awesome-skills",
+      "nome": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+      "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+      "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+      "rea": false,
+      "estrelas": 56106,
+      "forks": 8052,
+      "ultimo_push": "2026-12-31T13:34:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 93,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.3,
+        "forks": 12.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "curadoria",
+        "mcp",
+        "skills"
+      ],
+      "autor": "sickn33",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "cloudflare-security-audit-skill",
+      "nome": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skill oficial da Cloudflare p/ auditoria de segurança multifase por agente de código, com achados verificados de forma independente e legíveis por máquina (evidência reproduzível)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Instalar a skill no agente (exige subagentes, Node.js 18+ e git); revisar antes de usar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 91483,
+      "forks": 6338,
+      "ultimo_push": "2026-12-31T13:26:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.1,
+        "forks": 12.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "cloudflare",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "googleanalytics-google-analytics-mcp",
+      "nome": "googleanalytics/google-analytics-mcp",
+      "url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+      "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 4076,
+      "forks": 840,
+      "ultimo_push": "2026-12-31T12:17:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.7,
+        "forks": 9.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "imagem",
+        "mcp",
+        "skills"
+      ],
+      "autor": "googleanalytics",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "langgraph",
       "nome": "LangGraph",
       "url": "https://github.com/langchain-ai/langgraph",
@@ -2403,6 +2505,70 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "thedotmack-claude-mem",
+      "nome": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Memória persistente entre sessões p/ agentes: captura o que o agente fez, comprime com IA e injeta contexto relevante nas sessões futuras; multi-agente via plugin/hooks",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npx claude-mem install ou plugin do agente; revisar hooks/permissões antes de usar (memória guarda dados do trabalho)",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 124749,
+      "forks": 11075,
+      "ultimo_push": "2026-12-31T13:30:07Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.3,
+        "forks": 12.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "dados"
+      ],
+      "autor": "thedotmack",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "tencentcloud-cubesandbox",
+      "nome": "TencentCloud/CubeSandbox",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Sandbox elástico p/ agentes em microVMs (RustVMM/KVM, kernel dedicado), cold start <60 ms em benchmark bare-metal, workspaces persistentes, snapshots/clonagem/rollback",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0, exceto componentes de terceiros listados no LICENSE (licenças próprias)",
+      "como_integrar": "Self-hosted em cluster próprio, console web e templates prontos; SDKs compatíveis documentados",
+      "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ componentes de terceiros com licenças próprias",
+      "rea": false,
+      "estrelas": 13794,
+      "forks": 1298,
+      "ultimo_push": "2026-12-31T12:34:23Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.1,
+        "forks": 9.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "documentacao"
+      ],
+      "autor": "TencentCloud",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -3296,6 +3462,73 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "xyflow-react-flow-svelte-flow-vue-flow",
+      "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
+      "url": "https://github.com/xyflow/xyflow",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal)",
+      "como_integrar": "npm install @xyflow/react (ou @xyflow/svelte/@xyflow/vue) + CSS do pacote",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 39560,
+      "forks": 2652,
+      "ultimo_push": "2026-12-31T10:13:30Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 10.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "css",
+        "design-system",
+        "react",
+        "svelte",
+        "vue"
+      ],
+      "autor": "xyflow",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "chenglou-pretext",
+      "nome": "chenglou/pretext",
+      "url": "https://github.com/chenglou/pretext",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Medição e layout de texto multilinha em JS/TS puro, sem tocar o DOM: tipografia cinética, virtualização, masonry e shrink-wrap de bolhas de chat em Canvas/SVG; verificação de overflow em tempo de desenvolvimento",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no núcleo, com avisos BSD (Chromium/WebKit) e Unicode/ICU de código portado no mesmo LICENSE — manter os avisos",
+      "como_integrar": "npm install @chenglou/pretext; prepare() uma vez + layout() barato no resize",
+      "sinalizacao": "✅ Código aberto — MIT + BSD/Unicode (manter avisos)",
+      "rea": false,
+      "estrelas": 51258,
+      "forks": 2750,
+      "ultimo_push": "2026-12-31T13:04:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 91,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.0,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "fontes"
+      ],
+      "autor": "chenglou",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "motion",
       "nome": "Motion",
       "url": "https://motion.dev/",
@@ -4123,6 +4356,41 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "jakubantalik-transitions-dev",
+      "nome": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "66 transições de UI prontas (CSS/React, com guarda prefers-reduced-motion) + skill de agente e CLI p/ auditar/polir a animação do projeto — microinteração sem runtime de animação",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Transições/skills livres p/ projetos pessoais e comerciais ilimitados, proibido redistribuir a coleção como kit concorrente; parte Pro paga; tooling MIT; design/logo do site fora das licenças",
+      "como_integrar": "Copiar snippet CSS ou npx skills add Jakubantalik/transitions.dev; revisar a skill antes de usar",
+      "sinalizacao": "⚠️ Livre p/ usar em projetos, sem redistribuir a coleção; parte Pro paga",
+      "rea": false,
+      "estrelas": 8720,
+      "forks": 406,
+      "ultimo_push": "2026-12-31T12:41:03Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 73,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.5,
+        "forks": 8.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "css",
+        "react",
+        "skills"
+      ],
+      "autor": "Jakubantalik",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -4810,6 +5078,41 @@
         "video"
       ],
       "autor": "0xsline",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "velornlabs-velorn",
+      "nome": "VelornLabs/velorn",
+      "url": "https://github.com/VelornLabs/velorn",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios",
+      "como_integrar": "Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação)",
+      "sinalizacao": "✅ Código aberto — GPL-3.0",
+      "rea": false,
+      "estrelas": 570,
+      "forks": 77,
+      "ultimo_push": "2026-12-28T03:54:43Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 66,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 23.4,
+        "forks": 6.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "login",
+        "mcp",
+        "video"
+      ],
+      "autor": "VelornLabs",
       "verificado_em": "2026-12-31"
     },
     {
@@ -5638,6 +5941,39 @@
         "imagem"
       ],
       "autor": "cgbookcase.com",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "cleveland-museum-of-art-open-access",
+      "nome": "Cleveland Museum of Art Open Access",
+      "url": "https://github.com/ClevelandMuseumArt/openaccess",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu)",
+      "como_integrar": "API REST sem chave filtrando cc0/share_license_status=CC0, ou dataset completo no GitHub",
+      "sinalizacao": "⚠️ CC0 por item designado — filtrar antes de usar",
+      "rea": false,
+      "estrelas": 107,
+      "forks": 12,
+      "ultimo_push": "2026-12-14T17:21:38Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 55,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 17.3,
+        "forks": 3.6,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "dados",
+        "imagem"
+      ],
+      "autor": "ClevelandMuseumArt",
       "verificado_em": "2026-12-31"
     },
     {
@@ -6472,6 +6808,40 @@
         "imagem"
       ],
       "autor": "microsoft",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "huggingface-diffusers-js",
+      "nome": "huggingface/diffusers.js",
+      "url": "https://github.com/huggingface/diffusers.js",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelos de difusão (imagem, edição, upscale, vídeo, música, imagem→3D) rodando localmente no navegador via WebGPU, sem servidor nem chave; checkpoints reais do Hub (safetensors/GGUF)",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Biblioteca Apache-2.0 (decodificadores GGUF MIT); cada modelo/adapter tem licença própria — há de Apache/MIT a não comercial/gated",
+      "como_integrar": "npm install --save-exact @huggingface/diffusers@preview (preview: fixar versão); exige HTTPS/localhost + WebGPU; escolher checkpoint pela licença",
+      "sinalizacao": "⚠️ Biblioteca Apache-2.0; conferir a licença de cada modelo",
+      "rea": false,
+      "estrelas": 355,
+      "forks": 40,
+      "ultimo_push": "2026-12-30T22:13:34Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 61,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 21.7,
+        "forks": 5.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "audio",
+        "ia-generativa",
+        "imagem",
+        "video"
+      ],
+      "autor": "huggingface",
       "verificado_em": "2026-12-31"
     },
     {
@@ -7936,6 +8306,40 @@
         "qualidade"
       ],
       "autor": "openhackai",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "mswjs-msw-mock-service-worker",
+      "nome": "mswjs/msw (Mock Service Worker)",
+      "url": "https://github.com/mswjs/msw",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Mock de APIs (REST, GraphQL, SSE, WebSocket) na camada de rede: mesmos handlers p/ testes, Storybook e dev local — agente testa erro/latência/vazio antes de o backend existir",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i -D msw; setupServer no Node (Vitest) e setupWorker no navegador; v3 é ESM-only (Node ≥ 22.12)",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 18411,
+      "forks": 668,
+      "ultimo_push": "2026-12-31T09:25:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.2,
+        "forks": 9.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "qualidade",
+        "testes"
+      ],
+      "autor": "mswjs",
       "verificado_em": "2026-12-31"
     },
     {

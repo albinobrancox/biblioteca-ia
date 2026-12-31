@@ -1,6 +1,6 @@
 {
  "tag": "react",
- "total": 20,
+ "total": 22,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -68,6 +68,30 @@
     "react"
    ],
    "autor": "meta"
+  },
+  {
+   "id": "xyflow-react-flow-svelte-flow-vue-flow",
+   "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
+   "url": "https://github.com/xyflow/xyflow",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal)",
+   "como_integrar": "npm install @xyflow/react (ou @xyflow/svelte/@xyflow/vue) + CSS do pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "xyflow"
   },
   {
    "id": "paper-shaders",
@@ -287,6 +311,29 @@
     "vue"
    ],
    "autor": "iconify"
+  },
+  {
+   "id": "jakubantalik-transitions-dev",
+   "nome": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "66 transições de UI prontas (CSS/React, com guarda prefers-reduced-motion) + skill de agente e CLI p/ auditar/polir a animação do projeto — microinteração sem runtime de animação",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Transições/skills livres p/ projetos pessoais e comerciais ilimitados, proibido redistribuir a coleção como kit concorrente; parte Pro paga; tooling MIT; design/logo do site fora das licenças",
+   "como_integrar": "Copiar snippet CSS ou npx skills add Jakubantalik/transitions.dev; revisar a skill antes de usar",
+   "sinalizacao": "⚠️ Livre p/ usar em projetos, sem redistribuir a coleção; parte Pro paga",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "Jakubantalik"
   },
   {
    "id": "davidhdev-canvas-ui",

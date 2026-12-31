@@ -894,6 +894,73 @@
    ],
    "autor": "penpot",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "xyflow-react-flow-svelte-flow-vue-flow",
+   "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
+   "url": "https://github.com/xyflow/xyflow",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal)",
+   "como_integrar": "npm install @xyflow/react (ou @xyflow/svelte/@xyflow/vue) + CSS do pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 39560,
+   "forks": 2652,
+   "ultimo_push": "2026-12-31T10:13:30Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.0,
+    "forks": 10.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "xyflow",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "chenglou-pretext",
+   "nome": "chenglou/pretext",
+   "url": "https://github.com/chenglou/pretext",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Medição e layout de texto multilinha em JS/TS puro, sem tocar o DOM: tipografia cinética, virtualização, masonry e shrink-wrap de bolhas de chat em Canvas/SVG; verificação de overflow em tempo de desenvolvimento",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no núcleo, com avisos BSD (Chromium/WebKit) e Unicode/ICU de código portado no mesmo LICENSE — manter os avisos",
+   "como_integrar": "npm install @chenglou/pretext; prepare() uma vez + layout() barato no resize",
+   "sinalizacao": "✅ Código aberto — MIT + BSD/Unicode (manter avisos)",
+   "rea": false,
+   "estrelas": 51258,
+   "forks": 2750,
+   "ultimo_push": "2026-12-31T13:04:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 91,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.0,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "fontes"
+   ],
+   "autor": "chenglou",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

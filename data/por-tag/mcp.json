@@ -1,6 +1,6 @@
 {
  "tag": "mcp",
- "total": 36,
+ "total": 39,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -45,6 +45,28 @@
     "mcp"
    ],
    "autor": "unclecode"
+  },
+  {
+   "id": "sickn33-agentic-awesome-skills",
+   "nome": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+   "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "sickn33"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -572,6 +594,30 @@
    "autor": "ossf"
   },
   {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics"
+  },
+  {
    "id": "mksglu-context-mode",
    "nome": "mksglu/context-mode",
    "url": "https://github.com/mksglu/context-mode",
@@ -742,6 +788,29 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io"
+  },
+  {
+   "id": "velornlabs-velorn",
+   "nome": "VelornLabs/velorn",
+   "url": "https://github.com/VelornLabs/velorn",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios",
+   "como_integrar": "Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação)",
+   "sinalizacao": "✅ Código aberto — GPL-3.0",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "login",
+    "mcp",
+    "video"
+   ],
+   "autor": "VelornLabs"
   },
   {
    "id": "uxcentury-open-bone",

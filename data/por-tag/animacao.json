@@ -1,6 +1,6 @@
 {
  "tag": "animacao",
- "total": 54,
+ "total": 56,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -715,6 +715,29 @@
    "autor": "magicui.design"
   },
   {
+   "id": "jakubantalik-transitions-dev",
+   "nome": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "66 transições de UI prontas (CSS/React, com guarda prefers-reduced-motion) + skill de agente e CLI p/ auditar/polir a animação do projeto — microinteração sem runtime de animação",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Transições/skills livres p/ projetos pessoais e comerciais ilimitados, proibido redistribuir a coleção como kit concorrente; parte Pro paga; tooling MIT; design/logo do site fora das licenças",
+   "como_integrar": "Copiar snippet CSS ou npx skills add Jakubantalik/transitions.dev; revisar a skill antes de usar",
+   "sinalizacao": "⚠️ Livre p/ usar em projetos, sem redistribuir a coleção; parte Pro paga",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "Jakubantalik"
+  },
+  {
    "id": "davidhdev-canvas-ui",
    "nome": "DavidHDev/canvas-ui",
    "url": "https://github.com/DavidHDev/canvas-ui",
@@ -820,6 +843,29 @@
     "video"
    ],
    "autor": "remocn.dev"
+  },
+  {
+   "id": "velornlabs-velorn",
+   "nome": "VelornLabs/velorn",
+   "url": "https://github.com/VelornLabs/velorn",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios",
+   "como_integrar": "Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação)",
+   "sinalizacao": "✅ Código aberto — GPL-3.0",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "login",
+    "mcp",
+    "video"
+   ],
+   "autor": "VelornLabs"
   },
   {
    "id": "codrops",

@@ -2,11 +2,11 @@
 
 > **Etapa:** pesquisar, listar, categorizar e verificar licenças. Nada foi baixado, copiado, clonado ou integrado.
 > **Data:** 2026-12-30 · **Idioma:** pt-BR · Pesquisa na internet priorizando repositórios e sites oficiais. Em 2026-12-30, os 41 itens que estavam como ⚠️/verificar foram conferidos um a um na fonte oficial (arquivo `LICENSE` ou página oficial de licenças/termos): os confirmados abertos viraram ✅, um restritivo (Lygia) virou REA e os de licença por item/pasta/pacote seguem ⚠️ com a regra confirmada. Mesmo assim, antes de integrar, reconfirmar a licença da versão exata.
-> **Sinalização (265 itens):** ✅ código aberto confirmado, com licença (183) · **REA** item não aberto/restritivo, candidato a estudo com o [REA — Reverse Engineer Anything](https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria, sempre dentro da lei e dos termos aplicáveis; não copiar código, assets ou conteúdo protegido sem permissão (53) · ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial — conferir o item específico antes de usar (29).
+> **Sinalização (277 itens):** ✅ código aberto confirmado, com licença (192) · **REA** item não aberto/restritivo, candidato a estudo com o [REA — Reverse Engineer Anything](https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria, sempre dentro da lei e dos termos aplicáveis; não copiar código, assets ou conteúdo protegido sem permissão (53) · ⚠️ licença confirmada como variável por item/arquivo/pasta/pacote ou parcial — conferir o item específico antes de usar (32).
 
 ## Resumo
 
-Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados) em 10 categorias (skills/MCP, infraestrutura de agentes, frontend, animação web, vídeo/motion, mídia/assets, IA generativa, dados/APIs, qualidade, curadorias). O padrão mais útil para agentes em 2026 é: **Agent Skills (`SKILL.md`) + `AGENTS.md` + MCP + `llms.txt`/Context7** para contexto; **shadcn/ui + registries compatíveis (Magic UI, React Bits) + Motion/GSAP/Three.js** para frontend com efeito; **HyperFrames/Motion Canvas/Revideo (abertos) vs. Remotion (source-available)** para vídeo programático; **CC0 (Kenney, Poly Haven, ambientCG) e licenças próprias permissivas (Unsplash/Pexels/Pixabay)** para assets; e **ComfyUI (GPL-3.0) com pesos cuja licença varia por modelo** — o maior risco jurídico está nos **pesos de modelos** e em bibliotecas “grátis mas não abertas” (GSAP, Remotion, Aceternity, Tailwind Plus, React Bits/Commons Clause).
+Foram listadas **277 linhas de recursos** (algumas agrupam projetos relacionados) em 10 categorias (skills/MCP, infraestrutura de agentes, frontend, animação web, vídeo/motion, mídia/assets, IA generativa, dados/APIs, qualidade, curadorias). O padrão mais útil para agentes em 2026 é: **Agent Skills (`SKILL.md`) + `AGENTS.md` + MCP + `llms.txt`/Context7** para contexto; **shadcn/ui + registries compatíveis (Magic UI, React Bits) + Motion/GSAP/Three.js** para frontend com efeito; **HyperFrames/Motion Canvas/Revideo (abertos) vs. Remotion (source-available)** para vídeo programático; **CC0 (Kenney, Poly Haven, ambientCG) e licenças próprias permissivas (Unsplash/Pexels/Pixabay)** para assets; e **ComfyUI (GPL-3.0) com pesos cuja licença varia por modelo** — o maior risco jurídico está nos **pesos de modelos** e em bibliotecas “grátis mas não abertas” (GSAP, Remotion, Aceternity, Tailwind Plus, React Bits/Commons Clause).
 
 ### Prioridades para popular primeiro (top por categoria)
 
@@ -69,6 +69,10 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Skill de pesquisa p/ agente: varre Reddit, X, YouTube, TikTok, HN, Polymarket e 15+ canais dos últimos 30 dias e entrega brief citado, ranqueado por engajamento real | Sim | MIT; algumas fontes exigem conta/chave própria e têm termos próprios | `npx skills add mvanhorn/last30days-skill -g`; revisar scripts e conferir termos/chaves de cada canal antes de usar | ✅ Código aberto — MIT |
 
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Biblioteca comunitária com 4.077+ skills `SKILL.md` reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins | Sim | MIT (repositório); cada skill de terceiros mantém licença/segurança próprias | Instalar skills individuais fixando release (`gh skill install ... --pin`); revisar cada skill antes de usar — validação estrutural não certifica segurança | ✅ Código aberto — MIT; ⚠️ conferir cada skill |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Skill oficial da Cloudflare p/ auditoria de segurança multifase por agente de código, com achados verificados de forma independente e legíveis por máquina (evidência reproduzível) | Sim | MIT | Instalar a skill no agente (exige subagentes, Node.js 18+ e git); revisar antes de usar | ✅ Código aberto — MIT |
+| [googleanalytics/google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente | Sim | Apache-2.0; acesso aos dados exige conta/permissão Google própria | MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível | ✅ Código aberto — Apache-2.0 |
+
 ## 2. Boas práticas e infraestrutura para agentes/IA
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
@@ -109,6 +113,9 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 | [Strands Agents (AWS)](https://github.com/strands-agents/harness-sdk) | SDK/harness da AWS p/ agentes em produção (Python, TypeScript, Rust preview): loop, ferramentas, MCP, multi-agente, memória/sessões, guardrails, tracing e evals, com qualquer modelo/nuvem | Sim | Apache-2.0 | `pip install strands-harness` ou pacote npm; sem modelo explícito, o padrão é Bedrock/us-west-2 com as credenciais AWS da máquina | ✅ Código aberto — Apache-2.0 |
 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Memória de longo prazo local-first p/ agentes com fonte da verdade em Markdown versionável (Git/Obsidian) e índices derivados; extrai episódios, perfil e skills reutilizáveis, compartilhável via MCP | Parcial | Apache-2.0 no runtime; fixture de teste LoCoMo sob CC BY-NC 4.0 (não comercial), fora do Apache-2.0; EverOS Cloud é serviço separado | `pip install everos` local ou servidor MCP; não redistribuir o fixture LoCoMo em uso comercial | ⚠️ Apache-2.0 no código; exceção CC BY-NC 4.0 num arquivo de teste |
 
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Memória persistente entre sessões p/ agentes: captura o que o agente fez, comprime com IA e injeta contexto relevante nas sessões futuras; multi-agente via plugin/hooks | Sim | Apache-2.0 | `npx claude-mem install` ou plugin do agente; revisar hooks/permissões antes de usar (memória guarda dados do trabalho) | ✅ Código aberto — Apache-2.0 |
+| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | Sandbox elástico p/ agentes em microVMs (RustVMM/KVM, kernel dedicado), cold start <60 ms em benchmark bare-metal, workspaces persistentes, snapshots/clonagem/rollback | Sim | Apache-2.0, exceto componentes de terceiros listados no LICENSE (licenças próprias) | Self-hosted em cluster próprio, console web e templates prontos; SDKs compatíveis documentados | ✅ Código aberto — Apache-2.0; ⚠️ componentes de terceiros com licenças próprias |
+
 ## 3. Frontend
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
@@ -143,6 +150,9 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 | [OpenUI (Thesys)](https://github.com/thesysdev/openui) | UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown | Sim | MIT | `npm install @openuidev/react-lang @openuidev/react-ui`; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela | ✅ Código aberto — MIT |
 | [Penpot](https://github.com/penpot/penpot) | Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in | Sim | MPL-2.0 no núcleo; plano Enterprise pago opcional | SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens | ✅ Código aberto — MPL-2.0 |
 
+| [xyflow (React Flow / Svelte Flow / Vue Flow)](https://github.com/xyflow/xyflow) | UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework | Sim | MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal) | `npm install @xyflow/react` (ou `@xyflow/svelte`/`@xyflow/vue`) + CSS do pacote | ✅ Código aberto — MIT |
+| [chenglou/pretext](https://github.com/chenglou/pretext) | Medição e layout de texto multilinha em JS/TS puro, sem tocar o DOM: tipografia cinética, virtualização, masonry e shrink-wrap de bolhas de chat em Canvas/SVG; verificação de overflow em tempo de desenvolvimento | Sim | MIT no núcleo, com avisos BSD (Chromium/WebKit) e Unicode/ICU de código portado no mesmo LICENSE — manter os avisos | `npm install @chenglou/pretext`; `prepare()` uma vez + `layout()` barato no resize | ✅ Código aberto — MIT + BSD/Unicode (manter avisos) |
+
 ## 4. Efeitos de página e animação web
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
@@ -175,6 +185,8 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 
 | [fournarin/claymation](https://github.com/fournarin/claymation) | Stop-motion de “massinha” sobre Three.js com skill p/ agente: descreve-se a cena e o agente esculpe/anima a 12 poses/s, gerando loop de hero, página viva ou MP4/GIF — estética artesanal, longe do visual genérico | Sim | MIT | `npm install claymation three` e montar a cena no canvas, ou skill do agente revisando o código antes | ✅ Código aberto — MIT |
 
+| [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 66 transições de UI prontas (CSS/React, com guarda `prefers-reduced-motion`) + skill de agente e CLI p/ auditar/polir a animação do projeto — microinteração sem runtime de animação | Parcial | Transições/skills livres p/ projetos pessoais e comerciais ilimitados, proibido redistribuir a coleção como kit concorrente; parte Pro paga; tooling MIT; design/logo do site fora das licenças | Copiar snippet CSS ou `npx skills add Jakubantalik/transitions.dev`; revisar a skill antes de usar | ⚠️ Livre p/ usar em projetos, sem redistribuir a coleção; parte Pro paga |
+
 ## 5. Efeitos de vídeo e motion
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
@@ -201,6 +213,8 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Skill de motion design: o agente de código dirige filme curto de lançamento/explainer (roteiro, animação, corte na música, checagem do export) e entrega vídeo + código editável | Parcial | Código MIT; catálogo de sons/músicas só linka gravações de terceiros, cada uma com termos e créditos próprios | `npx skills add Leonxlnx/cinetic --skill cinetic-studio` (revisar a skill; render local pede Python 3.10+ e FFmpeg) | ⚠️ Código MIT; conferir licença/crédito de cada áudio antes de publicar |
 
 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | Editor de vídeo local-first “agent-native”: timeline multipista real editável por conversa, MCP e Agent Skills, transcrição/legendas, motion graphics/WebGL e export MP4/FCPXML | Sim | AGPL-3.0 (copyleft forte); edição desktop “Pro” paga é separada | Rodar a edição aberta (desktop/Docker/fonte, revisando o código) e conectar o agente via MCP/skill, com chaves próprias p/ geração | ✅ Código aberto — AGPL-3.0 |
+
+| [VelornLabs/velorn](https://github.com/VelornLabs/velorn) | Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto | Sim | GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios | Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação) | ✅ Código aberto — GPL-3.0 |
 
 ## 6. Bancos de mídia e assets
 
@@ -235,6 +249,8 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 
 | [cgbookcase](https://www.cgbookcase.com/textures) | 582 texturas PBR fotogramétricas/procedurais (1K–8K) p/ cenas 3D, jogos e archviz; alternativa de nicho a Poly Haven/ambientCG, com superfícies cotidianas bem curadas | Sim | CC0 1.0, sem crédito exigido (seção License da página oficial) | Download direto dos conjuntos PBR p/ os materiais do projeto | ✅ Código aberto — CC0 |
 
+| [Cleveland Museum of Art Open Access](https://github.com/ClevelandMuseumArt/openaccess) | 64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem | Parcial | CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu) | API REST sem chave filtrando `cc0`/`share_license_status=CC0`, ou dataset completo no GitHub | ⚠️ CC0 por item designado — filtrar antes de usar |
+
 ## 7. IA generativa aplicada a projetos
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
@@ -265,6 +281,8 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 | [Tongyi-MAI/Z-Image](https://github.com/Tongyi-MAI/Z-Image) | Modelo de imagem 6B destilado (Z-Image-Turbo, 8 passos) que roda em GPU de 16 GB: geração rápida/local com bom texto em imagem | Sim | Apache-2.0 no código e nos pesos do Turbo (conferir o checkpoint exato) | Diffusers `ZImagePipeline`, ComfyUI ou inferência do repo; pesos no Hugging Face | ✅ Código aberto — Apache-2.0 (código e pesos Turbo) |
 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | VoxCPM2: modelo TTS multilíngue (30 idiomas, incl. português) com design de voz por descrição e clonagem de clipe curto, áudio 48 kHz local (~8 GB VRAM) | Sim | Apache-2.0 no código e nos pesos do checkpoint `openbmb/VoxCPM2` (uso comercial permitido) | `pip install voxcpm` ou API compatível com OpenAI; conferir o checkpoint exato | ✅ Código aberto — Apache-2.0 (código e pesos) |
 | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Modelo que gera asset 3D texturizado com materiais PBR (GLB) a partir de uma imagem: props p/ jogos e cenas web | Sim | MIT no código e nos pesos `microsoft/TRELLIS.2-4B`; dependências de renderização (nvdiffrast/nvdiffrec) têm licenças próprias; Linux + GPU NVIDIA ≥24 GB | Pipeline Python exportando GLB ou workflow no ComfyUI | ✅ Código aberto — MIT (código e pesos) |
+
+| [huggingface/diffusers.js](https://github.com/huggingface/diffusers.js) | Modelos de difusão (imagem, edição, upscale, vídeo, música, imagem→3D) rodando localmente no navegador via WebGPU, sem servidor nem chave; checkpoints reais do Hub (safetensors/GGUF) | Parcial | Biblioteca Apache-2.0 (decodificadores GGUF MIT); cada modelo/adapter tem licença própria — há de Apache/MIT a não comercial/gated | `npm install --save-exact @huggingface/diffusers@preview` (preview: fixar versão); exige HTTPS/localhost + WebGPU; escolher checkpoint pela licença | ⚠️ Biblioteca Apache-2.0; conferir a licença de cada modelo |
 
 ## 8. Dados e APIs
 
@@ -323,6 +341,8 @@ Foram listadas **265 linhas de recursos** (algumas agrupam projetos relacionados
 | [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) | Busca, lint e reescrita estrutural de código por AST (tree-sitter): agente refatora e revisa por padrão de código, sem regex frágil | Sim | MIT | CLI via npm/pip/cargo/brew; regras YAML em `sgconfig.yml` no CI | ✅ Código aberto — MIT |
 
 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | Scanner de segurança local com IA: revisa código-fonte e, com autorização, faz pentest em app web em sandbox, com dashboard e achados reproduzíveis; complementa Semgrep/Gitleaks com análise semântica por agente | Sim | AGPL-3.0-only na versão atual (até a v2.0.0 era MIT); trechos de código vão ao provedor de IA configurado | Rodar local (CLI/dashboard) no próprio código, só em alvos próprios/autorizados | ✅ Código aberto — AGPL-3.0 |
+
+| [mswjs/msw (Mock Service Worker)](https://github.com/mswjs/msw) | Mock de APIs (REST, GraphQL, SSE, WebSocket) na camada de rede: mesmos handlers p/ testes, Storybook e dev local — agente testa erro/latência/vazio antes de o backend existir | Sim | MIT | `npm i -D msw`; `setupServer` no Node (Vitest) e `setupWorker` no navegador; v3 é ESM-only (Node ≥ 22.12) | ✅ Código aberto — MIT |
 
 ## 10. Curadorias e meta-recursos
 

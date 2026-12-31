@@ -1,5 +1,5 @@
 {
- "total": 91,
+ "total": 98,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -198,6 +198,26 @@
     "skills"
    ],
    "autor": "pbakaus"
+  },
+  {
+   "id": "thedotmack-claude-mem",
+   "nome": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória persistente entre sessões p/ agentes: captura o que o agente fez, comprime com IA e injeta contexto relevante nas sessões futuras; multi-agente via plugin/hooks",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx claude-mem install ou plugin do agente; revisar hooks/permissões antes de usar (memória guarda dados do trabalho)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados"
+   ],
+   "autor": "thedotmack"
   },
   {
    "id": "hyperframes",
@@ -454,6 +474,48 @@
    "autor": "f"
   },
   {
+   "id": "cloudflare-security-audit-skill",
+   "nome": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill oficial da Cloudflare p/ auditoria de segurança multifase por agente de código, com achados verificados de forma independente e legíveis por máquina (evidência reproduzível)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar a skill no agente (exige subagentes, Node.js 18+ e git); revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "cloudflare"
+  },
+  {
+   "id": "sickn33-agentic-awesome-skills",
+   "nome": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária com 4.077+ skills SKILL.md reutilizáveis p/ vários agentes, com descoberta local no catálogo, seleção pelo agente e prévia do plano; CLI, MCP e plugins",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); cada skill de terceiros mantém licença/segurança próprias",
+   "como_integrar": "Instalar skills individuais fixando release (gh skill install ... --pin); revisar cada skill antes de usar — validação estrutural não certifica segurança",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ conferir cada skill",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "sickn33"
+  },
+  {
    "id": "whisper",
    "nome": "Whisper",
    "url": "https://github.com/openai/whisper",
@@ -683,6 +745,25 @@
    "autor": "mvanhorn"
   },
   {
+   "id": "chenglou-pretext",
+   "nome": "chenglou/pretext",
+   "url": "https://github.com/chenglou/pretext",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Medição e layout de texto multilinha em JS/TS puro, sem tocar o DOM: tipografia cinética, virtualização, masonry e shrink-wrap de bolhas de chat em Canvas/SVG; verificação de overflow em tempo de desenvolvimento",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no núcleo, com avisos BSD (Chromium/WebKit) e Unicode/ICU de código portado no mesmo LICENSE — manter os avisos",
+   "como_integrar": "npm install @chenglou/pretext; prepare() uma vez + layout() barato no resize",
+   "sinalizacao": "✅ Código aberto — MIT + BSD/Unicode (manter avisos)",
+   "rea": false,
+   "score": 91,
+   "faixa": "destaque",
+   "tags": [
+    "fontes"
+   ],
+   "autor": "chenglou"
+  },
+  {
    "id": "opencut",
    "nome": "OpenCut",
    "url": "https://github.com/OpenCut-app/editor",
@@ -811,6 +892,30 @@
     "react"
    ],
    "autor": "meta"
+  },
+  {
+   "id": "xyflow-react-flow-svelte-flow-vue-flow",
+   "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
+   "url": "https://github.com/xyflow/xyflow",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UIs baseadas em nós p/ React, Svelte e Vue: editores de workflow de agentes, diagramas e pipelines, com nós como componentes do framework",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (pedido de assinatura ao remover atribuição é expectativa de suporte, não exigência legal)",
+   "como_integrar": "npm install @xyflow/react (ou @xyflow/svelte/@xyflow/vue) + CSS do pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "xyflow"
   },
   {
    "id": "paper-shaders",
@@ -1821,6 +1926,26 @@
    "autor": "mem0ai"
   },
   {
+   "id": "tencentcloud-cubesandbox",
+   "nome": "TencentCloud/CubeSandbox",
+   "url": "https://github.com/TencentCloud/CubeSandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox elástico p/ agentes em microVMs (RustVMM/KVM, kernel dedicado), cold start <60 ms em benchmark bare-metal, workspaces persistentes, snapshots/clonagem/rollback",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0, exceto componentes de terceiros listados no LICENSE (licenças próprias)",
+   "como_integrar": "Self-hosted em cluster próprio, console web e templates prontos; SDKs compatíveis documentados",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ componentes de terceiros com licenças próprias",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "documentacao"
+   ],
+   "autor": "TencentCloud"
+  },
+  {
    "id": "flux-1-schnell",
    "nome": "FLUX.1 schnell",
    "url": "https://github.com/black-forest-labs/flux",
@@ -1899,6 +2024,28 @@
     "qualidade"
    ],
    "autor": "ast-grep"
+  },
+  {
+   "id": "mswjs-msw-mock-service-worker",
+   "nome": "mswjs/msw (Mock Service Worker)",
+   "url": "https://github.com/mswjs/msw",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Mock de APIs (REST, GraphQL, SSE, WebSocket) na camada de rede: mesmos handlers p/ testes, Storybook e dev local — agente testa erro/latência/vazio antes de o backend existir",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i -D msw; setupServer no Node (Vitest) e setupWorker no navegador; v3 é ESM-only (Node ≥ 22.12)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "mswjs"
   }
  ]
 }

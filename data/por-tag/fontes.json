@@ -1,6 +1,6 @@
 {
  "tag": "fontes",
- "total": 7,
+ "total": 8,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -71,6 +71,25 @@
     "video"
    ],
    "autor": "tt-a1i"
+  },
+  {
+   "id": "chenglou-pretext",
+   "nome": "chenglou/pretext",
+   "url": "https://github.com/chenglou/pretext",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Medição e layout de texto multilinha em JS/TS puro, sem tocar o DOM: tipografia cinética, virtualização, masonry e shrink-wrap de bolhas de chat em Canvas/SVG; verificação de overflow em tempo de desenvolvimento",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no núcleo, com avisos BSD (Chromium/WebKit) e Unicode/ICU de código portado no mesmo LICENSE — manter os avisos",
+   "como_integrar": "npm install @chenglou/pretext; prepare() uma vez + layout() barato no resize",
+   "sinalizacao": "✅ Código aberto — MIT + BSD/Unicode (manter avisos)",
+   "rea": false,
+   "score": 91,
+   "faixa": "destaque",
+   "tags": [
+    "fontes"
+   ],
+   "autor": "chenglou"
   },
   {
    "id": "kenney",

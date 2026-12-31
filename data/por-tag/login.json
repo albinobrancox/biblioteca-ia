@@ -1,6 +1,6 @@
 {
  "tag": "login",
- "total": 2,
+ "total": 3,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -46,6 +46,29 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol"
+  },
+  {
+   "id": "velornlabs-velorn",
+   "nome": "VelornLabs/velorn",
+   "url": "https://github.com/VelornLabs/velorn",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo desktop (timeline multitrack, legendas, export) com geração via ComfyUI e servidor MCP local com 100+ ferramentas p/ o agente editar o projeto aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (copyleft); serviços/modelos de geração opcionais têm termos próprios",
+   "como_integrar": "Baixar o app das Releases; MCP só local com o app aberto — nunca expor a porta (loopback sem autenticação)",
+   "sinalizacao": "✅ Código aberto — GPL-3.0",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "login",
+    "mcp",
+    "video"
+   ],
+   "autor": "VelornLabs"
   }
  ]
 }

@@ -1,18 +1,19 @@
 {
  "1": {
   "nome": "Skills para agentes de IA e sua usabilidade",
-  "total": 38,
+  "total": 41,
   "tags": {
-   "agentes": 38,
-   "skills": 38,
-   "mcp": 15,
-   "curadoria": 9,
+   "agentes": 41,
+   "skills": 41,
+   "mcp": 17,
+   "curadoria": 10,
+   "api": 4,
+   "dados": 4,
    "documentacao": 3,
    "qualidade": 3,
    "fontes": 3,
    "prompts": 3,
-   "api": 3,
-   "dados": 3,
+   "imagem": 2,
    "video": 2,
    "acessibilidade": 2,
    "ia-generativa": 2,
@@ -20,39 +21,38 @@
    "testes": 1,
    "design-system": 1,
    "landing": 1,
-   "imagem": 1,
    "animacao": 1,
    "saas": 1
   }
  },
  "2": {
   "nome": "Boas práticas e infraestrutura para agentes/IA",
-  "total": 34,
+  "total": 36,
   "tags": {
-   "agentes": 34,
+   "agentes": 36,
    "mcp": 9,
    "ia-generativa": 5,
+   "dados": 2,
    "prompts": 2,
    "testes": 2,
+   "documentacao": 2,
    "skills": 2,
    "typescript": 2,
    "curadoria": 1,
-   "dados": 1,
-   "documentacao": 1,
    "login": 1,
    "imagem": 1
   }
  },
  "3": {
   "nome": "Frontend",
-  "total": 28,
+  "total": 30,
   "tags": {
-   "design-system": 19,
-   "css": 13,
-   "react": 12,
-   "vue": 5,
-   "agentes": 4,
-   "svelte": 3,
+   "design-system": 20,
+   "css": 14,
+   "react": 13,
+   "vue": 6,
+   "agentes": 5,
+   "svelte": 4,
    "mcp": 2,
    "animacao": 2,
    "landing": 2,
@@ -64,39 +64,40 @@
    "curadoria": 1,
    "acessibilidade": 1,
    "prompts": 1,
-   "saas": 1
+   "saas": 1,
+   "fontes": 1
   }
  },
  "4": {
   "nome": "Efeitos de página e animação web",
-  "total": 26,
+  "total": 27,
   "tags": {
-   "animacao": 26,
+   "animacao": 27,
    "3d": 9,
-   "react": 6,
+   "react": 7,
    "scroll": 5,
-   "agentes": 3,
+   "agentes": 4,
+   "css": 3,
    "vue": 2,
-   "css": 2,
+   "skills": 2,
    "fontes": 1,
    "curadoria": 1,
    "mcp": 1,
    "ia-generativa": 1,
    "design-system": 1,
    "svelte": 1,
-   "typescript": 1,
-   "skills": 1
+   "typescript": 1
   }
  },
  "5": {
   "nome": "Efeitos de vídeo e motion",
-  "total": 21,
+  "total": 22,
   "tags": {
-   "animacao": 21,
-   "video": 21,
-   "agentes": 6,
+   "animacao": 22,
+   "video": 22,
+   "agentes": 7,
    "skills": 5,
-   "mcp": 3,
+   "mcp": 4,
    "css": 2,
    "api": 2,
    "audio": 2,
@@ -104,15 +105,16 @@
    "design-system": 1,
    "prompts": 1,
    "typescript": 1,
-   "3d": 1
+   "3d": 1,
+   "login": 1
   }
  },
  "6": {
   "nome": "Bancos de mídia e assets",
-  "total": 27,
+  "total": 28,
   "tags": {
-   "api": 9,
-   "imagem": 8,
+   "api": 10,
+   "imagem": 9,
    "3d": 5,
    "icones": 5,
    "audio": 3,
@@ -120,23 +122,23 @@
    "ia-generativa": 3,
    "video": 2,
    "animacao": 2,
+   "dados": 2,
    "css": 1,
    "design-system": 1,
    "react": 1,
    "svelte": 1,
    "vue": 1,
-   "mcp": 1,
-   "dados": 1
+   "mcp": 1
   }
  },
  "7": {
   "nome": "IA generativa aplicada a projetos",
-  "total": 26,
+  "total": 27,
   "tags": {
-   "ia-generativa": 26,
-   "audio": 11,
-   "imagem": 11,
-   "video": 7,
+   "ia-generativa": 27,
+   "audio": 12,
+   "imagem": 12,
+   "video": 8,
    "api": 3,
    "qualidade": 1,
    "prompts": 1,
@@ -162,20 +164,20 @@
  },
  "9": {
   "nome": "Qualidade de projeto",
-  "total": 24,
+  "total": 25,
   "tags": {
-   "qualidade": 24,
+   "qualidade": 25,
+   "testes": 5,
    "acessibilidade": 5,
-   "testes": 4,
-   "agentes": 4,
+   "agentes": 5,
    "design-system": 2,
    "documentacao": 2,
    "mcp": 2,
+   "api": 2,
    "typescript": 1,
    "performance": 1,
    "seo": 1,
-   "css": 1,
-   "api": 1
+   "css": 1
   }
  },
  "10": {

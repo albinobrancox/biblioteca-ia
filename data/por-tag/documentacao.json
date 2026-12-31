@@ -1,6 +1,6 @@
 {
  "tag": "documentacao",
- "total": 8,
+ "total": 9,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -92,6 +92,26 @@
     "skills"
    ],
    "autor": "upstash"
+  },
+  {
+   "id": "tencentcloud-cubesandbox",
+   "nome": "TencentCloud/CubeSandbox",
+   "url": "https://github.com/TencentCloud/CubeSandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox elástico p/ agentes em microVMs (RustVMM/KVM, kernel dedicado), cold start <60 ms em benchmark bare-metal, workspaces persistentes, snapshots/clonagem/rollback",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0, exceto componentes de terceiros listados no LICENSE (licenças próprias)",
+   "como_integrar": "Self-hosted em cluster próprio, console web e templates prontos; SDKs compatíveis documentados",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ componentes de terceiros com licenças próprias",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "documentacao"
+   ],
+   "autor": "TencentCloud"
   },
   {
    "id": "storybook",

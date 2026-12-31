@@ -1,6 +1,6 @@
 {
  "tag": "dados",
- "total": 30,
+ "total": 33,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -25,6 +25,26 @@
     "imagem"
    ],
    "autor": "microsoft"
+  },
+  {
+   "id": "thedotmack-claude-mem",
+   "nome": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória persistente entre sessões p/ agentes: captura o que o agente fez, comprime com IA e injeta contexto relevante nas sessões futuras; multi-agente via plugin/hooks",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx claude-mem install ou plugin do agente; revisar hooks/permissões antes de usar (memória guarda dados do trabalho)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados"
+   ],
+   "autor": "thedotmack"
   },
   {
    "id": "public-apis-public-apis",
@@ -304,6 +324,30 @@
     "imagem"
    ],
    "autor": "baidu"
+  },
+  {
+   "id": "googleanalytics-google-analytics-mcp",
+   "nome": "googleanalytics/google-analytics-mcp",
+   "url": "https://github.com/googleanalytics/google-analytics-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Google Analytics: agente consulta relatórios GA4, dados em tempo real e conta/propriedade via Admin e Data APIs — métricas de produto p/ decisões do agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; acesso aos dados exige conta/permissão Google própria",
+   "como_integrar": "MCP local via stdio (pipx) ou HTTP multi-tenant com OAuth; imagem Docker disponível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "imagem",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleanalytics"
   },
   {
    "id": "brasilapi",
@@ -594,6 +638,27 @@
     "dados"
    ],
    "autor": "aloth"
+  },
+  {
+   "id": "cleveland-museum-of-art-open-access",
+   "nome": "Cleveland Museum of Art Open Access",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "64 mil+ obras com imagens em alta resolução via API sem chave e dataset JSON/CSV: imagem editorial/histórica com estética própria, fora do banco de fotos genérico; busca por similaridade de imagem",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "CC0 só no conteúdo designado Open Access; conteúdo sem essa marca é restrito (termos oficiais do museu)",
+   "como_integrar": "API REST sem chave filtrando cc0/share_license_status=CC0, ou dataset completo no GitHub",
+   "sinalizacao": "⚠️ CC0 por item designado — filtrar antes de usar",
+   "rea": false,
+   "score": 55,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "imagem"
+   ],
+   "autor": "ClevelandMuseumArt"
   },
   {
    "id": "viacep",

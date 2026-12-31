@@ -835,6 +835,40 @@
    ],
    "autor": "microsoft",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "huggingface-diffusers-js",
+   "nome": "huggingface/diffusers.js",
+   "url": "https://github.com/huggingface/diffusers.js",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelos de difusão (imagem, edição, upscale, vídeo, música, imagem→3D) rodando localmente no navegador via WebGPU, sem servidor nem chave; checkpoints reais do Hub (safetensors/GGUF)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Biblioteca Apache-2.0 (decodificadores GGUF MIT); cada modelo/adapter tem licença própria — há de Apache/MIT a não comercial/gated",
+   "como_integrar": "npm install --save-exact @huggingface/diffusers@preview (preview: fixar versão); exige HTTPS/localhost + WebGPU; escolher checkpoint pela licença",
+   "sinalizacao": "⚠️ Biblioteca Apache-2.0; conferir a licença de cada modelo",
+   "rea": false,
+   "estrelas": 355,
+   "forks": 40,
+   "ultimo_push": "2026-12-30T22:13:34Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 61,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 21.7,
+    "forks": 5.1,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "huggingface",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

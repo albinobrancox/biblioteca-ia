@@ -1,908 +1,980 @@
 {
- "0ex/more-awesome": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-25T09:08:02Z",
-  "estrelas": 123,
-  "forks": 19
- },
- "0xsline/OpenChatCut": {
-  "estrelas": 3931,
-  "forks": 618,
-  "atualizado_em": "2026-12-30T12:17:21Z",
-  "arquivado": false
- },
- "a2aproject/A2A": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:29:22Z",
-  "estrelas": 27124,
-  "forks": 2793
- },
- "ACE-Music/ACE-Step-1.5": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:27:22Z",
-  "estrelas": 16988,
-  "forks": 2270
- },
- "addyosmani/agent-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:06:45Z",
-  "estrelas": 127465,
-  "forks": 13270
- },
- "adobe/react-spectrum": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:24:16Z",
-  "estrelas": 16185,
-  "forks": 1721
- },
- "ag-ui-protocol/ag-ui": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T13:17:02Z",
-  "estrelas": 24112,
-  "forks": 2046
- },
- "agno-agi/agno": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:26:20Z",
-  "estrelas": 43656,
-  "forks": 6510
- },
- "airbnb/lottie-web": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:39:13Z",
-  "estrelas": 33544,
-  "forks": 3083
- },
- "aloth/awesome-ai-agents": {
-  "estrelas": 132,
-  "forks": 221,
-  "atualizado_em": "2026-12-30T08:01:22Z",
-  "arquivado": false
- },
- "anthropics/skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:07:48Z",
-  "estrelas": 213575,
-  "forks": 24910
- },
- "aquasecurity/trivy": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:55:47Z",
-  "estrelas": 41504,
-  "forks": 1150
- },
- "ast-grep/ast-grep": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:32:49Z",
-  "estrelas": 17285,
-  "forks": 581
- },
- "AUTOMATIC1111/stable-diffusion-webui": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:01:49Z",
-  "estrelas": 165538,
-  "forks": 30331
- },
- "awesome-selfhosted/awesome-selfhosted": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T13:31:08Z",
-  "estrelas": 351473,
-  "forks": 16311
- },
- "awesomedata/awesome-public-datasets": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T06:46:46Z",
-  "estrelas": 81270,
-  "forks": 12037
- },
- "BabylonJS/Babylon.js": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:27:46Z",
-  "estrelas": 26890,
-  "forks": 3831
- },
- "baidu/Unlimited-OCR": {
-  "estrelas": 33948,
-  "forks": 3682,
-  "atualizado_em": "2026-12-24T06:53:43Z",
-  "arquivado": false
- },
- "black-forest-labs/flux": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:52:08Z",
-  "estrelas": 26116,
-  "forks": 1947
- },
- "bryntay/Awesome-Design-Resources-List": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T18:34:45Z",
-  "estrelas": 89,
-  "forks": 153
- },
- "chakra-ui/ark": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T12:09:45Z",
-  "estrelas": 5523,
-  "forks": 236
- },
- "ChromeDevTools/chrome-devtools-mcp": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:03:25Z",
-  "estrelas": 64981,
-  "forks": 4625
- },
- "Comfy-Org/ComfyUI": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:08:09Z",
-  "estrelas": 153857,
-  "forks": 18603
- },
- "ComposioHQ/awesome-claude-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:00:01Z",
-  "estrelas": 82481,
-  "forks": 10652
- },
- "CopilotKit/CopilotKit": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T22:50:48Z",
-  "estrelas": 39474,
-  "forks": 4951
- },
- "crewAIInc/crewAI": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:46:57Z",
-  "estrelas": 62396,
-  "forks": 9704
- },
- "danielgatis/rembg": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:00:43Z",
-  "estrelas": 26484,
-  "forks": 2637
- },
- "danielmiessler/fabric": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:00:40Z",
-  "estrelas": 45050,
-  "forks": 4474
- },
- "DavidHDev/canvas-ui": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T19:01:14Z",
-  "estrelas": 6204,
-  "forks": 314
- },
- "deepset-ai/haystack": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T21:28:13Z",
-  "estrelas": 27348,
-  "forks": 3680
- },
- "dequelabs/axe-core": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:55:48Z",
-  "estrelas": 8101,
-  "forks": 1052
- },
- "DeusData/codebase-memory-mcp": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T19:14:37Z",
-  "estrelas": 50497,
-  "forks": 4208
- },
- "dicebear/dicebear": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T13:03:50Z",
-  "estrelas": 10402,
-  "forks": 458
- },
- "DietrichGebert/ponytail": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:32:22Z",
-  "estrelas": 222703,
-  "forks": 13275
- },
- "docling-project/docling": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T13:27:39Z",
-  "estrelas": 72595,
-  "forks": 5854
- },
- "duckdb/duckdb": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T06:58:21Z",
-  "estrelas": 44646,
-  "forks": 4457
- },
- "dukeluo/awesome-awesome-ai": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-18T18:55:44Z",
-  "estrelas": 140,
-  "forks": 19
- },
- "e2b-dev/e2b": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:00:22Z",
-  "estrelas": 15419,
-  "forks": 1247
- },
- "EverMind-AI/EverOS": {
-  "estrelas": 14243,
-  "forks": 1030,
-  "atualizado_em": "2026-12-31T03:56:38Z",
-  "arquivado": false
- },
- "f/prompts.chat": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:57:45Z",
-  "estrelas": 181813,
-  "forks": 22974
- },
- "fluyeporlaweb/awesome-design-stack": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T23:33:24Z",
-  "estrelas": 71,
-  "forks": 20
- },
- "fournarin/claymation": {
-  "estrelas": 2144,
-  "forks": 145,
-  "atualizado_em": "2026-12-31T07:01:25Z",
-  "arquivado": false
- },
- "getopenscreen/openscreen": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T19:27:25Z",
-  "estrelas": 10280,
-  "forks": 760
- },
- "getzep/graphiti": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T13:30:02Z",
-  "estrelas": 34055,
-  "forks": 3550
- },
- "ggml-org/whisper.cpp": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:58:55Z",
-  "estrelas": 56579,
-  "forks": 6482
- },
- "github/github-mcp-server": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:46:05Z",
-  "estrelas": 35642,
-  "forks": 5668
- },
- "github/spec-kit": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:03:51Z",
-  "estrelas": 157588,
-  "forks": 14124
- },
- "gitleaks/gitleaks": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:19:37Z",
-  "estrelas": 32253,
-  "forks": 2530
- },
- "google/adk-python": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:10:04Z",
-  "estrelas": 22884,
-  "forks": 4666
- },
- "google/skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:36:02Z",
-  "estrelas": 27964,
-  "forks": 2322
- },
- "GoogleChrome/lighthouse-ci": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:58:14Z",
-  "estrelas": 7210,
-  "forks": 749
- },
- "Graphify-Labs/graphify": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:37:22Z",
-  "estrelas": 166723,
-  "forks": 16114
- },
- "guardrails-ai/guardrails": {
-  "arquivado": true,
-  "atualizado_em": "2026-12-30T04:11:21Z",
-  "estrelas": 7729,
-  "forks": 778
- },
- "hexgrad/kokoro": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:25:43Z",
-  "estrelas": 11240,
-  "forks": 1320
- },
- "heygen-com/hyperframes": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:08:31Z",
-  "estrelas": 116485,
-  "forks": 11292
- },
- "huggingface/diffusers": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T01:50:55Z",
-  "estrelas": 35212,
-  "forks": 7626
- },
- "huggingface/smolagents": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:51:14Z",
-  "estrelas": 31046,
-  "forks": 3412
- },
- "iconify/iconify": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T05:39:45Z",
-  "estrelas": 6469,
-  "forks": 214
- },
- "infiniflow/ragflow": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:09:17Z",
-  "estrelas": 96806,
-  "forks": 11872
- },
- "invoke-ai/InvokeAI": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:51:10Z",
-  "estrelas": 29522,
-  "forks": 3207
- },
- "K-Dense-AI/scientific-agent-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:25:20Z",
-  "estrelas": 62191,
-  "forks": 5418
- },
- "langchain-ai/langchain": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:01:28Z",
-  "estrelas": 151339,
-  "forks": 25413
- },
- "langchain-ai/langgraph": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:48:31Z",
-  "estrelas": 46993,
-  "forks": 8210
- },
- "langfuse/langfuse": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:33:47Z",
-  "estrelas": 39202,
-  "forks": 4557
- },
- "langgenius/dify": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:05:11Z",
-  "estrelas": 163964,
-  "forks": 26058
- },
- "Leonxlnx/cinetic": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:35:26Z",
-  "estrelas": 16392,
-  "forks": 1054
- },
- "Leonxlnx/taste-skill": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:07:47Z",
-  "estrelas": 135103,
-  "forks": 9195
- },
- "letta-ai/letta": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:01:48Z",
-  "estrelas": 25872,
-  "forks": 2705
- },
- "mastra-ai/mastra": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:05:45Z",
-  "estrelas": 30428,
-  "forks": 3270
- },
- "mattpocock/skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:09:42Z",
-  "estrelas": 361148,
-  "forks": 30561
- },
- "Mcp-Brasil/mcp-brasil": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T18:10:08Z",
-  "estrelas": 1914,
-  "forks": 301
- },
- "mem0ai/mem0": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:06:34Z",
-  "estrelas": 71154,
-  "forks": 8539
- },
- "meta/astryx": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:35:42Z",
-  "estrelas": 38283,
-  "forks": 2919
- },
- "michalsnik/aos": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:11:07Z",
-  "estrelas": 28049,
-  "forks": 2620
- },
- "microsoft/agent-framework": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:40:17Z",
-  "estrelas": 548,
-  "forks": 2725
- },
- "microsoft/autogen": {
-  "arquivado": true,
-  "atualizado_em": "2026-12-29T22:59:01Z",
-  "estrelas": 62041,
-  "forks": 9484
- },
- "microsoft/markitdown": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:07:27Z",
-  "estrelas": 205423,
-  "forks": 15847
- },
- "microsoft/playwright-mcp": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:11:57Z",
-  "estrelas": 41654,
-  "forks": 3708
- },
- "microsoft/TRELLIS.2": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:15:26Z",
-  "estrelas": 14269,
-  "forks": 1714
- },
- "midrender/revideo": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T20:10:37Z",
-  "estrelas": 4321,
-  "forks": 240
- },
- "mifi/editly": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:11:11Z",
-  "estrelas": 5691,
-  "forks": 406
- },
- "mifi/lossless-cut": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:54:25Z",
-  "estrelas": 47771,
-  "forks": 2514
- },
- "mirabase/mirabase": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:26:12Z",
-  "estrelas": 2148,
-  "forks": 153
- },
- "mksglu/context-mode": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:28:48Z",
-  "estrelas": 45356,
-  "forks": 2981
- },
- "modelcontextprotocol/servers": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:09:45Z",
-  "estrelas": 93298,
-  "forks": 12115
- },
- "morluto/rea": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:08:26Z",
-  "estrelas": 515961,
-  "forks": 122073
- },
- "mvanhorn/last30days-skill": {
-  "estrelas": 89081,
-  "forks": 7935,
-  "atualizado_em": "2026-12-31T06:29:41Z",
-  "arquivado": false
- },
- "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:08:09Z",
-  "estrelas": 175957,
-  "forks": 18200
- },
- "nuxt/ui": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T14:43:23Z",
-  "estrelas": 7176,
-  "forks": 1181
- },
- "NVIDIA-NeMo/Guardrails": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T21:05:32Z",
-  "estrelas": 7902,
-  "forks": 987
- },
- "NVIDIA/SkillSpector": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T19:21:40Z",
-  "estrelas": 31244,
-  "forks": 2881
- },
- "obra/superpowers": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:07:15Z",
-  "estrelas": 345666,
-  "forks": 30635
- },
- "openai/openai-agents-python": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:03:01Z",
-  "estrelas": 31671,
-  "forks": 5333
- },
- "openai/whisper": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:48:41Z",
-  "estrelas": 116888,
-  "forks": 14208
- },
- "OpenBMB/VoxCPM": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:31:02Z",
-  "estrelas": 46736,
-  "forks": 5291
- },
- "OpenCut-app/editor": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T00:21:04Z",
-  "estrelas": 101418,
-  "forks": 10190
- },
- "openfilm/openfilm": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:09:45Z",
-  "estrelas": 12227,
-  "forks": 1258
- },
- "openhackai/OpenHack": {
-  "estrelas": 6681,
-  "forks": 1004,
-  "atualizado_em": "2026-12-28T13:21:50Z",
-  "arquivado": false
- },
- "OpenMontageInc/OpenMontage": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:30:41Z",
-  "estrelas": 91952,
-  "forks": 12590
- },
- "opensandbox-group/OpenSandbox": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T18:53:17Z",
-  "estrelas": 18707,
-  "forks": 1916
- },
- "ossf/scorecard": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:14:02Z",
-  "estrelas": 5981,
-  "forks": 852
- },
- "oxc-project/oxc": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:38:32Z",
-  "estrelas": 24089,
-  "forks": 1606
- },
- "patriciogonzalezvivo/lygia": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:27:49Z",
-  "estrelas": 3708,
-  "forks": 241
- },
- "PatrickJS/awesome-cursorrules": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:14:36Z",
-  "estrelas": 41277,
-  "forks": 3615
- },
- "pbakaus/impeccable": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:02:54Z",
-  "estrelas": 133204,
-  "forks": 8159
- },
- "penpot/penpot": {
-  "estrelas": 63979,
-  "forks": 4630,
-  "atualizado_em": "2026-12-30T21:27:51Z",
-  "arquivado": false
- },
- "piotrkulpinski/open-source-alternatives": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T14:27:31Z",
-  "estrelas": 7007,
-  "forks": 352
- },
- "pixijs/pixijs": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T06:41:21Z",
-  "estrelas": 49401,
-  "forks": 5297
- },
- "pmndrs/react-three-fiber": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:39:26Z",
-  "estrelas": 34790,
-  "forks": 2261
- },
- "processing/p5.js": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T09:22:23Z",
-  "estrelas": 24659,
-  "forks": 4010
- },
- "promptfoo/promptfoo": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:55:32Z",
-  "estrelas": 29025,
-  "forks": 3215
- },
- "public-apis/public-apis": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:04:12Z",
-  "estrelas": 507189,
-  "forks": 58031
- },
- "punkpeye/awesome-mcp-servers": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:05:27Z",
-  "estrelas": 99737,
-  "forks": 24353
- },
- "pydantic/pydantic-ai": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:59:42Z",
-  "estrelas": 22007,
-  "forks": 3661
- },
- "QwenLM/Qwen3-TTS": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:41:34Z",
-  "estrelas": 15584,
-  "forks": 1993
- },
- "renovatebot/renovate": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T01:30:23Z",
-  "estrelas": 23684,
-  "forks": 3561
- },
- "rhasspy/piper": {
-  "arquivado": true,
-  "atualizado_em": "2026-12-29T12:56:39Z",
-  "estrelas": 11362,
-  "forks": 1147
- },
- "rive-app/rive-wasm": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T16:44:46Z",
-  "estrelas": 1085,
-  "forks": 108
- },
- "run-llama/llama_index": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:51:42Z",
-  "estrelas": 53415,
-  "forks": 8965
- },
- "Sagargupta16/awesome-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T00:05:02Z",
-  "estrelas": 98,
-  "forks": 110
- },
- "shoelace-style/webawesome": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-26T20:31:07Z",
-  "estrelas": 1431,
-  "forks": 228
- },
- "sindresorhus/awesome": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:36:47Z",
-  "estrelas": 561018,
-  "forks": 39429
- },
- "skeletonlabs/skeleton": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-28T01:27:02Z",
-  "estrelas": 6105,
-  "forks": 392
- },
- "skillmatic-ai/awesome-agent-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T00:39:23Z",
-  "estrelas": 709,
-  "forks": 318
- },
- "strands-agents/harness-sdk": {
-  "estrelas": 9591,
-  "forks": 1763,
-  "atualizado_em": "2026-12-31T01:25:27Z",
-  "arquivado": false
- },
- "suno-ai/bark": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T00:55:08Z",
-  "estrelas": 39424,
-  "forks": 4651
- },
- "TencentARC/GFPGAN": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T01:27:01Z",
-  "estrelas": 37739,
-  "forks": 6282
- },
- "tengbao/vanta": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T00:23:11Z",
-  "estrelas": 7651,
-  "forks": 1154
- },
- "thesysdev/openui": {
-  "estrelas": 28927,
-  "forks": 1868,
-  "atualizado_em": "2026-12-28T21:05:42Z",
-  "arquivado": false
- },
- "Tongyi-MAI/Z-Image": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T19:08:56Z",
-  "estrelas": 12353,
-  "forks": 855
- },
- "trailofbits/skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:11:55Z",
-  "estrelas": 9226,
-  "forks": 825
- },
- "tsparticles/tsparticles": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:47:02Z",
-  "estrelas": 9207,
-  "forks": 967
- },
- "tt-a1i/archify": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:08:09Z",
-  "estrelas": 115522,
-  "forks": 7947
- },
- "UKGovernmentBEIS/inspect_ai": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:59:08Z",
-  "estrelas": 3713,
-  "forks": 1226
- },
- "unclecode/crawl4ai": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:04:20Z",
-  "estrelas": 89609,
-  "forks": 9455
- },
- "upstash/context7": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:34:04Z",
-  "estrelas": 67139,
-  "forks": 3444
- },
- "UXCentury/open-bone": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-29T13:55:58Z",
-  "estrelas": 102,
-  "forks": 19
- },
- "Vanilagy/mediabunny": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T11:20:32Z",
-  "estrelas": 7722,
-  "forks": 379
- },
- "vercel-labs/agent-desktop": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T12:59:10Z",
-  "estrelas": 29751,
-  "forks": 2238
- },
- "vercel-labs/skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T05:03:42Z",
-  "estrelas": 45719,
-  "forks": 4207
- },
- "vercel/ai": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T04:54:35Z",
-  "estrelas": 28799,
-  "forks": 6126
- },
- "vibrantlabsai/ragas": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T21:35:12Z",
-  "estrelas": 16734,
-  "forks": 2010
- },
- "VoltAgent/awesome-design-md": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:37:28Z",
-  "estrelas": 149016,
-  "forks": 15777
- },
- "VoltAgent/claude-code-skills": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-31T01:13:37Z",
-  "estrelas": 38728,
-  "forks": 4645
- },
- "vostoklabs/ui-catalogue": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T23:14:06Z",
-  "estrelas": 876,
-  "forks": 363
- },
- "Wan-Video/Wan2.1": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T03:04:52Z",
-  "estrelas": 17855,
-  "forks": 4381
- },
- "webpro-nl/knip": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T00:27:45Z",
-  "estrelas": 12928,
-  "forks": 657
- },
- "xinntao/Real-ESRGAN": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T07:34:04Z",
-  "estrelas": 38504,
-  "forks": 4664
- },
- "zai-org/CogVideo": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T17:37:38Z",
-  "estrelas": 13446,
-  "forks": 1442
- },
- "zizmorcore/zizmor": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T17:15:29Z",
-  "estrelas": 7408,
-  "forks": 314
- },
- "Zulko/moviepy": {
-  "arquivado": false,
-  "atualizado_em": "2026-12-30T02:17:22Z",
-  "estrelas": 15459,
-  "forks": 2267
- }
+  "0ex/more-awesome": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-25T09:08:02Z",
+    "estrelas": 123,
+    "forks": 19
+  },
+  "0xsline/OpenChatCut": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T12:17:21Z",
+    "estrelas": 3931,
+    "forks": 618
+  },
+  "ACE-Music/ACE-Step-1.5": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:27:22Z",
+    "estrelas": 16988,
+    "forks": 2270
+  },
+  "AUTOMATIC1111/stable-diffusion-webui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:01:49Z",
+    "estrelas": 165538,
+    "forks": 30331
+  },
+  "BabylonJS/Babylon.js": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:27:46Z",
+    "estrelas": 26890,
+    "forks": 3831
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:03:25Z",
+    "estrelas": 64981,
+    "forks": 4625
+  },
+  "ClevelandMuseumArt/openaccess": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-14T17:21:38Z",
+    "estrelas": 107,
+    "forks": 12
+  },
+  "Comfy-Org/ComfyUI": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:08:09Z",
+    "estrelas": 153857,
+    "forks": 18603
+  },
+  "ComposioHQ/awesome-claude-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:00:01Z",
+    "estrelas": 82481,
+    "forks": 10652
+  },
+  "CopilotKit/CopilotKit": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T22:50:48Z",
+    "estrelas": 39474,
+    "forks": 4951
+  },
+  "DavidHDev/canvas-ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:01:14Z",
+    "estrelas": 6204,
+    "forks": 314
+  },
+  "DeusData/codebase-memory-mcp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:14:37Z",
+    "estrelas": 50497,
+    "forks": 4208
+  },
+  "DietrichGebert/ponytail": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:32:22Z",
+    "estrelas": 222703,
+    "forks": 13275
+  },
+  "EverMind-AI/EverOS": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T03:56:38Z",
+    "estrelas": 14243,
+    "forks": 1030
+  },
+  "GoogleChrome/lighthouse-ci": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:58:14Z",
+    "estrelas": 7210,
+    "forks": 749
+  },
+  "Graphify-Labs/graphify": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:37:22Z",
+    "estrelas": 166723,
+    "forks": 16114
+  },
+  "Jakubantalik/transitions.dev": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T12:41:03Z",
+    "estrelas": 8720,
+    "forks": 406
+  },
+  "K-Dense-AI/scientific-agent-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:25:20Z",
+    "estrelas": 62191,
+    "forks": 5418
+  },
+  "Leonxlnx/cinetic": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:35:26Z",
+    "estrelas": 16392,
+    "forks": 1054
+  },
+  "Leonxlnx/taste-skill": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:07:47Z",
+    "estrelas": 135103,
+    "forks": 9195
+  },
+  "Mcp-Brasil/mcp-brasil": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T18:10:08Z",
+    "estrelas": 1914,
+    "forks": 301
+  },
+  "NVIDIA-NeMo/Guardrails": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T21:05:32Z",
+    "estrelas": 7902,
+    "forks": 987
+  },
+  "NVIDIA/SkillSpector": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:21:40Z",
+    "estrelas": 31244,
+    "forks": 2881
+  },
+  "OpenBMB/VoxCPM": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:31:02Z",
+    "estrelas": 46736,
+    "forks": 5291
+  },
+  "OpenCut-app/editor": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T00:21:04Z",
+    "estrelas": 101418,
+    "forks": 10190
+  },
+  "OpenMontageInc/OpenMontage": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:30:41Z",
+    "estrelas": 91952,
+    "forks": 12590
+  },
+  "PatrickJS/awesome-cursorrules": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:14:36Z",
+    "estrelas": 41277,
+    "forks": 3615
+  },
+  "QwenLM/Qwen3-TTS": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:41:34Z",
+    "estrelas": 15584,
+    "forks": 1993
+  },
+  "Sagargupta16/awesome-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T00:05:02Z",
+    "estrelas": 98,
+    "forks": 110
+  },
+  "TencentARC/GFPGAN": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T01:27:01Z",
+    "estrelas": 37739,
+    "forks": 6282
+  },
+  "TencentCloud/CubeSandbox": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T12:34:23Z",
+    "estrelas": 13794,
+    "forks": 1298
+  },
+  "Tongyi-MAI/Z-Image": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:08:56Z",
+    "estrelas": 12353,
+    "forks": 855
+  },
+  "UKGovernmentBEIS/inspect_ai": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:59:08Z",
+    "estrelas": 3713,
+    "forks": 1226
+  },
+  "UXCentury/open-bone": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T13:55:58Z",
+    "estrelas": 102,
+    "forks": 19
+  },
+  "Vanilagy/mediabunny": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T11:20:32Z",
+    "estrelas": 7722,
+    "forks": 379
+  },
+  "VelornLabs/velorn": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-28T03:54:43Z",
+    "estrelas": 570,
+    "forks": 77
+  },
+  "VoltAgent/awesome-design-md": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:37:28Z",
+    "estrelas": 149016,
+    "forks": 15777
+  },
+  "VoltAgent/claude-code-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:13:37Z",
+    "estrelas": 38728,
+    "forks": 4645
+  },
+  "Wan-Video/Wan2.1": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:04:52Z",
+    "estrelas": 17855,
+    "forks": 4381
+  },
+  "Zulko/moviepy": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:17:22Z",
+    "estrelas": 15459,
+    "forks": 2267
+  },
+  "a2aproject/A2A": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:29:22Z",
+    "estrelas": 27124,
+    "forks": 2793
+  },
+  "addyosmani/agent-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:06:45Z",
+    "estrelas": 127465,
+    "forks": 13270
+  },
+  "adobe/react-spectrum": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:24:16Z",
+    "estrelas": 16185,
+    "forks": 1721
+  },
+  "ag-ui-protocol/ag-ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:17:02Z",
+    "estrelas": 24112,
+    "forks": 2046
+  },
+  "agno-agi/agno": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:26:20Z",
+    "estrelas": 43656,
+    "forks": 6510
+  },
+  "airbnb/lottie-web": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:39:13Z",
+    "estrelas": 33544,
+    "forks": 3083
+  },
+  "aloth/awesome-ai-agents": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T08:01:22Z",
+    "estrelas": 132,
+    "forks": 221
+  },
+  "anthropics/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:07:48Z",
+    "estrelas": 213575,
+    "forks": 24910
+  },
+  "aquasecurity/trivy": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:55:47Z",
+    "estrelas": 41504,
+    "forks": 1150
+  },
+  "ast-grep/ast-grep": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:32:49Z",
+    "estrelas": 17285,
+    "forks": 581
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:31:08Z",
+    "estrelas": 351473,
+    "forks": 16311
+  },
+  "awesomedata/awesome-public-datasets": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:46:46Z",
+    "estrelas": 81270,
+    "forks": 12037
+  },
+  "baidu/Unlimited-OCR": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-24T06:53:43Z",
+    "estrelas": 33948,
+    "forks": 3682
+  },
+  "black-forest-labs/flux": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:52:08Z",
+    "estrelas": 26116,
+    "forks": 1947
+  },
+  "bryntay/Awesome-Design-Resources-List": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T18:34:45Z",
+    "estrelas": 89,
+    "forks": 153
+  },
+  "chakra-ui/ark": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T12:09:45Z",
+    "estrelas": 5523,
+    "forks": 236
+  },
+  "chenglou/pretext": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T13:04:10Z",
+    "estrelas": 51258,
+    "forks": 2750
+  },
+  "cloudflare/security-audit-skill": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T13:26:46Z",
+    "estrelas": 91483,
+    "forks": 6338
+  },
+  "crewAIInc/crewAI": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:46:57Z",
+    "estrelas": 62396,
+    "forks": 9704
+  },
+  "danielgatis/rembg": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:00:43Z",
+    "estrelas": 26484,
+    "forks": 2637
+  },
+  "danielmiessler/fabric": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:00:40Z",
+    "estrelas": 45050,
+    "forks": 4474
+  },
+  "deepset-ai/haystack": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T21:28:13Z",
+    "estrelas": 27348,
+    "forks": 3680
+  },
+  "dequelabs/axe-core": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:55:48Z",
+    "estrelas": 8101,
+    "forks": 1052
+  },
+  "dicebear/dicebear": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:03:50Z",
+    "estrelas": 10402,
+    "forks": 458
+  },
+  "docling-project/docling": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:27:39Z",
+    "estrelas": 72595,
+    "forks": 5854
+  },
+  "duckdb/duckdb": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:58:21Z",
+    "estrelas": 44646,
+    "forks": 4457
+  },
+  "dukeluo/awesome-awesome-ai": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-18T18:55:44Z",
+    "estrelas": 140,
+    "forks": 19
+  },
+  "e2b-dev/e2b": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:00:22Z",
+    "estrelas": 15419,
+    "forks": 1247
+  },
+  "f/prompts.chat": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:57:45Z",
+    "estrelas": 181813,
+    "forks": 22974
+  },
+  "fluyeporlaweb/awesome-design-stack": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T23:33:24Z",
+    "estrelas": 71,
+    "forks": 20
+  },
+  "fournarin/claymation": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T07:01:25Z",
+    "estrelas": 2144,
+    "forks": 145
+  },
+  "getopenscreen/openscreen": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T19:27:25Z",
+    "estrelas": 10280,
+    "forks": 760
+  },
+  "getzep/graphiti": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T13:30:02Z",
+    "estrelas": 34055,
+    "forks": 3550
+  },
+  "ggml-org/whisper.cpp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:58:55Z",
+    "estrelas": 56579,
+    "forks": 6482
+  },
+  "github/github-mcp-server": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:46:05Z",
+    "estrelas": 35642,
+    "forks": 5668
+  },
+  "github/spec-kit": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:03:51Z",
+    "estrelas": 157588,
+    "forks": 14124
+  },
+  "gitleaks/gitleaks": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:19:37Z",
+    "estrelas": 32253,
+    "forks": 2530
+  },
+  "google/adk-python": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:10:04Z",
+    "estrelas": 22884,
+    "forks": 4666
+  },
+  "google/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:36:02Z",
+    "estrelas": 27964,
+    "forks": 2322
+  },
+  "googleanalytics/google-analytics-mcp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T12:17:57Z",
+    "estrelas": 4076,
+    "forks": 840
+  },
+  "guardrails-ai/guardrails": {
+    "arquivado": true,
+    "atualizado_em": "2026-12-30T04:11:21Z",
+    "estrelas": 7729,
+    "forks": 778
+  },
+  "hexgrad/kokoro": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:25:43Z",
+    "estrelas": 11240,
+    "forks": 1320
+  },
+  "heygen-com/hyperframes": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:08:31Z",
+    "estrelas": 116485,
+    "forks": 11292
+  },
+  "huggingface/diffusers": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T01:50:55Z",
+    "estrelas": 35212,
+    "forks": 7626
+  },
+  "huggingface/diffusers.js": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T22:13:34Z",
+    "estrelas": 355,
+    "forks": 40
+  },
+  "huggingface/smolagents": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:51:14Z",
+    "estrelas": 31046,
+    "forks": 3412
+  },
+  "iconify/iconify": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T05:39:45Z",
+    "estrelas": 6469,
+    "forks": 214
+  },
+  "infiniflow/ragflow": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:09:17Z",
+    "estrelas": 96806,
+    "forks": 11872
+  },
+  "invoke-ai/InvokeAI": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:51:10Z",
+    "estrelas": 29522,
+    "forks": 3207
+  },
+  "langchain-ai/langchain": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:01:28Z",
+    "estrelas": 151339,
+    "forks": 25413
+  },
+  "langchain-ai/langgraph": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:48:31Z",
+    "estrelas": 46993,
+    "forks": 8210
+  },
+  "langfuse/langfuse": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:33:47Z",
+    "estrelas": 39202,
+    "forks": 4557
+  },
+  "langgenius/dify": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:05:11Z",
+    "estrelas": 163964,
+    "forks": 26058
+  },
+  "letta-ai/letta": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:01:48Z",
+    "estrelas": 25872,
+    "forks": 2705
+  },
+  "mastra-ai/mastra": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:05:45Z",
+    "estrelas": 30428,
+    "forks": 3270
+  },
+  "mattpocock/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:09:42Z",
+    "estrelas": 361148,
+    "forks": 30561
+  },
+  "mem0ai/mem0": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:06:34Z",
+    "estrelas": 71154,
+    "forks": 8539
+  },
+  "meta/astryx": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:35:42Z",
+    "estrelas": 38283,
+    "forks": 2919
+  },
+  "michalsnik/aos": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:11:07Z",
+    "estrelas": 28049,
+    "forks": 2620
+  },
+  "microsoft/TRELLIS.2": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:15:26Z",
+    "estrelas": 14269,
+    "forks": 1714
+  },
+  "microsoft/agent-framework": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:40:17Z",
+    "estrelas": 548,
+    "forks": 2725
+  },
+  "microsoft/autogen": {
+    "arquivado": true,
+    "atualizado_em": "2026-12-29T22:59:01Z",
+    "estrelas": 62041,
+    "forks": 9484
+  },
+  "microsoft/markitdown": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:07:27Z",
+    "estrelas": 205423,
+    "forks": 15847
+  },
+  "microsoft/playwright-mcp": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:11:57Z",
+    "estrelas": 41654,
+    "forks": 3708
+  },
+  "midrender/revideo": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T20:10:37Z",
+    "estrelas": 4321,
+    "forks": 240
+  },
+  "mifi/editly": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:11:11Z",
+    "estrelas": 5691,
+    "forks": 406
+  },
+  "mifi/lossless-cut": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:54:25Z",
+    "estrelas": 47771,
+    "forks": 2514
+  },
+  "mirabase/mirabase": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:26:12Z",
+    "estrelas": 2148,
+    "forks": 153
+  },
+  "mksglu/context-mode": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:28:48Z",
+    "estrelas": 45356,
+    "forks": 2981
+  },
+  "modelcontextprotocol/servers": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:09:45Z",
+    "estrelas": 93298,
+    "forks": 12115
+  },
+  "morluto/rea": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:08:26Z",
+    "estrelas": 515961,
+    "forks": 122073
+  },
+  "mswjs/msw": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T09:25:08Z",
+    "estrelas": 18411,
+    "forks": 668
+  },
+  "mvanhorn/last30days-skill": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T06:29:41Z",
+    "estrelas": 89081,
+    "forks": 7935
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:08:09Z",
+    "estrelas": 175957,
+    "forks": 18200
+  },
+  "nuxt/ui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T14:43:23Z",
+    "estrelas": 7176,
+    "forks": 1181
+  },
+  "obra/superpowers": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:07:15Z",
+    "estrelas": 345666,
+    "forks": 30635
+  },
+  "openai/openai-agents-python": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:03:01Z",
+    "estrelas": 31671,
+    "forks": 5333
+  },
+  "openai/whisper": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:48:41Z",
+    "estrelas": 116888,
+    "forks": 14208
+  },
+  "openfilm/openfilm": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:09:45Z",
+    "estrelas": 12227,
+    "forks": 1258
+  },
+  "openhackai/OpenHack": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-28T13:21:50Z",
+    "estrelas": 6681,
+    "forks": 1004
+  },
+  "opensandbox-group/OpenSandbox": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T18:53:17Z",
+    "estrelas": 18707,
+    "forks": 1916
+  },
+  "ossf/scorecard": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:14:02Z",
+    "estrelas": 5981,
+    "forks": 852
+  },
+  "oxc-project/oxc": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:38:32Z",
+    "estrelas": 24089,
+    "forks": 1606
+  },
+  "patriciogonzalezvivo/lygia": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T03:27:49Z",
+    "estrelas": 3708,
+    "forks": 241
+  },
+  "pbakaus/impeccable": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:02:54Z",
+    "estrelas": 133204,
+    "forks": 8159
+  },
+  "penpot/penpot": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T21:27:51Z",
+    "estrelas": 63979,
+    "forks": 4630
+  },
+  "piotrkulpinski/open-source-alternatives": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T14:27:31Z",
+    "estrelas": 7007,
+    "forks": 352
+  },
+  "pixijs/pixijs": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T06:41:21Z",
+    "estrelas": 49401,
+    "forks": 5297
+  },
+  "pmndrs/react-three-fiber": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:39:26Z",
+    "estrelas": 34790,
+    "forks": 2261
+  },
+  "processing/p5.js": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T09:22:23Z",
+    "estrelas": 24659,
+    "forks": 4010
+  },
+  "promptfoo/promptfoo": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:55:32Z",
+    "estrelas": 29025,
+    "forks": 3215
+  },
+  "public-apis/public-apis": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:04:12Z",
+    "estrelas": 507189,
+    "forks": 58031
+  },
+  "punkpeye/awesome-mcp-servers": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:05:27Z",
+    "estrelas": 99737,
+    "forks": 24353
+  },
+  "pydantic/pydantic-ai": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:59:42Z",
+    "estrelas": 22007,
+    "forks": 3661
+  },
+  "renovatebot/renovate": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T01:30:23Z",
+    "estrelas": 23684,
+    "forks": 3561
+  },
+  "rhasspy/piper": {
+    "arquivado": true,
+    "atualizado_em": "2026-12-29T12:56:39Z",
+    "estrelas": 11362,
+    "forks": 1147
+  },
+  "rive-app/rive-wasm": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T16:44:46Z",
+    "estrelas": 1085,
+    "forks": 108
+  },
+  "run-llama/llama_index": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T02:51:42Z",
+    "estrelas": 53415,
+    "forks": 8965
+  },
+  "shoelace-style/webawesome": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-26T20:31:07Z",
+    "estrelas": 1431,
+    "forks": 228
+  },
+  "sickn33/agentic-awesome-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T13:34:51Z",
+    "estrelas": 56106,
+    "forks": 8052
+  },
+  "sindresorhus/awesome": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:36:47Z",
+    "estrelas": 561018,
+    "forks": 39429
+  },
+  "skeletonlabs/skeleton": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-28T01:27:02Z",
+    "estrelas": 6105,
+    "forks": 392
+  },
+  "skillmatic-ai/awesome-agent-skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-29T00:39:23Z",
+    "estrelas": 709,
+    "forks": 318
+  },
+  "strands-agents/harness-sdk": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:25:27Z",
+    "estrelas": 9591,
+    "forks": 1763
+  },
+  "suno-ai/bark": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T00:55:08Z",
+    "estrelas": 39424,
+    "forks": 4651
+  },
+  "tengbao/vanta": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T00:23:11Z",
+    "estrelas": 7651,
+    "forks": 1154
+  },
+  "thedotmack/claude-mem": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T13:30:07Z",
+    "estrelas": 124749,
+    "forks": 11075
+  },
+  "thesysdev/openui": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-28T21:05:42Z",
+    "estrelas": 28927,
+    "forks": 1868
+  },
+  "trailofbits/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:11:55Z",
+    "estrelas": 9226,
+    "forks": 825
+  },
+  "tsparticles/tsparticles": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:47:02Z",
+    "estrelas": 9207,
+    "forks": 967
+  },
+  "tt-a1i/archify": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:08:09Z",
+    "estrelas": 115522,
+    "forks": 7947
+  },
+  "unclecode/crawl4ai": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T01:04:20Z",
+    "estrelas": 89609,
+    "forks": 9455
+  },
+  "upstash/context7": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:34:04Z",
+    "estrelas": 67139,
+    "forks": 3444
+  },
+  "vercel-labs/agent-desktop": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T12:59:10Z",
+    "estrelas": 29751,
+    "forks": 2238
+  },
+  "vercel-labs/skills": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T05:03:42Z",
+    "estrelas": 45719,
+    "forks": 4207
+  },
+  "vercel/ai": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T04:54:35Z",
+    "estrelas": 28799,
+    "forks": 6126
+  },
+  "vibrantlabsai/ragas": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T21:35:12Z",
+    "estrelas": 16734,
+    "forks": 2010
+  },
+  "vostoklabs/ui-catalogue": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T23:14:06Z",
+    "estrelas": 876,
+    "forks": 363
+  },
+  "webpro-nl/knip": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T00:27:45Z",
+    "estrelas": 12928,
+    "forks": 657
+  },
+  "xinntao/Real-ESRGAN": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T07:34:04Z",
+    "estrelas": 38504,
+    "forks": 4664
+  },
+  "xyflow/xyflow": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T10:13:30Z",
+    "estrelas": 39560,
+    "forks": 2652
+  },
+  "zai-org/CogVideo": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T17:37:38Z",
+    "estrelas": 13446,
+    "forks": 1442
+  },
+  "zizmorcore/zizmor": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T17:15:29Z",
+    "estrelas": 7408,
+    "forks": 314
+  }
 }
