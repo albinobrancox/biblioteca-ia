@@ -64,32 +64,6 @@ for b in busca['itens']:
 scores = [b['score'] for b in busca['itens']]
 checa(scores == sorted(scores, reverse=True), 'busca.json: fora de ordem de score')
 
-# API estática: por-tag, destaques e índice api.json em sincronia.
-for tag in tags_idx:
-    parcial = le(f'data/por-tag/{tag}.json')
-    esperados = {i['id'] for i in itens if tag in i['tags']}
-    checa(parcial['tag'] == tag and parcial['total'] == len(esperados)
-          and {x['id'] for x in parcial['itens']} == esperados,
-          f'por-tag/{tag}.json: diverge do catálogo')
-    escores = [x['score'] for x in parcial['itens']]
-    checa(escores == sorted(escores, reverse=True), f'por-tag/{tag}.json: fora de ordem')
-    for x in parcial['itens']:
-        checa(all(x[k] == por_id[x['id']][k] for k in
-                  ('nome', 'url', 'score', 'faixa', 'sinalizacao', 'licenca_ou_condicoes')),
-              f"por-tag/{tag}.json: {x['id']} diverge do catálogo")
-destaques = le('data/destaques.json')
-esperados = {i['id'] for i in itens if i['faixa'] == 'destaque'}
-checa(destaques['total'] == len(esperados)
-      and {x['id'] for x in destaques['itens']} == esperados,
-      'destaques.json: diverge do catálogo')
-escores = [x['score'] for x in destaques['itens']]
-checa(escores == sorted(escores, reverse=True), 'destaques.json: fora de ordem')
-api = le('data/api.json')
-checa(api['total'] == len(itens), 'api.json: total divergente')
-checa(set(api['tags']) == set(tags_idx), 'api.json: tags divergem')
-checa({c['id'] for c in api['categorias']} == {c['id'] for c in data['categorias']},
-      'api.json: categorias divergem')
-
 segredo = re.compile(r'(ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN)')
 for p in (ROOT / 'data').rglob('*.json*'):
     checa(not segredo.search(p.read_text(encoding='utf-8')), f'{p.name}: padrão de segredo')

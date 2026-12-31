@@ -21,18 +21,9 @@ Nota: a conexão Cloudflare da Muse é somente leitura (sem
 `workers-scripts.write` nem `page.write`), então ela não consegue fazer
 este deploy; o passo manual acima é o caminho.
 
-## API pública de consulta (GET, sem IA)
-
-Além do POST de IA, o Worker serve leitura aberta do catálogo público
-(sem gastar cota): `GET /`, `/stats`, `/buscar?q=&tag=&categoria=&faixa=&nota_min=&aberto=1&limite=`,
-`/item/<id>` e `/recomendar?objetivo=`. Detalhes e exemplos em
-[../API.md](../API.md). Para atualizar um Worker já no ar: colar o
-conteúdo novo de `src/index.js` em Edit code → Deploy (binding `AI`
-não muda).
-
 ## Proteções
 
-- POST de IA só aceita a origem `https://albinobrancox.github.io` (CORS); GET de leitura pública é aberto (dado já público), com limite de 60/min por IP.
+- Só aceita chamadas da origem `https://albinobrancox.github.io` (CORS).
 - Prompt limitado a 600 caracteres; saída limitada a 700 tokens / 9 itens.
 - Rate limit simples por IP (10/minuto, best-effort).
 - O modelo só escolhe entre candidatos reais do catálogo público;

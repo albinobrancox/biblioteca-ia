@@ -119,43 +119,7 @@ def main():
     (ROOT / 'data/busca.json').write_text(
         json.dumps(busca, ensure_ascii=False, separators=(',', ':')) + '\n',
         encoding='utf-8')
-    # API estática (GitHub Pages/raw): consulta parcial sem baixar o catálogo.
-    # Resumo rico: tudo para decidir, sem score_detalhe/métricas brutas.
-    campos_resumo = ['id', 'nome', 'url', 'categoria_id', 'categoria', 'descricao',
-                     'codigo_aberto', 'licenca_ou_condicoes', 'como_integrar',
-                     'sinalizacao', 'rea', 'score', 'faixa', 'tags', 'autor']
-    def resumo(i):
-        return {k: i[k] for k in campos_resumo}
-    ordenados = sorted(items, key=lambda i: -(i.get('score') or 0))
-    for tag in sorted(tags_idx):
-        da_tag = [resumo(i) for i in ordenados if tag in i['tags']]
-        grava(f'data/por-tag/{tag}.json',
-              {'tag': tag, 'total': len(da_tag), 'gerado_em': hoje, 'itens': da_tag})
-    destaques = [resumo(i) for i in ordenados if i['faixa'] == 'destaque']
-    grava('data/destaques.json',
-          {'total': len(destaques), 'gerado_em': hoje, 'itens': destaques})
-    base = 'https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/'
-    grava('data/api.json', {
-        'nome': 'Biblioteca IA — API estática',
-        'versao': 1, 'gerado_em': hoje, 'total': len(items),
-        'documentacao': base + 'API.md',
-        'endpoints': {
-            'stats': base + 'data/stats.json',
-            'busca': base + 'data/busca.json',
-            'destaques': base + 'data/destaques.json',
-            'por_categoria': base + 'data/por-categoria/{categoria_id}.json',
-            'por_tag': base + 'data/por-tag/{tag}.json',
-            'tags': base + 'data/tags.json',
-            'taxonomia': base + 'data/taxonomia.json',
-            'autores': base + 'data/autores.json',
-            'catalogo': base + 'data/catalogo.json',
-            'catalogo_jsonl': base + 'data/catalogo.jsonl',
-        },
-        'api_worker': 'https://biblioteca-ia.albinobrancox.workers.dev',
-        'categorias': [{'id': k, 'nome': v} for k, v in cats],
-        'tags': sorted(tags_idx),
-    })
-    print(f'{len(items)} itens regenerados + índices derivados + API estática.')
+    print(f'{len(items)} itens regenerados + índices derivados.')
 
 if __name__ == '__main__':
     main()

@@ -6,10 +6,7 @@
 // a autenticação é a própria conta. Tier gratuito: 10.000 Neurons/dia;
 // estourou, a Cloudflare devolve erro (não gera conta no plano Free).
 //
-// Contrato IA (POST, só origem do site): {prompt} -> {selecao:[{id,papel,motivo}]}
-// Contrato API pública (GET, leitura aberta, sem IA/cota): /, /stats,
-//   /buscar?q=&tag=&categoria=&faixa=&nota_min=&aberto=1&limite=,
-//   /item/<id>, /recomendar?objetivo=&aberto=1  (ver API.md)
+// Contrato: POST {prompt} -> {selecao:[{id,papel,motivo}]}
 // POST {modo:"prompt",prompt,ferramentas:[{id,papel,motivo}]}
 //   -> {prompt_melhorado:"..."} (prompt completo para agente de código)
 // Só ids reais do catálogo público são usados; id inventado é descartado.
@@ -46,32 +43,16 @@ function json(obj, status, origin) {
     headers: { "Content-Type": "application/json; charset=utf-8", ...cors(origin) },
   });
 }
-// API pública de leitura: dado já é público, CORS aberto, cache curto.
-function corsPublico() {
-  return {
-    "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Methods": "GET, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type",
-    "Access-Control-Max-Age": "86400",
-  };
-}
-function jsonPublico(obj, status = 200) {
-  return new Response(JSON.stringify(obj), {
-    status,
-    headers: { "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": "public, max-age=600", ...corsPublico() },
-  });
-}
 function norm(s) {
   return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
-function limitado(ip, maximo = MAX_POR_JANELA) {
+function limitado(ip) {
   const agora = Date.now();
   const lista = (acessos.get(ip) || []).filter((t) => agora - t < JANELA_MS);
   lista.push(agora);
   acessos.set(ip, lista);
   if (acessos.size > 5000) acessos.clear(); // não cresce sem fim
-  return lista.length > maximo;
+  return lista.length > MAX_POR_JANELA;
 }
 
 async function catalogo() {
@@ -218,157 +199,8 @@ async function gerarPrompt(env, origin, prompt, ferramentasBrutas, itens) {
   return json({ prompt_melhorado: texto.slice(0, 12000) }, 200, origin);
 }
 
-// ---- API pública de consulta (GET, sem IA, sem gastar cota) ----
-// Lê o mesmo catálogo público (cache de 10 min) e responde JSON enxuto.
-const FAIXAS = ["destaque", "sólido", "nicho", "experimental"];
-const MAX_GET_POR_JANELA = 60;
-
-function resumoItem(it) {
-  return {
-    id: it.id, nome: it.nome, url: it.url,
-    categoria_id: it.categoria_id, categoria: it.categoria,
-    descricao: it.descricao, score: it.score, faixa: it.faixa,
-    sinalizacao: it.sinalizacao, licenca: it.licenca_ou_condicoes,
-    codigo_aberto: it.codigo_aberto, rea: it.rea,
-    tags: it.tags, autor: it.autor, como_integrar: it.como_integrar,
-  };
-}
-function ehAberto(it) {
-  return String(it.sinalizacao || "").includes("✅") && !it.rea;
-}
-function inteiro(params, nome, padrao, min, max) {
-  const bruto = params.get(nome);
-  if (bruto === null || bruto === "") return { valor: padrao };
-  const n = Number(bruto);
-  if (!Number.isInteger(n) || n < min || n > max) {
-    return { erro: nome + " deve ser inteiro entre " + min + " e " + max };
-  }
-  return { valor: n };
-}
-
-async function apiPublica(url, request) {
-  const ip = "get:" + (request.headers.get("CF-Connecting-IP") || "desconhecido");
-  if (limitado(ip, MAX_GET_POR_JANELA)) {
-    return jsonPublico({ erro: "muitas consultas; espere um minuto" }, 429);
-  }
-  const caminho = url.pathname.replace(/\/+$/, "") || "/";
-  if (caminho === "/") {
-    return jsonPublico({
-      nome: "Biblioteca IA — API pública",
-      documentacao: "https://github.com/albinobrancox/biblioteca-ia/blob/main/API.md",
-      endpoints: {
-        stats: "/stats",
-        buscar: "/buscar?q=jogo&tag=3d&categoria=4&faixa=destaque&nota_min=65&aberto=1&limite=10",
-        item: "/item/<id>",
-        recomendar: "/recomendar?objetivo=criar+um+jogo+no+navegador&aberto=1",
-      },
-      aviso: "Respeite licenca/sinalizacao de cada item: REA = referencia, nao copiar; verificar = conferir o item.",
-    });
-  }
-  let itens;
-  try { itens = await catalogo(); } catch { return jsonPublico({ erro: "catalogo indisponivel" }, 502); }
-  const params = url.searchParams;
-
-  if (caminho === "/stats") {
-    const conta = (fn) => itens.filter(fn).length;
-    const porCategoria = {}, porFaixa = {};
-    for (const it of itens) {
-      porCategoria[it.categoria_id] = (porCategoria[it.categoria_id] || 0) + 1;
-      porFaixa[it.faixa] = (porFaixa[it.faixa] || 0) + 1;
-    }
-    return jsonPublico({
-      total: itens.length, por_categoria: porCategoria, por_faixa: porFaixa,
-      codigo_aberto: conta(ehAberto), rea: conta((i) => i.rea),
-      verificar: conta((i) => !ehAberto(i) && !i.rea),
-      com_metricas_github: conta((i) => i.estrelas != null),
-      tags: [...new Set(itens.flatMap((i) => i.tags || []))].sort(),
-    });
-  }
-
-  if (caminho.startsWith("/item/")) {
-    const id = decodeURIComponent(caminho.slice(6));
-    const it = itens.find((i) => i.id === id);
-    if (!it) return jsonPublico({ erro: "item nao encontrado", id }, 404);
-    return jsonPublico({ item: { ...resumoItem(it), score_detalhe: it.score_detalhe,
-      estrelas: it.estrelas, forks: it.forks, ultimo_push: it.ultimo_push,
-      verificado_em: it.verificado_em } });
-  }
-
-  if (caminho === "/buscar") {
-    const limite = inteiro(params, "limite", 10, 1, 50);
-    const notaMin = inteiro(params, "nota_min", 0, 0, 100);
-    const categoria = inteiro(params, "categoria", 0, 0, 10);
-    for (const r of [limite, notaMin, categoria]) if (r.erro) return jsonPublico({ erro: r.erro }, 400);
-    const faixa = params.get("faixa") || "";
-    if (faixa && !FAIXAS.includes(faixa)) {
-      return jsonPublico({ erro: "faixa invalida", faixas: FAIXAS }, 400);
-    }
-    const tag = norm(params.get("tag") || "");
-    const tagsValidas = new Set(itens.flatMap((i) => i.tags || []));
-    if (tag && !tagsValidas.has(tag)) {
-      return jsonPublico({ erro: "tag desconhecida", tags: [...tagsValidas].sort() }, 400);
-    }
-    const q = (params.get("q") || "").trim();
-    if (q.length > 200) return jsonPublico({ erro: "q muito longo (max 200)" }, 400);
-    const soAberto = ["1", "true", "sim"].includes(norm(params.get("aberto") || ""));
-    let lista = itens.filter((it) =>
-      (!tag || (it.tags || []).includes(tag)) &&
-      (!categoria.valor || it.categoria_id === categoria.valor) &&
-      (!faixa || it.faixa === faixa) &&
-      (it.score || 0) >= notaMin.valor &&
-      (!soAberto || ehAberto(it)));
-    if (q) {
-      // Relevância determinística (mesmas intenções do Refinar), sem IA.
-      const ordem = new Map(candidatos(lista, q).map((it, ix) => [it.id, ix]));
-      const palavras = norm(q).split(/[^a-z0-9]+/).filter((w) => w.length > 2);
-      lista = lista.filter((it) => ordem.has(it.id) &&
-        palavras.some((w) => norm(it.nome + " " + it.descricao + " " + (it.tags || []).join(" ")).includes(w) ||
-          ordem.get(it.id) < 12));
-      lista.sort((a, b) => ordem.get(a.id) - ordem.get(b.id));
-    } else {
-      lista.sort((a, b) => (b.score || 0) - (a.score || 0));
-    }
-    return jsonPublico({ total: lista.length, limite: limite.valor,
-      itens: lista.slice(0, limite.valor).map(resumoItem) });
-  }
-
-  if (caminho === "/recomendar") {
-    const objetivo = (params.get("objetivo") || "").trim();
-    if (objetivo.length < 3) return jsonPublico({ erro: "informe ?objetivo= em uma frase" }, 400);
-    if (objetivo.length > MAX_PROMPT) return jsonPublico({ erro: "objetivo muito longo" }, 413);
-    const soAberto = ["1", "true", "sim"].includes(norm(params.get("aberto") || ""));
-    const base = soAberto ? itens.filter(ehAberto) : itens;
-    const cands = candidatos(base, objetivo);
-    if (!cands.length) return jsonPublico({ erro: "sem candidatos" }, 404);
-    // Anti-monocultura: maior nota, alternativa de outra categoria, curinga nicho.
-    const maior = [...cands.slice(0, 10)].sort((a, b) => (b.score || 0) - (a.score || 0))[0]; // maior nota entre os mais relevantes
-    const alternativa = cands.find((i) => i.id !== maior.id && i.categoria_id !== maior.categoria_id)
-      || cands.find((i) => i.id !== maior.id);
-    const curinga = cands.find((i) => i.id !== maior.id && i.id !== alternativa?.id &&
-      (i.faixa === "nicho" || i.faixa === "experimental"))
-      || cands.find((i) => i.id !== maior.id && i.id !== alternativa?.id);
-    const escolhas = [
-      [maior, "Maior nota", "nota " + maior.score + " (" + maior.faixa + ") entre os candidatos do objetivo"],
-      [alternativa, "Alternativa", "estilo/categoria diferente (" + alternativa?.categoria + "), nota " + alternativa?.score],
-      [curinga, "Curinga de nicho", "faixa " + curinga?.faixa + ", nota " + curinga?.score + " — diversidade, nao o obvio repetido"],
-    ].filter(([it]) => it);
-    return jsonPublico({ objetivo, selecao: escolhas.map(([it, papel, motivo]) =>
-      ({ papel, motivo, item: resumoItem(it) })) });
-  }
-
-  return jsonPublico({ erro: "endpoint nao encontrado",
-    endpoints: ["/", "/stats", "/buscar", "/item/<id>", "/recomendar"] }, 404);
-}
-
 export default {
   async fetch(request, env) {
-    // API pública de leitura (GET): aberta, sem IA. POST de IA segue abaixo,
-    // restrito à origem do site.
-    const url = new URL(request.url);
-    if (request.method === "GET") return apiPublica(url, request);
-    if (request.method === "OPTIONS" && url.pathname !== "/") {
-      return new Response(null, { status: 204, headers: corsPublico() });
-    }
     const origin = request.headers.get("Origin") || "";
     if (origin !== ORIGEM_PERMITIDA) {
       return json({ erro: "origem nao permitida" }, 403, ORIGEM_PERMITIDA);

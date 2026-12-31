@@ -14,9 +14,6 @@
 | `tags.json` | Tag → `{count, ids}`, mais usadas primeiro |
 | `autores.json` | Autor/fonte → `{count, ids}` |
 | `por-categoria/<id>.json` | Só os itens de uma categoria (leitura parcial) |
-| `api.json` | Índice da API estática: endpoints, categorias, tags (ver [../API.md](../API.md)) |
-| `destaques.json` | Só faixa destaque, resumos ricos, maior nota primeiro |
-| `por-tag/<tag>.json` | Itens de uma tag, resumos ricos, maior nota primeiro |
 | `metricas-github.json` | Estrelas/forks/atividade coletados, com data |
 
 ## Campos de cada item
