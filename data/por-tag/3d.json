@@ -1,6 +1,6 @@
 {
  "tag": "3d",
- "total": 13,
+ "total": 16,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -170,6 +170,26 @@
    "autor": "polyhaven.com"
   },
   {
+   "id": "cgbookcase",
+   "nome": "cgbookcase",
+   "url": "https://www.cgbookcase.com/textures",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "582 texturas PBR fotogramétricas/procedurais (1K–8K) p/ cenas 3D, jogos e archviz; alternativa de nicho a Poly Haven/ambientCG, com superfícies cotidianas bem curadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 1.0, sem crédito exigido (seção License da página oficial)",
+   "como_integrar": "Download direto dos conjuntos PBR p/ os materiais do projeto",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "imagem"
+   ],
+   "autor": "cgbookcase.com"
+  },
+  {
    "id": "vanta-js",
    "nome": "Vanta.js",
    "url": "https://github.com/tengbao/vanta",
@@ -188,6 +208,52 @@
     "animacao"
    ],
    "autor": "tengbao"
+  },
+  {
+   "id": "0xsline-openchatcut",
+   "nome": "0xsline/OpenChatCut",
+   "url": "https://github.com/0xsline/OpenChatCut",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local-first “agent-native”: timeline multipista real editável por conversa, MCP e Agent Skills, transcrição/legendas, motion graphics/WebGL e export MP4/FCPXML",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte); edição desktop “Pro” paga é separada",
+   "como_integrar": "Rodar a edição aberta (desktop/Docker/fonte, revisando o código) e conectar o agente via MCP/skill, com chaves próprias p/ geração",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "0xsline"
+  },
+  {
+   "id": "fournarin-claymation",
+   "nome": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Stop-motion de “massinha” sobre Three.js com skill p/ agente: descreve-se a cena e o agente esculpe/anima a 12 poses/s, gerando loop de hero, página viva ou MP4/GIF — estética artesanal, longe do visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install claymation three e montar a cena no canvas, ou skill do agente revisando o código antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "fournarin"
   },
   {
    "id": "davidhdev-canvas-ui",

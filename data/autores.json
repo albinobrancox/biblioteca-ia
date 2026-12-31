@@ -5,6 +5,12 @@
    "0ex-more-awesome"
   ]
  },
+ "0xsline": {
+  "count": 1,
+  "ids": [
+   "0xsline-openchatcut"
+  ]
+ },
  "ACE-Music": {
   "count": 1,
   "ids": [
@@ -63,6 +69,12 @@
   "count": 1,
   "ids": [
    "dietrichgebert-ponytail"
+  ]
+ },
+ "EverMind-AI": {
+  "count": 1,
+  "ids": [
+   "evermind-ai-everos"
   ]
  },
  "GoogleChrome": {
@@ -241,6 +253,12 @@
    "lottie-lottie-web"
   ]
  },
+ "aloth": {
+  "count": 1,
+  "ids": [
+   "aloth-awesome-ai-agents"
+  ]
+ },
  "ambientcg.com": {
   "count": 1,
   "ids": [
@@ -313,6 +331,12 @@
    "awwwards"
   ]
  },
+ "baidu": {
+  "count": 1,
+  "ids": [
+   "baidu-unlimited-ocr"
+  ]
+ },
  "barba.js.org": {
   "count": 1,
   "ids": [
@@ -353,6 +377,12 @@
   "count": 1,
   "ids": [
    "awesome-design-resources-bryntay"
+  ]
+ },
+ "cgbookcase.com": {
+  "count": 1,
+  "ids": [
+   "cgbookcase"
   ]
  },
  "chakra-ui": {
@@ -516,6 +546,12 @@
   "count": 1,
   "ids": [
    "fontsource"
+  ]
+ },
+ "fournarin": {
+  "count": 1,
+  "ids": [
+   "fournarin-claymation"
   ]
  },
  "freesound.org": {
@@ -846,6 +882,12 @@
    "material-ui-mui"
   ]
  },
+ "mvanhorn": {
+  "count": 1,
+  "ids": [
+   "mvanhorn-last30days-skill"
+  ]
+ },
  "nextlevelbuilder": {
   "count": 1,
   "ids": [
@@ -883,6 +925,12 @@
    "whisper"
   ]
  },
+ "openalex.org": {
+  "count": 1,
+  "ids": [
+   "openalex"
+  ]
+ },
  "openfilm": {
   "count": 1,
   "ids": [
@@ -893,6 +941,12 @@
   "count": 1,
   "ids": [
    "opengameart"
+  ]
+ },
+ "openhackai": {
+  "count": 1,
+  "ids": [
+   "openhackai-openhack"
   ]
  },
  "openlibrary.org": {
@@ -953,6 +1007,12 @@
   "count": 1,
   "ids": [
    "pbakaus-impeccable"
+  ]
+ },
+ "penpot": {
+  "count": 1,
+  "ids": [
+   "penpot"
   ]
  },
  "pexels.com": {
@@ -1208,6 +1268,12 @@
    "storyset"
   ]
  },
+ "strands-agents": {
+  "count": 1,
+  "ids": [
+   "strands-agents-aws"
+  ]
+ },
  "styledictionary.com": {
   "count": 1,
   "ids": [
@@ -1249,6 +1315,12 @@
   "count": 1,
   "ids": [
    "testing-library"
+  ]
+ },
+ "thesysdev": {
+  "count": 1,
+  "ids": [
+   "openui-thesys"
   ]
  },
  "threejs.org": {

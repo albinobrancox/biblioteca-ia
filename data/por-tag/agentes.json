@@ -1,6 +1,6 @@
 {
  "tag": "agentes",
- "total": 85,
+ "total": 95,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -434,6 +434,29 @@
    "autor": "Graphify-Labs"
   },
   {
+   "id": "penpot",
+   "nome": "Penpot",
+   "url": "https://github.com/penpot/penpot",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 no núcleo; plano Enterprise pago opcional",
+   "como_integrar": "SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "css",
+    "mcp",
+    "saas"
+   ],
+   "autor": "penpot"
+  },
+  {
    "id": "vercel-labs-skills",
    "nome": "vercel-labs/skills",
    "url": "https://github.com/vercel-labs/skills",
@@ -452,6 +475,26 @@
     "skills"
    ],
    "autor": "vercel-labs"
+  },
+  {
+   "id": "mvanhorn-last30days-skill",
+   "nome": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de pesquisa p/ agente: varre Reddit, X, YouTube, TikTok, HN, Polymarket e 15+ canais dos últimos 30 dias e entrega brief citado, ranqueado por engajamento real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; algumas fontes exigem conta/chave própria e têm termos próprios",
+   "como_integrar": "npx skills add mvanhorn/last30days-skill -g; revisar scripts e conferir termos/chaves de cada canal antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 91,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "mvanhorn"
   },
   {
    "id": "duckdb-duckdb",
@@ -814,6 +857,31 @@
     "react"
    ],
    "autor": "CopilotKit"
+  },
+  {
+   "id": "openui-thesys",
+   "nome": "OpenUI (Thesys)",
+   "url": "https://github.com/thesysdev/openui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @openuidev/react-lang @openuidev/react-ui; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "prompts",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "thesysdev"
   },
   {
    "id": "fabric",
@@ -1199,6 +1267,28 @@
    "autor": "getzep"
   },
   {
+   "id": "strands-agents-aws",
+   "nome": "Strands Agents (AWS)",
+   "url": "https://github.com/strands-agents/harness-sdk",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK/harness da AWS p/ agentes em produção (Python, TypeScript, Rust preview): loop, ferramentas, MCP, multi-agente, memória/sessões, guardrails, tracing e evals, com qualquer modelo/nuvem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install strands-harness ou pacote npm; sem modelo explícito, o padrão é Bedrock/us-west-2 com as credenciais AWS da máquina",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "strands-agents"
+  },
+  {
    "id": "webpro-nl-knip",
    "nome": "webpro-nl/knip",
    "url": "https://github.com/webpro-nl/knip",
@@ -1351,6 +1441,26 @@
    "autor": "ossf"
   },
   {
+   "id": "openhackai-openhack",
+   "nome": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de segurança local com IA: revisa código-fonte e, com autorização, faz pentest em app web em sandbox, com dashboard e achados reproduzíveis; complementa Semgrep/Gitleaks com análise semântica por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-only na versão atual (até a v2.0.0 era MIT); trechos de código vão ao provedor de IA configurado",
+   "como_integrar": "Rodar local (CLI/dashboard) no próprio código, só em alvos próprios/autorizados",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "openhackai"
+  },
+  {
    "id": "trailofbits-skills",
    "nome": "trailofbits/skills",
    "url": "https://github.com/trailofbits/skills",
@@ -1469,6 +1579,51 @@
    "autor": "mksglu"
   },
   {
+   "id": "evermind-ai-everos",
+   "nome": "EverMind-AI/EverOS",
+   "url": "https://github.com/EverMind-AI/EverOS",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de longo prazo local-first p/ agentes com fonte da verdade em Markdown versionável (Git/Obsidian) e índices derivados; extrai episódios, perfil e skills reutilizáveis, compartilhável via MCP",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 no runtime; fixture de teste LoCoMo sob CC BY-NC 4.0 (não comercial), fora do Apache-2.0; EverOS Cloud é serviço separado",
+   "como_integrar": "pip install everos local ou servidor MCP; não redistribuir o fixture LoCoMo em uso comercial",
+   "sinalizacao": "⚠️ Apache-2.0 no código; exceção CC BY-NC 4.0 num arquivo de teste",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "EverMind-AI"
+  },
+  {
+   "id": "0xsline-openchatcut",
+   "nome": "0xsline/OpenChatCut",
+   "url": "https://github.com/0xsline/OpenChatCut",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local-first “agent-native”: timeline multipista real editável por conversa, MCP e Agent Skills, transcrição/legendas, motion graphics/WebGL e export MP4/FCPXML",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte); edição desktop “Pro” paga é separada",
+   "como_integrar": "Rodar a edição aberta (desktop/Docker/fonte, revisando o código) e conectar o agente via MCP/skill, com chaves próprias p/ geração",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "0xsline"
+  },
+  {
    "id": "inspect-ai",
    "nome": "Inspect AI",
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
@@ -1531,6 +1686,28 @@
    "autor": "mirabase"
   },
   {
+   "id": "fournarin-claymation",
+   "nome": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Stop-motion de “massinha” sobre Three.js com skill p/ agente: descreve-se a cena e o agente esculpe/anima a 12 poses/s, gerando loop de hero, página viva ou MP4/GIF — estética artesanal, longe do visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install claymation three e montar a cena no canvas, ou skill do agente revisando o código antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "fournarin"
+  },
+  {
    "id": "autogen",
    "nome": "AutoGen",
    "url": "https://github.com/microsoft/autogen",
@@ -1548,6 +1725,27 @@
     "agentes"
    ],
    "autor": "microsoft"
+  },
+  {
+   "id": "openalex",
+   "nome": "OpenAlex",
+   "url": "https://openalex.org/about",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo acadêmico aberto (~300M obras, autores, instituições, tópicos) p/ o agente pesquisar literatura, citações e acesso aberto; API REST com spec OpenAPI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados CC0, incl. redistribuição comercial; API grátis sem chave, chave gratuita amplia o orçamento diário e uso pesado é pago por uso",
+   "como_integrar": "REST em api.openalex.org (/works, /authors), filtrando por ID/DOI",
+   "sinalizacao": "✅ Dados abertos — CC0",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openalex.org"
   },
   {
    "id": "mcp-brasil-mcp-brasil",
@@ -1716,6 +1914,27 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "aloth-awesome-ai-agents",
+   "nome": "aloth/awesome-ai-agents",
+   "url": "https://github.com/aloth/awesome-ai-agents",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria do ecossistema de agentes (frameworks, memória, evals, segurança, sandboxes) com edição mensal versionada e dados estruturados p/ agentes (agents.json, metrics.json com estrelas/forks/licença), diretório pesquisável e DOI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consultar agents.json/metrics.json p/ descobrir candidatos, conferindo licença/atividade antes de catalogar",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "aloth"
   },
   {
    "id": "uxcentury-open-bone",

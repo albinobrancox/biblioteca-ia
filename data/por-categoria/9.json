@@ -724,6 +724,38 @@
    ],
    "autor": "ast-grep",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "openhackai-openhack",
+   "nome": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de segurança local com IA: revisa código-fonte e, com autorização, faz pentest em app web em sandbox, com dashboard e achados reproduzíveis; complementa Semgrep/Gitleaks com análise semântica por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-only na versão atual (até a v2.0.0 era MIT); trechos de código vão ao provedor de IA configurado",
+   "como_integrar": "Rodar local (CLI/dashboard) no próprio código, só em alvos próprios/autorizados",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "estrelas": 6681,
+   "forks": 1004,
+   "ultimo_push": "2026-12-28T13:21:50Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.5,
+    "forks": 9.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "openhackai",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

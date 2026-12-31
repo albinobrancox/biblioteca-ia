@@ -1,6 +1,6 @@
 {
  "tag": "api",
- "total": 39,
+ "total": 42,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -69,6 +69,29 @@
     "mcp"
    ],
    "autor": "unclecode"
+  },
+  {
+   "id": "penpot",
+   "nome": "Penpot",
+   "url": "https://github.com/penpot/penpot",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 no núcleo; plano Enterprise pago opcional",
+   "como_integrar": "SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "css",
+    "mcp",
+    "saas"
+   ],
+   "autor": "penpot"
   },
   {
    "id": "openbmb-voxcpm",
@@ -244,6 +267,28 @@
    "autor": "ossf"
   },
   {
+   "id": "baidu-unlimited-ocr",
+   "nome": "baidu/Unlimited-OCR",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Modelo visão-linguagem (~3,3B) que parseia documentos longos de dezenas/centenas de páginas numa única requisição (v2, out/2026): alternativa ao Docling p/ PDFs escaneados",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; licença dos pesos do checkpoint baidu/Unlimited-OCR-2 não declarada no model card (a v1 declarava MIT)",
+   "como_integrar": "Transformers ou SGLang em GPU NVIDIA, páginas como imagens em ordem; revisar o código remoto (trust_remote_code) antes",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença dos pesos do checkpoint v2 antes de redistribuir/uso comercial",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -391,6 +436,27 @@
     "dados"
    ],
    "autor": "openstreetmap.org"
+  },
+  {
+   "id": "openalex",
+   "nome": "OpenAlex",
+   "url": "https://openalex.org/about",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo acadêmico aberto (~300M obras, autores, instituições, tópicos) p/ o agente pesquisar literatura, citações e acesso aberto; API REST com spec OpenAPI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados CC0, incl. redistribuição comercial; API grátis sem chave, chave gratuita amplia o orçamento diário e uso pesado é pago por uso",
+   "como_integrar": "REST em api.openalex.org (/works, /authors), filtrando por ID/DOI",
+   "sinalizacao": "✅ Dados abertos — CC0",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openalex.org"
   },
   {
    "id": "mcp-brasil-mcp-brasil",

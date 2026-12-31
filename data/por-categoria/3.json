@@ -822,6 +822,78 @@
    ],
    "autor": "CopilotKit",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "openui-thesys",
+   "nome": "OpenUI (Thesys)",
+   "url": "https://github.com/thesysdev/openui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @openuidev/react-lang @openuidev/react-ui; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 28927,
+   "forks": 1868,
+   "ultimo_push": "2026-12-28T21:05:42Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.9,
+    "forks": 10.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "prompts",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "thesysdev",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "penpot",
+   "nome": "Penpot",
+   "url": "https://github.com/penpot/penpot",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 no núcleo; plano Enterprise pago opcional",
+   "como_integrar": "SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "estrelas": 63979,
+   "forks": 4630,
+   "ultimo_push": "2026-12-30T21:27:51Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.8,
+    "forks": 11.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "css",
+    "mcp",
+    "saas"
+   ],
+   "autor": "penpot",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "tag": "qualidade",
- "total": 28,
+ "total": 29,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -432,6 +432,26 @@
     "qualidade"
    ],
    "autor": "ossf"
+  },
+  {
+   "id": "openhackai-openhack",
+   "nome": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de segurança local com IA: revisa código-fonte e, com autorização, faz pentest em app web em sandbox, com dashboard e achados reproduzíveis; complementa Semgrep/Gitleaks com análise semântica por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-only na versão atual (até a v2.0.0 era MIT); trechos de código vão ao provedor de IA configurado",
+   "como_integrar": "Rodar local (CLI/dashboard) no próprio código, só em alvos próprios/autorizados",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "openhackai"
   },
   {
    "id": "zizmorcore-zizmor",

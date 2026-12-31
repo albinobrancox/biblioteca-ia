@@ -1,5 +1,5 @@
 {
- "total": 88,
+ "total": 91,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -579,6 +579,29 @@
    "autor": "Graphify-Labs"
   },
   {
+   "id": "penpot",
+   "nome": "Penpot",
+   "url": "https://github.com/penpot/penpot",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 no núcleo; plano Enterprise pago opcional",
+   "como_integrar": "SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "css",
+    "mcp",
+    "saas"
+   ],
+   "autor": "penpot"
+  },
+  {
    "id": "pixijs-pixijs",
    "nome": "pixijs/pixijs",
    "url": "https://github.com/pixijs/pixijs",
@@ -638,6 +661,26 @@
     "skills"
    ],
    "autor": "vercel-labs"
+  },
+  {
+   "id": "mvanhorn-last30days-skill",
+   "nome": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de pesquisa p/ agente: varre Reddit, X, YouTube, TikTok, HN, Polymarket e 15+ canais dos últimos 30 dias e entrega brief citado, ranqueado por engajamento real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; algumas fontes exigem conta/chave própria e têm termos próprios",
+   "como_integrar": "npx skills add mvanhorn/last30days-skill -g; revisar scripts e conferir termos/chaves de cada canal antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 91,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "mvanhorn"
   },
   {
    "id": "opencut",
@@ -1205,6 +1248,31 @@
     "react"
    ],
    "autor": "CopilotKit"
+  },
+  {
+   "id": "openui-thesys",
+   "nome": "OpenUI (Thesys)",
+   "url": "https://github.com/thesysdev/openui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @openuidev/react-lang @openuidev/react-ui; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "prompts",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "thesysdev"
   },
   {
    "id": "losslesscut",

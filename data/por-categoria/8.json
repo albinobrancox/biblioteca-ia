@@ -644,6 +644,72 @@
    ],
    "autor": "unclecode",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "openalex",
+   "nome": "OpenAlex",
+   "url": "https://openalex.org/about",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo acadêmico aberto (~300M obras, autores, instituições, tópicos) p/ o agente pesquisar literatura, citações e acesso aberto; API REST com spec OpenAPI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados CC0, incl. redistribuição comercial; API grátis sem chave, chave gratuita amplia o orçamento diário e uso pesado é pago por uso",
+   "como_integrar": "REST em api.openalex.org (/works, /authors), filtrando por ID/DOI",
+   "sinalizacao": "✅ Dados abertos — CC0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 74,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openalex.org",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "baidu-unlimited-ocr",
+   "nome": "baidu/Unlimited-OCR",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Modelo visão-linguagem (~3,3B) que parseia documentos longos de dezenas/centenas de páginas numa única requisição (v2, out/2026): alternativa ao Docling p/ PDFs escaneados",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; licença dos pesos do checkpoint baidu/Unlimited-OCR-2 não declarada no model card (a v1 declarava MIT)",
+   "como_integrar": "Transformers ou SGLang em GPU NVIDIA, páginas como imagens em ordem; revisar o código remoto (trust_remote_code) antes",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença dos pesos do checkpoint v2 antes de redistribuir/uso comercial",
+   "rea": false,
+   "estrelas": 33948,
+   "forks": 3682,
+   "ultimo_push": "2026-12-24T06:53:43Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 38.5,
+    "forks": 11.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

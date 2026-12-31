@@ -1015,6 +1015,73 @@
    ],
    "autor": "mirabase",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "strands-agents-aws",
+   "nome": "Strands Agents (AWS)",
+   "url": "https://github.com/strands-agents/harness-sdk",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK/harness da AWS p/ agentes em produção (Python, TypeScript, Rust preview): loop, ferramentas, MCP, multi-agente, memória/sessões, guardrails, tracing e evals, com qualquer modelo/nuvem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install strands-harness ou pacote npm; sem modelo explícito, o padrão é Bedrock/us-west-2 com as credenciais AWS da máquina",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 9591,
+   "forks": 1763,
+   "ultimo_push": "2026-12-31T01:25:27Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.8,
+    "forks": 10.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "strands-agents",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "evermind-ai-everos",
+   "nome": "EverMind-AI/EverOS",
+   "url": "https://github.com/EverMind-AI/EverOS",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de longo prazo local-first p/ agentes com fonte da verdade em Markdown versionável (Git/Obsidian) e índices derivados; extrai episódios, perfil e skills reutilizáveis, compartilhável via MCP",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 no runtime; fixture de teste LoCoMo sob CC BY-NC 4.0 (não comercial), fora do Apache-2.0; EverOS Cloud é serviço separado",
+   "como_integrar": "pip install everos local ou servidor MCP; não redistribuir o fixture LoCoMo em uso comercial",
+   "sinalizacao": "⚠️ Apache-2.0 no código; exceção CC BY-NC 4.0 num arquivo de teste",
+   "rea": false,
+   "estrelas": 14243,
+   "forks": 1030,
+   "ultimo_push": "2026-12-31T03:56:38Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 35.3,
+    "forks": 9.6,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "EverMind-AI",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

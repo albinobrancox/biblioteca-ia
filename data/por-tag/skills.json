@@ -1,6 +1,6 @@
 {
  "tag": "skills",
- "total": 43,
+ "total": 47,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -350,6 +350,26 @@
     "skills"
    ],
    "autor": "vercel-labs"
+  },
+  {
+   "id": "mvanhorn-last30days-skill",
+   "nome": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de pesquisa p/ agente: varre Reddit, X, YouTube, TikTok, HN, Polymarket e 15+ canais dos últimos 30 dias e entrega brief citado, ranqueado por engajamento real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; algumas fontes exigem conta/chave própria e têm termos próprios",
+   "como_integrar": "npx skills add mvanhorn/last30days-skill -g; revisar scripts e conferir termos/chaves de cada canal antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 91,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "mvanhorn"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -742,6 +762,51 @@
    "autor": "mksglu"
   },
   {
+   "id": "evermind-ai-everos",
+   "nome": "EverMind-AI/EverOS",
+   "url": "https://github.com/EverMind-AI/EverOS",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de longo prazo local-first p/ agentes com fonte da verdade em Markdown versionável (Git/Obsidian) e índices derivados; extrai episódios, perfil e skills reutilizáveis, compartilhável via MCP",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 no runtime; fixture de teste LoCoMo sob CC BY-NC 4.0 (não comercial), fora do Apache-2.0; EverOS Cloud é serviço separado",
+   "como_integrar": "pip install everos local ou servidor MCP; não redistribuir o fixture LoCoMo em uso comercial",
+   "sinalizacao": "⚠️ Apache-2.0 no código; exceção CC BY-NC 4.0 num arquivo de teste",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "EverMind-AI"
+  },
+  {
+   "id": "0xsline-openchatcut",
+   "nome": "0xsline/OpenChatCut",
+   "url": "https://github.com/0xsline/OpenChatCut",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local-first “agent-native”: timeline multipista real editável por conversa, MCP e Agent Skills, transcrição/legendas, motion graphics/WebGL e export MP4/FCPXML",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte); edição desktop “Pro” paga é separada",
+   "como_integrar": "Rodar a edição aberta (desktop/Docker/fonte, revisando o código) e conectar o agente via MCP/skill, com chaves próprias p/ geração",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "0xsline"
+  },
+  {
    "id": "leonxlnx-cinetic",
    "nome": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
@@ -763,6 +828,28 @@
     "video"
    ],
    "autor": "Leonxlnx"
+  },
+  {
+   "id": "fournarin-claymation",
+   "nome": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Stop-motion de “massinha” sobre Three.js com skill p/ agente: descreve-se a cena e o agente esculpe/anima a 12 poses/s, gerando loop de hero, página viva ou MP4/GIF — estética artesanal, longe do visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install claymation three e montar a cena no canvas, ou skill do agente revisando o código antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "fournarin"
   },
   {
    "id": "mcp-brasil-mcp-brasil",

@@ -1,6 +1,6 @@
 {
  "tag": "curadoria",
- "total": 34,
+ "total": 35,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -383,6 +383,27 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "aloth-awesome-ai-agents",
+   "nome": "aloth/awesome-ai-agents",
+   "url": "https://github.com/aloth/awesome-ai-agents",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria do ecossistema de agentes (frameworks, memória, evals, segurança, sandboxes) com edição mensal versionada e dados estruturados p/ agentes (agents.json, metrics.json com estrelas/forks/licença), diretório pesquisável e DOI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consultar agents.json/metrics.json p/ descobrir candidatos, conferindo licença/atividade antes de catalogar",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "aloth"
   },
   {
    "id": "sagargupta16-awesome-skills",

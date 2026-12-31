@@ -1,6 +1,6 @@
 {
  "tag": "design-system",
- "total": 24,
+ "total": 25,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -114,6 +114,31 @@
     "react"
    ],
    "autor": "CopilotKit"
+  },
+  {
+   "id": "openui-thesys",
+   "nome": "OpenUI (Thesys)",
+   "url": "https://github.com/thesysdev/openui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @openuidev/react-lang @openuidev/react-ui; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "prompts",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "thesysdev"
   },
   {
    "id": "adobe-react-spectrum",

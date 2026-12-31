@@ -1,6 +1,6 @@
 {
  "tag": "css",
- "total": 19,
+ "total": 20,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -25,6 +25,29 @@
     "video"
    ],
    "autor": "heygen-com"
+  },
+  {
+   "id": "penpot",
+   "nome": "Penpot",
+   "url": "https://github.com/penpot/penpot",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design/prototipagem aberto (alternativa ao Figma) em padrões web (SVG/CSS/HTML/JSON), design tokens nativos, API, plugins e servidor MCP — design legível por agentes, sem lock-in",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 no núcleo; plano Enterprise pago opcional",
+   "como_integrar": "SaaS ou self-host via Docker; conectar o agente pelo MCP/API p/ ler/gerar design e tokens",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "css",
+    "mcp",
+    "saas"
+   ],
+   "autor": "penpot"
   },
   {
    "id": "shadcn-ui",

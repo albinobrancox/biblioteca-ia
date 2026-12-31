@@ -1,6 +1,6 @@
 {
  "tag": "ia-generativa",
- "total": 39,
+ "total": 42,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -241,6 +241,31 @@
    "autor": "CopilotKit"
   },
   {
+   "id": "openui-thesys",
+   "nome": "OpenUI (Thesys)",
+   "url": "https://github.com/thesysdev/openui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "UI generativa: o agente emite OpenUI Lang (DSL compacta em streaming) e o cliente renderiza componentes reais (gráficos, formulários, tabelas) em React/Vue/Svelte/Angular, em vez de texto/Markdown",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @openuidev/react-lang @openuidev/react-ui; definir a biblioteca de componentes permitida e gerar o prompt do modelo a partir dela",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "prompts",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "thesysdev"
+  },
+  {
    "id": "hugging-face-diffusers",
    "nome": "Hugging Face Diffusers",
    "url": "https://github.com/huggingface/diffusers",
@@ -464,6 +489,28 @@
    "autor": "getzep"
   },
   {
+   "id": "strands-agents-aws",
+   "nome": "Strands Agents (AWS)",
+   "url": "https://github.com/strands-agents/harness-sdk",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK/harness da AWS p/ agentes em produção (Python, TypeScript, Rust preview): loop, ferramentas, MCP, multi-agente, memória/sessões, guardrails, tracing e evals, com qualquer modelo/nuvem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install strands-harness ou pacote npm; sem modelo explícito, o padrão é Bedrock/us-west-2 com as credenciais AWS da máquina",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "strands-agents"
+  },
+  {
    "id": "tongyi-mai-z-image",
    "nome": "Tongyi-MAI/Z-Image",
    "url": "https://github.com/Tongyi-MAI/Z-Image",
@@ -623,6 +670,28 @@
     "ia-generativa"
    ],
    "autor": "hexgrad"
+  },
+  {
+   "id": "baidu-unlimited-ocr",
+   "nome": "baidu/Unlimited-OCR",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Modelo visão-linguagem (~3,3B) que parseia documentos longos de dezenas/centenas de páginas numa única requisição (v2, out/2026): alternativa ao Docling p/ PDFs escaneados",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; licença dos pesos do checkpoint baidu/Unlimited-OCR-2 não declarada no model card (a v1 declarava MIT)",
+   "como_integrar": "Transformers ou SGLang em GPU NVIDIA, páginas como imagens em ordem; revisar o código remoto (trust_remote_code) antes",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença dos pesos do checkpoint v2 antes de redistribuir/uso comercial",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu"
   },
   {
    "id": "smithsonian-open-access",

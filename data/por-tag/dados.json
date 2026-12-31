@@ -1,6 +1,6 @@
 {
  "tag": "dados",
- "total": 27,
+ "total": 30,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -284,6 +284,28 @@
    "autor": "ant.design"
   },
   {
+   "id": "baidu-unlimited-ocr",
+   "nome": "baidu/Unlimited-OCR",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Modelo visão-linguagem (~3,3B) que parseia documentos longos de dezenas/centenas de páginas numa única requisição (v2, out/2026): alternativa ao Docling p/ PDFs escaneados",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; licença dos pesos do checkpoint baidu/Unlimited-OCR-2 não declarada no model card (a v1 declarava MIT)",
+   "como_integrar": "Transformers ou SGLang em GPU NVIDIA, páginas como imagens em ordem; revisar o código remoto (trust_remote_code) antes",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença dos pesos do checkpoint v2 antes de redistribuir/uso comercial",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu"
+  },
+  {
    "id": "brasilapi",
    "nome": "BrasilAPI",
    "url": "https://brasilapi.com.br/",
@@ -362,6 +384,27 @@
     "dados"
    ],
    "autor": "openstreetmap.org"
+  },
+  {
+   "id": "openalex",
+   "nome": "OpenAlex",
+   "url": "https://openalex.org/about",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo acadêmico aberto (~300M obras, autores, instituições, tópicos) p/ o agente pesquisar literatura, citações e acesso aberto; API REST com spec OpenAPI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados CC0, incl. redistribuição comercial; API grátis sem chave, chave gratuita amplia o orçamento diário e uso pesado é pago por uso",
+   "como_integrar": "REST em api.openalex.org (/works, /authors), filtrando por ID/DOI",
+   "sinalizacao": "✅ Dados abertos — CC0",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openalex.org"
   },
   {
    "id": "smithsonian-open-access",
@@ -530,6 +573,27 @@
     "dados"
    ],
    "autor": "kaggle.com"
+  },
+  {
+   "id": "aloth-awesome-ai-agents",
+   "nome": "aloth/awesome-ai-agents",
+   "url": "https://github.com/aloth/awesome-ai-agents",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria do ecossistema de agentes (frameworks, memória, evals, segurança, sandboxes) com edição mensal versionada e dados estruturados p/ agentes (agents.json, metrics.json com estrelas/forks/licença), diretório pesquisável e DOI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consultar agents.json/metrics.json p/ descobrir candidatos, conferindo licença/atividade antes de catalogar",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "aloth"
   },
   {
    "id": "viacep",

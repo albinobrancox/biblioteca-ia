@@ -561,6 +561,39 @@
    ],
    "autor": "piotrkulpinski",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "aloth-awesome-ai-agents",
+   "nome": "aloth/awesome-ai-agents",
+   "url": "https://github.com/aloth/awesome-ai-agents",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria do ecossistema de agentes (frameworks, memória, evals, segurança, sandboxes) com edição mensal versionada e dados estruturados p/ agentes (agents.json, metrics.json com estrelas/forks/licença), diretório pesquisável e DOI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consultar agents.json/metrics.json p/ descobrir candidatos, conferindo licença/atividade antes de catalogar",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "estrelas": 132,
+   "forks": 221,
+   "ultimo_push": "2026-12-30T08:01:22Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 62,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 18.0,
+    "forks": 7.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "aloth",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

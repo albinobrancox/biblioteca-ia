@@ -1236,6 +1236,38 @@
    ],
    "autor": "mksglu",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "mvanhorn-last30days-skill",
+   "nome": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de pesquisa p/ agente: varre Reddit, X, YouTube, TikTok, HN, Polymarket e 15+ canais dos últimos 30 dias e entrega brief citado, ranqueado por engajamento real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; algumas fontes exigem conta/chave própria e têm termos próprios",
+   "como_integrar": "npx skills add mvanhorn/last30days-skill -g; revisar scripts e conferir termos/chaves de cada canal antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 89081,
+   "forks": 7935,
+   "ultimo_push": "2026-12-31T06:29:41Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 91,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.0,
+    "forks": 12.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "mvanhorn",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

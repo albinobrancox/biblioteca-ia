@@ -1,6 +1,6 @@
 {
  "tag": "imagem",
- "total": 23,
+ "total": 25,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -255,6 +255,48 @@
     "imagem"
    ],
    "autor": "openpeeps.com"
+  },
+  {
+   "id": "cgbookcase",
+   "nome": "cgbookcase",
+   "url": "https://www.cgbookcase.com/textures",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "582 texturas PBR fotogramétricas/procedurais (1K–8K) p/ cenas 3D, jogos e archviz; alternativa de nicho a Poly Haven/ambientCG, com superfícies cotidianas bem curadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 1.0, sem crédito exigido (seção License da página oficial)",
+   "como_integrar": "Download direto dos conjuntos PBR p/ os materiais do projeto",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "imagem"
+   ],
+   "autor": "cgbookcase.com"
+  },
+  {
+   "id": "baidu-unlimited-ocr",
+   "nome": "baidu/Unlimited-OCR",
+   "url": "https://github.com/baidu/Unlimited-OCR",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Modelo visão-linguagem (~3,3B) que parseia documentos longos de dezenas/centenas de páginas numa única requisição (v2, out/2026): alternativa ao Docling p/ PDFs escaneados",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; licença dos pesos do checkpoint baidu/Unlimited-OCR-2 não declarada no model card (a v1 declarava MIT)",
+   "como_integrar": "Transformers ou SGLang em GPU NVIDIA, páginas como imagens em ordem; revisar o código remoto (trust_remote_code) antes",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença dos pesos do checkpoint v2 antes de redistribuir/uso comercial",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu"
   },
   {
    "id": "smithsonian-open-access",

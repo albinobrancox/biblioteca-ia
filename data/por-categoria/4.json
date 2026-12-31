@@ -794,6 +794,40 @@
    ],
    "autor": "rive-app",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "fournarin-claymation",
+   "nome": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Stop-motion de “massinha” sobre Three.js com skill p/ agente: descreve-se a cena e o agente esculpe/anima a 12 poses/s, gerando loop de hero, página viva ou MP4/GIF — estética artesanal, longe do visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install claymation three e montar a cena no canvas, ou skill do agente revisando o código antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 2144,
+   "forks": 145,
+   "ultimo_push": "2026-12-31T07:01:25Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 75,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 28.3,
+    "forks": 6.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "fournarin",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

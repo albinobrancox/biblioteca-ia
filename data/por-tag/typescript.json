@@ -1,6 +1,6 @@
 {
  "tag": "typescript",
- "total": 4,
+ "total": 5,
  "gerado_em": "2026-12-31",
  "itens": [
   {
@@ -45,6 +45,28 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol"
+  },
+  {
+   "id": "strands-agents-aws",
+   "nome": "Strands Agents (AWS)",
+   "url": "https://github.com/strands-agents/harness-sdk",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK/harness da AWS p/ agentes em produção (Python, TypeScript, Rust preview): loop, ferramentas, MCP, multi-agente, memória/sessões, guardrails, tracing e evals, com qualquer modelo/nuvem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install strands-harness ou pacote npm; sem modelo explícito, o padrão é Bedrock/us-west-2 com as credenciais AWS da máquina",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "strands-agents"
   },
   {
    "id": "eslint-typescript-eslint",

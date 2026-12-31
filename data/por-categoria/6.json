@@ -798,6 +798,37 @@
    ],
    "autor": "si.edu",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "cgbookcase",
+   "nome": "cgbookcase",
+   "url": "https://www.cgbookcase.com/textures",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "582 texturas PBR fotogramétricas/procedurais (1K–8K) p/ cenas 3D, jogos e archviz; alternativa de nicho a Poly Haven/ambientCG, com superfícies cotidianas bem curadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 1.0, sem crédito exigido (seção License da página oficial)",
+   "como_integrar": "Download direto dos conjuntos PBR p/ os materiais do projeto",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "3d",
+    "imagem"
+   ],
+   "autor": "cgbookcase.com",
+   "verificado_em": "2026-12-31"
   }
  ]
 }
