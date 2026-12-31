@@ -8,8 +8,9 @@ Poucas regras, todas obrigatórias:
 3. **Diversidade.** A lista é grande de propósito. Item de nicho bom vale
    tanto quanto o popular óbvio; não encha o acervo de clones do mesmo tipo.
 4. **Sinalização honesta.** Código aberto com licença identificada; REA para
-   não aberto/restritivo (estudar e reimaginar, não copiar); verificar por
-   item quando a licença varia por obra/arquivo/pasta/pacote.
+   não aberto/restritivo (estudar e reimaginar, não copiar); Híbrido (⚠️)
+   quando a licença varia por obra/arquivo/pasta/pacote — conferir o item
+   específico antes de usar.
 5. **Nada de segredo** nem dado pessoal em nenhum arquivo.
 6. **Gerados não se editam.** Edite `catalogo.md`, rode
    `python3 scripts/build_catalogo.py` e `python3 scripts/validar.py`.

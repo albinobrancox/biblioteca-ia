@@ -43,10 +43,10 @@ Em qualquer receita: maior nota + alternativa de estilo diferente + curinga de n
 - `id`, `nome`, `url` — identificação e link oficial.
 - `categoria_id`, `categoria` — 1 Skills/MCP · 2 Infra de agentes · 3 Frontend · 4 Animação web · 5 Vídeo/motion · 6 Mídia/assets · 7 IA generativa · 8 Dados/APIs · 9 Qualidade · 10 Curadorias.
 - `descricao` — o que é e para que serve em projetos de IA.
-- `codigo_aberto` — `sim`, `nao`, `parcial` ou `verificar`.
+- `codigo_aberto` — `sim`, `nao`, `parcial` ou `verificar` (os dois últimos = status **Híbrido** ⚠️; valores de máquina mantidos por compatibilidade, assim como a chave `verificar` em `data/stats.json`).
 - `licenca_ou_condicoes` — licença ou condições de uso.
 - `como_integrar` — forma recomendada de integração.
-- `sinalizacao` — ✅ código aberto, REA ou ⚠️ verificar.
+- `sinalizacao` — ✅ código aberto, REA ou ⚠️ híbrido (licença variável por item; conferir o item específico).
 - `rea` — `true` quando o item é candidato a estudo com o REA.
 - `score` (0–100) e `faixa` (`destaque` ≥85 · `sólido` ≥65 · `nicho` ≥45 · `experimental` <45) — pontuação transparente; fórmula e componentes em `score_detalhe` e `scripts/pontuar.py`. Item GitHub: estrelas (log) 45 + forks 15 + atividade 15 + licença 15 + integração 10. Fora do GitHub: licença/integração/clareza + baseline neutro declarado, sem métrica inventada.
 - `estrelas`, `forks`, `ultimo_push`, `metricas_coletadas_em` — métricas reais do GitHub quando coletadas; `null` quando não há dado.
@@ -59,7 +59,7 @@ Em qualquer receita: maior nota + alternativa de estilo diferente + curinga de n
 
 - ✅ **Código aberto:** pode reutilizar seguindo a licença do item (manter aviso de licença, atribuição e copyleft quando exigidos).
 - **REA:** item não aberto/restritivo. Não copie código, assets ou conteúdo protegido. Quando fizer sentido e for lícito/autorizado, use o REA (https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria; caso contrário, use apenas como referência/inspiração, via API oficial ou com licença paga.
-- ⚠️ **Verificar:** a licença foi confirmada como variável por item/arquivo/pasta/pacote ou parcial (acervos como Openverse/Freesound/Hugging Face, skills por pasta, pastas `ee/` enterprise). Confira a licença do item específico que você vai usar antes de copiar ou integrar; não presuma a licença do acervo inteiro.
+- ⚠️ **Híbrido:** a licença foi confirmada como variável por item/arquivo/pasta/pacote ou parcial (acervos como Openverse/Freesound/Hugging Face, skills por pasta, pastas `ee/` enterprise). Confira a licença do item específico que você vai usar antes de copiar ou integrar; não presuma a licença do acervo inteiro.
 - Totais atuais do catálogo: 277 recursos — 192 ✅, 53 REA, 32 ⚠️ (licenças conferidas na fonte oficial em 2026-12-31).
 - Skills e servidores MCP executam código: leia o `SKILL.md`, os scripts e as permissões antes de instalar ou recomendar.
 - Em modelos de IA, a licença dos pesos pode diferir da licença do código; confira o checkpoint exato.

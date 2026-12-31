@@ -50,7 +50,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tagOf(it){
   if(it.sinalizacao.includes('✅')&&!it.rea)return['open','Código aberto'];
   if(it.rea)return['rea','REA'];
-  return['check','Verificar por item'];
+  return['check','Híbrido'];
 }
 /** @template {keyof HTMLElementTagNameMap} K @param {K} tag @param {string} [cls] @param {string} [text] @returns {HTMLElementTagNameMap[K]} */
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
@@ -418,7 +418,7 @@ fetch('data.json?v=2026-12-30-9').then(r=>{if(!r.ok)throw new Error(String(r.sta
   for(const it of items)by[tagOf(it)[0]]++;
   /** @type {[number,string,string][]} */ const stats=[[items.length,'recursos catalogados',''],[data.categorias.length,'categorias',''],
                [by.open,'código aberto','open'],[by.rea,'sinalizados REA','rea'],
-               [by.check,'verificar por item','check']];
+               [by.check,'híbrido','check']];
   statsEl.replaceChildren(...stats.map(([n,label,cls])=>{
     const s=el('div','stat '+cls),num=el('div','n','0');
     s.append(num,el('div','l',label));animateCount(num,n);return s;
@@ -647,7 +647,7 @@ function promptDaSelecao(){
     'Stack e ferramentas (sugeridas pela plataforma)\n'+linhas.join('\n')+'\n\n'+
     'Regras\n'+
     '- Respeite a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; '+
-    'REA, não copiar, estudar/reimaginar dentro da lei; verificar por item, conferir a licença do item específico antes de usar.\n'+
+    'REA, não copiar, estudar/reimaginar dentro da lei; híbrido, conferir a licença do item específico antes de usar.\n'+
     '- Design com sistema visual próprio, sem cara de IA: nada de degradê roxo, glassmorphism, glow ou template genérico. Pouco texto na tela, ação imediata.\n'+
     '- Acessibilidade e performance: contraste, foco visível, teclado, alvos de toque, responsivo e rápido.\n'+
     '- Segurança: nunca exponha chaves, tokens ou senhas no cliente nem em repositório público; segredo só em servidor/variável de ambiente.\n\n'+
