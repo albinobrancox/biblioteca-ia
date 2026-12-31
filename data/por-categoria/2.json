@@ -983,6 +983,38 @@
    ],
    "autor": "opensandbox-group",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "mirabase-mirabase",
+   "nome": "mirabase/mirabase",
+   "url": "https://github.com/mirabase/mirabase",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória/contexto versionado p/ agentes (nicho promissor, dez/2026): compila arquivos e memória de longo prazo num pacote de contexto citado e com orçamento de tokens por tarefa",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx @mirabase/mcp install p/ clientes MCP ou SDKs TS/Python/Go; self-host possível",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 2148,
+   "forks": 153,
+   "ultimo_push": "2026-12-31T01:26:12Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 75,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 28.3,
+    "forks": 7.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "mirabase",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

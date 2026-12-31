@@ -619,6 +619,41 @@
    ],
    "autor": "getopenscreen",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "leonxlnx-cinetic",
+   "nome": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill de motion design: o agente de código dirige filme curto de lançamento/explainer (roteiro, animação, corte na música, checagem do export) e entrega vídeo + código editável",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; catálogo de sons/músicas só linka gravações de terceiros, cada uma com termos e créditos próprios",
+   "como_integrar": "npx skills add Leonxlnx/cinetic --skill cinetic-studio (revisar a skill; render local pede Python 3.10+ e FFmpeg)",
+   "sinalizacao": "⚠️ Código MIT; conferir licença/crédito de cada áudio antes de publicar",
+   "rea": false,
+   "estrelas": 16392,
+   "forks": 1054,
+   "ultimo_push": "2026-12-31T01:35:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 76,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 35.8,
+    "forks": 9.6,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "audio",
+    "skills",
+    "video"
+   ],
+   "autor": "Leonxlnx",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

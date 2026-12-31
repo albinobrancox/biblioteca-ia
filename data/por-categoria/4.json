@@ -729,6 +729,71 @@
    ],
    "autor": "DavidHDev",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "babylonjs-babylon-js",
+   "nome": "BabylonJS/Babylon.js",
+   "url": "https://github.com/BabylonJS/Babylon.js",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Engine 3D completa p/ web (WebGL2/WebGPU, física, GUI, XR, Gaussian splats), mantida pela Microsoft — contraponto “engine pronta” ao Three.js",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install @babylonjs/core; cena/câmera/luzes em TypeScript num canvas",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 26890,
+   "forks": 3831,
+   "ultimo_push": "2026-12-31T01:27:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 89,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.6,
+    "forks": 11.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "typescript"
+   ],
+   "autor": "BabylonJS",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "rive-app-rive-wasm",
+   "nome": "rive-app/rive-wasm",
+   "url": "https://github.com/rive-app/rive-wasm",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação interativa com máquinas de estado e data binding em arquivos .riv leves: a lógica de interação vai dentro do arquivo, estilo diferente de GSAP/Motion/Lottie",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Runtime web MIT; Editor/CLI são produtos fechados da Rive e export gratuito leva splash (sem splash só em plano pago)",
+   "como_integrar": "Carregar o .riv com o runtime web/React e ligar inputs da máquina de estado aos eventos da página",
+   "sinalizacao": "⚠️ Runtime MIT; autoria/export dependem do produto fechado — conferir plano antes de publicar",
+   "rea": false,
+   "estrelas": 1085,
+   "forks": 108,
+   "ultimo_push": "2026-12-29T16:44:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 63,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 25.8,
+    "forks": 6.5,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "animacao",
+    "react"
+   ],
+   "autor": "rive-app",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

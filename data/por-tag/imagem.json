@@ -1,0 +1,492 @@
+{
+ "tag": "imagem",
+ "total": 23,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "markitdown",
+   "nome": "MarkItDown",
+   "url": "https://github.com/microsoft/markitdown",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, HTML, imagens, áudio e ZIP para Markdown pronto p/ LLM/RAG",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (rotas Azure opcionais são pagas, termos próprios)",
+   "como_integrar": "pip install 'markitdown[all]', CLI ou API Python; sanitizar entrada não confiável",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "audio",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "microsoft"
+  },
+  {
+   "id": "leonxlnx-taste-skill",
+   "nome": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de direção de arte/frontend anti-genérico: dá “gosto” ao agente para desenhar e construir sites, portfólios e dashboards a partir de briefing e assets — escolhe layout, escreve o texto (inclui guia de copywriting), inspeciona imagens/fontes/vídeos fornecidos e confere o resultado no navegador, em vez de entregar página padrão de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar como skill (design-taste-frontend) ou pacote compacto apontando o agente ao SKILL.md; scripts pedem Node e navegador Chromium",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "fontes",
+    "imagem",
+    "skills",
+    "video"
+   ],
+   "autor": "Leonxlnx"
+  },
+  {
+   "id": "comfyui",
+   "nome": "ComfyUI",
+   "url": "https://github.com/Comfy-Org/ComfyUI",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Workflows node-based imagem/vídeo/áudio local",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (app); pesos têm licença própria",
+   "como_integrar": "Self-host; workflows como JSON próprio",
+   "sinalizacao": "✅ Código aberto — GPL-3.0 (copyleft)",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "Comfy-Org"
+  },
+  {
+   "id": "real-esrgan",
+   "nome": "Real-ESRGAN",
+   "url": "https://github.com/xinntao/Real-ESRGAN",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Upscaling imagem/vídeo",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "Dependência/pesos",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "xinntao"
+  },
+  {
+   "id": "opensandbox-group-opensandbox",
+   "nome": "opensandbox-group/OpenSandbox",
+   "url": "https://github.com/opensandbox-group/OpenSandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox auto-hospedado p/ agentes executarem código, comandos, navegador e desktop isolados, sobre Docker ou Kubernetes, com credenciais fora do workload",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código)",
+   "como_integrar": "Servidor uvx opensandbox-server, SDKs e MCP; fixar versão/digest das imagens",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "imagem",
+    "mcp"
+   ],
+   "autor": "opensandbox-group"
+  },
+  {
+   "id": "docling-project-docling",
+   "nome": "docling-project/docling",
+   "url": "https://github.com/docling-project/docling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF/Office/HTML/e-mail/imagens em Markdown/JSON estruturado (layout, tabelas, ordem de leitura) p/ ingestão RAG local, mais profundo que o MarkItDown",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no código; modelos baixados têm licenças próprias",
+   "como_integrar": "pip install docling, CLI, API Python, docling-serve ou MCP próprio",
+   "sinalizacao": "⚠️ MIT no código; conferir a licença de cada modelo antes de redistribuir",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "dados",
+    "imagem",
+    "mcp"
+   ],
+   "autor": "docling-project"
+  },
+  {
+   "id": "invokeai",
+   "nome": "InvokeAI",
+   "url": "https://github.com/invoke-ai/InvokeAI",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "UI local de geração de imagem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Self-host",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "invoke-ai"
+  },
+  {
+   "id": "microsoft-trellis-2",
+   "nome": "microsoft/TRELLIS.2",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera asset 3D texturizado com materiais PBR (GLB) a partir de uma imagem: props p/ jogos e cenas web",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos microsoft/TRELLIS.2-4B; dependências de renderização (nvdiffrast/nvdiffrec) têm licenças próprias; Linux + GPU NVIDIA ≥24 GB",
+   "como_integrar": "Pipeline Python exportando GLB ou workflow no ComfyUI",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "microsoft"
+  },
+  {
+   "id": "flux-1-schnell",
+   "nome": "FLUX.1 schnell",
+   "url": "https://github.com/black-forest-labs/flux",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem rápido",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (pesos schnell)",
+   "como_integrar": "Pesos via HF/ComfyUI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "black-forest-labs"
+  },
+  {
+   "id": "wan-2-1-2-2",
+   "nome": "Wan 2.1/2.2",
+   "url": "https://github.com/Wan-Video/Wan2.1",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto/imagem→vídeo aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Pesos/ComfyUI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "Wan-Video"
+  },
+  {
+   "id": "tongyi-mai-z-image",
+   "nome": "Tongyi-MAI/Z-Image",
+   "url": "https://github.com/Tongyi-MAI/Z-Image",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de imagem 6B destilado (Z-Image-Turbo, 8 passos) que roda em GPU de 16 GB: geração rápida/local com bom texto em imagem",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos do Turbo (conferir o checkpoint exato)",
+   "como_integrar": "Diffusers ZImagePipeline, ComfyUI ou inferência do repo; pesos no Hugging Face",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos Turbo)",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Tongyi-MAI"
+  },
+  {
+   "id": "open-peeps-humaaans",
+   "nome": "Open Peeps / Humaaans",
+   "url": "https://www.openpeeps.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Personagens ilustrados combináveis",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0",
+   "como_integrar": "Copiar assets",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "imagem"
+   ],
+   "autor": "openpeeps.com"
+  },
+  {
+   "id": "smithsonian-open-access",
+   "nome": "Smithsonian Open Access",
+   "url": "https://www.si.edu/openaccess/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Milhões de itens de museus em imagens 2D e modelos 3D (glTF/GLB/OBJ): assets reais, históricos e científicos fora do banco de stock",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Só itens com selo CC0 são livres (inclusive comercial); sem selo, condições próprias sem uso comercial sem permissão; marcas/privacidade ficam fora do CC0",
+   "como_integrar": "Busca, API pública, IIIF e dados JSON; filtrar pelo selo CC0 item a item",
+   "sinalizacao": "⚠️ Conferir o selo CC0 de cada item antes de usar",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "si.edu"
+  },
+  {
+   "id": "vostoklabs-ui-catalogue",
+   "nome": "vostoklabs/ui-catalogue",
+   "url": "https://github.com/vostoklabs/ui-catalogue",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Catálogo de interface de usuário para agentes: espelho aberto de um catálogo de design com milhares de designs e apps — sites, elementos de UI, motion, gráficos, anúncios e telas reais de apps — organizado por seção/categoria, tags e criadores, com índices JSON/JSONL, AGENTS.md com receitas de busca e llms.txt, pensado para o agente filtrar referências (ex.: dashboards fintech dark) e abrir só as imagens relevantes; clone completo é grande por causa dos vídeos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Repositório sob GPL-3.0, mas o próprio README diz que nada ali é do autor nem do catálogo original: cada design pertence ao seu criador e cada tela à empresa do app, com crédito e link à fonte",
+   "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
+   "rea": true,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "animacao",
+    "curadoria",
+    "imagem",
+    "video"
+   ],
+   "autor": "vostoklabs"
+  },
+  {
+   "id": "sdxl-stability-ai",
+   "nome": "SDXL (Stability AI)",
+   "url": null,
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
+   "como_integrar": "Pesos via HF/ComfyUI",
+   "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": null
+  },
+  {
+   "id": "unsplash",
+   "nome": "Unsplash",
+   "url": "https://unsplash.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos stock",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Unsplash License: uso comercial sem crédito; sem compilar serviço concorrente; pessoas/marcas não cobertas; Unsplash+ pago",
+   "como_integrar": "API/link; baixar item a item",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "imagem"
+   ],
+   "autor": "unsplash.com"
+  },
+  {
+   "id": "pexels",
+   "nome": "Pexels",
+   "url": "https://www.pexels.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos/vídeos stock",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Pexels License: comercial sem crédito; sem venda standalone/redistribuir em stock",
+   "como_integrar": "API/link item a item",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "imagem",
+    "video"
+   ],
+   "autor": "pexels.com"
+  },
+  {
+   "id": "pixabay",
+   "nome": "Pixabay",
+   "url": "https://pixabay.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos/vídeos/áudio stock",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Pixabay Content License (pré-2019: CC0); sem standalone",
+   "como_integrar": "API/link item a item",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "audio",
+    "imagem",
+    "video"
+   ],
+   "autor": "pixabay.com"
+  },
+  {
+   "id": "midjourney-runway-elevenlabs-suno-referencia",
+   "nome": "Midjourney / Runway / ElevenLabs / Suno (referência)",
+   "url": null,
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Geração imagem/vídeo/voz/música hospedada",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietário/SaaS, termos e direitos de saída variam",
+   "como_integrar": "API oficial ou só referência",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": null
+  },
+  {
+   "id": "undraw",
+   "nome": "unDraw",
+   "url": "https://undraw.co/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ilustrações recoloríveis",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença própria: comercial sem crédito; sem redistribuir como biblioteca; automação pode ser restrita",
+   "como_integrar": "Download manual item a item",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "imagem"
+   ],
+   "autor": "undraw.co"
+  },
+  {
+   "id": "storyset",
+   "nome": "Storyset",
+   "url": "https://storyset.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ilustrações editáveis/animáveis",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Free com atribuição; remover crédito = pago (Freepik)",
+   "como_integrar": "Download com crédito ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "animacao",
+    "imagem"
+   ],
+   "autor": "storyset.com"
+  },
+  {
+   "id": "flux-1-2-dev-black-forest-labs",
+   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
+   "url": null,
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem de maior qualidade",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença não comercial dos pesos",
+   "como_integrar": "Só uso não comercial ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade"
+   ],
+   "autor": null
+  },
+  {
+   "id": "stable-diffusion-3-5",
+   "nome": "Stable Diffusion 3.5",
+   "url": null,
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
+   "como_integrar": "Pesos após registro/termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": null
+  }
+ ]
+}

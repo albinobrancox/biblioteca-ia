@@ -1,0 +1,576 @@
+{
+ "tag": "qualidade",
+ "total": 28,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "mattpocock-skills",
+   "nome": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills de engenharia de software: conjunto pequeno, adaptável e componível, direto do .agents do autor, contra falhas comuns de agentes — desalinhamento (sessões de *grilling*), verbosidade (linguagem ubíqua/glossário/ADRs), código que não funciona (TDD red-green-refactor, diagnóstico disciplinado de bugs) e arquitetura que vira “bola de lama” (módulos profundos, specs, tickets, triagem, code review em dois eixos)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Plugin do agente ou copiar skills com aviso MIT; rodar a skill de setup uma vez por repositório",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "mattpocock"
+  },
+  {
+   "id": "obra-superpowers",
+   "nome": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Metodologia completa de desenvolvimento com agentes: framework de skills componíveis que impõe fluxo de trabalho — brainstorming/design antes de codar, plano em tarefas pequenas, git worktrees, desenvolvimento orientado a subagentes ou execução de plano, TDD red/green, code review e finalização de branch; skills disparam automaticamente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Plugin por harness/agente ou submodule/copiar com aviso MIT",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "obra"
+  },
+  {
+   "id": "pbakaus-impeccable",
+   "nome": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de vocabulário e revisão de design: comandos para dirigir o agente com precisão (polish, bolder, quieter, layout, typeset, animate etc.), revisão critique por heurísticas de UX, audit de acessibilidade/performance/tema/responsivo e detector determinístico de “AI slop” (regras sem LLM), com modo live para variar elementos no navegador; mais forte iterando interfaces existentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (com NOTICE)",
+   "como_integrar": "Instalar skills no agente via CLI do projeto; detector também roda em CI/terminal e extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "animacao",
+    "ia-generativa",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "pbakaus"
+  },
+  {
+   "id": "pa11y",
+   "nome": "Pa11y",
+   "url": "https://pa11y.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Acessibilidade via CLI/CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "LGPL-3.0",
+   "como_integrar": "CLI dev",
+   "sinalizacao": "✅ Código aberto — LGPL-3.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "pa11y.org"
+  },
+  {
+   "id": "trivy-osv-scanner",
+   "nome": "Trivy / OSV-Scanner",
+   "url": "https://github.com/aquasecurity/trivy",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Vulnerabilidades em deps/containers",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "aquasecurity"
+  },
+  {
+   "id": "renovate",
+   "nome": "Renovate",
+   "url": "https://github.com/renovatebot/renovate",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "PRs de atualização de dependências",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0",
+   "como_integrar": "App/self-host",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "renovatebot"
+  },
+  {
+   "id": "ast-grep-ast-grep",
+   "nome": "ast-grep/ast-grep",
+   "url": "https://github.com/ast-grep/ast-grep",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Busca, lint e reescrita estrutural de código por AST (tree-sitter): agente refatora e revisa por padrão de código, sem regex frágil",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI via npm/pip/cargo/brew; regras YAML em sgconfig.yml no CI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "ast-grep"
+  },
+  {
+   "id": "oxc-oxlint-oxfmt",
+   "nome": "Oxc (Oxlint + Oxfmt)",
+   "url": "https://github.com/oxc-project/oxc",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Linter JS/TS em Rust compatível com regras ESLint (Oxlint 1.0) e formatador compatível com Prettier (Oxfmt)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (há THIRD-PARTY-LICENSE p/ código portado)",
+   "como_integrar": "npx oxlint@latest/npx oxfmt@latest, devDependencies e CI; fixar versão do Oxfmt (pré-1.0)",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ Oxfmt pré-1.0 pode mudar entre releases",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "oxc-project"
+  },
+  {
+   "id": "webpro-nl-knip",
+   "nome": "webpro-nl/knip",
+   "url": "https://github.com/webpro-nl/knip",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Acha arquivos, exports e dependências não usados (e não declarados) em projetos JS/TS: limpa o código morto que agentes deixam; tem servidor MCP oficial",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "ISC",
+   "como_integrar": "npm init @knip/config e rodar no CI; revisar antes de usar --fix",
+   "sinalizacao": "✅ Código aberto — ISC",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "qualidade"
+   ],
+   "autor": "webpro-nl"
+  },
+  {
+   "id": "gitleaks",
+   "nome": "Gitleaks",
+   "url": "https://github.com/gitleaks/gitleaks",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Detecção de segredos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (CLI); Action pode exigir licença em org",
+   "como_integrar": "CLI/pre-commit/CI",
+   "sinalizacao": "✅ MIT (CLI); ⚠️ checar Action",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "gitleaks"
+  },
+  {
+   "id": "playwright",
+   "nome": "Playwright",
+   "url": "https://playwright.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes E2E e automação de browser",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "playwright.dev"
+  },
+  {
+   "id": "vitest",
+   "nome": "Vitest",
+   "url": "https://vitest.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes unitários/componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "vitest.dev"
+  },
+  {
+   "id": "testing-library",
+   "nome": "Testing Library",
+   "url": "https://testing-library.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes orientados ao usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT nos pacotes principais (dom, react, jest-dom, user-event); outros pacotes da org, conferir individualmente",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT (pacotes principais)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "testing-library.com"
+  },
+  {
+   "id": "eslint-typescript-eslint",
+   "nome": "ESLint + typescript-eslint",
+   "url": "https://eslint.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Lint JS/TS",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "typescript"
+   ],
+   "autor": "eslint.org"
+  },
+  {
+   "id": "prettier",
+   "nome": "Prettier",
+   "url": "https://prettier.io/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Formatação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "prettier.io"
+  },
+  {
+   "id": "biome",
+   "nome": "Biome",
+   "url": "https://biomejs.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Lint+format rápido",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Licença dual MIT ou Apache-2.0, à escolha de quem usa",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "biomejs.dev"
+  },
+  {
+   "id": "lighthouse-lighthouse-ci",
+   "nome": "Lighthouse / Lighthouse CI",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Auditoria performance/a11y/SEO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "performance",
+    "qualidade",
+    "seo"
+   ],
+   "autor": "GoogleChrome"
+  },
+  {
+   "id": "storybook-2",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Docs/testes/a11y de componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "style-dictionary",
+   "nome": "Style Dictionary",
+   "url": "https://styledictionary.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Design tokens → CSS/iOS/Android",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "qualidade"
+   ],
+   "autor": "styledictionary.com"
+  },
+  {
+   "id": "docusaurus",
+   "nome": "Docusaurus",
+   "url": "https://docusaurus.io/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Sites de documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "docusaurus.io"
+  },
+  {
+   "id": "ossf-scorecard",
+   "nome": "ossf/scorecard",
+   "url": "https://github.com/ossf/scorecard",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "OpenSSF Scorecard: checks pontuados (0–10) de práticas de segurança de repositórios — agente julga dependência antes de adotar",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (dados da REST API sob CDLA Permissive 2.0)",
+   "como_integrar": "GitHub Action, CLI/Docker, REST API ou MCP scorecard mcp",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "qualidade"
+   ],
+   "autor": "ossf"
+  },
+  {
+   "id": "zizmorcore-zizmor",
+   "nome": "zizmorcore/zizmor",
+   "url": "https://github.com/zizmorcore/zizmor",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Análise estática de segurança de CI/CD (GitHub Actions, Dependabot, pre-commit): template injection, credenciais vazadas/persistidas e permissões excessivas, com autocorreção",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI, hook pre-commit ou GitHub Action oficial no CI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "zizmorcore"
+  },
+  {
+   "id": "axe-core",
+   "nome": "axe-core",
+   "url": "https://github.com/dequelabs/axe-core",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Regras de acessibilidade automatizadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo)",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "dequelabs"
+  },
+  {
+   "id": "semgrep",
+   "nome": "Semgrep",
+   "url": "https://semgrep.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "SAST por regras",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Engine LGPL-2.1; regras oficiais sob Semgrep Rules License v1.0 (uso interno, sem redistribuir); plataforma comercial à parte",
+   "como_integrar": "CLI em CI",
+   "sinalizacao": "⚠️ Parcial — engine LGPL-2.1; não redistribuir as regras oficiais",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "semgrep.dev"
+  },
+  {
+   "id": "open-meteo",
+   "nome": "Open-Meteo",
+   "url": "https://open-meteo.com/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Previsão do tempo por coordenadas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Grátis p/ uso não comercial; comercial = plano pago",
+   "como_integrar": "API oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (uso comercial)",
+   "rea": true,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "qualidade"
+   ],
+   "autor": "open-meteo.com"
+  },
+  {
+   "id": "wcag-wai-aria-authoring-practices",
+   "nome": "WCAG / WAI-ARIA Authoring Practices",
+   "url": "https://www.w3.org/WAI/ARIA/apg/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Referência oficial de acessibilidade/padrões",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Documentos W3C com termos próprios",
+   "como_integrar": "Link/checklist próprio",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (referenciar, não copiar integral)",
+   "rea": true,
+   "score": 56,
+   "faixa": "nicho",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "w3.org"
+  },
+  {
+   "id": "flux-1-2-dev-black-forest-labs",
+   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
+   "url": null,
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem de maior qualidade",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença não comercial dos pesos",
+   "como_integrar": "Só uso não comercial ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade"
+   ],
+   "autor": null
+  },
+  {
+   "id": "dependabot-github",
+   "nome": "Dependabot (GitHub)",
+   "url": null,
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Alertas/PRs de dependências",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Recurso da plataforma GitHub",
+   "como_integrar": "Ativar no repo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": null
+  }
+ ]
+}

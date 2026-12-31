@@ -1,0 +1,157 @@
+{
+ "tag": "prompts",
+ "total": 7,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "openmontageinc-openmontage",
+   "nome": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Sistema de produção de vídeo dirigido por agente de código: pesquisa, roteiro, assets, edição, legenda e render final a partir de prompt",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft de rede: serviço hospedado modificado exige abrir o código); provedores pagos opcionais de imagem/vídeo/voz têm termos próprios",
+   "como_integrar": "Clonar e operar via agente de código local (Python/FFmpeg/Node); revisar pipeline e chaves antes de usar",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "prompts",
+    "video"
+   ],
+   "autor": "OpenMontageInc"
+  },
+  {
+   "id": "prompts-chat",
+   "nome": "prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária de prompts (ex-Awesome ChatGPT Prompts)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (código/site) e CC0 1.0 (prompts/dados em domínio público)",
+   "como_integrar": "Link; copiar só itens com licença clara",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC0 (prompts)",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "prompts",
+    "skills"
+   ],
+   "autor": "f"
+  },
+  {
+   "id": "nvidia-skillspector",
+   "nome": "NVIDIA/SkillSpector",
+   "url": "https://github.com/NVIDIA/SkillSpector",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Scanner de segurança de skills/MCP antes de instalar: prompt injection, exfiltração, escalação, supply chain e tool poisoning, com score de risco",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI Python/Docker local, saída JSON/Markdown/SARIF p/ CI; --no-llm p/ varredura só estática, sem enviar arquivos a provedor",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "NVIDIA"
+  },
+  {
+   "id": "fabric",
+   "nome": "Fabric",
+   "url": "https://github.com/danielmiessler/fabric",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Framework de prompts modulares (“patterns”) p/ tarefas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote/link",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "prompts",
+    "skills"
+   ],
+   "autor": "danielmiessler"
+  },
+  {
+   "id": "promptfoo",
+   "nome": "promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Testes/evals/red-teaming de prompts em CI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (repositório inteiro, CLI/biblioteca); edições Enterprise/On-Premise e Cloud são comerciais, com termos próprios",
+   "como_integrar": "Dependência/CLI",
+   "sinalizacao": "✅ MIT (repo); REA p/ Enterprise/Cloud comercial",
+   "rea": true,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "prompts",
+    "testes"
+   ],
+   "autor": "promptfoo"
+  },
+  {
+   "id": "langfuse",
+   "nome": "Langfuse",
+   "url": "https://github.com/langfuse/langfuse",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Observabilidade/evals/prompt management self-host",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (core open-core); pastas ee/ sob licença enterprise comercial (uso real exige licença válida, sem redistribuir)",
+   "como_integrar": "Self-host core",
+   "sinalizacao": "⚠️ Parcial — MIT (core); evitar ee/ sem licença enterprise",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "prompts"
+   ],
+   "autor": "langfuse"
+  },
+  {
+   "id": "magenta-realtime-3",
+   "nome": "Magenta RealTime 3",
+   "url": "https://hf.co/google/magenta-realtime-3",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Acompanhamento musical ao vivo no dispositivo (Google DeepMind): baixo/bateria guiados por áudio de entrada + prompt de estilo, estéreo 48 kHz",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos CC BY 4.0 (atribuição); não gerar conteúdo que infrinja direitos de terceiros",
+   "como_integrar": "Repo magenta-realtime (Python/C++/MLX) + pesos via Hugging Face; tempo real pede Mac Pro/Max recente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código) e CC BY 4.0 (pesos)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "prompts"
+   ],
+   "autor": "hf.co"
+  }
+ ]
+}

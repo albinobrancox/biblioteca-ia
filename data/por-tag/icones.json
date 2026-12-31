@@ -1,0 +1,108 @@
+{
+ "tag": "icones",
+ "total": 5,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "lucide",
+   "nome": "Lucide",
+   "url": "https://lucide.dev/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones outline (padrão shadcn)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "ISC; ícones derivados do Feather MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — ISC/MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "icones"
+   ],
+   "autor": "lucide.dev"
+  },
+  {
+   "id": "heroicons",
+   "nome": "Heroicons",
+   "url": "https://heroicons.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones Tailwind Labs",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "icones"
+   ],
+   "autor": "heroicons.com"
+  },
+  {
+   "id": "phosphor-icons",
+   "nome": "Phosphor Icons",
+   "url": "https://phosphoricons.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones em 6 pesos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "icones"
+   ],
+   "autor": "phosphoricons.com"
+  },
+  {
+   "id": "material-symbols",
+   "nome": "Material Symbols",
+   "url": "https://fonts.google.com/icons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones Google",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Pacote/fonte",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "icones"
+   ],
+   "autor": "fonts.google.com"
+  },
+  {
+   "id": "iconify",
+   "nome": "Iconify",
+   "url": "https://github.com/iconify/iconify",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Framework unificado de ícones SVG: 200+ conjuntos/~300 mil ícones numa sintaxe só, com componentes React/Vue/Svelte e web component",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; a licença não cobre os ícones — cada conjunto tem a sua (MIT/Apache-2.0/CC BY etc.)",
+   "como_integrar": "Dependência/componente ou API; registrar a licença do conjunto usado",
+   "sinalizacao": "⚠️ MIT no código; licença varia por conjunto de ícones — conferir antes de usar, inclusive atribuição",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "design-system",
+    "icones",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "iconify"
+  }
+ ]
+}

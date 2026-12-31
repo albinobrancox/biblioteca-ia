@@ -1,0 +1,29 @@
+{
+ "tag": "seo",
+ "total": 1,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "lighthouse-lighthouse-ci",
+   "nome": "Lighthouse / Lighthouse CI",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Auditoria performance/a11y/SEO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "performance",
+    "qualidade",
+    "seo"
+   ],
+   "autor": "GoogleChrome"
+  }
+ ]
+}

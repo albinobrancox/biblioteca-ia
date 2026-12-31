@@ -1,0 +1,92 @@
+{
+ "tag": "landing",
+ "total": 4,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de inteligência de design UI/UX: gera um design system sob medida para o projeto (padrão de landing, estilo, paleta, tipografia, efeitos, anti-padrões e checklist de entrega) a partir de regras de raciocínio por indústria, catálogo de estilos/paletas/pares tipográficos e padrões de página; funciona em vários agentes e stacks, em modo skill automática ou workflow/comando",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT na versão básica deste repositório; versão Premium é separada/comercial",
+   "como_integrar": "Instalar como skill/plugin/CLI no agente; catalogar em skills de design (uso principal também em frontend)",
+   "sinalizacao": "✅ Código aberto — MIT (básico); REA apenas para a versão Premium, se um dia for estudada",
+   "rea": true,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "design-system",
+    "fontes",
+    "landing",
+    "skills"
+   ],
+   "autor": "nextlevelbuilder"
+  },
+  {
+   "id": "magic-ui",
+   "nome": "Magic UI",
+   "url": "https://magicui.design/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes animados p/ landing (registry shadcn)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (free); Pro comercial",
+   "como_integrar": "CLI/registry com aviso MIT",
+   "sinalizacao": "✅ MIT (free); REA p/ Pro",
+   "rea": true,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "design-system",
+    "landing"
+   ],
+   "autor": "magicui.design"
+  },
+  {
+   "id": "aceternity-ui",
+   "nome": "Aceternity UI",
+   "url": "https://ui.aceternity.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes/blocks/templates de landing",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Sem repo OSS; termos próprios, Pro pago, sem redistribuir fonte",
+   "como_integrar": "Link/inspiração ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "design-system",
+    "landing"
+   ],
+   "autor": "ui.aceternity.com"
+  },
+  {
+   "id": "land-book-lapa-ninja",
+   "nome": "Land-book / Lapa Ninja",
+   "url": "https://land-book.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Galerias de landing pages",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria; free tier",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria",
+    "landing"
+   ],
+   "autor": "land-book.com"
+  }
+ ]
+}

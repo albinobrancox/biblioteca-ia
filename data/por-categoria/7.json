@@ -769,6 +769,72 @@
    ],
    "autor": "Tongyi-MAI",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "openbmb-voxcpm",
+   "nome": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "VoxCPM2: modelo TTS multilíngue (30 idiomas, incl. português) com design de voz por descrição e clonagem de clipe curto, áudio 48 kHz local (~8 GB VRAM)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos do checkpoint openbmb/VoxCPM2 (uso comercial permitido)",
+   "como_integrar": "pip install voxcpm ou API compatível com OpenAI; conferir o checkpoint exato",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "estrelas": 46736,
+   "forks": 5291,
+   "ultimo_push": "2026-12-31T01:31:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.6,
+    "forks": 11.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa"
+   ],
+   "autor": "OpenBMB",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "microsoft-trellis-2",
+   "nome": "microsoft/TRELLIS.2",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera asset 3D texturizado com materiais PBR (GLB) a partir de uma imagem: props p/ jogos e cenas web",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos microsoft/TRELLIS.2-4B; dependências de renderização (nvdiffrast/nvdiffrec) têm licenças próprias; Linux + GPU NVIDIA ≥24 GB",
+   "como_integrar": "Pipeline Python exportando GLB ou workflow no ComfyUI",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "estrelas": 14269,
+   "forks": 1714,
+   "ultimo_push": "2026-12-31T01:15:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.3,
+    "forks": 10.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "microsoft",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

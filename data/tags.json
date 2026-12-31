@@ -1,6 +1,6 @@
 {
  "agentes": {
-  "count": 78,
+  "count": 85,
   "ids": [
    "agents-md",
    "llms-txt",
@@ -14,7 +14,7 @@
    "pbakaus-impeccable",
    "tt-a1i-archify",
    "addyosmani-agent-skills",
-   "voltagent-awesome-agent-skills",
+   "voltagent-claude-code-skills",
    "composiohq-awesome-claude-skills",
    "sagargupta16-awesome-skills",
    "skillmatic-ai-awesome-agent-skills",
@@ -37,6 +37,8 @@
    "trailofbits-skills",
    "deusdata-codebase-memory-mcp",
    "nvidia-skillspector",
+   "dietrichgebert-ponytail",
+   "mksglu-context-mode",
    "langgraph",
    "langchain",
    "crewai",
@@ -68,22 +70,27 @@
    "ag-ui-protocol-ag-ui",
    "getzep-graphiti",
    "opensandbox-group-opensandbox",
+   "mirabase-mirabase",
    "meta-astryx",
+   "copilotkit-copilotkit",
    "uxcentury-open-bone",
    "processing-p5-js",
    "hyperframes",
    "openfilm",
    "openmontageinc-openmontage",
    "getopenscreen-openscreen",
+   "leonxlnx-cinetic",
    "duckdb-duckdb",
+   "unclecode-crawl4ai",
    "webpro-nl-knip",
    "ossf-scorecard",
+   "ast-grep-ast-grep",
    "voltagent-awesome-design-md",
    "vostoklabs-ui-catalogue"
   ]
  },
  "animacao": {
-  "count": 49,
+  "count": 52,
   "ids": [
    "pbakaus-impeccable",
    "magic-ui",
@@ -111,6 +118,8 @@
    "uxcentury-open-bone",
    "processing-p5-js",
    "davidhdev-canvas-ui",
+   "babylonjs-babylon-js",
+   "rive-app-rive-wasm",
    "hyperframes",
    "motion-canvas",
    "revideo",
@@ -130,6 +139,7 @@
    "openmontageinc-openmontage",
    "vanilagy-mediabunny",
    "getopenscreen-openscreen",
+   "leonxlnx-cinetic",
    "storyset",
    "dicebear-dicebear",
    "godly-recent",
@@ -137,7 +147,7 @@
   ]
  },
  "skills": {
-  "count": 39,
+  "count": 42,
   "ids": [
    "agents-md",
    "llms-txt",
@@ -151,7 +161,7 @@
    "pbakaus-impeccable",
    "tt-a1i-archify",
    "addyosmani-agent-skills",
-   "voltagent-awesome-agent-skills",
+   "voltagent-claude-code-skills",
    "composiohq-awesome-claude-skills",
    "sagargupta16-awesome-skills",
    "skillmatic-ai-awesome-agent-skills",
@@ -174,14 +184,17 @@
    "trailofbits-skills",
    "deusdata-codebase-memory-mcp",
    "nvidia-skillspector",
+   "dietrichgebert-ponytail",
+   "mksglu-context-mode",
    "graphify-labs-graphify",
    "openfilm",
    "getopenscreen-openscreen",
+   "leonxlnx-cinetic",
    "fluyeporlaweb-awesome-design-stack"
   ]
  },
  "ia-generativa": {
-  "count": 36,
+  "count": 39,
   "ids": [
    "pbakaus-impeccable",
    "nvidia-skillspector",
@@ -189,6 +202,7 @@
    "dify",
    "ragas-deepeval",
    "getzep-graphiti",
+   "copilotkit-copilotkit",
    "processing-p5-js",
    "poly-haven",
    "ambientcg",
@@ -217,16 +231,19 @@
    "ace-music-ace-step-1-5",
    "magenta-realtime-3",
    "tongyi-mai-z-image",
+   "openbmb-voxcpm",
+   "microsoft-trellis-2",
    "hugging-face-hub-datasets",
    "markitdown"
   ]
  },
  "api": {
-  "count": 36,
+  "count": 39,
   "ids": [
    "official-mcp-registry",
    "context7-upstash-context7",
    "mcp-brasil-mcp-brasil",
+   "chakra-ui-ark",
    "lottiefiles",
    "shotstack-creatomate-json2video",
    "unsplash",
@@ -240,6 +257,7 @@
    "smithsonian-open-access",
    "midjourney-runway-elevenlabs-suno-referencia",
    "ace-music-ace-step-1-5",
+   "openbmb-voxcpm",
    "public-apis-public-apis",
    "brasilapi",
    "ibge-servico-de-dados",
@@ -259,6 +277,7 @@
    "duckdb-duckdb",
    "docling-project-docling",
    "base-dos-dados",
+   "unclecode-crawl4ai",
    "ossf-scorecard"
   ]
  },
@@ -266,7 +285,7 @@
   "count": 34,
   "ids": [
    "nextlevelbuilder-ui-ux-pro-max-skill",
-   "voltagent-awesome-agent-skills",
+   "voltagent-claude-code-skills",
    "composiohq-awesome-claude-skills",
    "sagargupta16-awesome-skills",
    "skillmatic-ai-awesome-agent-skills",
@@ -301,8 +320,45 @@
    "piotrkulpinski-open-source-alternatives"
   ]
  },
+ "mcp": {
+  "count": 32,
+  "ids": [
+   "anthropics-skills",
+   "morluto-rea",
+   "official-mcp-registry",
+   "punkpeye-awesome-mcp-servers",
+   "context7-upstash-context7",
+   "microsoft-playwright-mcp",
+   "github-github-mcp-server",
+   "mcp-brasil-mcp-brasil",
+   "github-mcp-registry-docker-mcp-catalog",
+   "chromedevtools-chrome-devtools-mcp",
+   "google-skills",
+   "vercel-labs-agent-desktop",
+   "deusdata-codebase-memory-mcp",
+   "nvidia-skillspector",
+   "mksglu-context-mode",
+   "openai-agents-sdk",
+   "a2aproject-a2a",
+   "graphify-labs-graphify",
+   "ag-ui-protocol-ag-ui",
+   "getzep-graphiti",
+   "opensandbox-group-opensandbox",
+   "mirabase-mirabase",
+   "shadcn-ui",
+   "uxcentury-open-bone",
+   "openfilm",
+   "getopenscreen-openscreen",
+   "dicebear-dicebear",
+   "docling-project-docling",
+   "base-dos-dados",
+   "unclecode-crawl4ai",
+   "webpro-nl-knip",
+   "ossf-scorecard"
+  ]
+ },
  "video": {
-  "count": 31,
+  "count": 32,
   "ids": [
    "leonxlnx-taste-skill",
    "tt-a1i-archify",
@@ -325,6 +381,7 @@
    "openmontageinc-openmontage",
    "vanilagy-mediabunny",
    "getopenscreen-openscreen",
+   "leonxlnx-cinetic",
    "pexels",
    "pixabay",
    "comfyui",
@@ -337,42 +394,8 @@
    "vostoklabs-ui-catalogue"
   ]
  },
- "mcp": {
-  "count": 29,
-  "ids": [
-   "anthropics-skills",
-   "morluto-rea",
-   "official-mcp-registry",
-   "punkpeye-awesome-mcp-servers",
-   "context7-upstash-context7",
-   "microsoft-playwright-mcp",
-   "github-github-mcp-server",
-   "mcp-brasil-mcp-brasil",
-   "github-mcp-registry-docker-mcp-catalog",
-   "chromedevtools-chrome-devtools-mcp",
-   "google-skills",
-   "vercel-labs-agent-desktop",
-   "deusdata-codebase-memory-mcp",
-   "nvidia-skillspector",
-   "openai-agents-sdk",
-   "a2aproject-a2a",
-   "graphify-labs-graphify",
-   "ag-ui-protocol-ag-ui",
-   "getzep-graphiti",
-   "opensandbox-group-opensandbox",
-   "shadcn-ui",
-   "uxcentury-open-bone",
-   "openfilm",
-   "getopenscreen-openscreen",
-   "dicebear-dicebear",
-   "docling-project-docling",
-   "base-dos-dados",
-   "webpro-nl-knip",
-   "ossf-scorecard"
-  ]
- },
  "qualidade": {
-  "count": 27,
+  "count": 28,
   "ids": [
    "mattpocock-skills",
    "obra-superpowers",
@@ -400,11 +423,12 @@
    "oxc-oxlint-oxfmt",
    "webpro-nl-knip",
    "ossf-scorecard",
-   "zizmorcore-zizmor"
+   "zizmorcore-zizmor",
+   "ast-grep-ast-grep"
   ]
  },
  "dados": {
-  "count": 26,
+  "count": 27,
   "ids": [
    "chromedevtools-chrome-devtools-mcp",
    "k-dense-ai-scientific-agent-skills",
@@ -431,11 +455,12 @@
    "duckdb-duckdb",
    "docling-project-docling",
    "base-dos-dados",
+   "unclecode-crawl4ai",
    "awesome-selfhosted-awesome-selfhosted"
   ]
  },
  "design-system": {
-  "count": 22,
+  "count": 24,
   "ids": [
    "nextlevelbuilder-ui-ux-pro-max-skill",
    "shadcn-ui",
@@ -454,6 +479,8 @@
    "adobe-react-spectrum",
    "nuxt-ui",
    "skeletonlabs-skeleton",
+   "chakra-ui-ark",
+   "copilotkit-copilotkit",
    "davidhdev-canvas-ui",
    "remocn",
    "iconify",
@@ -462,7 +489,7 @@
   ]
  },
  "imagem": {
-  "count": 22,
+  "count": 23,
   "ids": [
    "leonxlnx-taste-skill",
    "opensandbox-group-opensandbox",
@@ -483,13 +510,14 @@
    "real-esrgan",
    "midjourney-runway-elevenlabs-suno-referencia",
    "tongyi-mai-z-image",
+   "microsoft-trellis-2",
    "markitdown",
    "docling-project-docling",
    "vostoklabs-ui-catalogue"
   ]
  },
  "css": {
-  "count": 18,
+  "count": 19,
   "ids": [
    "shadcn-ui",
    "tailwind-css",
@@ -502,6 +530,7 @@
    "adobe-react-spectrum",
    "nuxt-ui",
    "skeletonlabs-skeleton",
+   "chakra-ui-ark",
    "codepen",
    "animate-css",
    "hyperframes",
@@ -512,7 +541,7 @@
   ]
  },
  "react": {
-  "count": 16,
+  "count": 19,
   "ids": [
    "shadcn-ui",
    "material-ui-mui",
@@ -523,19 +552,23 @@
    "meta-astryx",
    "adobe-react-spectrum",
    "skeletonlabs-skeleton",
+   "chakra-ui-ark",
+   "copilotkit-copilotkit",
    "motion",
    "react-three-fiber-drei",
    "react-spring",
    "paper-shaders",
    "davidhdev-canvas-ui",
+   "rive-app-rive-wasm",
    "remotion",
    "iconify"
   ]
  },
  "audio": {
-  "count": 15,
+  "count": 17,
   "ids": [
    "vanilagy-mediabunny",
+   "leonxlnx-cinetic",
    "kenney",
    "pixabay",
    "opengameart",
@@ -549,11 +582,12 @@
    "qwen3-tts",
    "ace-music-ace-step-1-5",
    "magenta-realtime-3",
+   "openbmb-voxcpm",
    "markitdown"
   ]
  },
  "3d": {
-  "count": 11,
+  "count": 13,
   "ids": [
    "three-js-exemplos",
    "react-three-fiber-drei",
@@ -562,10 +596,12 @@
    "pixijs-pixijs",
    "processing-p5-js",
    "davidhdev-canvas-ui",
+   "babylonjs-babylon-js",
    "kenney",
    "poly-haven",
    "quaternius",
-   "smithsonian-open-access"
+   "smithsonian-open-access",
+   "microsoft-trellis-2"
   ]
  },
  "testes": {
@@ -633,11 +669,12 @@
   ]
  },
  "vue": {
-  "count": 6,
+  "count": 7,
   "ids": [
    "vuetify",
    "primevue-primereact",
    "nuxt-ui",
+   "chakra-ui-ark",
    "motion",
    "davidhdev-canvas-ui",
    "iconify"
@@ -672,28 +709,30 @@
    "land-book-lapa-ninja"
   ]
  },
+ "typescript": {
+  "count": 4,
+  "ids": [
+   "ag-ui-protocol-ag-ui",
+   "babylonjs-babylon-js",
+   "vanilagy-mediabunny",
+   "eslint-typescript-eslint"
+  ]
+ },
+ "svelte": {
+  "count": 4,
+  "ids": [
+   "skeletonlabs-skeleton",
+   "chakra-ui-ark",
+   "davidhdev-canvas-ui",
+   "iconify"
+  ]
+ },
  "performance": {
   "count": 3,
   "ids": [
    "pbakaus-impeccable",
    "chromedevtools-chrome-devtools-mcp",
    "lighthouse-lighthouse-ci"
-  ]
- },
- "typescript": {
-  "count": 3,
-  "ids": [
-   "ag-ui-protocol-ag-ui",
-   "vanilagy-mediabunny",
-   "eslint-typescript-eslint"
-  ]
- },
- "svelte": {
-  "count": 3,
-  "ids": [
-   "skeletonlabs-skeleton",
-   "davidhdev-canvas-ui",
-   "iconify"
   ]
  },
  "saas": {

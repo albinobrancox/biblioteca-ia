@@ -692,6 +692,38 @@
    ],
    "autor": "zizmorcore",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "ast-grep-ast-grep",
+   "nome": "ast-grep/ast-grep",
+   "url": "https://github.com/ast-grep/ast-grep",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Busca, lint e reescrita estrutural de código por AST (tree-sitter): agente refatora e revisa por padrão de código, sem regex frágil",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI via npm/pip/cargo/brew; regras YAML em sgconfig.yml no CI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 17285,
+   "forks": 581,
+   "ultimo_push": "2026-12-31T01:32:49Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 85,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 36.0,
+    "forks": 8.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "ast-grep",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

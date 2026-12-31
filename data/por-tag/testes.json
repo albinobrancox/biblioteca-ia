@@ -1,0 +1,196 @@
+{
+ "tag": "testes",
+ "total": 9,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "jsonplaceholder",
+   "nome": "JSONPlaceholder",
+   "url": "https://jsonplaceholder.typicode.com/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "API fake p/ protótipos/testes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório typicode/jsonplaceholder); API hospedada gratuita p/ testes, sem garantia",
+   "como_integrar": "API de teste",
+   "sinalizacao": "✅ Código aberto — MIT; ⚠️ não usar como produção",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "dados",
+    "testes"
+   ],
+   "autor": "jsonplaceholder.typicode.com"
+  },
+  {
+   "id": "promptfoo",
+   "nome": "promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Testes/evals/red-teaming de prompts em CI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (repositório inteiro, CLI/biblioteca); edições Enterprise/On-Premise e Cloud são comerciais, com termos próprios",
+   "como_integrar": "Dependência/CLI",
+   "sinalizacao": "✅ MIT (repo); REA p/ Enterprise/Cloud comercial",
+   "rea": true,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "prompts",
+    "testes"
+   ],
+   "autor": "promptfoo"
+  },
+  {
+   "id": "ragas-deepeval",
+   "nome": "Ragas / DeepEval",
+   "url": "https://github.com/vibrantlabsai/ragas",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Métricas/testes de RAG e LLM apps",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "testes"
+   ],
+   "autor": "vibrantlabsai"
+  },
+  {
+   "id": "storybook",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "documentacao",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "playwright",
+   "nome": "Playwright",
+   "url": "https://playwright.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes E2E e automação de browser",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "playwright.dev"
+  },
+  {
+   "id": "vitest",
+   "nome": "Vitest",
+   "url": "https://vitest.dev/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes unitários/componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "vitest.dev"
+  },
+  {
+   "id": "testing-library",
+   "nome": "Testing Library",
+   "url": "https://testing-library.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes orientados ao usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT nos pacotes principais (dom, react, jest-dom, user-event); outros pacotes da org, conferir individualmente",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT (pacotes principais)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "testes"
+   ],
+   "autor": "testing-library.com"
+  },
+  {
+   "id": "storybook-2",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Docs/testes/a11y de componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "agents-md",
+   "nome": "AGENTS.md",
+   "url": "https://agents.md/",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Convenção de instruções do projeto p/ agentes de código (build, testes, convenções); governança Agentic AI Foundation/Linux Foundation desde dez/2025",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Especificação aberta; conteúdo de cada repo é do autor",
+   "como_integrar": "Template próprio + link/referência",
+   "sinalizacao": "✅ Padrão aberto — adotar como formato, escrever conteúdo próprio",
+   "rea": false,
+   "score": 70,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "skills",
+    "testes"
+   ],
+   "autor": "agents.md"
+  }
+ ]
+}

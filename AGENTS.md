@@ -17,7 +17,8 @@ Antes de iniciar ou planejar um projeto, consulte este acervo para:
 3. **Completo:** `data/catalogo.json` / `data/catalogo.jsonl` (um item por linha, bom p/ grep/jq) e `catalogo.md`. Campos e receitas: `data/README.md`.
 4. `playbooks/*.md` — receitas por resultado (landing premium, SaaS, vídeo, agente MCP, IA generativa, conteúdo/SEO). Comece pelo playbook se o objetivo casar com um deles.
 5. `checklists/licencas-e-seguranca.md` — antes de integrar qualquer item.
-6. **MCP local** (`python3 mcp/biblioteca_mcp.py`, só stdlib): `buscar_recursos(termo, categoria, licenca, tag, faixa, score_minimo, somente_codigo_aberto, limite)`, `detalhar_recurso(id_ou_nome)` (item completo), `comparar_recursos(ids)` (2–5 lado a lado), `recomendar(objetivo, somente_codigo_aberto)` (maior nota + alternativa + curinga), `listar_playbooks()`. Fluxo: buscar → detalhar/comparar os finalistas → recomendar.
+6. **API pública** (`API.md`): Worker `GET https://biblioteca-ia.albinobrancox.workers.dev/stats|/buscar?q=&tag=&categoria=&faixa=&nota_min=&aberto=1&limite=|/item/<id>|/recomendar?objetivo=` (sem chave/IA) ou estática `data/api.json`, `data/por-tag/<tag>.json`, `data/destaques.json`. Fluxo: stats/buscar → item dos finalistas → recomendar.
+7. **MCP local** (`python3 mcp/biblioteca_mcp.py`, só stdlib): `buscar_recursos(termo, categoria, licenca, tag, faixa, score_minimo, somente_codigo_aberto, limite)`, `detalhar_recurso(id_ou_nome)` (item completo), `comparar_recursos(ids)` (2–5 lado a lado), `recomendar(objetivo, somente_codigo_aberto)` (maior nota + alternativa + curinga), `listar_playbooks()`. Fluxo: buscar → detalhar/comparar os finalistas → recomendar.
 
 URLs brutas públicas (sem login nem chave), base `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/`:
 
@@ -59,7 +60,7 @@ Em qualquer receita: maior nota + alternativa de estilo diferente + curinga de n
 - ✅ **Código aberto:** pode reutilizar seguindo a licença do item (manter aviso de licença, atribuição e copyleft quando exigidos).
 - **REA:** item não aberto/restritivo. Não copie código, assets ou conteúdo protegido. Quando fizer sentido e for lícito/autorizado, use o REA (https://github.com/morluto/rea) para entender como funciona e reimaginar uma versão própria; caso contrário, use apenas como referência/inspiração, via API oficial ou com licença paga.
 - ⚠️ **Verificar:** a licença foi confirmada como variável por item/arquivo/pasta/pacote ou parcial (acervos como Openverse/Freesound/Hugging Face, skills por pasta, pastas `ee/` enterprise). Confira a licença do item específico que você vai usar antes de copiar ou integrar; não presuma a licença do acervo inteiro.
-- Totais atuais do catálogo: 241 recursos — 164 ✅, 52 REA, 25 ⚠️ (licenças conferidas na fonte oficial em 2026-12-30).
+- Totais atuais do catálogo: 253 recursos — 173 ✅, 53 REA, 27 ⚠️ (licenças conferidas na fonte oficial em 2026-12-30).
 - Skills e servidores MCP executam código: leia o `SKILL.md`, os scripts e as permissões antes de instalar ou recomendar.
 - Em modelos de IA, a licença dos pesos pode diferir da licença do código; confira o checkpoint exato.
 - Nunca exponha chaves de API, tokens, senhas ou dados pessoais em código, commits ou respostas. Este acervo não contém segredos e nenhum segredo deve ser adicionado a ele.

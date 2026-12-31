@@ -1,0 +1,161 @@
+{
+ "tag": "vue",
+ "total": 7,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "vuetify",
+   "nome": "Vuetify",
+   "url": "https://vuetifyjs.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Material p/ Vue",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "vue"
+   ],
+   "autor": "vuetifyjs.com"
+  },
+  {
+   "id": "nuxt-ui",
+   "nome": "nuxt/ui",
+   "url": "https://github.com/nuxt/ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes Vue/Nuxt acessíveis e tipados sobre Reka UI + Tailwind CSS; módulo Nuxt ou plugin Vite em Vue puro",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @nuxt/ui tailwindcss + módulo Nuxt ou plugin Vite",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "design-system",
+    "vue"
+   ],
+   "autor": "nuxt"
+  },
+  {
+   "id": "chakra-ui-ark",
+   "nome": "chakra-ui/ark",
+   "url": "https://github.com/chakra-ui/ark",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Ark UI: 45+ componentes headless acessíveis com a mesma API em React, Vue, Solid e Svelte (máquinas de estado Zag.js) — design system multi-framework, alternativa ao Radix só-React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @ark-ui/react (ou /vue, /solid, /svelte) e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui"
+  },
+  {
+   "id": "iconify",
+   "nome": "Iconify",
+   "url": "https://github.com/iconify/iconify",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Framework unificado de ícones SVG: 200+ conjuntos/~300 mil ícones numa sintaxe só, com componentes React/Vue/Svelte e web component",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; a licença não cobre os ícones — cada conjunto tem a sua (MIT/Apache-2.0/CC BY etc.)",
+   "como_integrar": "Dependência/componente ou API; registrar a licença do conjunto usado",
+   "sinalizacao": "⚠️ MIT no código; licença varia por conjunto de ícones — conferir antes de usar, inclusive atribuição",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "design-system",
+    "icones",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "iconify"
+  },
+  {
+   "id": "davidhdev-canvas-ui",
+   "nome": "DavidHDev/canvas-ui",
+   "url": "https://github.com/DavidHDev/canvas-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componentes criativos em canvas (fluido, vidro, glitch, ASCII) sobre HTML real interativo, builds WebGL/WebGPU p/ React, Vue, Svelte e vanilla",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT + Commons Clause: usar em produto próprio sim; vender/redistribuir os componentes não",
+   "como_integrar": "Registry compatível com shadcn (copy-paste); efeitos plenos pedem Chrome recente, com fallback",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (Commons Clause)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "DavidHDev"
+  },
+  {
+   "id": "motion",
+   "nome": "Motion",
+   "url": "https://motion.dev/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação React/JS/Vue (ex-Framer Motion), springs/scroll/layout",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT; Motion+ pago opcional",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "react",
+    "scroll",
+    "vue"
+   ],
+   "autor": "motion.dev"
+  },
+  {
+   "id": "primevue-primereact",
+   "nome": "PrimeVue / PrimeReact",
+   "url": "https://primevue.org/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Suítes grandes Vue/React",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Versões novas sob PrimeUI Community/Commercial (não MIT)",
+   "como_integrar": "Só com licença conferida",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 60,
+   "faixa": "nicho",
+   "tags": [
+    "react",
+    "vue"
+   ],
+   "autor": "primevue.org"
+  }
+ ]
+}

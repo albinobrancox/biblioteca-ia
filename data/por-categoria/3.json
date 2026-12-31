@@ -752,6 +752,76 @@
    ],
    "autor": "skeletonlabs",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "chakra-ui-ark",
+   "nome": "chakra-ui/ark",
+   "url": "https://github.com/chakra-ui/ark",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Ark UI: 45+ componentes headless acessíveis com a mesma API em React, Vue, Solid e Svelte (máquinas de estado Zag.js) — design system multi-framework, alternativa ao Radix só-React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @ark-ui/react (ou /vue, /solid, /svelte) e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 5523,
+   "forks": 236,
+   "ultimo_push": "2026-12-29T12:09:45Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.8,
+    "forks": 7.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui",
+   "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "copilotkit-copilotkit",
+   "nome": "CopilotKit/CopilotKit",
+   "url": "https://github.com/CopilotKit/CopilotKit",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Stack frontend p/ agentes e UI generativa em React (chat, copiloto embutido, componentes gerados pelo agente); dos criadores do protocolo AG-UI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacotes @copilotkit/* no app React/Next ligados ao backend do agente via AG-UI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 39474,
+   "forks": 4951,
+   "ultimo_push": "2026-12-30T22:50:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.0,
+    "forks": 11.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "design-system",
+    "ia-generativa",
+    "react"
+   ],
+   "autor": "CopilotKit",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

@@ -1,0 +1,407 @@
+{
+ "tag": "css",
+ "total": 19,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "hyperframes",
+   "nome": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "HTML/CSS/JS → MP4, pensado p/ agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
+   "como_integrar": "Dependência/CLI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "video"
+   ],
+   "autor": "heygen-com"
+  },
+  {
+   "id": "shadcn-ui",
+   "nome": "shadcn/ui",
+   "url": "https://ui.shadcn.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React+Tailwind copiados p/ o projeto via CLI/registry; MCP e llms.txt citados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI copia código com aviso; registry",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "ui.shadcn.com"
+  },
+  {
+   "id": "base-ui",
+   "nome": "Base UI",
+   "url": "https://base-ui.com",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivos React sem estilo e acessíveis (dialog, menu, combobox, toast), dos criadores de Radix/Floating UI/MUI; base p/ design system próprio",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @base-ui/react; estilizar com Tailwind/CSS",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "css",
+    "design-system",
+    "react"
+   ],
+   "autor": "base-ui.com"
+  },
+  {
+   "id": "meta-astryx",
+   "nome": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design system React da Meta em beta: 150+ componentes acessíveis, temas por CSS vars, templates e CLI/docs pensados p/ agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (beta: API pode mudar)",
+   "como_integrar": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex + CLI init (React 19+); fixar versão",
+   "sinalizacao": "✅ Código aberto — MIT (beta)",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "meta"
+  },
+  {
+   "id": "adobe-react-spectrum",
+   "nome": "adobe/react-spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "React Aria: primitivas React sem estilo (50+) com acessibilidade WAI-ARIA, i18n 30+ idiomas, RTL e calendários — base enterprise p/ design system próprio",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install react-aria-components e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "react"
+   ],
+   "autor": "adobe"
+  },
+  {
+   "id": "tailwind-css",
+   "nome": "Tailwind CSS",
+   "url": "https://tailwindcss.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "CSS utility-first, tokens via CSS vars",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css"
+   ],
+   "autor": "tailwindcss.com"
+  },
+  {
+   "id": "bootstrap",
+   "nome": "Bootstrap",
+   "url": "https://getbootstrap.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Framework CSS/componentes clássico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "design-system"
+   ],
+   "autor": "getbootstrap.com"
+  },
+  {
+   "id": "daisyui",
+   "nome": "daisyUI",
+   "url": "https://daisyui.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes sobre Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "design-system"
+   ],
+   "autor": "daisyui.com"
+  },
+  {
+   "id": "nuxt-ui",
+   "nome": "nuxt/ui",
+   "url": "https://github.com/nuxt/ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes Vue/Nuxt acessíveis e tipados sobre Reka UI + Tailwind CSS; módulo Nuxt ou plugin Vite em Vue puro",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @nuxt/ui tailwindcss + módulo Nuxt ou plugin Vite",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "design-system",
+    "vue"
+   ],
+   "autor": "nuxt"
+  },
+  {
+   "id": "openfilm",
+   "nome": "OpenFilm",
+   "url": "https://github.com/openfilm/openfilm",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Transforma agente de código em agente de vídeo: filme como pasta HTML/CSS/JS editável por agente e humano, com timeline/canvas e exportação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome/logo são marcas; assets de terceiros mantêm licenças próprias)",
+   "como_integrar": "Skill do agente, plugin, MCP ou app desktop (Node 22.2+ e ffmpeg); revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "openfilm"
+  },
+  {
+   "id": "heroicons",
+   "nome": "Heroicons",
+   "url": "https://heroicons.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones Tailwind Labs",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "icones"
+   ],
+   "autor": "heroicons.com"
+  },
+  {
+   "id": "style-dictionary",
+   "nome": "Style Dictionary",
+   "url": "https://styledictionary.com/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Design tokens → CSS/iOS/Android",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "qualidade"
+   ],
+   "autor": "styledictionary.com"
+  },
+  {
+   "id": "skeletonlabs-skeleton",
+   "nome": "skeletonlabs/skeleton",
+   "url": "https://github.com/skeletonlabs/skeleton",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design system sobre Tailwind CSS, Svelte-first (pacotes Svelte/React) com temas geráveis; alternativa de stack ao React/shadcn",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca; templates/sponsorship com termos próprios)",
+   "como_integrar": "npm install @skeletonlabs/skeleton + pacote da stack (Svelte ou React)",
+   "sinalizacao": "✅ Código aberto — MIT (biblioteca)",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "skeletonlabs"
+  },
+  {
+   "id": "chakra-ui-ark",
+   "nome": "chakra-ui/ark",
+   "url": "https://github.com/chakra-ui/ark",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Ark UI: 45+ componentes headless acessíveis com a mesma API em React, Vue, Solid e Svelte (máquinas de estado Zag.js) — design system multi-framework, alternativa ao Radix só-React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @ark-ui/react (ou /vue, /solid, /svelte) e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "css",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui"
+  },
+  {
+   "id": "shoelace-style-webawesome",
+   "nome": "shoelace-style/webawesome",
+   "url": "https://github.com/shoelace-style/webawesome",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Sucessor do Shoelace: componentes Web Components (Lit) agnósticos de framework, com temas/utilitários CSS",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Core MIT; componentes/temas Pro sob licença comercial separada, sem redistribuir assets Pro a não-assinantes",
+   "como_integrar": "npm install @awesome.me/webawesome ou CDN, só o Core",
+   "sinalizacao": "⚠️ Parcial — Core MIT; Pro só com assinatura/licença comercial",
+   "rea": false,
+   "score": 68,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "shoelace-style"
+  },
+  {
+   "id": "animate-css",
+   "nome": "Animate.css",
+   "url": "https://animate.style/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animações CSS prontas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Hippocratic-2.1 segundo comparativo (não é MIT)",
+   "como_integrar": "Dependência após ler termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 60,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "animate.style"
+  },
+  {
+   "id": "tailwind-plus",
+   "nome": "Tailwind Plus",
+   "url": "https://tailwindcss.com/plus",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Blocks/templates oficiais Tailwind (ex-Tailwind UI)",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença comercial",
+   "como_integrar": "Licença paga; inspiração",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "css"
+   ],
+   "autor": "tailwindcss.com"
+  },
+  {
+   "id": "codepen",
+   "nome": "CodePen",
+   "url": "https://codepen.io/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Pens/experimentos CSS/JS/canvas",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença por pen/autor",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "codepen.io"
+  },
+  {
+   "id": "css-design-awards-the-fwa",
+   "nome": "CSS Design Awards / The FWA",
+   "url": "https://www.cssdesignawards.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Prêmios/galerias de design digital",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "css",
+    "curadoria"
+   ],
+   "autor": "cssdesignawards.com"
+  }
+ ]
+}

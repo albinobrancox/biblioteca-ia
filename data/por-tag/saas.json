@@ -1,0 +1,50 @@
+{
+ "tag": "saas",
+ "total": 2,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "awesome-selfhosted-awesome-selfhosted",
+   "nome": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Lista curada de software livre self-hostable por categoria: substitutos abertos e hospedáveis p/ SaaS ao montar stack própria",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC BY-SA 3.0 (lista); cada app listado tem licença própria",
+   "como_integrar": "Consulta ao README/site ou dados legíveis por máquina no repo awesome-selfhosted-data",
+   "sinalizacao": "✅ Aberto — CC BY-SA 3.0 (lista); ⚠️ conferir a licença de cada app",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "curadoria",
+    "dados",
+    "saas"
+   ],
+   "autor": "awesome-selfhosted"
+  },
+  {
+   "id": "composiohq-awesome-claude-skills",
+   "nome": "ComposioHQ/awesome-claude-skills",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Lista + skills de workflows SaaS via Composio",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 declarado no README, sem arquivo LICENSE na raiz; agrega skills de terceiros e promove a plataforma SaaS Composio (termos próprios)",
+   "como_integrar": "Apenas link/referência",
+   "sinalizacao": "⚠️ Apache-2.0 declarado no README, sem LICENSE; conferir origem/licença de cada skill",
+   "rea": true,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "saas",
+    "skills"
+   ],
+   "autor": "ComposioHQ"
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 241,
+  "total": 253,
   "categorias": [
     {
       "id": 1,
@@ -456,27 +456,29 @@
       "verificado_em": "2026-12-31"
     },
     {
-      "id": "voltagent-awesome-agent-skills",
-      "nome": "VoltAgent/awesome-agent-skills",
-      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "id": "voltagent-claude-code-skills",
+      "nome": "VoltAgent/claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
-      "descricao": "Catálogo 1000+ skills de times oficiais e comunidade, multi-agente",
+      "descricao": "Catálogo 1000+ skills (ex-awesome-agent-skills; repo renomeado) de times oficiais e comunidade, multi-agente",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT (lista)",
       "como_integrar": "Apenas link/índice; cada skill tem licença própria",
       "sinalizacao": "✅ Código aberto — MIT (lista); itens individuais verificar",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": 38728,
+      "forks": 4645,
+      "ultimo_push": "2026-12-31T01:13:37Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 11.7,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "agentes",
@@ -1220,6 +1222,71 @@
         "skills"
       ],
       "autor": "NVIDIA",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "nome": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skill que faz o agente preferir a solução mais simples (YAGNI): reutilizar o que já existe antes de escrever código novo, contra over-engineering",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Plugin do agente (/plugin marketplace add DietrichGebert/ponytail); revisar antes de instalar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 222703,
+      "forks": 13275,
+      "ultimo_push": "2026-12-31T01:32:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 98,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 13.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "DietrichGebert",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "mksglu-context-mode",
+      "nome": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Plugin local + MCP que mantém a saída de ferramentas fora da janela de contexto do agente (sandbox + busca SQLite FTS5), p/ sessões longas sem estourar tokens",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "Elastic License 2.0 (ELv2, source-available): proibido oferecer como serviço hospedado/gerenciado a terceiros",
+      "como_integrar": "Plugin/hooks/MCP do agente seguindo o install.md do repo; revisar antes de usar",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (ELv2)",
+      "rea": true,
+      "estrelas": 45356,
+      "forks": 2981,
+      "ultimo_push": "2026-12-31T01:28:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 39.5,
+        "forks": 11.1,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "skills"
+      ],
+      "autor": "mksglu",
       "verificado_em": "2026-12-31"
     },
     {
@@ -2205,6 +2272,38 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "mirabase-mirabase",
+      "nome": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Memória/contexto versionado p/ agentes (nicho promissor, dez/2026): compila arquivos e memória de longo prazo num pacote de contexto citado e com orçamento de tokens por tarefa",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npx @mirabase/mcp install p/ clientes MCP ou SDKs TS/Python/Go; self-host possível",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 2148,
+      "forks": 153,
+      "ultimo_push": "2026-12-31T01:26:12Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 75,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 28.3,
+        "forks": 7.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp"
+      ],
+      "autor": "mirabase",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -2956,6 +3055,76 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "chakra-ui-ark",
+      "nome": "chakra-ui/ark",
+      "url": "https://github.com/chakra-ui/ark",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Ark UI: 45+ componentes headless acessíveis com a mesma API em React, Vue, Solid e Svelte (máquinas de estado Zag.js) — design system multi-framework, alternativa ao Radix só-React",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm install @ark-ui/react (ou /vue, /solid, /svelte) e estilizar com CSS/Tailwind",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 5523,
+      "forks": 236,
+      "ultimo_push": "2026-12-29T12:09:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.8,
+        "forks": 7.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "css",
+        "design-system",
+        "react",
+        "svelte",
+        "vue"
+      ],
+      "autor": "chakra-ui",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "copilotkit-copilotkit",
+      "nome": "CopilotKit/CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Stack frontend p/ agentes e UI generativa em React (chat, copiloto embutido, componentes gerados pelo agente); dos criadores do protocolo AG-UI",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Pacotes @copilotkit/* no app React/Next ligados ao backend do agente via AG-UI",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 39474,
+      "forks": 4951,
+      "ultimo_push": "2026-12-30T22:50:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 11.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "design-system",
+        "ia-generativa",
+        "react"
+      ],
+      "autor": "CopilotKit",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "motion",
       "nome": "Motion",
       "url": "https://motion.dev/",
@@ -3684,6 +3853,71 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "babylonjs-babylon-js",
+      "nome": "BabylonJS/Babylon.js",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Engine 3D completa p/ web (WebGL2/WebGPU, física, GUI, XR, Gaussian splats), mantida pela Microsoft — contraponto “engine pronta” ao Three.js",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npm install @babylonjs/core; cena/câmera/luzes em TypeScript num canvas",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 26890,
+      "forks": 3831,
+      "ultimo_push": "2026-12-31T01:27:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.6,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao",
+        "typescript"
+      ],
+      "autor": "BabylonJS",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "rive-app-rive-wasm",
+      "nome": "rive-app/rive-wasm",
+      "url": "https://github.com/rive-app/rive-wasm",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Animação interativa com máquinas de estado e data binding em arquivos .riv leves: a lógica de interação vai dentro do arquivo, estilo diferente de GSAP/Motion/Lottie",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Runtime web MIT; Editor/CLI são produtos fechados da Rive e export gratuito leva splash (sem splash só em plano pago)",
+      "como_integrar": "Carregar o .riv com o runtime web/React e ligar inputs da máquina de estado aos eventos da página",
+      "sinalizacao": "⚠️ Runtime MIT; autoria/export dependem do produto fechado — conferir plano antes de publicar",
+      "rea": false,
+      "estrelas": 1085,
+      "forks": 108,
+      "ultimo_push": "2026-12-29T16:44:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 63,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 25.8,
+        "forks": 6.5,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "animacao",
+        "react"
+      ],
+      "autor": "rive-app",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -4299,6 +4533,41 @@
         "video"
       ],
       "autor": "getopenscreen",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "leonxlnx-cinetic",
+      "nome": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Skill de motion design: o agente de código dirige filme curto de lançamento/explainer (roteiro, animação, corte na música, checagem do export) e entrega vídeo + código editável",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Código MIT; catálogo de sons/músicas só linka gravações de terceiros, cada uma com termos e créditos próprios",
+      "como_integrar": "npx skills add Leonxlnx/cinetic --skill cinetic-studio (revisar a skill; render local pede Python 3.10+ e FFmpeg)",
+      "sinalizacao": "⚠️ Código MIT; conferir licença/crédito de cada áudio antes de publicar",
+      "rea": false,
+      "estrelas": 16392,
+      "forks": 1054,
+      "ultimo_push": "2026-12-31T01:35:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 76,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 35.8,
+        "forks": 9.6,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "audio",
+        "skills",
+        "video"
+      ],
+      "autor": "Leonxlnx",
       "verificado_em": "2026-12-31"
     },
     {
@@ -5867,6 +6136,72 @@
       "verificado_em": "2026-12-31"
     },
     {
+      "id": "openbmb-voxcpm",
+      "nome": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "VoxCPM2: modelo TTS multilíngue (30 idiomas, incl. português) com design de voz por descrição e clonagem de clipe curto, áudio 48 kHz local (~8 GB VRAM)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos do checkpoint openbmb/VoxCPM2 (uso comercial permitido)",
+      "como_integrar": "pip install voxcpm ou API compatível com OpenAI; conferir o checkpoint exato",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+      "rea": false,
+      "estrelas": 46736,
+      "forks": 5291,
+      "ultimo_push": "2026-12-31T01:31:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.6,
+        "forks": 11.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "audio",
+        "ia-generativa"
+      ],
+      "autor": "OpenBMB",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "microsoft-trellis-2",
+      "nome": "microsoft/TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo que gera asset 3D texturizado com materiais PBR (GLB) a partir de uma imagem: props p/ jogos e cenas web",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no código e nos pesos microsoft/TRELLIS.2-4B; dependências de renderização (nvdiffrast/nvdiffrec) têm licenças próprias; Linux + GPU NVIDIA ≥24 GB",
+      "como_integrar": "Pipeline Python exportando GLB ou workflow no ComfyUI",
+      "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+      "rea": false,
+      "estrelas": 14269,
+      "forks": 1714,
+      "ultimo_push": "2026-12-31T01:15:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.3,
+        "forks": 10.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "microsoft",
+      "verificado_em": "2026-12-31"
+    },
+    {
       "id": "public-apis-public-apis",
       "nome": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
@@ -6473,6 +6808,40 @@
         "mcp"
       ],
       "autor": "basedosdados.org",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "unclecode-crawl4ai",
+      "nome": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Crawler self-hosted que renderiza páginas e devolve Markdown limpo/JSON estruturado p/ RAG e extração de dados por agentes",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 com cláusula adicional de atribuição obrigatória em distribuições/usos públicos; cloud hospedada é produto separado",
+      "como_integrar": "pip install crawl4ai, Docker ou servidor MCP, mantendo a atribuição exigida",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 + atribuição obrigatória",
+      "rea": false,
+      "estrelas": 89609,
+      "forks": 9455,
+      "ultimo_push": "2026-12-31T01:04:20Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 95,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.0,
+        "forks": 12.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "mcp"
+      ],
+      "autor": "unclecode",
       "verificado_em": "2026-12-31"
     },
     {
@@ -7164,6 +7533,38 @@
         "qualidade"
       ],
       "autor": "zizmorcore",
+      "verificado_em": "2026-12-31"
+    },
+    {
+      "id": "ast-grep-ast-grep",
+      "nome": "ast-grep/ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Busca, lint e reescrita estrutural de código por AST (tree-sitter): agente refatora e revisa por padrão de código, sem regex frágil",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "CLI via npm/pip/cargo/brew; regras YAML em sgconfig.yml no CI",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 17285,
+      "forks": 581,
+      "ultimo_push": "2026-12-31T01:32:49Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.0,
+        "forks": 8.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "qualidade"
+      ],
+      "autor": "ast-grep",
       "verificado_em": "2026-12-31"
     },
     {

@@ -1,0 +1,111 @@
+{
+ "tag": "scroll",
+ "total": 5,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "aos",
+   "nome": "AOS",
+   "url": "https://github.com/michalsnik/aos",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Reveal on scroll simples",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (segundo guias)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "michalsnik"
+  },
+  {
+   "id": "lenis",
+   "nome": "Lenis",
+   "url": "https://lenis.darkroom.engineering/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Smooth scroll leve",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "lenis.darkroom.engineering"
+  },
+  {
+   "id": "motion",
+   "nome": "Motion",
+   "url": "https://motion.dev/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Animação React/JS/Vue (ex-Framer Motion), springs/scroll/layout",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT; Motion+ pago opcional",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 66,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "react",
+    "scroll",
+    "vue"
+   ],
+   "autor": "motion.dev"
+  },
+  {
+   "id": "codrops",
+   "nome": "Codrops",
+   "url": "https://tympanus.net/codrops/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Tutoriais/demos de scroll, hover, WebGL, transições, tipografia",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Demos de código MIT (página de licenciamento); freebies de design não redistribuíveis; alguns repos antigos sem LICENSE",
+   "como_integrar": "Copiar demo com atribuição MIT; preferir repo com LICENSE",
+   "sinalizacao": "✅ Demos MIT com atribuição; ⚠️ checar cada repo",
+   "rea": false,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "animacao",
+    "fontes",
+    "scroll"
+   ],
+   "autor": "tympanus.net"
+  },
+  {
+   "id": "gsap",
+   "nome": "GSAP",
+   "url": "https://gsap.com/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Timelines, ScrollTrigger, SplitText, MorphSVG etc.",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença própria gratuita incl. comercial; não é OSS; limites anti-concorrência Webflow",
+   "como_integrar": "Dependência instalada pelo usuário; não vendorizar fonte",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 44,
+   "faixa": "experimental",
+   "tags": [
+    "animacao",
+    "scroll"
+   ],
+   "autor": "gsap.com"
+  }
+ ]
+}

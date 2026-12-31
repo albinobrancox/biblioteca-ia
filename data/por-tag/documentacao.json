@@ -1,0 +1,182 @@
+{
+ "tag": "documentacao",
+ "total": 8,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "deusdata-codebase-memory-mcp",
+   "nome": "DeusData/codebase-memory-mcp",
+   "url": "https://github.com/DeusData/codebase-memory-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP local que indexa código, docs e infra num grafo persistente p/ o agente consultar símbolos, chamadas, dependências e impacto sem reler arquivos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Binário nativo com 17 ferramentas MCP ou CLI; revisar instalador/scripts antes de executar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "documentacao",
+    "mcp",
+    "skills"
+   ],
+   "autor": "DeusData"
+  },
+  {
+   "id": "graphify-labs-graphify",
+   "nome": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Converte codebase + docs/PDFs em grafo de conhecimento consultável localmente (AST via tree-sitter, sem vector store): contexto estrutural reutilizável p/ agentes, com skill/MCP",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 declarada no pyproject.toml/LICENSE; o pacote também distribui um LICENSE-MIT sem escopo explícito por arquivo",
+   "como_integrar": "uv tool install graphifyy && graphify install (PyPI com “yy”); revisar antes de usar",
+   "sinalizacao": "⚠️ Tratar como Apache-2.0; conferir o escopo do LICENSE-MIT adicional antes de redistribuir",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "documentacao",
+    "mcp",
+    "skills"
+   ],
+   "autor": "Graphify-Labs"
+  },
+  {
+   "id": "meta-astryx",
+   "nome": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Design system React da Meta em beta: 150+ componentes acessíveis, temas por CSS vars, templates e CLI/docs pensados p/ agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (beta: API pode mudar)",
+   "como_integrar": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex + CLI init (React 19+); fixar versão",
+   "sinalizacao": "✅ Código aberto — MIT (beta)",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "meta"
+  },
+  {
+   "id": "context7-upstash-context7",
+   "nome": "Context7 (upstash/context7)",
+   "url": "https://github.com/upstash/context7",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP que entrega docs atualizadas e versionadas de bibliotecas ao agente",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Server MIT; serviço hospedado com chave/limites",
+   "como_integrar": "MCP/API oficial",
+   "sinalizacao": "✅ Server MIT; REA p/ o serviço hospedado — usar API/MCP oficial, respeitar limites",
+   "rea": true,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "documentacao",
+    "mcp",
+    "skills"
+   ],
+   "autor": "upstash"
+  },
+  {
+   "id": "storybook",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "documentacao",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "storybook-2",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Docs/testes/a11y de componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "docusaurus",
+   "nome": "Docusaurus",
+   "url": "https://docusaurus.io/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Sites de documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "docusaurus.io"
+  },
+  {
+   "id": "llms-txt",
+   "nome": "llms.txt",
+   "url": "https://llmstxt.org/",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Índice Markdown de docs p/ LLMs no raiz do site; proposta comunitária, consumo inconsistente",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Proposta aberta, sem órgão formal",
+   "como_integrar": "Gerar p/ a biblioteca + link",
+   "sinalizacao": "✅ Padrão aberto — útil, sem garantia de consumo",
+   "rea": false,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "documentacao",
+    "skills"
+   ],
+   "autor": "llmstxt.org"
+  }
+ ]
+}

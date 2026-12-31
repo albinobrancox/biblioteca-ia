@@ -1,0 +1,158 @@
+{
+ "tag": "fontes",
+ "total": 7,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de inteligência de design UI/UX: gera um design system sob medida para o projeto (padrão de landing, estilo, paleta, tipografia, efeitos, anti-padrões e checklist de entrega) a partir de regras de raciocínio por indústria, catálogo de estilos/paletas/pares tipográficos e padrões de página; funciona em vários agentes e stacks, em modo skill automática ou workflow/comando",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT na versão básica deste repositório; versão Premium é separada/comercial",
+   "como_integrar": "Instalar como skill/plugin/CLI no agente; catalogar em skills de design (uso principal também em frontend)",
+   "sinalizacao": "✅ Código aberto — MIT (básico); REA apenas para a versão Premium, se um dia for estudada",
+   "rea": true,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "design-system",
+    "fontes",
+    "landing",
+    "skills"
+   ],
+   "autor": "nextlevelbuilder"
+  },
+  {
+   "id": "leonxlnx-taste-skill",
+   "nome": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de direção de arte/frontend anti-genérico: dá “gosto” ao agente para desenhar e construir sites, portfólios e dashboards a partir de briefing e assets — escolhe layout, escreve o texto (inclui guia de copywriting), inspeciona imagens/fontes/vídeos fornecidos e confere o resultado no navegador, em vez de entregar página padrão de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar como skill (design-taste-frontend) ou pacote compacto apontando o agente ao SKILL.md; scripts pedem Node e navegador Chromium",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "fontes",
+    "imagem",
+    "skills",
+    "video"
+   ],
+   "autor": "Leonxlnx"
+  },
+  {
+   "id": "tt-a1i-archify",
+   "nome": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de diagramas e visualização de arquitetura: transforma ideia, plano, documento ou codebase em diagrama HTML interativo/editável e validado (10 tipos: arquitetura, sequência, fluxo, ER, timeline etc.), diagnóstico de arquitetura do repositório (acoplamento, ciclos, hotspots), walkthrough de PR, vídeo-story e páginas explicativas de uma página com fontes citadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (há também LICENSE-MIT/NOTICE — conferir qual parte cada licença cobre antes de redistribuir)",
+   "como_integrar": "Instalar como skill/plugin do agente; saídas HTML/SVG/Excalidraw/PPTX conforme o modo",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ conferir NOTICE/licenças por componente ao redistribuir",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "fontes",
+    "skills",
+    "video"
+   ],
+   "autor": "tt-a1i"
+  },
+  {
+   "id": "kenney",
+   "nome": "Kenney",
+   "url": "https://kenney.nl/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "2D/3D/UI/áudio/fontes p/ jogos e protótipos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0",
+   "como_integrar": "Copiar assets livremente",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "audio",
+    "fontes"
+   ],
+   "autor": "kenney.nl"
+  },
+  {
+   "id": "fontsource",
+   "nome": "Fontsource",
+   "url": "https://fontsource.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fontes abertas como pacotes npm p/ self-host",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Licença da fonte (OFL/Apache); tooling MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — por fonte",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "fontes"
+   ],
+   "autor": "fontsource.org"
+  },
+  {
+   "id": "fontshare",
+   "nome": "Fontshare",
+   "url": "https://www.fontshare.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Banco de fontes da Indian Type Foundry com famílias variáveis de personalidade forte; alternativa de tipografia ao Google Fonts p/ fugir do visual padrão",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Varia por família: “Open Source” sob SIL OFL; “Closed Source” sob ITF Free Font License (uso comercial e self-host ok; proibido modificar, redistribuir o arquivo ou oferecer como fonte selecionável a terceiros)",
+   "como_integrar": "Baixar a família ou usar API/@font-face com self-host no projeto próprio",
+   "sinalizacao": "⚠️ Licença varia por família (SIL OFL × ITF FFL) — conferir o selo da família antes de usar/redistribuir",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "fontes"
+   ],
+   "autor": "fontshare.com"
+  },
+  {
+   "id": "codrops",
+   "nome": "Codrops",
+   "url": "https://tympanus.net/codrops/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Tutoriais/demos de scroll, hover, WebGL, transições, tipografia",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Demos de código MIT (página de licenciamento); freebies de design não redistribuíveis; alguns repos antigos sem LICENSE",
+   "como_integrar": "Copiar demo com atribuição MIT; preferir repo com LICENSE",
+   "sinalizacao": "✅ Demos MIT com atribuição; ⚠️ checar cada repo",
+   "rea": false,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "animacao",
+    "fontes",
+    "scroll"
+   ],
+   "autor": "tympanus.net"
+  }
+ ]
+}

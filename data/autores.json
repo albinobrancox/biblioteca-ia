@@ -17,6 +17,12 @@
    "automatic1111-sd-webui"
   ]
  },
+ "BabylonJS": {
+  "count": 1,
+  "ids": [
+   "babylonjs-babylon-js"
+  ]
+ },
  "ChromeDevTools": {
   "count": 1,
   "ids": [
@@ -35,6 +41,12 @@
    "composiohq-awesome-claude-skills"
   ]
  },
+ "CopilotKit": {
+  "count": 1,
+  "ids": [
+   "copilotkit-copilotkit"
+  ]
+ },
  "DavidHDev": {
   "count": 1,
   "ids": [
@@ -45,6 +57,12 @@
   "count": 1,
   "ids": [
    "deusdata-codebase-memory-mcp"
+  ]
+ },
+ "DietrichGebert": {
+  "count": 1,
+  "ids": [
+   "dietrichgebert-ponytail"
   ]
  },
  "GoogleChrome": {
@@ -66,9 +84,10 @@
   ]
  },
  "Leonxlnx": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "leonxlnx-taste-skill"
+   "leonxlnx-taste-skill",
+   "leonxlnx-cinetic"
   ]
  },
  "Mcp-Brasil": {
@@ -87,6 +106,12 @@
   "count": 1,
   "ids": [
    "nemo-guardrails"
+  ]
+ },
+ "OpenBMB": {
+  "count": 1,
+  "ids": [
+   "openbmb-voxcpm"
   ]
  },
  "OpenCut-app": {
@@ -152,7 +177,7 @@
  "VoltAgent": {
   "count": 2,
   "ids": [
-   "voltagent-awesome-agent-skills",
+   "voltagent-claude-code-skills",
    "voltagent-awesome-design-md"
   ]
  },
@@ -258,6 +283,12 @@
    "trivy-osv-scanner"
   ]
  },
+ "ast-grep": {
+  "count": 1,
+  "ids": [
+   "ast-grep-ast-grep"
+  ]
+ },
  "auto-animate.formkit.com": {
   "count": 1,
   "ids": [
@@ -322,6 +353,12 @@
   "count": 1,
   "ids": [
    "awesome-design-resources-bryntay"
+  ]
+ },
+ "chakra-ui": {
+  "count": 1,
+  "ids": [
+   "chakra-ui-ark"
   ]
  },
  "chakra-ui.com": {
@@ -739,11 +776,12 @@
   ]
  },
  "microsoft": {
-  "count": 4,
+  "count": 5,
   "ids": [
    "microsoft-playwright-mcp",
    "microsoft-agent-framework",
    "autogen",
+   "microsoft-trellis-2",
    "markitdown"
   ]
  },
@@ -758,6 +796,18 @@
   "ids": [
    "editly",
    "losslesscut"
+  ]
+ },
+ "mirabase": {
+  "count": 1,
+  "ids": [
+   "mirabase-mirabase"
+  ]
+ },
+ "mksglu": {
+  "count": 1,
+  "ids": [
+   "mksglu-context-mode"
   ]
  },
  "mobbin.com": {
@@ -1061,6 +1111,12 @@
    "piper"
   ]
  },
+ "rive-app": {
+  "count": 1,
+  "ids": [
+   "rive-app-rive-wasm"
+  ]
+ },
  "run-llama": {
   "count": 1,
   "ids": [
@@ -1235,6 +1291,12 @@
   "count": 1,
   "ids": [
    "shadcn-ui"
+  ]
+ },
+ "unclecode": {
+  "count": 1,
+  "ids": [
+   "unclecode-crawl4ai"
   ]
  },
  "undraw.co": {

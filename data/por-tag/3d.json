@@ -1,0 +1,281 @@
+{
+ "tag": "3d",
+ "total": 13,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "pixijs-pixijs",
+   "nome": "pixijs/pixijs",
+   "url": "https://github.com/pixijs/pixijs",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Renderer 2D WebGL/WebGPU consolidado p/ animação e cenas interativas densas (sprites, partículas, filtros, máscaras, texto) além do DOM",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install pixi.js",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "pixijs"
+  },
+  {
+   "id": "processing-p5-js",
+   "nome": "processing/p5.js",
+   "url": "https://github.com/processing/p5.js",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Creative coding no navegador (sketch setup/draw, canvas 2D/WebGL): arte generativa, visualizações e fundos interativos fora do padrão Three.js",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "LGPL-2.1 (biblioteca); Reference/Examples CC BY-NC-SA 4.0 — não copiar exemplos sem checar",
+   "como_integrar": "npm i p5 em modo instância ou CDN; agente escreve o sketch",
+   "sinalizacao": "✅ Código aberto — LGPL-2.1",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "ia-generativa"
+   ],
+   "autor": "processing"
+  },
+  {
+   "id": "babylonjs-babylon-js",
+   "nome": "BabylonJS/Babylon.js",
+   "url": "https://github.com/BabylonJS/Babylon.js",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Engine 3D completa p/ web (WebGL2/WebGPU, física, GUI, XR, Gaussian splats), mantida pela Microsoft — contraponto “engine pronta” ao Three.js",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install @babylonjs/core; cena/câmera/luzes em TypeScript num canvas",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "animacao",
+    "typescript"
+   ],
+   "autor": "BabylonJS"
+  },
+  {
+   "id": "react-three-fiber-drei",
+   "nome": "React Three Fiber + drei",
+   "url": "https://github.com/pmndrs/react-three-fiber",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em React",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no React Three Fiber e no drei",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "animacao",
+    "react"
+   ],
+   "autor": "pmndrs"
+  },
+  {
+   "id": "microsoft-trellis-2",
+   "nome": "microsoft/TRELLIS.2",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera asset 3D texturizado com materiais PBR (GLB) a partir de uma imagem: props p/ jogos e cenas web",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos microsoft/TRELLIS.2-4B; dependências de renderização (nvdiffrast/nvdiffrec) têm licenças próprias; Linux + GPU NVIDIA ≥24 GB",
+   "como_integrar": "Pipeline Python exportando GLB ou workflow no ComfyUI",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "microsoft"
+  },
+  {
+   "id": "three-js-exemplos",
+   "nome": "Three.js + exemplos",
+   "url": "https://threejs.org/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL/3D, shaders, pós-processamento",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (assets de exemplos podem variar)",
+   "como_integrar": "Dependência; copiar exemplos com aviso, não assets sem checar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "threejs.org"
+  },
+  {
+   "id": "kenney",
+   "nome": "Kenney",
+   "url": "https://kenney.nl/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "2D/3D/UI/áudio/fontes p/ jogos e protótipos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0",
+   "como_integrar": "Copiar assets livremente",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "audio",
+    "fontes"
+   ],
+   "autor": "kenney.nl"
+  },
+  {
+   "id": "poly-haven",
+   "nome": "Poly Haven",
+   "url": "https://polyhaven.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "HDRI, texturas PBR, modelos 3D",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0",
+   "como_integrar": "Copiar assets",
+   "sinalizacao": "✅ Código aberto — CC0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "ia-generativa"
+   ],
+   "autor": "polyhaven.com"
+  },
+  {
+   "id": "vanta-js",
+   "nome": "Vanta.js",
+   "url": "https://github.com/tengbao/vanta",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Backgrounds WebGL animados prontos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "tengbao"
+  },
+  {
+   "id": "davidhdev-canvas-ui",
+   "nome": "DavidHDev/canvas-ui",
+   "url": "https://github.com/DavidHDev/canvas-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componentes criativos em canvas (fluido, vidro, glitch, ASCII) sobre HTML real interativo, builds WebGL/WebGPU p/ React, Vue, Svelte e vanilla",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT + Commons Clause: usar em produto próprio sim; vender/redistribuir os componentes não",
+   "como_integrar": "Registry compatível com shadcn (copy-paste); efeitos plenos pedem Chrome recente, com fallback",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (Commons Clause)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "DavidHDev"
+  },
+  {
+   "id": "smithsonian-open-access",
+   "nome": "Smithsonian Open Access",
+   "url": "https://www.si.edu/openaccess/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Milhões de itens de museus em imagens 2D e modelos 3D (glTF/GLB/OBJ): assets reais, históricos e científicos fora do banco de stock",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Só itens com selo CC0 são livres (inclusive comercial); sem selo, condições próprias sem uso comercial sem permissão; marcas/privacidade ficam fora do CC0",
+   "como_integrar": "Busca, API pública, IIIF e dados JSON; filtrar pelo selo CC0 item a item",
+   "sinalizacao": "⚠️ Conferir o selo CC0 de cada item antes de usar",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "si.edu"
+  },
+  {
+   "id": "codrops",
+   "nome": "Codrops",
+   "url": "https://tympanus.net/codrops/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Tutoriais/demos de scroll, hover, WebGL, transições, tipografia",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Demos de código MIT (página de licenciamento); freebies de design não redistribuíveis; alguns repos antigos sem LICENSE",
+   "como_integrar": "Copiar demo com atribuição MIT; preferir repo com LICENSE",
+   "sinalizacao": "✅ Demos MIT com atribuição; ⚠️ checar cada repo",
+   "rea": false,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "animacao",
+    "fontes",
+    "scroll"
+   ],
+   "autor": "tympanus.net"
+  },
+  {
+   "id": "quaternius",
+   "nome": "Quaternius",
+   "url": "https://quaternius.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Kits 3D low-poly",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Por kit: CC0 ou QAL v1.0 (Quaternius Asset License) — uso comercial sem crédito; QAL proíbe redistribuir/revender os assets isolados",
+   "como_integrar": "Copiar após checar pack",
+   "sinalizacao": "⚠️ Verificar a licença de cada kit (CC0 × QAL) antes de redistribuir",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "3d"
+   ],
+   "autor": "quaternius.com"
+  }
+ ]
+}

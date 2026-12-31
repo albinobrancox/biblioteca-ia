@@ -1,0 +1,702 @@
+{
+ "tag": "curadoria",
+ "total": 34,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+   "nome": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de inteligência de design UI/UX: gera um design system sob medida para o projeto (padrão de landing, estilo, paleta, tipografia, efeitos, anti-padrões e checklist de entrega) a partir de regras de raciocínio por indústria, catálogo de estilos/paletas/pares tipográficos e padrões de página; funciona em vários agentes e stacks, em modo skill automática ou workflow/comando",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT na versão básica deste repositório; versão Premium é separada/comercial",
+   "como_integrar": "Instalar como skill/plugin/CLI no agente; catalogar em skills de design (uso principal também em frontend)",
+   "sinalizacao": "✅ Código aberto — MIT (básico); REA apenas para a versão Premium, se um dia for estudada",
+   "rea": true,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "design-system",
+    "fontes",
+    "landing",
+    "skills"
+   ],
+   "autor": "nextlevelbuilder"
+  },
+  {
+   "id": "public-apis-public-apis",
+   "nome": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Catálogo gigante de APIs públicas (auth/HTTPS/CORS)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (lista); APIs individuais variam",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — MIT (lista)",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "curadoria",
+    "dados",
+    "login"
+   ],
+   "autor": "public-apis"
+  },
+  {
+   "id": "sindresorhus-awesome",
+   "nome": "sindresorhus/awesome",
+   "url": "https://github.com/sindresorhus/awesome",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Lista de awesome lists",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Domínio público/CC0 segundo meta-listas",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — CC0/domínio público",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "sindresorhus"
+  },
+  {
+   "id": "awesome-selfhosted-awesome-selfhosted",
+   "nome": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Lista curada de software livre self-hostable por categoria: substitutos abertos e hospedáveis p/ SaaS ao montar stack própria",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC BY-SA 3.0 (lista); cada app listado tem licença própria",
+   "como_integrar": "Consulta ao README/site ou dados legíveis por máquina no repo awesome-selfhosted-data",
+   "sinalizacao": "✅ Aberto — CC BY-SA 3.0 (lista); ⚠️ conferir a licença de cada app",
+   "rea": false,
+   "score": 95,
+   "faixa": "destaque",
+   "tags": [
+    "curadoria",
+    "dados",
+    "saas"
+   ],
+   "autor": "awesome-selfhosted"
+  },
+  {
+   "id": "prompts-chat",
+   "nome": "prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Biblioteca comunitária de prompts (ex-Awesome ChatGPT Prompts)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (código/site) e CC0 1.0 (prompts/dados em domínio público)",
+   "como_integrar": "Link; copiar só itens com licença clara",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC0 (prompts)",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "prompts",
+    "skills"
+   ],
+   "autor": "f"
+  },
+  {
+   "id": "punkpeye-awesome-mcp-servers",
+   "nome": "punkpeye/awesome-mcp-servers",
+   "url": "https://github.com/punkpeye/awesome-mcp-servers",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Maior lista comunitária de MCP servers por categoria",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (lista); cada server listado tem licença própria",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ auditar cada server (segurança/licença) antes de instalar",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "punkpeye"
+  },
+  {
+   "id": "awesome-public-datasets",
+   "nome": "awesome-public-datasets",
+   "url": "https://github.com/awesomedata/awesome-public-datasets",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Lista de datasets públicos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (lista); cada dataset linkado tem licença própria",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — MIT (lista); ⚠️ verificar licença de cada dataset",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "awesomedata"
+  },
+  {
+   "id": "patrickjs-awesome-cursorrules",
+   "nome": "PatrickJS/awesome-cursorrules",
+   "url": "https://github.com/PatrickJS/awesome-cursorrules",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Regras .cursorrules/.mdc por stack; adaptar p/ AGENTS.md",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0",
+   "como_integrar": "Copiar/adaptar livremente",
+   "sinalizacao": "✅ Código aberto — CC0-1.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "PatrickJS"
+  },
+  {
+   "id": "voltagent-awesome-design-md",
+   "nome": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Análises DESIGN.md de sistemas de sites p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT (repositório/documentos); marcas e identidades visuais pertencem aos sites de origem, sem transferência de direitos",
+   "como_integrar": "Referência; não reproduzir identidade alheia",
+   "sinalizacao": "✅ MIT (repo); ⚠️ não usar marcas/identidades de terceiros como próprias",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "VoltAgent"
+  },
+  {
+   "id": "voltagent-claude-code-skills",
+   "nome": "VoltAgent/claude-code-skills",
+   "url": "https://github.com/VoltAgent/claude-code-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Catálogo 1000+ skills (ex-awesome-agent-skills; repo renomeado) de times oficiais e comunidade, multi-agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (lista)",
+   "como_integrar": "Apenas link/índice; cada skill tem licença própria",
+   "sinalizacao": "✅ Código aberto — MIT (lista); itens individuais verificar",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "VoltAgent"
+  },
+  {
+   "id": "smolagents",
+   "nome": "smolagents",
+   "url": "https://github.com/huggingface/smolagents",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Agentes minimalistas que escrevem código (HF)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (segundo comparativos)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "huggingface"
+  },
+  {
+   "id": "composiohq-awesome-claude-skills",
+   "nome": "ComposioHQ/awesome-claude-skills",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Lista + skills de workflows SaaS via Composio",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 declarado no README, sem arquivo LICENSE na raiz; agrega skills de terceiros e promove a plataforma SaaS Composio (termos próprios)",
+   "como_integrar": "Apenas link/referência",
+   "sinalizacao": "⚠️ Apache-2.0 declarado no README, sem LICENSE; conferir origem/licença de cada skill",
+   "rea": true,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "saas",
+    "skills"
+   ],
+   "autor": "ComposioHQ"
+  },
+  {
+   "id": "piotrkulpinski-open-source-alternatives",
+   "nome": "piotrkulpinski/open-source-alternatives",
+   "url": "https://github.com/piotrkulpinski/open-source-alternatives",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria de alternativas open source a software proprietário por categoria, com licença e estrelas (site OpenAlternative)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); cada projeto listado tem licença própria",
+   "como_integrar": "Consulta ao README/site ao escolher ferramenta, filtrando por licença",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "piotrkulpinski"
+  },
+  {
+   "id": "dados-gov-br",
+   "nome": "dados.gov.br",
+   "url": "https://dados.gov.br/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Catálogo nacional de dados abertos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados abertos com licença por conjunto nos metadados (ex.: CC BY, ODbL); termos adicionais podem valer por conjunto",
+   "como_integrar": "API/catálogo",
+   "sinalizacao": "⚠️ Verificar a licença de cada conjunto nos metadados",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "dados.gov.br"
+  },
+  {
+   "id": "open-library-gutendex",
+   "nome": "Open Library / Gutendex",
+   "url": "https://openlibrary.org/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Metadados de livros / catálogo Gutenberg",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Metadados Open Library em domínio público/CC0; Gutendex MIT; direitos dos textos variam por obra/jurisdição",
+   "como_integrar": "API oficial",
+   "sinalizacao": "⚠️ Metadados livres (CC0/MIT); verificar direitos de cada obra antes de reproduzir o texto",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "curadoria",
+    "dados"
+   ],
+   "autor": "openlibrary.org"
+  },
+  {
+   "id": "skillmatic-ai-awesome-agent-skills",
+   "nome": "skillmatic-ai/awesome-agent-skills",
+   "url": "https://github.com/skillmatic-ai/awesome-agent-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Curadoria de recursos/skills p/ agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — CC0-1.0",
+   "rea": false,
+   "score": 68,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "skillmatic-ai"
+  },
+  {
+   "id": "shoelace-style-webawesome",
+   "nome": "shoelace-style/webawesome",
+   "url": "https://github.com/shoelace-style/webawesome",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Sucessor do Shoelace: componentes Web Components (Lit) agnósticos de framework, com temas/utilitários CSS",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Core MIT; componentes/temas Pro sob licença comercial separada, sem redistribuir assets Pro a não-assinantes",
+   "como_integrar": "npm install @awesome.me/webawesome ou CDN, só o Core",
+   "sinalizacao": "⚠️ Parcial — Core MIT; Pro só com assinatura/licença comercial",
+   "rea": false,
+   "score": 68,
+   "faixa": "sólido",
+   "tags": [
+    "css",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "shoelace-style"
+  },
+  {
+   "id": "vostoklabs-ui-catalogue",
+   "nome": "vostoklabs/ui-catalogue",
+   "url": "https://github.com/vostoklabs/ui-catalogue",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Catálogo de interface de usuário para agentes: espelho aberto de um catálogo de design com milhares de designs e apps — sites, elementos de UI, motion, gráficos, anúncios e telas reais de apps — organizado por seção/categoria, tags e criadores, com índices JSON/JSONL, AGENTS.md com receitas de busca e llms.txt, pensado para o agente filtrar referências (ex.: dashboards fintech dark) e abrir só as imagens relevantes; clone completo é grande por causa dos vídeos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Repositório sob GPL-3.0, mas o próprio README diz que nada ali é do autor nem do catálogo original: cada design pertence ao seu criador e cada tela à empresa do app, com crédito e link à fonte",
+   "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
+   "rea": true,
+   "score": 63,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "animacao",
+    "curadoria",
+    "imagem",
+    "video"
+   ],
+   "autor": "vostoklabs"
+  },
+  {
+   "id": "sagargupta16-awesome-skills",
+   "nome": "Sagargupta16/awesome-skills",
+   "url": "https://github.com/Sagargupta16/awesome-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Lista curada e checada por CI (exige SKILL.md + licença + manutenção)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0",
+   "como_integrar": "Copiar/índice com proveniência",
+   "sinalizacao": "✅ Código aberto — CC0-1.0",
+   "rea": false,
+   "score": 60,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "Sagargupta16"
+  },
+  {
+   "id": "awesome-design-resources-bryntay",
+   "nome": "awesome-design-resources (bryntay)",
+   "url": "https://github.com/bryntay/Awesome-Design-Resources-List",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Ferramentas/inspiração de design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0 (lista, copyleft); recursos linkados têm licenças próprias",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
+   "rea": false,
+   "score": 59,
+   "faixa": "nicho",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "bryntay"
+  },
+  {
+   "id": "0ex-more-awesome",
+   "nome": "0ex/more-awesome",
+   "url": "https://github.com/0ex/more-awesome",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Meta-lista extensa de awesome lists",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0",
+   "rea": false,
+   "score": 58,
+   "faixa": "nicho",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "0ex"
+  },
+  {
+   "id": "dukeluo-awesome-awesome-ai",
+   "nome": "dukeluo/awesome-awesome-ai",
+   "url": "https://github.com/dukeluo/awesome-awesome-ai",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Meta-lista de listas de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 58,
+   "faixa": "nicho",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "dukeluo"
+  },
+  {
+   "id": "fluyeporlaweb-awesome-design-stack",
+   "nome": "fluyeporlaweb/awesome-design-stack",
+   "url": "https://github.com/fluyeporlaweb/awesome-design-stack",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Recursos de design verificados (inspiração, sistemas, skills)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados têm licenças próprias",
+   "como_integrar": "Índice/link",
+   "sinalizacao": "✅ Código aberto — CC0-1.0 (lista); ⚠️ verificar cada recurso linkado",
+   "rea": false,
+   "score": 56,
+   "faixa": "nicho",
+   "tags": [
+    "curadoria",
+    "skills"
+   ],
+   "autor": "fluyeporlaweb"
+  },
+  {
+   "id": "github-mcp-registry-docker-mcp-catalog",
+   "nome": "GitHub MCP Registry / Docker MCP Catalog",
+   "url": "https://github.com/mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Catálogos curados/containerizados de MCP servers",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Serviços de catálogo",
+   "como_integrar": "Apenas link/instalação oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "github.com"
+  },
+  {
+   "id": "gsap-demos-showcase",
+   "nome": "GSAP Demos/Showcase",
+   "url": "https://gsap.com/demos/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Catálogo oficial de efeitos GSAP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Conteúdo do site; código dos demos sujeito aos termos GSAP",
+   "como_integrar": "Inspiração/link + dependência GSAP",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "animacao",
+    "curadoria"
+   ],
+   "autor": "gsap.com"
+  },
+  {
+   "id": "awwwards",
+   "nome": "Awwwards",
+   "url": "https://www.awwwards.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Sites premiados, filtros por tecnologia/estilo",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria/conteúdo de terceiros",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "awwwards.com"
+  },
+  {
+   "id": "land-book-lapa-ninja",
+   "nome": "Land-book / Lapa Ninja",
+   "url": "https://land-book.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Galerias de landing pages",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria; free tier",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria",
+    "landing"
+   ],
+   "autor": "land-book.com"
+  },
+  {
+   "id": "godly-recent",
+   "nome": "Godly / Recent",
+   "url": "https://godly.website/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria de sites de alto padrão visual/motion",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "animacao",
+    "curadoria"
+   ],
+   "autor": "godly.website"
+  },
+  {
+   "id": "siteinspire",
+   "nome": "SiteInspire",
+   "url": "https://www.siteinspire.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Showcase curado por estilo/tipo/tema",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "siteinspire.com"
+  },
+  {
+   "id": "mobbin",
+   "nome": "Mobbin",
+   "url": "https://mobbin.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Telas/fluxos reais de apps web/mobile",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Freemium/pago; screenshots de terceiros",
+   "como_integrar": "Inspiração de padrões; não copiar telas",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "mobbin.com"
+  },
+  {
+   "id": "refero",
+   "nome": "Refero",
+   "url": "https://refero.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Screenshots de produtos reais por componente/página",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Pago/freemium",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "refero.design"
+  },
+  {
+   "id": "dribbble-behance",
+   "nome": "Dribbble / Behance",
+   "url": "https://dribbble.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Portfólios/conceitos/case studies",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Conteúdo dos autores",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "dribbble.com"
+  },
+  {
+   "id": "css-design-awards-the-fwa",
+   "nome": "CSS Design Awards / The FWA",
+   "url": "https://www.cssdesignawards.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Prêmios/galerias de design digital",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria",
+   "como_integrar": "Apenas inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "css",
+    "curadoria"
+   ],
+   "autor": "cssdesignawards.com"
+  },
+  {
+   "id": "one-page-love",
+   "nome": "One Page Love",
+   "url": "https://onepagelove.com/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Sites de página única",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Galeria/templates com termos próprios",
+   "como_integrar": "Inspiração/link",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "curadoria"
+   ],
+   "autor": "onepagelove.com"
+  }
+ ]
+}

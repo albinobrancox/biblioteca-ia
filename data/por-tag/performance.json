@@ -1,0 +1,77 @@
+{
+ "tag": "performance",
+ "total": 3,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "pbakaus-impeccable",
+   "nome": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de vocabulário e revisão de design: comandos para dirigir o agente com precisão (polish, bolder, quieter, layout, typeset, animate etc.), revisão critique por heurísticas de UX, audit de acessibilidade/performance/tema/responsivo e detector determinístico de “AI slop” (regras sem LLM), com modo live para variar elementos no navegador; mais forte iterando interfaces existentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (com NOTICE)",
+   "como_integrar": "Instalar skills no agente via CLI do projeto; detector também roda em CI/terminal e extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "animacao",
+    "ia-generativa",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "pbakaus"
+  },
+  {
+   "id": "chromedevtools-chrome-devtools-mcp",
+   "nome": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Chrome DevTools p/ agente controlar/inspecionar Chrome real: performance, console/rede, screenshots e debug",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause (desde v1.17.0, dez/2026; antes Apache-2.0)",
+   "como_integrar": "Config MCP npx -y chrome-devtools-mcp@latest; usar perfil sem contas/dados pessoais e --no-usage-statistics se quiser sem telemetria",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp",
+    "performance",
+    "skills"
+   ],
+   "autor": "ChromeDevTools"
+  },
+  {
+   "id": "lighthouse-lighthouse-ci",
+   "nome": "Lighthouse / Lighthouse CI",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Auditoria performance/a11y/SEO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "performance",
+    "qualidade",
+    "seo"
+   ],
+   "autor": "GoogleChrome"
+  }
+ ]
+}

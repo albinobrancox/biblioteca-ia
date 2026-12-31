@@ -1,0 +1,92 @@
+{
+ "tag": "typescript",
+ "total": 4,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "babylonjs-babylon-js",
+   "nome": "BabylonJS/Babylon.js",
+   "url": "https://github.com/BabylonJS/Babylon.js",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Engine 3D completa p/ web (WebGL2/WebGPU, física, GUI, XR, Gaussian splats), mantida pela Microsoft — contraponto “engine pronta” ao Three.js",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install @babylonjs/core; cena/câmera/luzes em TypeScript num canvas",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "animacao",
+    "typescript"
+   ],
+   "autor": "BabylonJS"
+  },
+  {
+   "id": "ag-ui-protocol-ag-ui",
+   "nome": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Protocolo aberto de eventos agente↔interface (streaming, tool calls, estado compartilhado, aprovação humana); complementa MCP (ferramentas) e A2A (agente↔agente)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "SDKs TypeScript/Python/.NET ou integração com LangGraph/CrewAI/ADK/Mastra; autenticação fica com a aplicação",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "login",
+    "mcp",
+    "typescript"
+   ],
+   "autor": "ag-ui-protocol"
+  },
+  {
+   "id": "eslint-typescript-eslint",
+   "nome": "ESLint + typescript-eslint",
+   "url": "https://eslint.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Lint JS/TS",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "typescript"
+   ],
+   "autor": "eslint.org"
+  },
+  {
+   "id": "vanilagy-mediabunny",
+   "nome": "Vanilagy/mediabunny",
+   "url": "https://github.com/Vanilagy/mediabunny",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Toolkit TypeScript zero-dependência p/ ler/escrever/converter vídeo e áudio no navegador via WebCodecs (MP4/WebM/MKV/HLS), sem servidor nem FFmpeg.wasm",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo; uso comercial/fechado ok)",
+   "como_integrar": "npm install mediabunny; CanvasSource grava canvas em MP4; servidor via @mediabunny/server",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "audio",
+    "typescript",
+    "video"
+   ],
+   "autor": "Vanilagy"
+  }
+ ]
+}

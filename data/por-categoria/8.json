@@ -610,6 +610,40 @@
    ],
    "autor": "basedosdados.org",
    "verificado_em": "2026-12-31"
+  },
+  {
+   "id": "unclecode-crawl4ai",
+   "nome": "unclecode/crawl4ai",
+   "url": "https://github.com/unclecode/crawl4ai",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Crawler self-hosted que renderiza páginas e devolve Markdown limpo/JSON estruturado p/ RAG e extração de dados por agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 com cláusula adicional de atribuição obrigatória em distribuições/usos públicos; cloud hospedada é produto separado",
+   "como_integrar": "pip install crawl4ai, Docker ou servidor MCP, mantendo a atribuição exigida",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 + atribuição obrigatória",
+   "rea": false,
+   "estrelas": 89609,
+   "forks": 9455,
+   "ultimo_push": "2026-12-31T01:04:20Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 95,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.0,
+    "forks": 12.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "unclecode",
+   "verificado_em": "2026-12-31"
   }
  ]
 }

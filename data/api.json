@@ -1,0 +1,95 @@
+{
+ "nome": "Biblioteca IA — API estática",
+ "versao": 1,
+ "gerado_em": "2026-12-31",
+ "total": 253,
+ "documentacao": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/API.md",
+ "endpoints": {
+  "stats": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/stats.json",
+  "busca": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/busca.json",
+  "destaques": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/destaques.json",
+  "por_categoria": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/por-categoria/{categoria_id}.json",
+  "por_tag": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/por-tag/{tag}.json",
+  "tags": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/tags.json",
+  "taxonomia": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/taxonomia.json",
+  "autores": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/autores.json",
+  "catalogo": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json",
+  "catalogo_jsonl": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.jsonl"
+ },
+ "api_worker": "https://biblioteca-ia.albinobrancox.workers.dev",
+ "categorias": [
+  {
+   "id": 1,
+   "nome": "Skills para agentes de IA e sua usabilidade"
+  },
+  {
+   "id": 2,
+   "nome": "Boas práticas e infraestrutura para agentes/IA"
+  },
+  {
+   "id": 3,
+   "nome": "Frontend"
+  },
+  {
+   "id": 4,
+   "nome": "Efeitos de página e animação web"
+  },
+  {
+   "id": 5,
+   "nome": "Efeitos de vídeo e motion"
+  },
+  {
+   "id": 6,
+   "nome": "Bancos de mídia e assets"
+  },
+  {
+   "id": 7,
+   "nome": "IA generativa aplicada a projetos"
+  },
+  {
+   "id": 8,
+   "nome": "Dados e APIs"
+  },
+  {
+   "id": 9,
+   "nome": "Qualidade de projeto"
+  },
+  {
+   "id": 10,
+   "nome": "Curadorias e meta-recursos"
+  }
+ ],
+ "tags": [
+  "3d",
+  "acessibilidade",
+  "agentes",
+  "animacao",
+  "api",
+  "audio",
+  "css",
+  "curadoria",
+  "dados",
+  "design-system",
+  "documentacao",
+  "fontes",
+  "ia-generativa",
+  "icones",
+  "imagem",
+  "landing",
+  "login",
+  "mcp",
+  "performance",
+  "prompts",
+  "qualidade",
+  "react",
+  "saas",
+  "scroll",
+  "seo",
+  "skills",
+  "svelte",
+  "testes",
+  "typescript",
+  "video",
+  "vue"
+ ]
+}

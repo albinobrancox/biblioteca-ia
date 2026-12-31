@@ -1,0 +1,182 @@
+{
+ "tag": "acessibilidade",
+ "total": 8,
+ "gerado_em": "2026-12-31",
+ "itens": [
+  {
+   "id": "pbakaus-impeccable",
+   "nome": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill de vocabulário e revisão de design: comandos para dirigir o agente com precisão (polish, bolder, quieter, layout, typeset, animate etc.), revisão critique por heurísticas de UX, audit de acessibilidade/performance/tema/responsivo e detector determinístico de “AI slop” (regras sem LLM), com modo live para variar elementos no navegador; mais forte iterando interfaces existentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (com NOTICE)",
+   "como_integrar": "Instalar skills no agente via CLI do projeto; detector também roda em CI/terminal e extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "animacao",
+    "ia-generativa",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "pbakaus"
+  },
+  {
+   "id": "pa11y",
+   "nome": "Pa11y",
+   "url": "https://pa11y.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Acessibilidade via CLI/CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "LGPL-3.0",
+   "como_integrar": "CLI dev",
+   "sinalizacao": "✅ Código aberto — LGPL-3.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "pa11y.org"
+  },
+  {
+   "id": "vercel-labs-agent-desktop",
+   "nome": "vercel-labs/agent-desktop",
+   "url": "https://github.com/vercel-labs/agent-desktop",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "CLI, skill e MCP de computer use: agente observa e opera apps desktop pela árvore de acessibilidade do SO, sem screenshots/coordenadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install -g agent-desktop, skill via npx skills add ou MCP agent-desktop mcp (aceita --read-only); snapshots/clipboard podem conter dados privados",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "vercel-labs"
+  },
+  {
+   "id": "adobe-react-spectrum",
+   "nome": "adobe/react-spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "React Aria: primitivas React sem estilo (50+) com acessibilidade WAI-ARIA, i18n 30+ idiomas, RTL e calendários — base enterprise p/ design system próprio",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm install react-aria-components e estilizar com CSS/Tailwind",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "react"
+   ],
+   "autor": "adobe"
+  },
+  {
+   "id": "lighthouse-lighthouse-ci",
+   "nome": "Lighthouse / Lighthouse CI",
+   "url": "https://github.com/GoogleChrome/lighthouse-ci",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Auditoria performance/a11y/SEO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI/CI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "performance",
+    "qualidade",
+    "seo"
+   ],
+   "autor": "GoogleChrome"
+  },
+  {
+   "id": "storybook-2",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Docs/testes/a11y de componentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
+   "id": "axe-core",
+   "nome": "axe-core",
+   "url": "https://github.com/dequelabs/axe-core",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Regras de acessibilidade automatizadas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MPL-2.0 (copyleft por arquivo)",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MPL-2.0",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "dequelabs"
+  },
+  {
+   "id": "wcag-wai-aria-authoring-practices",
+   "nome": "WCAG / WAI-ARIA Authoring Practices",
+   "url": "https://www.w3.org/WAI/ARIA/apg/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Referência oficial de acessibilidade/padrões",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Documentos W3C com termos próprios",
+   "como_integrar": "Link/checklist próprio",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (referenciar, não copiar integral)",
+   "rea": true,
+   "score": 56,
+   "faixa": "nicho",
+   "tags": [
+    "acessibilidade",
+    "qualidade"
+   ],
+   "autor": "w3.org"
+  }
+ ]
+}
