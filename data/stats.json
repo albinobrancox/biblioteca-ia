@@ -1,6 +1,6 @@
 {
  "total": 241,
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "por_categoria": {
   "1": 35,
   "2": 31,
@@ -14,13 +14,13 @@
   "10": 18
  },
  "por_faixa": {
-  "sólido": 107,
-  "nicho": 28,
-  "destaque": 83,
+  "sólido": 109,
+  "nicho": 29,
+  "destaque": 80,
   "experimental": 23
  },
  "codigo_aberto": 164,
  "rea": 52,
  "verificar": 25,
- "com_metricas_github": 121
+ "com_metricas_github": 128
 }

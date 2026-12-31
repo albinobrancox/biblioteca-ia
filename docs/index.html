@@ -251,6 +251,10 @@
   .montar-ex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
   .montar-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .montar-status{color:var(--muted);margin:16px 0 0;min-height:1.2em}
+  #montar-link{width:100%;margin-top:10px;font:inherit;font-size:var(--text-sm);color:var(--ink);
+    background:var(--bg);border:1px solid var(--border-strong);border-radius:12px;padding:12px 14px}
+  #montar-link[hidden]{display:none}
+  .busca-casou{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--faint)}
   .montar-front{margin-top:26px}
   .montar-front h3{margin:0 0 4px;font-size:var(--text-lg);letter-spacing:-.02em}
   .montar-front .why{color:var(--muted);margin:0 0 14px;font-size:var(--text-sm)}
@@ -343,8 +347,10 @@
       <button class="btn primary" id="montar-go" type="button">Montar seleção</button>
       <button class="btn" id="montar-ia" type="button" hidden>Refinar com IA</button>
       <button class="btn" id="montar-copy" type="button" hidden>Copiar prompt para o agente</button>
+      <button class="btn" id="montar-share" type="button" hidden>Copiar link</button>
     </div>
     <p class="montar-status" id="montar-status" aria-live="polite"></p>
+    <input id="montar-link" type="text" readonly hidden aria-label="Link da seleção para copiar manualmente">
     <details class="montar-preview" id="montar-preview" hidden>
       <summary>Ver o prompt gerado</summary>
       <button class="btn" id="montar-preview-copy" type="button" style="margin:12px 0">Copiar</button>
@@ -481,6 +487,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=2026-12-30-5" defer></script>
+<script src="app.js?v=2026-12-30-6" defer></script>
 </body>
 </html>

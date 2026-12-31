@@ -78,9 +78,14 @@
   ]
  },
  "NVIDIA": {
-  "count": 2,
+  "count": 1,
   "ids": [
-   "nvidia-skillspector",
+   "nvidia-skillspector"
+  ]
+ },
+ "NVIDIA-NeMo": {
+  "count": 1,
+  "ids": [
    "nemo-guardrails"
   ]
  },
@@ -439,12 +444,6 @@
    "eslint-typescript-eslint"
   ]
  },
- "explodinggradients": {
-  "count": 1,
-  "ids": [
-   "ragas-deepeval"
-  ]
- },
  "f": {
   "count": 1,
   "ids": [
@@ -748,6 +747,12 @@
    "markitdown"
   ]
  },
+ "midrender": {
+  "count": 1,
+  "ids": [
+   "revideo"
+  ]
+ },
  "mifi": {
   "count": 2,
   "ids": [
@@ -1020,12 +1025,6 @@
    "recharts"
   ]
  },
- "redotvideo": {
-  "count": 1,
-  "ids": [
-   "revideo"
-  ]
- },
  "refero.design": {
   "count": 1,
   "ids": [
@@ -1273,6 +1272,12 @@
   "count": 1,
   "ids": [
    "viacep"
+  ]
+ },
+ "vibrantlabsai": {
+  "count": 1,
+  "ids": [
+   "ragas-deepeval"
   ]
  },
  "vitest.dev": {

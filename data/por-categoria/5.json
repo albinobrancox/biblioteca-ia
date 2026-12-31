@@ -34,7 +34,7 @@
     "video"
    ],
    "autor": "heygen-com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "motion-canvas",
@@ -65,12 +65,12 @@
     "video"
    ],
    "autor": "motioncanvas.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "revideo",
    "nome": "Revideo",
-   "url": "https://github.com/redotvideo/revideo",
+   "url": "https://github.com/midrender/revideo",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
    "descricao": "Engine de vídeo TS (fork Motion Canvas) com render headless",
@@ -79,23 +79,25 @@
    "como_integrar": "Dependência",
    "sinalizacao": "✅ Código aberto — MIT",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 88,
-   "faixa": "destaque",
+   "estrelas": 4321,
+   "forks": 240,
+   "ultimo_push": "2026-12-30T20:10:37Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 76,
+   "faixa": "sólido",
    "score_detalhe": {
+    "estrelas": 30.9,
+    "forks": 7.6,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 7.0
    },
    "tags": [
     "animacao",
     "video"
    ],
-   "autor": "redotvideo",
-   "verificado_em": "2026-12-30"
+   "autor": "midrender",
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "manim",
@@ -126,7 +128,7 @@
     "video"
    ],
    "autor": "manim.community",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "moviepy",
@@ -158,7 +160,7 @@
     "video"
    ],
    "autor": "Zulko",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "editly",
@@ -190,7 +192,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ffmpeg",
@@ -221,7 +223,7 @@
     "video"
    ],
    "autor": "ffmpeg.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "remotion",
@@ -253,7 +255,7 @@
     "video"
    ],
    "autor": "remotion.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "remocn",
@@ -285,7 +287,7 @@
     "video"
    ],
    "autor": "remocn.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lottie-lottie-web",
@@ -317,7 +319,7 @@
     "video"
    ],
    "autor": "airbnb",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lottiefiles",
@@ -349,7 +351,7 @@
     "video"
    ],
    "autor": "lottiefiles.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "whisper-cpp",
@@ -381,12 +383,12 @@
     "video"
    ],
    "autor": "ggml-org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "opencut",
    "nome": "OpenCut",
-   "url": "https://github.com/OpenCut-app/OpenCut",
+   "url": "https://github.com/OpenCut-app/editor",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
    "descricao": "Editor de vídeo open source (reescrita em curso)",
@@ -395,23 +397,25 @@
    "como_integrar": "Self-host/referência",
    "sinalizacao": "✅ Código aberto — MIT",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 82,
-   "faixa": "sólido",
+   "estrelas": 101418,
+   "forks": 10190,
+   "ultimo_push": "2026-12-31T00:21:04Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 91,
+   "faixa": "destaque",
    "score_detalhe": {
+    "estrelas": 42.5,
+    "forks": 12.8,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "animacao",
     "video"
    ],
    "autor": "OpenCut-app",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "losslesscut",
@@ -443,7 +447,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "shotstack-creatomate-json2video",
@@ -475,7 +479,7 @@
     "video"
    ],
    "autor": "shotstack.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "openfilm",
@@ -511,7 +515,7 @@
     "video"
    ],
    "autor": "openfilm",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "openmontageinc-openmontage",
@@ -545,7 +549,7 @@
     "video"
    ],
    "autor": "OpenMontageInc",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vanilagy-mediabunny",
@@ -579,7 +583,7 @@
     "video"
    ],
    "autor": "Vanilagy",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -614,7 +618,7 @@
     "video"
    ],
    "autor": "getopenscreen",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

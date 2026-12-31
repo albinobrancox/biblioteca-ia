@@ -31,7 +31,7 @@
     "curadoria"
    ],
    "autor": "sindresorhus",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "0ex-more-awesome",
@@ -62,7 +62,7 @@
     "curadoria"
    ],
    "autor": "0ex",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "fluyeporlaweb-awesome-design-stack",
@@ -94,7 +94,7 @@
     "skills"
    ],
    "autor": "fluyeporlaweb",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "awesome-design-resources-bryntay",
@@ -108,22 +108,24 @@
    "como_integrar": "Índice/link",
    "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 82,
-   "faixa": "sólido",
+   "estrelas": 89,
+   "forks": 153,
+   "ultimo_push": "2026-12-30T18:34:45Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 59,
+   "faixa": "nicho",
    "score_detalhe": {
+    "estrelas": 16.6,
+    "forks": 7.0,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "curadoria"
    ],
    "autor": "bryntay",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "awwwards",
@@ -153,7 +155,7 @@
     "curadoria"
    ],
    "autor": "awwwards.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "land-book-lapa-ninja",
@@ -184,7 +186,7 @@
     "landing"
    ],
    "autor": "land-book.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "godly-recent",
@@ -215,7 +217,7 @@
     "curadoria"
    ],
    "autor": "godly.website",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "siteinspire",
@@ -245,7 +247,7 @@
     "curadoria"
    ],
    "autor": "siteinspire.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "mobbin",
@@ -275,7 +277,7 @@
     "curadoria"
    ],
    "autor": "mobbin.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "refero",
@@ -305,7 +307,7 @@
     "curadoria"
    ],
    "autor": "refero.design",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "dribbble-behance",
@@ -335,7 +337,7 @@
     "curadoria"
    ],
    "autor": "dribbble.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "css-design-awards-the-fwa",
@@ -366,7 +368,7 @@
     "curadoria"
    ],
    "autor": "cssdesignawards.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "one-page-love",
@@ -396,7 +398,7 @@
     "curadoria"
    ],
    "autor": "onepagelove.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "voltagent-awesome-design-md",
@@ -428,7 +430,7 @@
     "curadoria"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "dukeluo-awesome-awesome-ai",
@@ -459,7 +461,7 @@
     "curadoria"
    ],
    "autor": "dukeluo",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vostoklabs-ui-catalogue",
@@ -473,16 +475,18 @@
    "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 58,
+   "estrelas": 876,
+   "forks": 363,
+   "ultimo_push": "2026-12-30T23:14:06Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 63,
    "faixa": "nicho",
    "score_detalhe": {
+    "estrelas": 25.0,
+    "forks": 8.2,
+    "atividade": 15.0,
     "licenca": 9.0,
-    "integracao": 5.5,
-    "renormalizado_sem_metricas": true
+    "integracao": 5.5
    },
    "tags": [
     "agentes",
@@ -492,7 +496,7 @@
     "video"
    ],
    "autor": "vostoklabs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "awesome-selfhosted-awesome-selfhosted",
@@ -525,7 +529,7 @@
     "saas"
    ],
    "autor": "awesome-selfhosted",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "piotrkulpinski-open-source-alternatives",
@@ -556,7 +560,7 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

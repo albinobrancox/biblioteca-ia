@@ -34,7 +34,7 @@
     "video"
    ],
    "autor": "Comfy-Org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "invokeai",
@@ -66,7 +66,7 @@
     "imagem"
    ],
    "autor": "invoke-ai",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "automatic1111-sd-webui",
@@ -97,7 +97,7 @@
     "ia-generativa"
    ],
    "autor": "AUTOMATIC1111",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "hugging-face-diffusers",
@@ -128,7 +128,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "flux-1-schnell",
@@ -160,7 +160,7 @@
     "imagem"
    ],
    "autor": "black-forest-labs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "flux-1-2-dev-black-forest-labs",
@@ -192,7 +192,7 @@
     "qualidade"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "sdxl-stability-ai",
@@ -223,7 +223,7 @@
     "imagem"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "stable-diffusion-3-5",
@@ -254,7 +254,7 @@
     "imagem"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "wan-2-1-2-2",
@@ -287,12 +287,12 @@
     "video"
    ],
    "autor": "Wan-Video",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "cogvideox-ltx-video",
    "nome": "CogVideoX / LTX-Video",
-   "url": "https://github.com/zai-org/CogVideoX",
+   "url": "https://github.com/zai-org/CogVideo",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Vídeo generativo aberto",
@@ -301,23 +301,25 @@
    "como_integrar": "Pesos/ComfyUI",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 88,
-   "faixa": "destaque",
+   "estrelas": 13446,
+   "forks": 1442,
+   "ultimo_push": "2026-12-30T17:37:38Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
    "score_detalhe": {
+    "estrelas": 35.1,
+    "forks": 10.1,
+    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0,
-    "renormalizado_sem_metricas": true
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
     "video"
    ],
    "autor": "zai-org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "hunyuanvideo-tencent",
@@ -348,7 +350,7 @@
     "video"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "whisper",
@@ -380,7 +382,7 @@
     "ia-generativa"
    ],
    "autor": "openai",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "kokoro",
@@ -412,7 +414,7 @@
     "ia-generativa"
    ],
    "autor": "hexgrad",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "piper",
@@ -444,7 +446,7 @@
     "ia-generativa"
    ],
    "autor": "rhasspy",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "bark",
@@ -476,7 +478,7 @@
     "ia-generativa"
    ],
    "autor": "suno-ai",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "musicgen-audiocraft-meta",
@@ -507,7 +509,7 @@
     "ia-generativa"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "rembg",
@@ -538,7 +540,7 @@
     "ia-generativa"
    ],
    "autor": "danielgatis",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "real-esrgan",
@@ -571,7 +573,7 @@
     "video"
    ],
    "autor": "xinntao",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "gfpgan",
@@ -602,7 +604,7 @@
     "ia-generativa"
    ],
    "autor": "TencentARC",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -636,7 +638,7 @@
     "video"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "qwen3-tts",
@@ -668,7 +670,7 @@
     "ia-generativa"
    ],
    "autor": "QwenLM",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ace-music-ace-step-1-5",
@@ -702,7 +704,7 @@
     "video"
    ],
    "autor": "ACE-Music",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "magenta-realtime-3",
@@ -734,7 +736,7 @@
     "prompts"
    ],
    "autor": "hf.co",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "tongyi-mai-z-image",
@@ -766,7 +768,7 @@
     "imagem"
    ],
    "autor": "Tongyi-MAI",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

@@ -32,7 +32,7 @@
     "testes"
    ],
    "autor": "agents.md",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "llms-txt",
@@ -64,7 +64,7 @@
     "skills"
    ],
    "autor": "llmstxt.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "agent-skills-agentskills-io",
@@ -95,7 +95,7 @@
     "skills"
    ],
    "autor": "agentskills.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "anthropics-skills",
@@ -128,7 +128,7 @@
     "skills"
    ],
    "autor": "anthropics",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "morluto-rea",
@@ -161,7 +161,7 @@
     "skills"
    ],
    "autor": "morluto",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "mattpocock-skills",
@@ -194,7 +194,7 @@
     "skills"
    ],
    "autor": "mattpocock",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "obra-superpowers",
@@ -227,7 +227,7 @@
     "skills"
    ],
    "autor": "obra",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -263,7 +263,7 @@
     "skills"
    ],
    "autor": "nextlevelbuilder",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "leonxlnx-taste-skill",
@@ -298,7 +298,7 @@
     "video"
    ],
    "autor": "Leonxlnx",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "pbakaus-impeccable",
@@ -335,7 +335,7 @@
     "skills"
    ],
    "autor": "pbakaus",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "tt-a1i-archify",
@@ -369,7 +369,7 @@
     "video"
    ],
    "autor": "tt-a1i",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "addyosmani-agent-skills",
@@ -401,7 +401,7 @@
     "skills"
    ],
    "autor": "addyosmani",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "voltagent-awesome-agent-skills",
@@ -432,7 +432,7 @@
     "skills"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "composiohq-awesome-claude-skills",
@@ -466,7 +466,7 @@
     "skills"
    ],
    "autor": "ComposioHQ",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "sagargupta16-awesome-skills",
@@ -499,7 +499,7 @@
     "skills"
    ],
    "autor": "Sagargupta16",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "skillmatic-ai-awesome-agent-skills",
@@ -532,7 +532,7 @@
     "skills"
    ],
    "autor": "skillmatic-ai",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "patrickjs-awesome-cursorrules",
@@ -565,7 +565,7 @@
     "skills"
    ],
    "autor": "PatrickJS",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "prompts-chat",
@@ -599,7 +599,7 @@
     "skills"
    ],
    "autor": "f",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "fabric",
@@ -632,7 +632,7 @@
     "skills"
    ],
    "autor": "danielmiessler",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "official-mcp-registry",
@@ -665,7 +665,7 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -699,7 +699,7 @@
     "skills"
    ],
    "autor": "punkpeye",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "modelcontextprotocol-servers",
@@ -731,7 +731,7 @@
     "skills"
    ],
    "autor": "modelcontextprotocol",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "context7-upstash-context7",
@@ -766,7 +766,7 @@
     "skills"
    ],
    "autor": "upstash",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "microsoft-playwright-mcp",
@@ -799,7 +799,7 @@
     "skills"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "github-github-mcp-server",
@@ -832,7 +832,7 @@
     "skills"
    ],
    "autor": "github",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "mcp-brasil-mcp-brasil",
@@ -866,7 +866,7 @@
     "skills"
    ],
    "autor": "Mcp-Brasil",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "github-mcp-registry-docker-mcp-catalog",
@@ -899,7 +899,7 @@
     "skills"
    ],
    "autor": "github.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vercel-labs-skills",
@@ -931,7 +931,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -966,7 +966,7 @@
     "skills"
    ],
    "autor": "ChromeDevTools",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "google-skills",
@@ -999,7 +999,7 @@
     "skills"
    ],
    "autor": "google",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "k-dense-ai-scientific-agent-skills",
@@ -1032,7 +1032,7 @@
     "skills"
    ],
    "autor": "K-Dense-AI",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vercel-labs-agent-desktop",
@@ -1067,7 +1067,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "trailofbits-skills",
@@ -1099,7 +1099,7 @@
     "skills"
    ],
    "autor": "trailofbits",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "deusdata-codebase-memory-mcp",
@@ -1133,7 +1133,7 @@
     "skills"
    ],
    "autor": "DeusData",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "nvidia-skillspector",
@@ -1168,7 +1168,7 @@
     "skills"
    ],
    "autor": "NVIDIA",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

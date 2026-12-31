@@ -33,7 +33,7 @@
     "vue"
    ],
    "autor": "motion.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "gsap",
@@ -64,7 +64,7 @@
     "scroll"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "three-js-exemplos",
@@ -95,7 +95,7 @@
     "animacao"
    ],
    "autor": "threejs.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "react-three-fiber-drei",
@@ -128,7 +128,7 @@
     "react"
    ],
    "autor": "pmndrs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lenis",
@@ -159,7 +159,7 @@
     "scroll"
    ],
    "autor": "lenis.darkroom.engineering",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "anime-js",
@@ -189,7 +189,7 @@
     "animacao"
    ],
    "autor": "animejs.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "codrops",
@@ -222,7 +222,7 @@
     "scroll"
    ],
    "autor": "tympanus.net",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "shadertoy",
@@ -252,7 +252,7 @@
     "animacao"
    ],
    "autor": "shadertoy.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "codepen",
@@ -283,7 +283,7 @@
     "css"
    ],
    "autor": "codepen.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vanta-js",
@@ -315,7 +315,7 @@
     "animacao"
    ],
    "autor": "tengbao",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "tsparticles",
@@ -346,7 +346,7 @@
     "animacao"
    ],
    "autor": "tsparticles",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "animate-css",
@@ -377,7 +377,7 @@
     "css"
    ],
    "autor": "animate.style",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "autoanimate",
@@ -407,7 +407,7 @@
     "animacao"
    ],
    "autor": "auto-animate.formkit.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "react-spring",
@@ -438,7 +438,7 @@
     "react"
    ],
    "autor": "react-spring.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "aos",
@@ -470,7 +470,7 @@
     "scroll"
    ],
    "autor": "michalsnik",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "barba-js",
@@ -500,7 +500,7 @@
     "animacao"
    ],
    "autor": "barba.js.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lygia",
@@ -531,7 +531,7 @@
     "animacao"
    ],
    "autor": "patriciogonzalezvivo",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "gsap-demos-showcase",
@@ -562,7 +562,7 @@
     "curadoria"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "paper-shaders",
@@ -593,7 +593,7 @@
     "react"
    ],
    "autor": "shaders.paper.design",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "pixijs-pixijs",
@@ -625,7 +625,7 @@
     "animacao"
    ],
    "autor": "pixijs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "uxcentury-open-bone",
@@ -658,7 +658,7 @@
     "mcp"
    ],
    "autor": "UXCentury",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "processing-p5-js",
@@ -692,7 +692,7 @@
     "ia-generativa"
    ],
    "autor": "processing",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -728,7 +728,7 @@
     "vue"
    ],
    "autor": "DavidHDev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

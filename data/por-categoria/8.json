@@ -34,7 +34,7 @@
     "login"
    ],
    "autor": "public-apis",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "brasilapi",
@@ -65,7 +65,7 @@
     "dados"
    ],
    "autor": "brasilapi.com.br",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ibge-servico-de-dados",
@@ -96,7 +96,7 @@
     "dados"
    ],
    "autor": "servicodados.ibge.gov.br",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "banco-central-dados-abertos-sgs",
@@ -127,7 +127,7 @@
     "dados"
    ],
    "autor": "api.bcb.gov.br",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "dados-gov-br",
@@ -159,7 +159,7 @@
     "dados"
    ],
    "autor": "dados.gov.br",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "viacep",
@@ -190,7 +190,7 @@
     "dados"
    ],
    "autor": "viacep.com.br",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "openstreetmap-nominatim",
@@ -221,7 +221,7 @@
     "dados"
    ],
    "autor": "openstreetmap.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "open-meteo",
@@ -253,7 +253,7 @@
     "qualidade"
    ],
    "autor": "open-meteo.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "open-library-gutendex",
@@ -285,7 +285,7 @@
     "dados"
    ],
    "autor": "openlibrary.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "met-museum-open-access-art-institute-of-chicago",
@@ -316,7 +316,7 @@
     "dados"
    ],
    "autor": "metmuseum.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "jsonplaceholder",
@@ -348,7 +348,7 @@
     "testes"
    ],
    "autor": "jsonplaceholder.typicode.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "coingecko",
@@ -379,7 +379,7 @@
     "dados"
    ],
    "autor": "coingecko.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "hugging-face-hub-datasets",
@@ -411,7 +411,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface.co",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "kaggle-datasets",
@@ -442,7 +442,7 @@
     "dados"
    ],
    "autor": "kaggle.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "awesome-public-datasets",
@@ -475,7 +475,7 @@
     "dados"
    ],
    "autor": "awesomedata",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "markitdown",
@@ -510,7 +510,7 @@
     "imagem"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "duckdb-duckdb",
@@ -543,7 +543,7 @@
     "dados"
    ],
    "autor": "duckdb",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "docling-project-docling",
@@ -577,7 +577,7 @@
     "mcp"
    ],
    "autor": "docling-project",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "base-dos-dados",
@@ -609,7 +609,7 @@
     "mcp"
    ],
    "autor": "basedosdados.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }

@@ -77,11 +77,23 @@
     "estrelas": 1914,
     "forks": 301
   },
+  "NVIDIA-NeMo/Guardrails": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T21:05:32Z",
+    "estrelas": 7902,
+    "forks": 987
+  },
   "NVIDIA/SkillSpector": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T19:21:40Z",
     "estrelas": 31244,
     "forks": 2881
+  },
+  "OpenCut-app/editor": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-31T00:21:04Z",
+    "estrelas": 101418,
+    "forks": 10190
   },
   "OpenMontageInc/OpenMontage": {
     "arquivado": false,
@@ -220,6 +232,12 @@
     "atualizado_em": "2026-12-30T04:52:08Z",
     "estrelas": 26116,
     "forks": 1947
+  },
+  "bryntay/Awesome-Design-Resources-List": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T18:34:45Z",
+    "estrelas": 89,
+    "forks": 153
   },
   "crewAIInc/crewAI": {
     "arquivado": false,
@@ -473,6 +491,12 @@
     "estrelas": 41654,
     "forks": 3708
   },
+  "midrender/revideo": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T20:10:37Z",
+    "estrelas": 4321,
+    "forks": 240
+  },
   "mifi/editly": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T02:11:11Z",
@@ -707,6 +731,18 @@
     "estrelas": 28799,
     "forks": 6126
   },
+  "vibrantlabsai/ragas": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T21:35:12Z",
+    "estrelas": 16734,
+    "forks": 2010
+  },
+  "vostoklabs/ui-catalogue": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T23:14:06Z",
+    "estrelas": 876,
+    "forks": 363
+  },
   "webpro-nl/knip": {
     "arquivado": false,
     "atualizado_em": "2026-12-30T00:27:45Z",
@@ -718,6 +754,12 @@
     "atualizado_em": "2026-12-30T07:34:04Z",
     "estrelas": 38504,
     "forks": 4664
+  },
+  "zai-org/CogVideo": {
+    "arquivado": false,
+    "atualizado_em": "2026-12-30T17:37:38Z",
+    "estrelas": 13446,
+    "forks": 1442
   },
   "zizmorcore/zizmor": {
     "arquivado": false,

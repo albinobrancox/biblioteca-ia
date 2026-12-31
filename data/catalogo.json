@@ -84,7 +84,7 @@
         "testes"
       ],
       "autor": "agents.md",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "llms-txt",
@@ -116,7 +116,7 @@
         "skills"
       ],
       "autor": "llmstxt.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "agent-skills-agentskills-io",
@@ -147,7 +147,7 @@
         "skills"
       ],
       "autor": "agentskills.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "anthropics-skills",
@@ -180,7 +180,7 @@
         "skills"
       ],
       "autor": "anthropics",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "morluto-rea",
@@ -213,7 +213,7 @@
         "skills"
       ],
       "autor": "morluto",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mattpocock-skills",
@@ -246,7 +246,7 @@
         "skills"
       ],
       "autor": "mattpocock",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "obra-superpowers",
@@ -279,7 +279,7 @@
         "skills"
       ],
       "autor": "obra",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -315,7 +315,7 @@
         "skills"
       ],
       "autor": "nextlevelbuilder",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "leonxlnx-taste-skill",
@@ -350,7 +350,7 @@
         "video"
       ],
       "autor": "Leonxlnx",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pbakaus-impeccable",
@@ -387,7 +387,7 @@
         "skills"
       ],
       "autor": "pbakaus",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tt-a1i-archify",
@@ -421,7 +421,7 @@
         "video"
       ],
       "autor": "tt-a1i",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "addyosmani-agent-skills",
@@ -453,7 +453,7 @@
         "skills"
       ],
       "autor": "addyosmani",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "voltagent-awesome-agent-skills",
@@ -484,7 +484,7 @@
         "skills"
       ],
       "autor": "VoltAgent",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "composiohq-awesome-claude-skills",
@@ -518,7 +518,7 @@
         "skills"
       ],
       "autor": "ComposioHQ",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "sagargupta16-awesome-skills",
@@ -551,7 +551,7 @@
         "skills"
       ],
       "autor": "Sagargupta16",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "skillmatic-ai-awesome-agent-skills",
@@ -584,7 +584,7 @@
         "skills"
       ],
       "autor": "skillmatic-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "patrickjs-awesome-cursorrules",
@@ -617,7 +617,7 @@
         "skills"
       ],
       "autor": "PatrickJS",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "prompts-chat",
@@ -651,7 +651,7 @@
         "skills"
       ],
       "autor": "f",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "fabric",
@@ -684,7 +684,7 @@
         "skills"
       ],
       "autor": "danielmiessler",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "official-mcp-registry",
@@ -717,7 +717,7 @@
         "skills"
       ],
       "autor": "registry.modelcontextprotocol.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "punkpeye-awesome-mcp-servers",
@@ -751,7 +751,7 @@
         "skills"
       ],
       "autor": "punkpeye",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "modelcontextprotocol-servers",
@@ -783,7 +783,7 @@
         "skills"
       ],
       "autor": "modelcontextprotocol",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "context7-upstash-context7",
@@ -818,7 +818,7 @@
         "skills"
       ],
       "autor": "upstash",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "microsoft-playwright-mcp",
@@ -851,7 +851,7 @@
         "skills"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "github-github-mcp-server",
@@ -884,7 +884,7 @@
         "skills"
       ],
       "autor": "github",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mcp-brasil-mcp-brasil",
@@ -918,7 +918,7 @@
         "skills"
       ],
       "autor": "Mcp-Brasil",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "github-mcp-registry-docker-mcp-catalog",
@@ -951,7 +951,7 @@
         "skills"
       ],
       "autor": "github.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vercel-labs-skills",
@@ -983,7 +983,7 @@
         "skills"
       ],
       "autor": "vercel-labs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "chromedevtools-chrome-devtools-mcp",
@@ -1018,7 +1018,7 @@
         "skills"
       ],
       "autor": "ChromeDevTools",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "google-skills",
@@ -1051,7 +1051,7 @@
         "skills"
       ],
       "autor": "google",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "k-dense-ai-scientific-agent-skills",
@@ -1084,7 +1084,7 @@
         "skills"
       ],
       "autor": "K-Dense-AI",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vercel-labs-agent-desktop",
@@ -1119,7 +1119,7 @@
         "skills"
       ],
       "autor": "vercel-labs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "trailofbits-skills",
@@ -1151,7 +1151,7 @@
         "skills"
       ],
       "autor": "trailofbits",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "deusdata-codebase-memory-mcp",
@@ -1185,7 +1185,7 @@
         "skills"
       ],
       "autor": "DeusData",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "nvidia-skillspector",
@@ -1220,7 +1220,7 @@
         "skills"
       ],
       "autor": "NVIDIA",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "langgraph",
@@ -1251,7 +1251,7 @@
         "agentes"
       ],
       "autor": "langchain-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "langchain",
@@ -1283,7 +1283,7 @@
         "ia-generativa"
       ],
       "autor": "langchain-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "crewai",
@@ -1314,7 +1314,7 @@
         "agentes"
       ],
       "autor": "crewAIInc",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "openai-agents-sdk",
@@ -1346,7 +1346,7 @@
         "mcp"
       ],
       "autor": "openai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "microsoft-agent-framework",
@@ -1377,7 +1377,7 @@
         "agentes"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "autogen",
@@ -1408,7 +1408,7 @@
         "agentes"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "google-adk",
@@ -1439,7 +1439,7 @@
         "agentes"
       ],
       "autor": "google",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pydantic-ai",
@@ -1470,7 +1470,7 @@
         "agentes"
       ],
       "autor": "pydantic",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mastra",
@@ -1501,7 +1501,7 @@
         "agentes"
       ],
       "autor": "mastra-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vercel-ai-sdk",
@@ -1532,7 +1532,7 @@
         "agentes"
       ],
       "autor": "vercel",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "smolagents",
@@ -1564,7 +1564,7 @@
         "curadoria"
       ],
       "autor": "huggingface",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "agno",
@@ -1595,7 +1595,7 @@
         "agentes"
       ],
       "autor": "agno-agi",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "llamaindex",
@@ -1627,7 +1627,7 @@
         "dados"
       ],
       "autor": "run-llama",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "haystack",
@@ -1658,7 +1658,7 @@
         "agentes"
       ],
       "autor": "deepset-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ragflow",
@@ -1689,7 +1689,7 @@
         "agentes"
       ],
       "autor": "infiniflow",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dify",
@@ -1721,7 +1721,7 @@
         "ia-generativa"
       ],
       "autor": "langgenius",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mem0",
@@ -1752,7 +1752,7 @@
         "agentes"
       ],
       "autor": "mem0ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "letta",
@@ -1783,7 +1783,7 @@
         "agentes"
       ],
       "autor": "letta-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "langfuse",
@@ -1815,7 +1815,7 @@
         "prompts"
       ],
       "autor": "langfuse",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "promptfoo",
@@ -1848,7 +1848,7 @@
         "testes"
       ],
       "autor": "promptfoo",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "inspect-ai",
@@ -1879,12 +1879,12 @@
         "agentes"
       ],
       "autor": "UKGovernmentBEIS",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ragas-deepeval",
       "nome": "Ragas / DeepEval",
-      "url": "https://github.com/explodinggradients/ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
       "categoria_id": 2,
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Métricas/testes de RAG e LLM apps",
@@ -1893,24 +1893,26 @@
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
-      "faixa": "destaque",
+      "estrelas": 16734,
+      "forks": 2010,
+      "ultimo_push": "2026-12-30T21:35:12Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 35.9,
+        "forks": 10.5,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "agentes",
         "ia-generativa",
         "testes"
       ],
-      "autor": "explodinggradients",
-      "verificado_em": "2026-12-30"
+      "autor": "vibrantlabsai",
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "guardrails-ai",
@@ -1941,12 +1943,12 @@
         "agentes"
       ],
       "autor": "guardrails-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "nemo-guardrails",
       "nome": "NeMo Guardrails",
-      "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
       "categoria_id": 2,
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Guardrails programáveis p/ conversação",
@@ -1955,22 +1957,24 @@
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
-      "faixa": "destaque",
+      "estrelas": 7902,
+      "forks": 987,
+      "ultimo_push": "2026-12-30T21:05:32Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 33.1,
+        "forks": 9.6,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "agentes"
       ],
-      "autor": "NVIDIA",
-      "verificado_em": "2026-12-30"
+      "autor": "NVIDIA-NeMo",
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "github-spec-kit",
@@ -2001,7 +2005,7 @@
         "agentes"
       ],
       "autor": "github",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "a2aproject-a2a",
@@ -2033,7 +2037,7 @@
         "mcp"
       ],
       "autor": "a2aproject",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "e2b-dev-e2b",
@@ -2064,7 +2068,7 @@
         "agentes"
       ],
       "autor": "e2b-dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "graphify-labs-graphify",
@@ -2098,7 +2102,7 @@
         "skills"
       ],
       "autor": "Graphify-Labs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ag-ui-protocol-ag-ui",
@@ -2132,7 +2136,7 @@
         "typescript"
       ],
       "autor": "ag-ui-protocol",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "getzep-graphiti",
@@ -2165,7 +2169,7 @@
         "mcp"
       ],
       "autor": "getzep",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "opensandbox-group-opensandbox",
@@ -2198,7 +2202,7 @@
         "mcp"
       ],
       "autor": "opensandbox-group",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "shadcn-ui",
@@ -2231,7 +2235,7 @@
         "react"
       ],
       "autor": "ui.shadcn.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tailwind-css",
@@ -2261,7 +2265,7 @@
         "css"
       ],
       "autor": "tailwindcss.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "radix-ui",
@@ -2289,7 +2293,7 @@
       },
       "tags": [],
       "autor": "radix-ui.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "material-ui-mui",
@@ -2319,7 +2323,7 @@
         "react"
       ],
       "autor": "mui.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ant-design",
@@ -2350,7 +2354,7 @@
         "design-system"
       ],
       "autor": "ant.design",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mantine",
@@ -2380,7 +2384,7 @@
         "design-system"
       ],
       "autor": "mantine.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "chakra-ui",
@@ -2410,7 +2414,7 @@
         "design-system"
       ],
       "autor": "chakra-ui.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vuetify",
@@ -2440,7 +2444,7 @@
         "vue"
       ],
       "autor": "vuetifyjs.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "primevue-primereact",
@@ -2471,7 +2475,7 @@
         "vue"
       ],
       "autor": "primevue.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "magic-ui",
@@ -2503,7 +2507,7 @@
         "landing"
       ],
       "autor": "magicui.design",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "react-bits",
@@ -2535,7 +2539,7 @@
         "react"
       ],
       "autor": "reactbits.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "aceternity-ui",
@@ -2566,7 +2570,7 @@
         "landing"
       ],
       "autor": "ui.aceternity.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tailwind-plus",
@@ -2596,7 +2600,7 @@
         "css"
       ],
       "autor": "tailwindcss.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "bootstrap",
@@ -2627,7 +2631,7 @@
         "design-system"
       ],
       "autor": "getbootstrap.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "daisyui",
@@ -2658,7 +2662,7 @@
         "design-system"
       ],
       "autor": "daisyui.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "storybook",
@@ -2690,7 +2694,7 @@
         "testes"
       ],
       "autor": "storybook.js.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tanstack-table-query",
@@ -2718,7 +2722,7 @@
       },
       "tags": [],
       "autor": "tanstack.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "recharts",
@@ -2748,7 +2752,7 @@
         "react"
       ],
       "autor": "recharts.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "base-ui",
@@ -2780,7 +2784,7 @@
         "react"
       ],
       "autor": "base-ui.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "meta-astryx",
@@ -2815,7 +2819,7 @@
         "react"
       ],
       "autor": "meta",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "shoelace-style-webawesome",
@@ -2848,7 +2852,7 @@
         "design-system"
       ],
       "autor": "shoelace-style",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "adobe-react-spectrum",
@@ -2882,7 +2886,7 @@
         "react"
       ],
       "autor": "adobe",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "nuxt-ui",
@@ -2915,7 +2919,7 @@
         "vue"
       ],
       "autor": "nuxt",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "skeletonlabs-skeleton",
@@ -2949,7 +2953,7 @@
         "svelte"
       ],
       "autor": "skeletonlabs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "motion",
@@ -2982,7 +2986,7 @@
         "vue"
       ],
       "autor": "motion.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "gsap",
@@ -3013,7 +3017,7 @@
         "scroll"
       ],
       "autor": "gsap.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "three-js-exemplos",
@@ -3044,7 +3048,7 @@
         "animacao"
       ],
       "autor": "threejs.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "react-three-fiber-drei",
@@ -3077,7 +3081,7 @@
         "react"
       ],
       "autor": "pmndrs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lenis",
@@ -3108,7 +3112,7 @@
         "scroll"
       ],
       "autor": "lenis.darkroom.engineering",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "anime-js",
@@ -3138,7 +3142,7 @@
         "animacao"
       ],
       "autor": "animejs.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "codrops",
@@ -3171,7 +3175,7 @@
         "scroll"
       ],
       "autor": "tympanus.net",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "shadertoy",
@@ -3201,7 +3205,7 @@
         "animacao"
       ],
       "autor": "shadertoy.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "codepen",
@@ -3232,7 +3236,7 @@
         "css"
       ],
       "autor": "codepen.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vanta-js",
@@ -3264,7 +3268,7 @@
         "animacao"
       ],
       "autor": "tengbao",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tsparticles",
@@ -3295,7 +3299,7 @@
         "animacao"
       ],
       "autor": "tsparticles",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "animate-css",
@@ -3326,7 +3330,7 @@
         "css"
       ],
       "autor": "animate.style",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "autoanimate",
@@ -3356,7 +3360,7 @@
         "animacao"
       ],
       "autor": "auto-animate.formkit.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "react-spring",
@@ -3387,7 +3391,7 @@
         "react"
       ],
       "autor": "react-spring.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "aos",
@@ -3419,7 +3423,7 @@
         "scroll"
       ],
       "autor": "michalsnik",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "barba-js",
@@ -3449,7 +3453,7 @@
         "animacao"
       ],
       "autor": "barba.js.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lygia",
@@ -3480,7 +3484,7 @@
         "animacao"
       ],
       "autor": "patriciogonzalezvivo",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "gsap-demos-showcase",
@@ -3511,7 +3515,7 @@
         "curadoria"
       ],
       "autor": "gsap.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "paper-shaders",
@@ -3542,7 +3546,7 @@
         "react"
       ],
       "autor": "shaders.paper.design",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pixijs-pixijs",
@@ -3574,7 +3578,7 @@
         "animacao"
       ],
       "autor": "pixijs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "uxcentury-open-bone",
@@ -3607,7 +3611,7 @@
         "mcp"
       ],
       "autor": "UXCentury",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "processing-p5-js",
@@ -3641,7 +3645,7 @@
         "ia-generativa"
       ],
       "autor": "processing",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "davidhdev-canvas-ui",
@@ -3677,7 +3681,7 @@
         "vue"
       ],
       "autor": "DavidHDev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "hyperframes",
@@ -3711,7 +3715,7 @@
         "video"
       ],
       "autor": "heygen-com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "motion-canvas",
@@ -3742,12 +3746,12 @@
         "video"
       ],
       "autor": "motioncanvas.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "revideo",
       "nome": "Revideo",
-      "url": "https://github.com/redotvideo/revideo",
+      "url": "https://github.com/midrender/revideo",
       "categoria_id": 5,
       "categoria": "Efeitos de vídeo e motion",
       "descricao": "Engine de vídeo TS (fork Motion Canvas) com render headless",
@@ -3756,23 +3760,25 @@
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — MIT",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
-      "faixa": "destaque",
+      "estrelas": 4321,
+      "forks": 240,
+      "ultimo_push": "2026-12-30T20:10:37Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 76,
+      "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 30.9,
+        "forks": 7.6,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "animacao",
         "video"
       ],
-      "autor": "redotvideo",
-      "verificado_em": "2026-12-30"
+      "autor": "midrender",
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "manim",
@@ -3803,7 +3809,7 @@
         "video"
       ],
       "autor": "manim.community",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "moviepy",
@@ -3835,7 +3841,7 @@
         "video"
       ],
       "autor": "Zulko",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "editly",
@@ -3867,7 +3873,7 @@
         "video"
       ],
       "autor": "mifi",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ffmpeg",
@@ -3898,7 +3904,7 @@
         "video"
       ],
       "autor": "ffmpeg.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "remotion",
@@ -3930,7 +3936,7 @@
         "video"
       ],
       "autor": "remotion.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "remocn",
@@ -3962,7 +3968,7 @@
         "video"
       ],
       "autor": "remocn.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lottie-lottie-web",
@@ -3994,7 +4000,7 @@
         "video"
       ],
       "autor": "airbnb",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lottiefiles",
@@ -4026,7 +4032,7 @@
         "video"
       ],
       "autor": "lottiefiles.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "whisper-cpp",
@@ -4058,12 +4064,12 @@
         "video"
       ],
       "autor": "ggml-org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "opencut",
       "nome": "OpenCut",
-      "url": "https://github.com/OpenCut-app/OpenCut",
+      "url": "https://github.com/OpenCut-app/editor",
       "categoria_id": 5,
       "categoria": "Efeitos de vídeo e motion",
       "descricao": "Editor de vídeo open source (reescrita em curso)",
@@ -4072,23 +4078,25 @@
       "como_integrar": "Self-host/referência",
       "sinalizacao": "✅ Código aberto — MIT",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": 101418,
+      "forks": 10190,
+      "ultimo_push": "2026-12-31T00:21:04Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 91,
+      "faixa": "destaque",
       "score_detalhe": {
+        "estrelas": 42.5,
+        "forks": 12.8,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "animacao",
         "video"
       ],
       "autor": "OpenCut-app",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "losslesscut",
@@ -4120,7 +4128,7 @@
         "video"
       ],
       "autor": "mifi",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "shotstack-creatomate-json2video",
@@ -4152,7 +4160,7 @@
         "video"
       ],
       "autor": "shotstack.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "openfilm",
@@ -4188,7 +4196,7 @@
         "video"
       ],
       "autor": "openfilm",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "openmontageinc-openmontage",
@@ -4222,7 +4230,7 @@
         "video"
       ],
       "autor": "OpenMontageInc",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vanilagy-mediabunny",
@@ -4256,7 +4264,7 @@
         "video"
       ],
       "autor": "Vanilagy",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "getopenscreen-openscreen",
@@ -4291,7 +4299,7 @@
         "video"
       ],
       "autor": "getopenscreen",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "kenney",
@@ -4323,7 +4331,7 @@
         "fontes"
       ],
       "autor": "kenney.nl",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "poly-haven",
@@ -4354,7 +4362,7 @@
         "ia-generativa"
       ],
       "autor": "polyhaven.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ambientcg",
@@ -4384,7 +4392,7 @@
         "ia-generativa"
       ],
       "autor": "ambientcg.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "quaternius",
@@ -4414,7 +4422,7 @@
         "3d"
       ],
       "autor": "quaternius.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lucide",
@@ -4444,7 +4452,7 @@
         "icones"
       ],
       "autor": "lucide.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tabler-icons",
@@ -4472,7 +4480,7 @@
       },
       "tags": [],
       "autor": "tabler.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "heroicons",
@@ -4503,7 +4511,7 @@
         "icones"
       ],
       "autor": "heroicons.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "phosphor-icons",
@@ -4533,7 +4541,7 @@
         "icones"
       ],
       "autor": "phosphoricons.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "material-symbols",
@@ -4563,7 +4571,7 @@
         "icones"
       ],
       "autor": "fonts.google.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "simple-icons",
@@ -4591,7 +4599,7 @@
       },
       "tags": [],
       "autor": "simpleicons.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "google-fonts",
@@ -4619,7 +4627,7 @@
       },
       "tags": [],
       "autor": "fonts.google.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "fontsource",
@@ -4649,7 +4657,7 @@
         "fontes"
       ],
       "autor": "fontsource.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "unsplash",
@@ -4680,7 +4688,7 @@
         "imagem"
       ],
       "autor": "unsplash.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pexels",
@@ -4712,7 +4720,7 @@
         "video"
       ],
       "autor": "pexels.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pixabay",
@@ -4745,7 +4753,7 @@
         "video"
       ],
       "autor": "pixabay.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "openverse",
@@ -4775,7 +4783,7 @@
         "api"
       ],
       "autor": "openverse.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "wikimedia-commons",
@@ -4805,7 +4813,7 @@
         "api"
       ],
       "autor": "commons.wikimedia.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "undraw",
@@ -4835,7 +4843,7 @@
         "imagem"
       ],
       "autor": "undraw.co",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "storyset",
@@ -4866,7 +4874,7 @@
         "imagem"
       ],
       "autor": "storyset.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "open-peeps-humaaans",
@@ -4896,7 +4904,7 @@
         "imagem"
       ],
       "autor": "openpeeps.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "freesound",
@@ -4924,7 +4932,7 @@
       },
       "tags": [],
       "autor": "freesound.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "opengameart",
@@ -4954,7 +4962,7 @@
         "audio"
       ],
       "autor": "opengameart.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "iconify",
@@ -4990,7 +4998,7 @@
         "vue"
       ],
       "autor": "iconify",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "fontshare",
@@ -5021,7 +5029,7 @@
         "fontes"
       ],
       "autor": "fontshare.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dicebear-dicebear",
@@ -5054,7 +5062,7 @@
         "mcp"
       ],
       "autor": "dicebear",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "smithsonian-open-access",
@@ -5088,7 +5096,7 @@
         "imagem"
       ],
       "autor": "si.edu",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "comfyui",
@@ -5122,7 +5130,7 @@
         "video"
       ],
       "autor": "Comfy-Org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "invokeai",
@@ -5154,7 +5162,7 @@
         "imagem"
       ],
       "autor": "invoke-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "automatic1111-sd-webui",
@@ -5185,7 +5193,7 @@
         "ia-generativa"
       ],
       "autor": "AUTOMATIC1111",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "hugging-face-diffusers",
@@ -5216,7 +5224,7 @@
         "ia-generativa"
       ],
       "autor": "huggingface",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "flux-1-schnell",
@@ -5248,7 +5256,7 @@
         "imagem"
       ],
       "autor": "black-forest-labs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "flux-1-2-dev-black-forest-labs",
@@ -5280,7 +5288,7 @@
         "qualidade"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "sdxl-stability-ai",
@@ -5311,7 +5319,7 @@
         "imagem"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "stable-diffusion-3-5",
@@ -5342,7 +5350,7 @@
         "imagem"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "wan-2-1-2-2",
@@ -5375,12 +5383,12 @@
         "video"
       ],
       "autor": "Wan-Video",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "cogvideox-ltx-video",
       "nome": "CogVideoX / LTX-Video",
-      "url": "https://github.com/zai-org/CogVideoX",
+      "url": "https://github.com/zai-org/CogVideo",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Vídeo generativo aberto",
@@ -5389,23 +5397,25 @@
       "como_integrar": "Pesos/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 88,
-      "faixa": "destaque",
+      "estrelas": 13446,
+      "forks": 1442,
+      "ultimo_push": "2026-12-30T17:37:38Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
       "score_detalhe": {
+        "estrelas": 35.1,
+        "forks": 10.1,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0,
-        "renormalizado_sem_metricas": true
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
         "video"
       ],
       "autor": "zai-org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "hunyuanvideo-tencent",
@@ -5436,7 +5446,7 @@
         "video"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "whisper",
@@ -5468,7 +5478,7 @@
         "ia-generativa"
       ],
       "autor": "openai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "kokoro",
@@ -5500,7 +5510,7 @@
         "ia-generativa"
       ],
       "autor": "hexgrad",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "piper",
@@ -5532,7 +5542,7 @@
         "ia-generativa"
       ],
       "autor": "rhasspy",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "bark",
@@ -5564,7 +5574,7 @@
         "ia-generativa"
       ],
       "autor": "suno-ai",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "musicgen-audiocraft-meta",
@@ -5595,7 +5605,7 @@
         "ia-generativa"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "rembg",
@@ -5626,7 +5636,7 @@
         "ia-generativa"
       ],
       "autor": "danielgatis",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "real-esrgan",
@@ -5659,7 +5669,7 @@
         "video"
       ],
       "autor": "xinntao",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "gfpgan",
@@ -5690,7 +5700,7 @@
         "ia-generativa"
       ],
       "autor": "TencentARC",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -5724,7 +5734,7 @@
         "video"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "qwen3-tts",
@@ -5756,7 +5766,7 @@
         "ia-generativa"
       ],
       "autor": "QwenLM",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ace-music-ace-step-1-5",
@@ -5790,7 +5800,7 @@
         "video"
       ],
       "autor": "ACE-Music",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "magenta-realtime-3",
@@ -5822,7 +5832,7 @@
         "prompts"
       ],
       "autor": "hf.co",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "tongyi-mai-z-image",
@@ -5854,7 +5864,7 @@
         "imagem"
       ],
       "autor": "Tongyi-MAI",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "public-apis-public-apis",
@@ -5888,7 +5898,7 @@
         "login"
       ],
       "autor": "public-apis",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "brasilapi",
@@ -5919,7 +5929,7 @@
         "dados"
       ],
       "autor": "brasilapi.com.br",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ibge-servico-de-dados",
@@ -5950,7 +5960,7 @@
         "dados"
       ],
       "autor": "servicodados.ibge.gov.br",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "banco-central-dados-abertos-sgs",
@@ -5981,7 +5991,7 @@
         "dados"
       ],
       "autor": "api.bcb.gov.br",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dados-gov-br",
@@ -6013,7 +6023,7 @@
         "dados"
       ],
       "autor": "dados.gov.br",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "viacep",
@@ -6044,7 +6054,7 @@
         "dados"
       ],
       "autor": "viacep.com.br",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "openstreetmap-nominatim",
@@ -6075,7 +6085,7 @@
         "dados"
       ],
       "autor": "openstreetmap.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "open-meteo",
@@ -6107,7 +6117,7 @@
         "qualidade"
       ],
       "autor": "open-meteo.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "open-library-gutendex",
@@ -6139,7 +6149,7 @@
         "dados"
       ],
       "autor": "openlibrary.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "met-museum-open-access-art-institute-of-chicago",
@@ -6170,7 +6180,7 @@
         "dados"
       ],
       "autor": "metmuseum.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "jsonplaceholder",
@@ -6202,7 +6212,7 @@
         "testes"
       ],
       "autor": "jsonplaceholder.typicode.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "coingecko",
@@ -6233,7 +6243,7 @@
         "dados"
       ],
       "autor": "coingecko.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "hugging-face-hub-datasets",
@@ -6265,7 +6275,7 @@
         "ia-generativa"
       ],
       "autor": "huggingface.co",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "kaggle-datasets",
@@ -6296,7 +6306,7 @@
         "dados"
       ],
       "autor": "kaggle.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "awesome-public-datasets",
@@ -6329,7 +6339,7 @@
         "dados"
       ],
       "autor": "awesomedata",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "markitdown",
@@ -6364,7 +6374,7 @@
         "imagem"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "duckdb-duckdb",
@@ -6397,7 +6407,7 @@
         "dados"
       ],
       "autor": "duckdb",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "docling-project-docling",
@@ -6431,7 +6441,7 @@
         "mcp"
       ],
       "autor": "docling-project",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "base-dos-dados",
@@ -6463,7 +6473,7 @@
         "mcp"
       ],
       "autor": "basedosdados.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "playwright",
@@ -6494,7 +6504,7 @@
         "testes"
       ],
       "autor": "playwright.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vitest",
@@ -6526,7 +6536,7 @@
         "testes"
       ],
       "autor": "vitest.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "testing-library",
@@ -6557,7 +6567,7 @@
         "testes"
       ],
       "autor": "testing-library.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "eslint-typescript-eslint",
@@ -6588,7 +6598,7 @@
         "typescript"
       ],
       "autor": "eslint.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "prettier",
@@ -6618,7 +6628,7 @@
         "qualidade"
       ],
       "autor": "prettier.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "biome",
@@ -6648,7 +6658,7 @@
         "qualidade"
       ],
       "autor": "biomejs.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "axe-core",
@@ -6680,7 +6690,7 @@
         "qualidade"
       ],
       "autor": "dequelabs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "pa11y",
@@ -6711,7 +6721,7 @@
         "qualidade"
       ],
       "autor": "pa11y.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "lighthouse-lighthouse-ci",
@@ -6745,7 +6755,7 @@
         "seo"
       ],
       "autor": "GoogleChrome",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "storybook-2",
@@ -6779,7 +6789,7 @@
         "testes"
       ],
       "autor": "storybook.js.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "style-dictionary",
@@ -6810,7 +6820,7 @@
         "qualidade"
       ],
       "autor": "styledictionary.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "gitleaks",
@@ -6841,7 +6851,7 @@
         "qualidade"
       ],
       "autor": "gitleaks",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "semgrep",
@@ -6871,7 +6881,7 @@
         "qualidade"
       ],
       "autor": "semgrep.dev",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "trivy-osv-scanner",
@@ -6902,7 +6912,7 @@
         "qualidade"
       ],
       "autor": "aquasecurity",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "renovate",
@@ -6933,7 +6943,7 @@
         "qualidade"
       ],
       "autor": "renovatebot",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dependabot-github",
@@ -6963,7 +6973,7 @@
         "qualidade"
       ],
       "autor": null,
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "docusaurus",
@@ -6994,7 +7004,7 @@
         "qualidade"
       ],
       "autor": "docusaurus.io",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "wcag-wai-aria-authoring-practices",
@@ -7025,7 +7035,7 @@
         "qualidade"
       ],
       "autor": "w3.org",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "oxc-oxlint-oxfmt",
@@ -7056,7 +7066,7 @@
         "qualidade"
       ],
       "autor": "oxc-project",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "webpro-nl-knip",
@@ -7089,7 +7099,7 @@
         "qualidade"
       ],
       "autor": "webpro-nl",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "ossf-scorecard",
@@ -7123,7 +7133,7 @@
         "qualidade"
       ],
       "autor": "ossf",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "zizmorcore-zizmor",
@@ -7154,7 +7164,7 @@
         "qualidade"
       ],
       "autor": "zizmorcore",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "sindresorhus-awesome",
@@ -7185,7 +7195,7 @@
         "curadoria"
       ],
       "autor": "sindresorhus",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "0ex-more-awesome",
@@ -7216,7 +7226,7 @@
         "curadoria"
       ],
       "autor": "0ex",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "fluyeporlaweb-awesome-design-stack",
@@ -7248,7 +7258,7 @@
         "skills"
       ],
       "autor": "fluyeporlaweb",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "awesome-design-resources-bryntay",
@@ -7262,22 +7272,24 @@
       "como_integrar": "Índice/link",
       "sinalizacao": "✅ Código aberto — GPL-3.0 (lista, copyleft); ⚠️ verificar cada recurso linkado",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": 89,
+      "forks": 153,
+      "ultimo_push": "2026-12-30T18:34:45Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 59,
+      "faixa": "nicho",
       "score_detalhe": {
+        "estrelas": 16.6,
+        "forks": 7.0,
+        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "curadoria"
       ],
       "autor": "bryntay",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "awwwards",
@@ -7307,7 +7319,7 @@
         "curadoria"
       ],
       "autor": "awwwards.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "land-book-lapa-ninja",
@@ -7338,7 +7350,7 @@
         "landing"
       ],
       "autor": "land-book.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "godly-recent",
@@ -7369,7 +7381,7 @@
         "curadoria"
       ],
       "autor": "godly.website",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "siteinspire",
@@ -7399,7 +7411,7 @@
         "curadoria"
       ],
       "autor": "siteinspire.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "mobbin",
@@ -7429,7 +7441,7 @@
         "curadoria"
       ],
       "autor": "mobbin.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "refero",
@@ -7459,7 +7471,7 @@
         "curadoria"
       ],
       "autor": "refero.design",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dribbble-behance",
@@ -7489,7 +7501,7 @@
         "curadoria"
       ],
       "autor": "dribbble.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "css-design-awards-the-fwa",
@@ -7520,7 +7532,7 @@
         "curadoria"
       ],
       "autor": "cssdesignawards.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "one-page-love",
@@ -7550,7 +7562,7 @@
         "curadoria"
       ],
       "autor": "onepagelove.com",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "voltagent-awesome-design-md",
@@ -7582,7 +7594,7 @@
         "curadoria"
       ],
       "autor": "VoltAgent",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "dukeluo-awesome-awesome-ai",
@@ -7613,7 +7625,7 @@
         "curadoria"
       ],
       "autor": "dukeluo",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "vostoklabs-ui-catalogue",
@@ -7627,16 +7639,18 @@
       "como_integrar": "Apenas referência/inspiração e busca de padrões; não redistribuir mídia nem usar designs/telas como assets do projeto; creditar criadores",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (direitos de terceiros sobre todo o conteúdo visual)",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 58,
+      "estrelas": 876,
+      "forks": 363,
+      "ultimo_push": "2026-12-30T23:14:06Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 63,
       "faixa": "nicho",
       "score_detalhe": {
+        "estrelas": 25.0,
+        "forks": 8.2,
+        "atividade": 15.0,
         "licenca": 9.0,
-        "integracao": 5.5,
-        "renormalizado_sem_metricas": true
+        "integracao": 5.5
       },
       "tags": [
         "agentes",
@@ -7646,7 +7660,7 @@
         "video"
       ],
       "autor": "vostoklabs",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "awesome-selfhosted-awesome-selfhosted",
@@ -7679,7 +7693,7 @@
         "saas"
       ],
       "autor": "awesome-selfhosted",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     },
     {
       "id": "piotrkulpinski-open-source-alternatives",
@@ -7710,7 +7724,7 @@
         "curadoria"
       ],
       "autor": "piotrkulpinski",
-      "verificado_em": "2026-12-30"
+      "verificado_em": "2026-12-31"
     }
   ]
 }
