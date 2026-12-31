@@ -169,7 +169,7 @@ Foram listadas **253 linhas de recursos** (algumas agrupam projetos relacionados
 
 | Nome | O que é / uso para agentes | Código aberto? | Licença ou condições | Como integrar | Sinalização |
 |---|---|---|---|---|---|
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; site oficial: https://hyperframes.net/ | Sim | Apache-2.0 (Studio Pro pago à parte) | CLI `npx hyperframes` ou skills `npx skills add heygen-com/hyperframes` | ✅ Código aberto — Apache-2.0 |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; roda local, sem conta e sem custo; site oficial: https://hyperframes.heygen.com/ (atenção: hyperframes.net é um Studio hospedado separado, pago por créditos — não é esta biblioteca) | Sim | Apache-2.0 (Studio Pro pago à parte) | CLI `npx hyperframes` ou skills `npx skills add heygen-com/hyperframes` | ✅ Código aberto — Apache-2.0 |
 | [Motion Canvas](https://motioncanvas.io/) | Animação explicativa TS com editor/preview | Sim | MIT | Dependência | ✅ Código aberto — MIT |
 | [Revideo](https://github.com/midrender/revideo) | Engine de vídeo TS (fork Motion Canvas) com render headless | Sim | MIT | Dependência | ✅ Código aberto — MIT |
 | [Manim](https://www.manim.community/) | Vídeos de matemática/diagramas em Python | Sim | MIT | Dependência | ✅ Código aberto — MIT |

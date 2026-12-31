@@ -1,6 +1,6 @@
 {
  "total": 88,
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "itens": [
   {
    "id": "morluto-rea",
@@ -205,7 +205,7 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
-   "descricao": "HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; site oficial: https://hyperframes.net/",
+   "descricao": "HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; roda local, sem conta e sem custo; site oficial: https://hyperframes.heygen.com/ (atenção: hyperframes.net é um Studio hospedado separado, pago por créditos — não é esta biblioteca)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
    "como_integrar": "CLI npx hyperframes ou skills npx skills add heygen-com/hyperframes",

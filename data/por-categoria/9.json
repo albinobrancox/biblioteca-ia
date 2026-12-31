@@ -31,7 +31,7 @@
     "testes"
    ],
    "autor": "playwright.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "vitest",
@@ -63,7 +63,7 @@
     "testes"
    ],
    "autor": "vitest.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "testing-library",
@@ -94,7 +94,7 @@
     "testes"
    ],
    "autor": "testing-library.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "eslint-typescript-eslint",
@@ -125,7 +125,7 @@
     "typescript"
    ],
    "autor": "eslint.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "prettier",
@@ -155,7 +155,7 @@
     "qualidade"
    ],
    "autor": "prettier.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "biome",
@@ -185,7 +185,7 @@
     "qualidade"
    ],
    "autor": "biomejs.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "axe-core",
@@ -217,7 +217,7 @@
     "qualidade"
    ],
    "autor": "dequelabs",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "pa11y",
@@ -248,7 +248,7 @@
     "qualidade"
    ],
    "autor": "pa11y.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lighthouse-lighthouse-ci",
@@ -282,7 +282,7 @@
     "seo"
    ],
    "autor": "GoogleChrome",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "storybook-2",
@@ -316,7 +316,7 @@
     "testes"
    ],
    "autor": "storybook.js.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "style-dictionary",
@@ -347,7 +347,7 @@
     "qualidade"
    ],
    "autor": "styledictionary.com",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "gitleaks",
@@ -378,7 +378,7 @@
     "qualidade"
    ],
    "autor": "gitleaks",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "semgrep",
@@ -408,7 +408,7 @@
     "qualidade"
    ],
    "autor": "semgrep.dev",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "trivy-osv-scanner",
@@ -439,7 +439,7 @@
     "qualidade"
    ],
    "autor": "aquasecurity",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "renovate",
@@ -470,7 +470,7 @@
     "qualidade"
    ],
    "autor": "renovatebot",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "dependabot-github",
@@ -500,7 +500,7 @@
     "qualidade"
    ],
    "autor": null,
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "docusaurus",
@@ -531,7 +531,7 @@
     "qualidade"
    ],
    "autor": "docusaurus.io",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "wcag-wai-aria-authoring-practices",
@@ -562,7 +562,7 @@
     "qualidade"
    ],
    "autor": "w3.org",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "oxc-oxlint-oxfmt",
@@ -593,7 +593,7 @@
     "qualidade"
    ],
    "autor": "oxc-project",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "webpro-nl-knip",
@@ -626,7 +626,7 @@
     "qualidade"
    ],
    "autor": "webpro-nl",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ossf-scorecard",
@@ -660,7 +660,7 @@
     "qualidade"
    ],
    "autor": "ossf",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "zizmorcore-zizmor",
@@ -691,7 +691,7 @@
     "qualidade"
    ],
    "autor": "zizmorcore",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ast-grep-ast-grep",
@@ -723,7 +723,7 @@
     "qualidade"
    ],
    "autor": "ast-grep",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }
