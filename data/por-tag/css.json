@@ -1,7 +1,7 @@
 {
  "tag": "css",
  "total": 19,
- "gerado_em": "2026-12-31",
+ "gerado_em": "2026-12-30",
  "itens": [
   {
    "id": "hyperframes",
@@ -9,10 +9,10 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
-   "descricao": "HTML/CSS/JS → MP4, pensado p/ agentes",
+   "descricao": "HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; site oficial: https://hyperframes.net/",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
-   "como_integrar": "Dependência/CLI",
+   "como_integrar": "CLI npx hyperframes ou skills npx skills add heygen-com/hyperframes",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
    "score": 96,
@@ -21,6 +21,7 @@
     "agentes",
     "animacao",
     "css",
+    "skills",
     "video"
    ],
    "autor": "heygen-com"

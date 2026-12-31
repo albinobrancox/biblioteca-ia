@@ -147,7 +147,7 @@
   ]
  },
  "skills": {
-  "count": 42,
+  "count": 43,
   "ids": [
    "agents-md",
    "llms-txt",
@@ -187,6 +187,7 @@
    "dietrichgebert-ponytail",
    "mksglu-context-mode",
    "graphify-labs-graphify",
+   "hyperframes",
    "openfilm",
    "getopenscreen-openscreen",
    "leonxlnx-cinetic",

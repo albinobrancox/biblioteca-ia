@@ -8,10 +8,10 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
-   "descricao": "HTML/CSS/JS → MP4, pensado p/ agentes",
+   "descricao": "HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; site oficial: https://hyperframes.net/",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
-   "como_integrar": "Dependência/CLI",
+   "como_integrar": "CLI npx hyperframes ou skills npx skills add heygen-com/hyperframes",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
    "estrelas": 116485,
@@ -31,10 +31,11 @@
     "agentes",
     "animacao",
     "css",
+    "skills",
     "video"
    ],
    "autor": "heygen-com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "motion-canvas",
@@ -65,7 +66,7 @@
     "video"
    ],
    "autor": "motioncanvas.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "revideo",
@@ -97,7 +98,7 @@
     "video"
    ],
    "autor": "midrender",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "manim",
@@ -128,7 +129,7 @@
     "video"
    ],
    "autor": "manim.community",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "moviepy",
@@ -160,7 +161,7 @@
     "video"
    ],
    "autor": "Zulko",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "editly",
@@ -192,7 +193,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "ffmpeg",
@@ -223,7 +224,7 @@
     "video"
    ],
    "autor": "ffmpeg.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "remotion",
@@ -255,7 +256,7 @@
     "video"
    ],
    "autor": "remotion.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "remocn",
@@ -287,7 +288,7 @@
     "video"
    ],
    "autor": "remocn.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "lottie-lottie-web",
@@ -319,7 +320,7 @@
     "video"
    ],
    "autor": "airbnb",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "lottiefiles",
@@ -351,7 +352,7 @@
     "video"
    ],
    "autor": "lottiefiles.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "whisper-cpp",
@@ -383,7 +384,7 @@
     "video"
    ],
    "autor": "ggml-org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "opencut",
@@ -415,7 +416,7 @@
     "video"
    ],
    "autor": "OpenCut-app",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "losslesscut",
@@ -447,7 +448,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "shotstack-creatomate-json2video",
@@ -479,7 +480,7 @@
     "video"
    ],
    "autor": "shotstack.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "openfilm",
@@ -515,7 +516,7 @@
     "video"
    ],
    "autor": "openfilm",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "openmontageinc-openmontage",
@@ -549,7 +550,7 @@
     "video"
    ],
    "autor": "OpenMontageInc",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "vanilagy-mediabunny",
@@ -583,7 +584,7 @@
     "video"
    ],
    "autor": "Vanilagy",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -618,7 +619,7 @@
     "video"
    ],
    "autor": "getopenscreen",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "leonxlnx-cinetic",
@@ -653,7 +654,7 @@
     "video"
    ],
    "autor": "Leonxlnx",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   }
  ]
 }

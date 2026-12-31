@@ -1,7 +1,7 @@
 {
  "tag": "skills",
- "total": 42,
- "gerado_em": "2026-12-31",
+ "total": 43,
+ "gerado_em": "2026-12-30",
  "itens": [
   {
    "id": "morluto-rea",
@@ -157,6 +157,29 @@
     "skills"
    ],
    "autor": "pbakaus"
+  },
+  {
+   "id": "hyperframes",
+   "nome": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "HTML/CSS/JS → MP4 determinístico, pensado p/ agentes, com skills próprias; site oficial: https://hyperframes.net/",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (Studio Pro pago à parte)",
+   "como_integrar": "CLI npx hyperframes ou skills npx skills add heygen-com/hyperframes",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "heygen-com"
   },
   {
    "id": "tt-a1i-archify",

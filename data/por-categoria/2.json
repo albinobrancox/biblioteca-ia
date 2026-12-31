@@ -31,7 +31,7 @@
     "agentes"
    ],
    "autor": "langchain-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "langchain",
@@ -63,7 +63,7 @@
     "ia-generativa"
    ],
    "autor": "langchain-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "crewai",
@@ -94,7 +94,7 @@
     "agentes"
    ],
    "autor": "crewAIInc",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "openai-agents-sdk",
@@ -126,7 +126,7 @@
     "mcp"
    ],
    "autor": "openai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "microsoft-agent-framework",
@@ -157,7 +157,7 @@
     "agentes"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "autogen",
@@ -188,7 +188,7 @@
     "agentes"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "google-adk",
@@ -219,7 +219,7 @@
     "agentes"
    ],
    "autor": "google",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "pydantic-ai",
@@ -250,7 +250,7 @@
     "agentes"
    ],
    "autor": "pydantic",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "mastra",
@@ -281,7 +281,7 @@
     "agentes"
    ],
    "autor": "mastra-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "vercel-ai-sdk",
@@ -312,7 +312,7 @@
     "agentes"
    ],
    "autor": "vercel",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "smolagents",
@@ -344,7 +344,7 @@
     "curadoria"
    ],
    "autor": "huggingface",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "agno",
@@ -375,7 +375,7 @@
     "agentes"
    ],
    "autor": "agno-agi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "llamaindex",
@@ -407,7 +407,7 @@
     "dados"
    ],
    "autor": "run-llama",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "haystack",
@@ -438,7 +438,7 @@
     "agentes"
    ],
    "autor": "deepset-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "ragflow",
@@ -469,7 +469,7 @@
     "agentes"
    ],
    "autor": "infiniflow",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "dify",
@@ -501,7 +501,7 @@
     "ia-generativa"
    ],
    "autor": "langgenius",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "mem0",
@@ -532,7 +532,7 @@
     "agentes"
    ],
    "autor": "mem0ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "letta",
@@ -563,7 +563,7 @@
     "agentes"
    ],
    "autor": "letta-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "langfuse",
@@ -595,7 +595,7 @@
     "prompts"
    ],
    "autor": "langfuse",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "promptfoo",
@@ -628,7 +628,7 @@
     "testes"
    ],
    "autor": "promptfoo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "inspect-ai",
@@ -659,7 +659,7 @@
     "agentes"
    ],
    "autor": "UKGovernmentBEIS",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "ragas-deepeval",
@@ -692,7 +692,7 @@
     "testes"
    ],
    "autor": "vibrantlabsai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "guardrails-ai",
@@ -723,7 +723,7 @@
     "agentes"
    ],
    "autor": "guardrails-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "nemo-guardrails",
@@ -754,7 +754,7 @@
     "agentes"
    ],
    "autor": "NVIDIA-NeMo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "github-spec-kit",
@@ -785,7 +785,7 @@
     "agentes"
    ],
    "autor": "github",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "a2aproject-a2a",
@@ -817,7 +817,7 @@
     "mcp"
    ],
    "autor": "a2aproject",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "e2b-dev-e2b",
@@ -848,7 +848,7 @@
     "agentes"
    ],
    "autor": "e2b-dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "graphify-labs-graphify",
@@ -882,7 +882,7 @@
     "skills"
    ],
    "autor": "Graphify-Labs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "ag-ui-protocol-ag-ui",
@@ -916,7 +916,7 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "getzep-graphiti",
@@ -949,7 +949,7 @@
     "mcp"
    ],
    "autor": "getzep",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "opensandbox-group-opensandbox",
@@ -982,7 +982,7 @@
     "mcp"
    ],
    "autor": "opensandbox-group",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "mirabase-mirabase",
@@ -1014,7 +1014,7 @@
     "mcp"
    ],
    "autor": "mirabase",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   }
  ]
 }

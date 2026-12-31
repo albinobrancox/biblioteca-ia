@@ -33,7 +33,7 @@
     "react"
    ],
    "autor": "ui.shadcn.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "tailwind-css",
@@ -63,7 +63,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "radix-ui",
@@ -91,7 +91,7 @@
    },
    "tags": [],
    "autor": "radix-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "material-ui-mui",
@@ -121,7 +121,7 @@
     "react"
    ],
    "autor": "mui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "ant-design",
@@ -152,7 +152,7 @@
     "design-system"
    ],
    "autor": "ant.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "mantine",
@@ -182,7 +182,7 @@
     "design-system"
    ],
    "autor": "mantine.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "chakra-ui",
@@ -212,7 +212,7 @@
     "design-system"
    ],
    "autor": "chakra-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "vuetify",
@@ -242,7 +242,7 @@
     "vue"
    ],
    "autor": "vuetifyjs.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "primevue-primereact",
@@ -273,7 +273,7 @@
     "vue"
    ],
    "autor": "primevue.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "magic-ui",
@@ -305,7 +305,7 @@
     "landing"
    ],
    "autor": "magicui.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "react-bits",
@@ -337,7 +337,7 @@
     "react"
    ],
    "autor": "reactbits.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "aceternity-ui",
@@ -368,7 +368,7 @@
     "landing"
    ],
    "autor": "ui.aceternity.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "tailwind-plus",
@@ -398,7 +398,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "bootstrap",
@@ -429,7 +429,7 @@
     "design-system"
    ],
    "autor": "getbootstrap.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "daisyui",
@@ -460,7 +460,7 @@
     "design-system"
    ],
    "autor": "daisyui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "storybook",
@@ -492,7 +492,7 @@
     "testes"
    ],
    "autor": "storybook.js.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "tanstack-table-query",
@@ -520,7 +520,7 @@
    },
    "tags": [],
    "autor": "tanstack.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "recharts",
@@ -550,7 +550,7 @@
     "react"
    ],
    "autor": "recharts.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "base-ui",
@@ -582,7 +582,7 @@
     "react"
    ],
    "autor": "base-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "meta-astryx",
@@ -617,7 +617,7 @@
     "react"
    ],
    "autor": "meta",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "shoelace-style-webawesome",
@@ -650,7 +650,7 @@
     "design-system"
    ],
    "autor": "shoelace-style",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "adobe-react-spectrum",
@@ -684,7 +684,7 @@
     "react"
    ],
    "autor": "adobe",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "nuxt-ui",
@@ -717,7 +717,7 @@
     "vue"
    ],
    "autor": "nuxt",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "skeletonlabs-skeleton",
@@ -751,7 +751,7 @@
     "svelte"
    ],
    "autor": "skeletonlabs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "chakra-ui-ark",
@@ -787,7 +787,7 @@
     "vue"
    ],
    "autor": "chakra-ui",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   },
   {
    "id": "copilotkit-copilotkit",
@@ -821,7 +821,7 @@
     "react"
    ],
    "autor": "CopilotKit",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2026-12-30"
   }
  ]
 }
