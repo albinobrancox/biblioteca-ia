@@ -1,8 +1,28 @@
 {
  "tag": "qualidade",
- "total": 40,
+ "total": 46,
  "gerado_em": "2027-01-01",
  "itens": [
+  {
+   "id": "stablyai-orca",
+   "nome": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Orquestrador p/ rodar frota de agentes de CLI em worktrees paralelos, com revisão de diffs, app móvel e runtime remoto, usando as assinaturas do próprio usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "App desktop (macOS/Windows/Linux) conectando os CLIs já assinados; revisar permissões antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "stablyai"
+  },
   {
    "id": "mattpocock-skills",
    "nome": "mattpocock/skills",
@@ -71,6 +91,28 @@
    "autor": "pbakaus"
   },
   {
+   "id": "emilkowalski-skills",
+   "nome": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills de design engineering e animação/motion p/ agentes: curvas, duração, gestos, revisão de animações e escolha de biblioteca de UI, com gosto de produto real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills@latest add emilkowalski/skills; revisar antes de instalar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "emilkowalski"
+  },
+  {
    "id": "pa11y",
    "nome": "Pa11y",
    "url": "https://pa11y.org/",
@@ -108,6 +150,29 @@
     "qualidade"
    ],
    "autor": "aquasecurity"
+  },
+  {
+   "id": "grafana-k6",
+   "nome": "grafana/k6",
+   "url": "https://github.com/grafana/k6/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Teste de carga e performance como código em JavaScript/TypeScript (HTTP, WebSockets, gRPC, browser) p/ agentes validarem SLOs e regressões em CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte; Grafana Cloud k6 é serviço pago separado)",
+   "como_integrar": "Binário único; scripts JS/TS com thresholds que falham o pipeline, local/CI/Kubernetes",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0 (copyleft)",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "performance",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "grafana"
   },
   {
    "id": "googlechrome-modern-web-guidance",
@@ -620,6 +685,48 @@
    "autor": "dequelabs"
   },
   {
+   "id": "vale-cli-vale",
+   "nome": "vale-cli/vale",
+   "url": "https://github.com/vale-cli/vale",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Linter de prosa ciente de marcação (Markdown, HTML, reStructuredText) com regras YAML de estilo: qualidade e documentação consistentes, sem texto com cara de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI local/CI (vale sync + vale docs/), GitHub Action oficial e LSP",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "vale-cli"
+  },
+  {
+   "id": "meituan-longcat-longcat-video",
+   "nome": "meituan-longcat/LongCat-Video",
+   "url": "https://github.com/meituan-longcat/LongCat-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo 13,6B (texto→vídeo, imagem→vídeo e continuação) focado em vídeos longos sem deriva de cor/qualidade; IA generativa com pesos abertos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos (model card oficial no Hugging Face), sem direitos sobre marcas/patentes da Meituan",
+   "como_integrar": "Checkpoint no Hugging Face, scripts oficiais ou Diffusers; exige GPU compatível",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade",
+    "video"
+   ],
+   "autor": "meituan-longcat"
+  },
+  {
    "id": "schemathesis-schemathesis",
    "nome": "schemathesis/schemathesis",
    "url": "https://github.com/schemathesis/schemathesis",
@@ -684,6 +791,28 @@
     "typescript"
    ],
    "autor": "antithesishq"
+  },
+  {
+   "id": "openaq-api",
+   "nome": "OpenAQ API",
+   "url": "https://docs.openaq.org/about/terms",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Dados globais de qualidade do ar por estação (PM2.5, PM10, NO2, O3) via API p/ agentes montarem dashboards ambientais, alertas e análises de saúde pública",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Chave gratuita e atribuição obrigatórias; cada fonte de dados tem licença própria (CC, governamental aberta ou termos próprios); API hospedada não pode duplicar/concorrer com a oferta central",
+   "como_integrar": "API v3 com header X-API-Key; conferir o campo de licença de cada localidade antes de publicar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por fonte de dados; atribuição obrigatória",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "qualidade"
+   ],
+   "autor": "docs.openaq.org"
   },
   {
    "id": "semgrep",

@@ -1058,6 +1058,40 @@
    ],
    "autor": "images.nasa.gov",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "iconoir",
+   "nome": "Iconoir",
+   "url": "https://iconoir.com/docs/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones SVG de traço fino e estilo mais leve que os conjuntos dominantes (1.383 ícones + variantes sólidas) p/ interfaces de agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT, incluindo uso comercial (FAQ oficial)",
+   "como_integrar": "Pacotes React/React Native/Vue/Solid/Flutter, CSS ou SVG avulso",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "css",
+    "icones",
+    "react",
+    "vue"
+   ],
+   "autor": "iconoir.com",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

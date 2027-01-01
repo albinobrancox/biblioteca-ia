@@ -910,6 +910,73 @@
    ],
    "autor": "pncp.gov.br",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "okfn-brasil-querido-diario",
+   "nome": "okfn-brasil/querido-diario",
+   "url": "https://github.com/okfn-brasil/querido-diario",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca e monitoramento de diários oficiais municipais brasileiros em texto pesquisável, via plataforma e API: dados p/ agentes de pesquisa cívica, jornalismo e fiscalização",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código MIT e informações da plataforma CC BY 4.0, salvo licença específica indicada (docs oficiais)",
+   "como_integrar": "API pública documentada da Open Knowledge Brasil ou repositórios MIT do ecossistema",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC BY 4.0 (dados)",
+   "rea": false,
+   "estrelas": 1443,
+   "forks": 508,
+   "ultimo_push": "2026-10-12T22:11:13Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 72,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 26.8,
+    "forks": 8.6,
+    "atividade": 12.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "documentacao"
+   ],
+   "autor": "okfn-brasil",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "openaq-api",
+   "nome": "OpenAQ API",
+   "url": "https://docs.openaq.org/about/terms",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Dados globais de qualidade do ar por estação (PM2.5, PM10, NO2, O3) via API p/ agentes montarem dashboards ambientais, alertas e análises de saúde pública",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Chave gratuita e atribuição obrigatórias; cada fonte de dados tem licença própria (CC, governamental aberta ou termos próprios); API hospedada não pode duplicar/concorrer com a oferta central",
+   "como_integrar": "API v3 com header X-API-Key; conferir o campo de licença de cada localidade antes de publicar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por fonte de dados; atribuição obrigatória",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "qualidade"
+   ],
+   "autor": "docs.openaq.org",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "tag": "dados",
- "total": 43,
+ "total": 48,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -331,6 +331,49 @@
    "autor": "docling-project"
   },
   {
+   "id": "googleapis-mcp-toolbox",
+   "nome": "googleapis/mcp-toolbox",
+   "url": "https://github.com/googleapis/mcp-toolbox",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP Toolbox for Databases do Google: servidor MCP p/ Postgres, MySQL, BigQuery, Spanner, MongoDB e Redis, com ferramentas prontas e customizadas via tools.yaml p/ agentes consultarem dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx -y @toolbox-sdk/server --prebuilt=postgres --stdio ou binário/container; credenciais fora do repo, revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleapis"
+  },
+  {
+   "id": "visgl-deck-gl",
+   "nome": "visgl/deck.gl",
+   "url": "https://github.com/visgl/deck.gl",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de grandes conjuntos de dados em GPU (WebGL2/WebGPU) por camadas compostas: mapas e dataviz pesada além de D3/Recharts/MapLibre",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm deck.gl (JS puro ou React) ou Python pydeck",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "dados",
+    "react"
+   ],
+   "autor": "visgl"
+  },
+  {
    "id": "nvidia-garak",
    "nome": "NVIDIA/garak",
    "url": "https://github.com/NVIDIA/garak",
@@ -481,6 +524,27 @@
    "autor": "googleanalytics"
   },
   {
+   "id": "arize-ai-phoenix",
+   "nome": "Arize-ai/phoenix",
+   "url": "https://github.com/Arize-ai/phoenix",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Observabilidade e avaliação de agentes self-hosted: traces OpenTelemetry/OpenInference, datasets, experimentos e avaliadores, com MCP/CLI p/ o agente consultar traces",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Servidor Elastic License 2.0 (ELv2, source-available: sem oferecer como serviço hospedado a terceiros); pacotes cliente/OTel Apache-2.0",
+   "como_integrar": "pip install arize-phoenix + phoenix serve ou Docker; instrumentar com OpenInference/OTel",
+   "sinalizacao": "⚠️ Híbrido — servidor ELv2; clientes Apache-2.0, conferir o pacote",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp"
+   ],
+   "autor": "Arize-ai"
+  },
+  {
    "id": "schemathesis-schemathesis",
    "nome": "schemathesis/schemathesis",
    "url": "https://github.com/schemathesis/schemathesis",
@@ -602,6 +666,28 @@
     "dados"
    ],
    "autor": "openalex.org"
+  },
+  {
+   "id": "okfn-brasil-querido-diario",
+   "nome": "okfn-brasil/querido-diario",
+   "url": "https://github.com/okfn-brasil/querido-diario",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca e monitoramento de diários oficiais municipais brasileiros em texto pesquisável, via plataforma e API: dados p/ agentes de pesquisa cívica, jornalismo e fiscalização",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código MIT e informações da plataforma CC BY 4.0, salvo licença específica indicada (docs oficiais)",
+   "como_integrar": "API pública documentada da Open Knowledge Brasil ou repositórios MIT do ecossistema",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC BY 4.0 (dados)",
+   "rea": false,
+   "score": 72,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "documentacao"
+   ],
+   "autor": "okfn-brasil"
   },
   {
    "id": "smithsonian-open-access",
@@ -749,6 +835,28 @@
     "dados"
    ],
    "autor": "techdocs.gbif.org"
+  },
+  {
+   "id": "openaq-api",
+   "nome": "OpenAQ API",
+   "url": "https://docs.openaq.org/about/terms",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Dados globais de qualidade do ar por estação (PM2.5, PM10, NO2, O3) via API p/ agentes montarem dashboards ambientais, alertas e análises de saúde pública",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Chave gratuita e atribuição obrigatórias; cada fonte de dados tem licença própria (CC, governamental aberta ou termos próprios); API hospedada não pode duplicar/concorrer com a oferta central",
+   "como_integrar": "API v3 com header X-API-Key; conferir o campo de licença de cada localidade antes de publicar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por fonte de dados; atribuição obrigatória",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "qualidade"
+   ],
+   "autor": "docs.openaq.org"
   },
   {
    "id": "allenai-objaverse-xl",

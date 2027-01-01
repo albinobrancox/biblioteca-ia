@@ -1100,6 +1100,107 @@
    ],
    "autor": "phaserjs",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "oframe-ogl",
+   "nome": "oframe/ogl",
+   "url": "https://github.com/oframe/ogl",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL mínimo (~29 KB, zero dependências), API próxima do Three.js mas colada no WebGL: shaders próprios e animação 3d leve p/ hero/landing sem engine inteira",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público, texto no README oficial)",
+   "como_integrar": "npm ogl, import ESM ou CDN; exemplos oficiais como base",
+   "sinalizacao": "✅ Código aberto — Unlicense",
+   "rea": false,
+   "estrelas": 4806,
+   "forks": 259,
+   "ultimo_push": "2025-04-13T07:51:49Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 67,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.3,
+    "forks": 7.7,
+    "atividade": 3.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "api",
+    "landing"
+   ],
+   "autor": "oframe",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "argyleink-gl-flip",
+   "nome": "argyleink/gl-flip",
+   "url": "https://github.com/argyleink/gl-flip",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Transições FLIP interruptíveis com física de mola em WebGL2 e zero dependências: elementos DOM reais voam/morfam com shaders de animação e voltam ao DOM; fallback WAAPI e prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Importar src/index.js (ES modules; ainda fora do npm) — nicho promissor, API jovem",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "estrelas": 99,
+   "forks": 0,
+   "ultimo_push": "2026-12-31T13:16:00Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 57,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 17.0,
+    "forks": 0.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "api"
+   ],
+   "autor": "argyleink",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "oframe-ogpu",
+   "nome": "oframe/ogpu",
+   "url": "https://github.com/oframe/ogpu",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework WebGPU mínimo (sucessor espiritual do OGL), shaders WGSL à mão e AGENTS.md como fonte de verdade: starter 3d/animação feito p/ agentes crescerem o código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Clonar como base do app (Vite, ES modules); exige navegador com WebGPU; sem API estável por design",
+   "sinalizacao": "✅ Código aberto — Unlicense (nicho promissor)",
+   "rea": false,
+   "estrelas": 173,
+   "forks": 11,
+   "ultimo_push": "2026-12-17T10:27:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 62,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 19.0,
+    "forks": 3.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "api"
+   ],
+   "autor": "oframe",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

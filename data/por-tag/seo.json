@@ -1,8 +1,29 @@
 {
  "tag": "seo",
- "total": 1,
+ "total": 2,
  "gerado_em": "2027-01-01",
  "itens": [
+  {
+   "id": "coreyhaines31-marketingskills",
+   "nome": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "~53 skills de marketing p/ agentes (CRO, copywriting, SEO/AI-SEO, analytics, pricing, lançamentos), com contexto compartilhado via skill product-marketing",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills add coreyhaines31/marketingskills; revisar cada skill antes de instalar (há integrações patrocinadas divulgadas)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "seo",
+    "skills"
+   ],
+   "autor": "coreyhaines31"
+  },
   {
    "id": "lighthouse-lighthouse-ci",
    "nome": "Lighthouse / Lighthouse CI",

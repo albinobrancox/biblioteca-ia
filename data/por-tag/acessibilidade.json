@@ -1,6 +1,6 @@
 {
  "tag": "acessibilidade",
- "total": 11,
+ "total": 12,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -203,6 +203,27 @@
     "svelte"
    ],
    "autor": "huntabyte"
+  },
+  {
+   "id": "kobaltedev-kobalte",
+   "nome": "kobaltedev/kobalte",
+   "url": "https://github.com/kobaltedev/kobalte",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivos headless acessíveis (estilo Radix) p/ SolidJS: componentes com acessibilidade pronta p/ o agente estilizar livre; cobre a stack Solid",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @kobalte/core em projeto Solid",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "design-system"
+   ],
+   "autor": "kobaltedev"
   },
   {
    "id": "guidepup-guidepup",

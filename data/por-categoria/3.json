@@ -1261,6 +1261,139 @@
    ],
    "autor": "maplibre",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "ueberdosis-tiptap",
+   "nome": "ueberdosis/tiptap",
+   "url": "https://github.com/ueberdosis/tiptap",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Editor rich-text headless sobre ProseMirror p/ React, Vue ou vanilla: componentes e extensões p/ o agente montar editor tipo Notion/CMS com UI própria; tem skill oficial p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Núcleo e extensões do repo MIT; Pro Extensions (colaboração, comentários, IA) e Tiptap Cloud pagos por assinatura",
+   "como_integrar": "npm @tiptap/core + extensões + binding do framework; UI do projeto",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; Pro/Cloud pagos, conferir item a item",
+   "rea": false,
+   "estrelas": 39439,
+   "forks": 3272,
+   "ultimo_push": "2027-01-01T20:42:42Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 39.0,
+    "forks": 11.2,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "design-system",
+    "react",
+    "skills",
+    "vue"
+   ],
+   "autor": "ueberdosis",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "unocss-unocss",
+   "nome": "unocss/unocss",
+   "url": "https://github.com/unocss/unocss",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Motor de CSS atômico sob demanda, sem utilitários no núcleo (tudo via presets): alternativa de estilo ao Tailwind, com attributify, shortcuts e ícones como classe",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Plugin Vite/Nuxt/Astro/Webpack/PostCSS ou CLI; presets em uno.config",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 18989,
+   "forks": 1056,
+   "ultimo_push": "2026-12-31T08:58:17Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 36.3,
+    "forks": 9.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "css",
+    "icones"
+   ],
+   "autor": "unocss",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "kobaltedev-kobalte",
+   "nome": "kobaltedev/kobalte",
+   "url": "https://github.com/kobaltedev/kobalte",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivos headless acessíveis (estilo Radix) p/ SolidJS: componentes com acessibilidade pronta p/ o agente estilizar livre; cobre a stack Solid",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @kobalte/core em projeto Solid",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 1941,
+   "forks": 164,
+   "ultimo_push": "2027-01-01T17:13:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 75,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 27.9,
+    "forks": 7.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "design-system"
+   ],
+   "autor": "kobaltedev",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "visgl-deck-gl",
+   "nome": "visgl/deck.gl",
+   "url": "https://github.com/visgl/deck.gl",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de grandes conjuntos de dados em GPU (WebGL2/WebGPU) por camadas compostas: mapas e dataviz pesada além de D3/Recharts/MapLibre",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm deck.gl (JS puro ou React) ou Python pydeck",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 14976,
+   "forks": 2350,
+   "ultimo_push": "2027-01-01T03:56:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.5,
+    "forks": 10.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "dados",
+    "react"
+   ],
+   "autor": "visgl",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

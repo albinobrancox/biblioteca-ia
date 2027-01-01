@@ -1,6 +1,6 @@
 {
  "tag": "performance",
- "total": 4,
+ "total": 5,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -50,6 +50,29 @@
     "skills"
    ],
    "autor": "ChromeDevTools"
+  },
+  {
+   "id": "grafana-k6",
+   "nome": "grafana/k6",
+   "url": "https://github.com/grafana/k6/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Teste de carga e performance como código em JavaScript/TypeScript (HTTP, WebSockets, gRPC, browser) p/ agentes validarem SLOs e regressões em CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte; Grafana Cloud k6 é serviço pago separado)",
+   "como_integrar": "Binário único; scripts JS/TS com thresholds que falham o pipeline, local/CI/Kubernetes",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0 (copyleft)",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "performance",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "grafana"
   },
   {
    "id": "googlechrome-modern-web-guidance",

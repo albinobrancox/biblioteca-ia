@@ -725,6 +725,38 @@
    ],
    "autor": "alexpate",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "bestofjs-bestofjs",
+   "nome": "bestofjs/bestofjs",
+   "url": "https://github.com/bestofjs/bestofjs",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria viva de ~3.000 projetos JavaScript/web com tendências diárias de estrelas: lista p/ agentes descobrirem bibliotecas em ascensão além das listas estáticas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (site/repo); projetos catalogados têm licenças próprias",
+   "como_integrar": "Consultar bestofjs.org por tags/tendências e o ranking semanal",
+   "sinalizacao": "✅ Código aberto — MIT (curadoria); ⚠️ conferir cada projeto",
+   "rea": false,
+   "estrelas": 3142,
+   "forks": 166,
+   "ultimo_push": "2027-01-01T12:52:09Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 74,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 29.7,
+    "forks": 7.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "bestofjs",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

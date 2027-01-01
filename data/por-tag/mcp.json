@@ -1,6 +1,6 @@
 {
  "tag": "mcp",
- "total": 54,
+ "total": 59,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -592,6 +592,28 @@
    "autor": "PrefectHQ"
   },
   {
+   "id": "googleapis-mcp-toolbox",
+   "nome": "googleapis/mcp-toolbox",
+   "url": "https://github.com/googleapis/mcp-toolbox",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP Toolbox for Databases do Google: servidor MCP p/ Postgres, MySQL, BigQuery, Spanner, MongoDB e Redis, com ferramentas prontas e customizadas via tools.yaml p/ agentes consultarem dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx -y @toolbox-sdk/server --prebuilt=postgres --stdio ou binário/container; credenciais fora do repo, revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleapis"
+  },
+  {
    "id": "getzep-graphiti",
    "nome": "getzep/graphiti",
    "url": "https://github.com/getzep/graphiti",
@@ -858,6 +880,27 @@
    "autor": "EverMind-AI"
   },
   {
+   "id": "arize-ai-phoenix",
+   "nome": "Arize-ai/phoenix",
+   "url": "https://github.com/Arize-ai/phoenix",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Observabilidade e avaliação de agentes self-hosted: traces OpenTelemetry/OpenInference, datasets, experimentos e avaliadores, com MCP/CLI p/ o agente consultar traces",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Servidor Elastic License 2.0 (ELv2, source-available: sem oferecer como serviço hospedado a terceiros); pacotes cliente/OTel Apache-2.0",
+   "como_integrar": "pip install arize-phoenix + phoenix serve ou Docker; instrumentar com OpenInference/OTel",
+   "sinalizacao": "⚠️ Híbrido — servidor ELv2; clientes Apache-2.0, conferir o pacote",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp"
+   ],
+   "autor": "Arize-ai"
+  },
+  {
    "id": "0xsline-openchatcut",
    "nome": "0xsline/OpenChatCut",
    "url": "https://github.com/0xsline/OpenChatCut",
@@ -903,6 +946,26 @@
    "autor": "google-labs-code"
   },
   {
+   "id": "anthropics-claude-agent-sdk-python",
+   "nome": "anthropics/claude-agent-sdk-python",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK oficial da Anthropic p/ construir agentes com o loop e as ferramentas do Claude Code em Python (tools customizadas como MCP in-process, hooks, permissões)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper Python MIT; uso do SDK regido pelos Commercial Terms da Anthropic e o CLI embutido não é aberto",
+   "como_integrar": "pip install claude-agent-sdk; conferir os termos comerciais antes de produto",
+   "sinalizacao": "⚠️ Híbrido — Python MIT; uso/CLI sob termos comerciais da Anthropic",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "anthropics"
+  },
+  {
    "id": "dicebear-dicebear",
    "nome": "dicebear/dicebear",
    "url": "https://github.com/dicebear/dicebear",
@@ -922,6 +985,27 @@
     "mcp"
    ],
    "autor": "dicebear"
+  },
+  {
+   "id": "grafana-mcp-grafana",
+   "nome": "grafana/mcp-grafana",
+   "url": "https://github.com/grafana/mcp-grafana",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP oficial da Grafana Labs: dashboards, Prometheus/Loki, alertas e incidentes p/ o agente investigar observabilidade (modo read-only disponível)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (só este servidor; o Grafana em si é AGPL-3.0)",
+   "como_integrar": "uvx mcp-grafana na config MCP com URL e token de service account próprios; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "grafana"
   },
   {
    "id": "mirabase-mirabase",
@@ -987,6 +1071,31 @@
     "react"
    ],
    "autor": "flohoeller"
+  },
+  {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz"
   },
   {
    "id": "base-dos-dados",

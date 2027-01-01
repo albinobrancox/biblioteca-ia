@@ -1,6 +1,6 @@
 {
  "tag": "landing",
- "total": 5,
+ "total": 6,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -70,6 +70,28 @@
     "landing"
    ],
    "autor": "magicui.design"
+  },
+  {
+   "id": "oframe-ogl",
+   "nome": "oframe/ogl",
+   "url": "https://github.com/oframe/ogl",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL mínimo (~29 KB, zero dependências), API próxima do Three.js mas colada no WebGL: shaders próprios e animação 3d leve p/ hero/landing sem engine inteira",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público, texto no README oficial)",
+   "como_integrar": "npm ogl, import ESM ou CDN; exemplos oficiais como base",
+   "sinalizacao": "✅ Código aberto — Unlicense",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "api",
+    "landing"
+   ],
+   "autor": "oframe"
   },
   {
    "id": "aceternity-ui",

@@ -1,6 +1,6 @@
 {
  "tag": "css",
- "total": 29,
+ "total": 31,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -162,6 +162,26 @@
    "autor": "adobe"
   },
   {
+   "id": "unocss-unocss",
+   "nome": "unocss/unocss",
+   "url": "https://github.com/unocss/unocss",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Motor de CSS atômico sob demanda, sem utilitários no núcleo (tudo via presets): alternativa de estilo ao Tailwind, com attributify, shortcuts e ícones como classe",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Plugin Vite/Nuxt/Astro/Webpack/PostCSS ou CLI; presets em uno.config",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "css",
+    "icones"
+   ],
+   "autor": "unocss"
+  },
+  {
    "id": "tailwind-css",
    "nome": "Tailwind CSS",
    "url": "https://tailwindcss.com/",
@@ -284,6 +304,29 @@
     "icones"
    ],
    "autor": "heroicons.com"
+  },
+  {
+   "id": "iconoir",
+   "nome": "Iconoir",
+   "url": "https://iconoir.com/docs/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones SVG de traço fino e estilo mais leve que os conjuntos dominantes (1.383 ícones + variantes sólidas) p/ interfaces de agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT, incluindo uso comercial (FAQ oficial)",
+   "como_integrar": "Pacotes React/React Native/Vue/Solid/Flutter, CSS ou SVG avulso",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "icones",
+    "react",
+    "vue"
+   ],
+   "autor": "iconoir.com"
   },
   {
    "id": "style-dictionary",

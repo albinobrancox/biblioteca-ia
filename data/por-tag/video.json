@@ -1,6 +1,6 @@
 {
  "tag": "video",
- "total": 46,
+ "total": 50,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -218,6 +218,28 @@
     "video"
    ],
    "autor": "xinntao"
+  },
+  {
+   "id": "browser-use-video-use",
+   "nome": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+   "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "browser-use"
   },
   {
    "id": "ace-music-ace-step-1-5",
@@ -606,6 +628,28 @@
    "autor": "Lightricks"
   },
   {
+   "id": "meituan-longcat-longcat-video",
+   "nome": "meituan-longcat/LongCat-Video",
+   "url": "https://github.com/meituan-longcat/LongCat-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo 13,6B (texto→vídeo, imagem→vídeo e continuação) focado em vídeos longos sem deriva de cor/qualidade; IA generativa com pesos abertos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos (model card oficial no Hugging Face), sem direitos sobre marcas/patentes da Meituan",
+   "como_integrar": "Checkpoint no Hugging Face, scripts oficiais ou Diffusers; exige GPU compatível",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade",
+    "video"
+   ],
+   "autor": "meituan-longcat"
+  },
+  {
    "id": "editly",
    "nome": "Editly",
    "url": "https://github.com/mifi/editly",
@@ -689,6 +733,31 @@
     "video"
    ],
    "autor": "Leonxlnx"
+  },
+  {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz"
   },
   {
    "id": "nasa-image-and-video-library",
@@ -801,6 +870,27 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "minimax-h3",
+   "nome": "MiniMax H3",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo com áudio sincronizado, alternativa de alta capacidade aos modelos já catalogados; IA generativa com pesos públicos sob licença comunitária",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MiniMax H3 Community License: exclui EUA, UE, Reino Unido e Coreia do Sul; uso comercial acima de US$ 20 milhões/ano exige autorização separada",
+   "como_integrar": "Checkpoint oficial no Hugging Face ou ComfyUI, conferindo território, receita e avisos antes do uso",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária restritiva por território/receita",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "huggingface.co"
   },
   {
    "id": "huggingface-diffusers-js",

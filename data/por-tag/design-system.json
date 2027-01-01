@@ -1,6 +1,6 @@
 {
  "tag": "design-system",
- "total": 33,
+ "total": 35,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -185,6 +185,29 @@
     "react"
    ],
    "autor": "adobe"
+  },
+  {
+   "id": "ueberdosis-tiptap",
+   "nome": "ueberdosis/tiptap",
+   "url": "https://github.com/ueberdosis/tiptap",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Editor rich-text headless sobre ProseMirror p/ React, Vue ou vanilla: componentes e extensões p/ o agente montar editor tipo Notion/CMS com UI própria; tem skill oficial p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Núcleo e extensões do repo MIT; Pro Extensions (colaboração, comentários, IA) e Tiptap Cloud pagos por assinatura",
+   "como_integrar": "npm @tiptap/core + extensões + binding do framework; UI do projeto",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; Pro/Cloud pagos, conferir item a item",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "design-system",
+    "react",
+    "skills",
+    "vue"
+   ],
+   "autor": "ueberdosis"
   },
   {
    "id": "alexpate-awesome-design-systems",
@@ -486,6 +509,27 @@
     "svelte"
    ],
    "autor": "threlte"
+  },
+  {
+   "id": "kobaltedev-kobalte",
+   "nome": "kobaltedev/kobalte",
+   "url": "https://github.com/kobaltedev/kobalte",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivos headless acessíveis (estilo Radix) p/ SolidJS: componentes com acessibilidade pronta p/ o agente estilizar livre; cobre a stack Solid",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @kobalte/core em projeto Solid",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "design-system"
+   ],
+   "autor": "kobaltedev"
   },
   {
    "id": "ibelick-motion-primitives",

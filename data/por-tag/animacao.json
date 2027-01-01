@@ -1,6 +1,6 @@
 {
  "tag": "animacao",
- "total": 73,
+ "total": 79,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -72,6 +72,28 @@
     "video"
    ],
    "autor": "OpenMontageInc"
+  },
+  {
+   "id": "emilkowalski-skills",
+   "nome": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills de design engineering e animação/motion p/ agentes: curvas, duração, gestos, revisão de animações e escolha de biblioteca de UI, com gosto de produto real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills@latest add emilkowalski/skills; revisar antes de instalar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "emilkowalski"
   },
   {
    "id": "pixijs-pixijs",
@@ -261,6 +283,28 @@
     "video"
    ],
    "autor": "mifi"
+  },
+  {
+   "id": "browser-use-video-use",
+   "nome": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+   "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "browser-use"
   },
   {
    "id": "react-three-fiber-drei",
@@ -1067,6 +1111,31 @@
    "autor": "DavidHDev"
   },
   {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz"
+  },
+  {
    "id": "react-bits",
    "nome": "React Bits",
    "url": "https://reactbits.dev/",
@@ -1086,6 +1155,28 @@
     "react"
    ],
    "autor": "reactbits.dev"
+  },
+  {
+   "id": "oframe-ogl",
+   "nome": "oframe/ogl",
+   "url": "https://github.com/oframe/ogl",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL mínimo (~29 KB, zero dependências), API próxima do Three.js mas colada no WebGL: shaders próprios e animação 3d leve p/ hero/landing sem engine inteira",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público, texto no README oficial)",
+   "como_integrar": "npm ogl, import ESM ou CDN; exemplos oficiais como base",
+   "sinalizacao": "✅ Código aberto — Unlicense",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "api",
+    "landing"
+   ],
+   "autor": "oframe"
   },
   {
    "id": "givemotion-givemotion",
@@ -1280,6 +1371,28 @@
    "autor": "vostoklabs"
   },
   {
+   "id": "oframe-ogpu",
+   "nome": "oframe/ogpu",
+   "url": "https://github.com/oframe/ogpu",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework WebGPU mínimo (sucessor espiritual do OGL), shaders WGSL à mão e AGENTS.md como fonte de verdade: starter 3d/animação feito p/ agentes crescerem o código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Clonar como base do app (Vite, ES modules); exige navegador com WebGPU; sem API estável por design",
+   "sinalizacao": "✅ Código aberto — Unlicense (nicho promissor)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "api"
+   ],
+   "autor": "oframe"
+  },
+  {
    "id": "uxcentury-open-bone",
    "nome": "UXCentury/open-bone",
    "url": "https://github.com/UXCentury/open-bone",
@@ -1319,6 +1432,27 @@
     "css"
    ],
    "autor": "animate.style"
+  },
+  {
+   "id": "argyleink-gl-flip",
+   "nome": "argyleink/gl-flip",
+   "url": "https://github.com/argyleink/gl-flip",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Transições FLIP interruptíveis com física de mola em WebGL2 e zero dependências: elementos DOM reais voam/morfam com shaders de animação e voltam ao DOM; fallback WAAPI e prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Importar src/index.js (ES modules; ainda fora do npm) — nicho promissor, API jovem",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 57,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "animacao",
+    "api"
+   ],
+   "autor": "argyleink"
   },
   {
    "id": "withevergrow-withicons",

@@ -1,6 +1,6 @@
 {
  "tag": "api",
- "total": 64,
+ "total": 69,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -814,6 +814,28 @@
    "autor": "Mcp-Brasil"
   },
   {
+   "id": "okfn-brasil-querido-diario",
+   "nome": "okfn-brasil/querido-diario",
+   "url": "https://github.com/okfn-brasil/querido-diario",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca e monitoramento de diários oficiais municipais brasileiros em texto pesquisável, via plataforma e API: dados p/ agentes de pesquisa cívica, jornalismo e fiscalização",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código MIT e informações da plataforma CC BY 4.0, salvo licença específica indicada (docs oficiais)",
+   "como_integrar": "API pública documentada da Open Knowledge Brasil ou repositórios MIT do ecossistema",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC BY 4.0 (dados)",
+   "rea": false,
+   "score": 72,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "documentacao"
+   ],
+   "autor": "okfn-brasil"
+  },
+  {
    "id": "openverse",
    "nome": "Openverse",
    "url": "https://openverse.org/",
@@ -1041,6 +1063,28 @@
    "autor": "techdocs.gbif.org"
   },
   {
+   "id": "openaq-api",
+   "nome": "OpenAQ API",
+   "url": "https://docs.openaq.org/about/terms",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Dados globais de qualidade do ar por estação (PM2.5, PM10, NO2, O3) via API p/ agentes montarem dashboards ambientais, alertas e análises de saúde pública",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Chave gratuita e atribuição obrigatórias; cada fonte de dados tem licença própria (CC, governamental aberta ou termos próprios); API hospedada não pode duplicar/concorrer com a oferta central",
+   "como_integrar": "API v3 com header X-API-Key; conferir o campo de licença de cada localidade antes de publicar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por fonte de dados; atribuição obrigatória",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "qualidade"
+   ],
+   "autor": "docs.openaq.org"
+  },
+  {
    "id": "guidepup-guidepup",
    "nome": "guidepup/guidepup",
    "url": "https://github.com/guidepup/guidepup",
@@ -1083,6 +1127,28 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io"
+  },
+  {
+   "id": "oframe-ogl",
+   "nome": "oframe/ogl",
+   "url": "https://github.com/oframe/ogl",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "WebGL mínimo (~29 KB, zero dependências), API próxima do Three.js mas colada no WebGL: shaders próprios e animação 3d leve p/ hero/landing sem engine inteira",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público, texto no README oficial)",
+   "como_integrar": "npm ogl, import ESM ou CDN; exemplos oficiais como base",
+   "sinalizacao": "✅ Código aberto — Unlicense",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "api",
+    "landing"
+   ],
+   "autor": "oframe"
   },
   {
    "id": "allenai-objaverse-xl",
@@ -1129,6 +1195,28 @@
    "autor": "open-meteo.com"
   },
   {
+   "id": "oframe-ogpu",
+   "nome": "oframe/ogpu",
+   "url": "https://github.com/oframe/ogpu",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework WebGPU mínimo (sucessor espiritual do OGL), shaders WGSL à mão e AGENTS.md como fonte de verdade: starter 3d/animação feito p/ agentes crescerem o código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Clonar como base do app (Vite, ES modules); exige navegador com WebGPU; sem API estável por design",
+   "sinalizacao": "✅ Código aberto — Unlicense (nicho promissor)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "api"
+   ],
+   "autor": "oframe"
+  },
+  {
    "id": "kaggle-datasets",
    "nome": "Kaggle Datasets",
    "url": "https://www.kaggle.com/datasets",
@@ -1168,6 +1256,27 @@
     "login"
    ],
    "autor": "pncp.gov.br"
+  },
+  {
+   "id": "argyleink-gl-flip",
+   "nome": "argyleink/gl-flip",
+   "url": "https://github.com/argyleink/gl-flip",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Transições FLIP interruptíveis com física de mola em WebGL2 e zero dependências: elementos DOM reais voam/morfam com shaders de animação e voltam ao DOM; fallback WAAPI e prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Importar src/index.js (ES modules; ainda fora do npm) — nicho promissor, API jovem",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 57,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "animacao",
+    "api"
+   ],
+   "autor": "argyleink"
   },
   {
    "id": "cleveland-museum-of-art-open-access",

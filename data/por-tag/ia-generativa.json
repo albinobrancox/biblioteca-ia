@@ -1,6 +1,6 @@
 {
  "tag": "ia-generativa",
- "total": 57,
+ "total": 59,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -864,6 +864,28 @@
    "autor": "baidu"
   },
   {
+   "id": "meituan-longcat-longcat-video",
+   "nome": "meituan-longcat/LongCat-Video",
+   "url": "https://github.com/meituan-longcat/LongCat-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo 13,6B (texto→vídeo, imagem→vídeo e continuação) focado em vídeos longos sem deriva de cor/qualidade; IA generativa com pesos abertos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos (model card oficial no Hugging Face), sem direitos sobre marcas/patentes da Meituan",
+   "como_integrar": "Checkpoint no Hugging Face, scripts oficiais ou Diffusers; exige GPU compatível",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade",
+    "video"
+   ],
+   "autor": "meituan-longcat"
+  },
+  {
    "id": "flux-2-klein-4b-black-forest-labs",
    "nome": "FLUX.2 klein 4B (Black Forest Labs)",
    "url": "https://github.com/black-forest-labs/flux2",
@@ -1035,6 +1057,27 @@
     "imagem"
    ],
    "autor": null
+  },
+  {
+   "id": "minimax-h3",
+   "nome": "MiniMax H3",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo com áudio sincronizado, alternativa de alta capacidade aos modelos já catalogados; IA generativa com pesos públicos sob licença comunitária",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MiniMax H3 Community License: exclui EUA, UE, Reino Unido e Coreia do Sul; uso comercial acima de US$ 20 milhões/ano exige autorização separada",
+   "como_integrar": "Checkpoint oficial no Hugging Face ou ComfyUI, conferindo território, receita e avisos antes do uso",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária restritiva por território/receita",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "huggingface.co"
   },
   {
    "id": "huggingface-diffusers-js",

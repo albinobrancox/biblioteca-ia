@@ -1,6 +1,6 @@
 {
  "tag": "imagem",
- "total": 39,
+ "total": 40,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -423,6 +423,28 @@
     "imagem"
    ],
    "autor": "baidu"
+  },
+  {
+   "id": "meituan-longcat-longcat-video",
+   "nome": "meituan-longcat/LongCat-Video",
+   "url": "https://github.com/meituan-longcat/LongCat-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo 13,6B (texto→vídeo, imagem→vídeo e continuação) focado em vídeos longos sem deriva de cor/qualidade; IA generativa com pesos abertos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos (model card oficial no Hugging Face), sem direitos sobre marcas/patentes da Meituan",
+   "como_integrar": "Checkpoint no Hugging Face, scripts oficiais ou Diffusers; exige GPU compatível",
+   "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade",
+    "video"
+   ],
+   "autor": "meituan-longcat"
   },
   {
    "id": "flux-2-klein-4b-black-forest-labs",

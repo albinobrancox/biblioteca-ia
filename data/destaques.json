@@ -1,5 +1,5 @@
 {
- "total": 121,
+ "total": 129,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -66,6 +66,26 @@
     "skills"
    ],
    "autor": "DietrichGebert"
+  },
+  {
+   "id": "stablyai-orca",
+   "nome": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Orquestrador p/ rodar frota de agentes de CLI em worktrees paralelos, com revisão de diffs, app móvel e runtime remoto, usando as assinaturas do próprio usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "App desktop (macOS/Windows/Linux) conectando os CLIs já assinados; revisar permissões antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 98,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "stablyai"
   },
   {
    "id": "markitdown",
@@ -618,6 +638,27 @@
    "autor": "cloudflare"
   },
   {
+   "id": "coreyhaines31-marketingskills",
+   "nome": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "~53 skills de marketing p/ agentes (CRO, copywriting, SEO/AI-SEO, analytics, pricing, lançamentos), com contexto compartilhado via skill product-marketing",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills add coreyhaines31/marketingskills; revisar cada skill antes de instalar (há integrações patrocinadas divulgadas)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "seo",
+    "skills"
+   ],
+   "autor": "coreyhaines31"
+  },
+  {
    "id": "headroomlabs-ai-headroom",
    "nome": "headroomlabs-ai/headroom",
    "url": "https://github.com/headroomlabs-ai/headroom",
@@ -679,6 +720,28 @@
     "skills"
    ],
    "autor": "sickn33"
+  },
+  {
+   "id": "emilkowalski-skills",
+   "nome": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills de design engineering e animação/motion p/ agentes: curvas, duração, gestos, revisão de animações e escolha de biblioteca de UI, com gosto de produto real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills@latest add emilkowalski/skills; revisar antes de instalar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "emilkowalski"
   },
   {
    "id": "whisper",
@@ -1503,6 +1566,29 @@
    "autor": "aquasecurity"
   },
   {
+   "id": "grafana-k6",
+   "nome": "grafana/k6",
+   "url": "https://github.com/grafana/k6/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Teste de carga e performance como código em JavaScript/TypeScript (HTTP, WebSockets, gRPC, browser) p/ agentes validarem SLOs e regressões em CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte; Grafana Cloud k6 é serviço pago separado)",
+   "como_integrar": "Binário único; scripts JS/TS com thresholds que falham o pipeline, local/CI/Kubernetes",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0 (copyleft)",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "performance",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "grafana"
+  },
+  {
    "id": "anthropics-skills",
    "nome": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
@@ -1943,6 +2029,28 @@
    "autor": "opensandbox-group"
   },
   {
+   "id": "browser-use-video-use",
+   "nome": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+   "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "browser-use"
+  },
+  {
    "id": "ace-music-ace-step-1-5",
    "nome": "ACE-Music/ACE-Step-1.5",
    "url": "https://github.com/ACE-Music/ACE-Step-1.5",
@@ -2093,6 +2201,28 @@
    "autor": "PrefectHQ"
   },
   {
+   "id": "googleapis-mcp-toolbox",
+   "nome": "googleapis/mcp-toolbox",
+   "url": "https://github.com/googleapis/mcp-toolbox",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP Toolbox for Databases do Google: servidor MCP p/ Postgres, MySQL, BigQuery, Spanner, MongoDB e Redis, com ferramentas prontas e customizadas via tools.yaml p/ agentes consultarem dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx -y @toolbox-sdk/server --prebuilt=postgres --stdio ou binário/container; credenciais fora do repo, revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleapis"
+  },
+  {
    "id": "google-adk",
    "nome": "Google ADK",
    "url": "https://github.com/google/adk-python",
@@ -2190,6 +2320,47 @@
     "react"
    ],
    "autor": "adobe"
+  },
+  {
+   "id": "unocss-unocss",
+   "nome": "unocss/unocss",
+   "url": "https://github.com/unocss/unocss",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Motor de CSS atômico sob demanda, sem utilitários no núcleo (tudo via presets): alternativa de estilo ao Tailwind, com attributify, shortcuts e ícones como classe",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Plugin Vite/Nuxt/Astro/Webpack/PostCSS ou CLI; presets em uno.config",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "css",
+    "icones"
+   ],
+   "autor": "unocss"
+  },
+  {
+   "id": "visgl-deck-gl",
+   "nome": "visgl/deck.gl",
+   "url": "https://github.com/visgl/deck.gl",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de grandes conjuntos de dados em GPU (WebGL2/WebGPU) por camadas compostas: mapas e dataviz pesada além de D3/Recharts/MapLibre",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm deck.gl (JS puro ou React) ou Python pydeck",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "dados",
+    "react"
+   ],
+   "autor": "visgl"
   },
   {
    "id": "react-three-fiber-drei",

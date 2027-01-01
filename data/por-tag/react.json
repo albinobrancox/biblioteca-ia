@@ -1,6 +1,6 @@
 {
  "tag": "react",
- "total": 30,
+ "total": 33,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -206,6 +206,27 @@
    "autor": "adobe"
   },
   {
+   "id": "visgl-deck-gl",
+   "nome": "visgl/deck.gl",
+   "url": "https://github.com/visgl/deck.gl",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de grandes conjuntos de dados em GPU (WebGL2/WebGPU) por camadas compostas: mapas e dataviz pesada além de D3/Recharts/MapLibre",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm deck.gl (JS puro ou React) ou Python pydeck",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "dados",
+    "react"
+   ],
+   "autor": "visgl"
+  },
+  {
    "id": "react-three-fiber-drei",
    "nome": "React Three Fiber + drei",
    "url": "https://github.com/pmndrs/react-three-fiber",
@@ -225,6 +246,29 @@
     "react"
    ],
    "autor": "pmndrs"
+  },
+  {
+   "id": "ueberdosis-tiptap",
+   "nome": "ueberdosis/tiptap",
+   "url": "https://github.com/ueberdosis/tiptap",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Editor rich-text headless sobre ProseMirror p/ React, Vue ou vanilla: componentes e extensões p/ o agente montar editor tipo Notion/CMS com UI própria; tem skill oficial p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Núcleo e extensões do repo MIT; Pro Extensions (colaboração, comentários, IA) e Tiptap Cloud pagos por assinatura",
+   "como_integrar": "npm @tiptap/core + extensões + binding do framework; UI do projeto",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; Pro/Cloud pagos, conferir item a item",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "design-system",
+    "react",
+    "skills",
+    "vue"
+   ],
+   "autor": "ueberdosis"
   },
   {
    "id": "recharts",
@@ -264,6 +308,29 @@
     "react"
    ],
    "autor": "react-spring.dev"
+  },
+  {
+   "id": "iconoir",
+   "nome": "Iconoir",
+   "url": "https://iconoir.com/docs/faq",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones SVG de traço fino e estilo mais leve que os conjuntos dominantes (1.383 ícones + variantes sólidas) p/ interfaces de agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT, incluindo uso comercial (FAQ oficial)",
+   "como_integrar": "Pacotes React/React Native/Vue/Solid/Flutter, CSS ou SVG avulso",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "icones",
+    "react",
+    "vue"
+   ],
+   "autor": "iconoir.com"
   },
   {
    "id": "skeletonlabs-skeleton",

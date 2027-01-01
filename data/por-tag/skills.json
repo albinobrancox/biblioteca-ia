@@ -1,6 +1,6 @@
 {
  "tag": "skills",
- "total": 71,
+ "total": 78,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -350,6 +350,27 @@
    "autor": "cloudflare"
   },
   {
+   "id": "coreyhaines31-marketingskills",
+   "nome": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "~53 skills de marketing p/ agentes (CRO, copywriting, SEO/AI-SEO, analytics, pricing, lançamentos), com contexto compartilhado via skill product-marketing",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills add coreyhaines31/marketingskills; revisar cada skill antes de instalar (há integrações patrocinadas divulgadas)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "seo",
+    "skills"
+   ],
+   "autor": "coreyhaines31"
+  },
+  {
    "id": "sickn33-agentic-awesome-skills",
    "nome": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
@@ -370,6 +391,28 @@
     "skills"
    ],
    "autor": "sickn33"
+  },
+  {
+   "id": "emilkowalski-skills",
+   "nome": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills de design engineering e animação/motion p/ agentes: curvas, duração, gestos, revisão de animações e escolha de biblioteca de UI, com gosto de produto real",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx skills@latest add emilkowalski/skills; revisar antes de instalar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 93,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "emilkowalski"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -762,6 +805,28 @@
    "autor": "danielmiessler"
   },
   {
+   "id": "browser-use-video-use",
+   "nome": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+   "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 87,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "browser-use"
+  },
+  {
    "id": "voltagent-claude-code-skills",
    "nome": "VoltAgent/claude-code-skills",
    "url": "https://github.com/VoltAgent/claude-code-skills",
@@ -848,6 +913,28 @@
    "autor": "PrefectHQ"
   },
   {
+   "id": "googleapis-mcp-toolbox",
+   "nome": "googleapis/mcp-toolbox",
+   "url": "https://github.com/googleapis/mcp-toolbox",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP Toolbox for Databases do Google: servidor MCP p/ Postgres, MySQL, BigQuery, Spanner, MongoDB e Redis, com ferramentas prontas e customizadas via tools.yaml p/ agentes consultarem dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx -y @toolbox-sdk/server --prebuilt=postgres --stdio ou binário/container; credenciais fora do repo, revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "googleapis"
+  },
+  {
    "id": "vincentwei1021-video-shotcraft",
    "nome": "Vincentwei1021/video-shotcraft",
    "url": "https://github.com/Vincentwei1021/video-shotcraft",
@@ -911,6 +998,29 @@
     "skills"
    ],
    "autor": "K-Dense-AI"
+  },
+  {
+   "id": "ueberdosis-tiptap",
+   "nome": "ueberdosis/tiptap",
+   "url": "https://github.com/ueberdosis/tiptap",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Editor rich-text headless sobre ProseMirror p/ React, Vue ou vanilla: componentes e extensões p/ o agente montar editor tipo Notion/CMS com UI própria; tem skill oficial p/ agentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Núcleo e extensões do repo MIT; Pro Extensions (colaboração, comentários, IA) e Tiptap Cloud pagos por assinatura",
+   "como_integrar": "npm @tiptap/core + extensões + binding do framework; UI do projeto",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; Pro/Cloud pagos, conferir item a item",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "design-system",
+    "react",
+    "skills",
+    "vue"
+   ],
+   "autor": "ueberdosis"
   },
   {
    "id": "nexu-io-openmotion",
@@ -1244,6 +1354,27 @@
    "autor": "software-mansion"
   },
   {
+   "id": "grafana-mcp-grafana",
+   "nome": "grafana/mcp-grafana",
+   "url": "https://github.com/grafana/mcp-grafana",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP oficial da Grafana Labs: dashboards, Prometheus/Loki, alertas e incidentes p/ o agente investigar observabilidade (modo read-only disponível)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (só este servidor; o Grafana em si é AGPL-3.0)",
+   "como_integrar": "uvx mcp-grafana na config MCP com URL e token de service account próprios; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "grafana"
+  },
+  {
    "id": "leonxlnx-cinetic",
    "nome": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
@@ -1332,6 +1463,31 @@
     "skills"
    ],
    "autor": "Jakubantalik"
+  },
+  {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz"
   },
   {
    "id": "agents-md",

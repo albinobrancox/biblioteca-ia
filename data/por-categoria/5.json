@@ -998,6 +998,77 @@
    ],
    "autor": "ffmpegwasm",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "estrelas": 10251,
+   "forks": 726,
+   "ultimo_push": "2027-01-01T21:24:12Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 71,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.1,
+    "forks": 9.1,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "browser-use-video-use",
+   "nome": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+   "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 32992,
+   "forks": 3806,
+   "ultimo_push": "2026-10-08T22:17:01Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 87,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.4,
+    "forks": 11.4,
+    "atividade": 12.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "browser-use",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

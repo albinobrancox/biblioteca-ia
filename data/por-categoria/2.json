@@ -1341,6 +1341,103 @@
    ],
    "autor": "n8n-io",
    "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "stablyai-orca",
+   "nome": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Orquestrador p/ rodar frota de agentes de CLI em worktrees paralelos, com revisão de diffs, app móvel e runtime remoto, usando as assinaturas do próprio usuário",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "App desktop (macOS/Windows/Linux) conectando os CLIs já assinados; revisar permissões antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 229760,
+   "forks": 15049,
+   "ultimo_push": "2027-01-01T21:45:53Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 98,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 45,
+    "forks": 13.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "stablyai",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "anthropics-claude-agent-sdk-python",
+   "nome": "anthropics/claude-agent-sdk-python",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "SDK oficial da Anthropic p/ construir agentes com o loop e as ferramentas do Claude Code em Python (tools customizadas como MCP in-process, hooks, permissões)",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper Python MIT; uso do SDK regido pelos Commercial Terms da Anthropic e o CLI embutido não é aberto",
+   "como_integrar": "pip install claude-agent-sdk; conferir os termos comerciais antes de produto",
+   "sinalizacao": "⚠️ Híbrido — Python MIT; uso/CLI sob termos comerciais da Anthropic",
+   "rea": false,
+   "estrelas": 8940,
+   "forks": 1613,
+   "ultimo_push": "2026-12-31T22:20:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.5,
+    "forks": 10.2,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "anthropics",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "arize-ai-phoenix",
+   "nome": "Arize-ai/phoenix",
+   "url": "https://github.com/Arize-ai/phoenix",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Observabilidade e avaliação de agentes self-hosted: traces OpenTelemetry/OpenInference, datasets, experimentos e avaliadores, com MCP/CLI p/ o agente consultar traces",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Servidor Elastic License 2.0 (ELv2, source-available: sem oferecer como serviço hospedado a terceiros); pacotes cliente/OTel Apache-2.0",
+   "como_integrar": "pip install arize-phoenix + phoenix serve ou Docker; instrumentar com OpenInference/OTel",
+   "sinalizacao": "⚠️ Híbrido — servidor ELv2; clientes Apache-2.0, conferir o pacote",
+   "rea": false,
+   "estrelas": 12907,
+   "forks": 1471,
+   "ultimo_push": "2027-01-01T20:52:07Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.9,
+    "forks": 10.1,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "dados",
+    "mcp"
+   ],
+   "autor": "Arize-ai",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

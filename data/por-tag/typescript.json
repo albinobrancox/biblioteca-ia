@@ -1,6 +1,6 @@
 {
  "tag": "typescript",
- "total": 13,
+ "total": 15,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -67,6 +67,29 @@
     "typescript"
    ],
    "autor": "BabylonJS"
+  },
+  {
+   "id": "grafana-k6",
+   "nome": "grafana/k6",
+   "url": "https://github.com/grafana/k6/",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Teste de carga e performance como código em JavaScript/TypeScript (HTTP, WebSockets, gRPC, browser) p/ agentes validarem SLOs e regressões em CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte; Grafana Cloud k6 é serviço pago separado)",
+   "como_integrar": "Binário único; scripts JS/TS com thresholds que falham o pipeline, local/CI/Kubernetes",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0 (copyleft)",
+   "rea": false,
+   "score": 89,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "performance",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "grafana"
   },
   {
    "id": "ag-ui-protocol-ag-ui",
@@ -279,6 +302,31 @@
     "typescript"
    ],
    "autor": "antithesishq"
+  },
+  {
+   "id": "shinyobjectz-raea",
+   "nome": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+   "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+   "rea": true,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "typescript",
+    "video"
+   ],
+   "autor": "shinyobjectz"
   }
  ]
 }

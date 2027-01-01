@@ -1,6 +1,6 @@
 {
  "tag": "documentacao",
- "total": 11,
+ "total": 13,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -201,6 +201,26 @@
    "autor": "docusaurus.io"
   },
   {
+   "id": "vale-cli-vale",
+   "nome": "vale-cli/vale",
+   "url": "https://github.com/vale-cli/vale",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Linter de prosa ciente de marcação (Markdown, HTML, reStructuredText) com regras YAML de estilo: qualidade e documentação consistentes, sem texto com cara de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI local/CI (vale sync + vale docs/), GitHub Action oficial e LSP",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "vale-cli"
+  },
+  {
    "id": "ibelick-motion-primitives",
    "nome": "ibelick/motion-primitives",
    "url": "https://github.com/ibelick/motion-primitives",
@@ -222,6 +242,28 @@
     "react"
    ],
    "autor": "ibelick"
+  },
+  {
+   "id": "okfn-brasil-querido-diario",
+   "nome": "okfn-brasil/querido-diario",
+   "url": "https://github.com/okfn-brasil/querido-diario",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca e monitoramento de diários oficiais municipais brasileiros em texto pesquisável, via plataforma e API: dados p/ agentes de pesquisa cívica, jornalismo e fiscalização",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Código MIT e informações da plataforma CC BY 4.0, salvo licença específica indicada (docs oficiais)",
+   "como_integrar": "API pública documentada da Open Knowledge Brasil ou repositórios MIT do ecossistema",
+   "sinalizacao": "✅ Código aberto — MIT (código) e CC BY 4.0 (dados)",
+   "rea": false,
+   "score": 72,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "documentacao"
+   ],
+   "autor": "okfn-brasil"
   },
   {
    "id": "llms-txt",

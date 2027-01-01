@@ -1,6 +1,6 @@
 {
  "tag": "curadoria",
- "total": 41,
+ "total": 42,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -341,6 +341,26 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski"
+  },
+  {
+   "id": "bestofjs-bestofjs",
+   "nome": "bestofjs/bestofjs",
+   "url": "https://github.com/bestofjs/bestofjs",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria viva de ~3.000 projetos JavaScript/web com tendências diárias de estrelas: lista p/ agentes descobrirem bibliotecas em ascensão além das listas estáticas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (site/repo); projetos catalogados têm licenças próprias",
+   "como_integrar": "Consultar bestofjs.org por tags/tendências e o ranking semanal",
+   "sinalizacao": "✅ Código aberto — MIT (curadoria); ⚠️ conferir cada projeto",
+   "rea": false,
+   "score": 74,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "bestofjs"
   },
   {
    "id": "benchflow-ai-awesome-evals",

@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 349,
+  "total": 373,
   "categorias": [
     {
       "id": 1,
@@ -1720,6 +1720,140 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "coreyhaines31-marketingskills",
+      "nome": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "~53 skills de marketing p/ agentes (CRO, copywriting, SEO/AI-SEO, analytics, pricing, lançamentos), com contexto compartilhado via skill product-marketing",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npx skills add coreyhaines31/marketingskills; revisar cada skill antes de instalar (há integrações patrocinadas divulgadas)",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 70572,
+      "forks": 10564,
+      "ultimo_push": "2026-12-29T08:53:44Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.2,
+        "forks": 12.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "seo",
+        "skills"
+      ],
+      "autor": "coreyhaines31",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "emilkowalski-skills",
+      "nome": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skills de design engineering e animação/motion p/ agentes: curvas, duração, gestos, revisão de animações e escolha de biblioteca de UI, com gosto de produto real",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npx skills@latest add emilkowalski/skills; revisar antes de instalar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 69928,
+      "forks": 4283,
+      "ultimo_push": "2027-01-01T19:28:50Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 93,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.1,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "qualidade",
+        "skills"
+      ],
+      "autor": "emilkowalski",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "grafana-mcp-grafana",
+      "nome": "grafana/mcp-grafana",
+      "url": "https://github.com/grafana/mcp-grafana",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Servidor MCP oficial da Grafana Labs: dashboards, Prometheus/Loki, alertas e incidentes p/ o agente investigar observabilidade (modo read-only disponível)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (só este servidor; o Grafana em si é AGPL-3.0)",
+      "como_integrar": "uvx mcp-grafana na config MCP com URL e token de service account próprios; revisar antes de usar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 3835,
+      "forks": 561,
+      "ultimo_push": "2027-01-01T21:37:35Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 76,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.4,
+        "forks": 8.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "skills"
+      ],
+      "autor": "grafana",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "googleapis-mcp-toolbox",
+      "nome": "googleapis/mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "MCP Toolbox for Databases do Google: servidor MCP p/ Postgres, MySQL, BigQuery, Spanner, MongoDB e Redis, com ferramentas prontas e customizadas via tools.yaml p/ agentes consultarem dados",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npx -y @toolbox-sdk/server --prebuilt=postgres --stdio ou binário/container; credenciais fora do repo, revisar antes de usar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 17411,
+      "forks": 1887,
+      "ultimo_push": "2026-12-31T08:37:28Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.0,
+        "forks": 10.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "dados",
+        "mcp",
+        "skills"
+      ],
+      "autor": "googleapis",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "langgraph",
       "nome": "LangGraph",
       "url": "https://github.com/langchain-ai/langgraph",
@@ -3060,6 +3194,103 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "stablyai-orca",
+      "nome": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Orquestrador p/ rodar frota de agentes de CLI em worktrees paralelos, com revisão de diffs, app móvel e runtime remoto, usando as assinaturas do próprio usuário",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "App desktop (macOS/Windows/Linux) conectando os CLIs já assinados; revisar permissões antes de usar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 229760,
+      "forks": 15049,
+      "ultimo_push": "2027-01-01T21:45:53Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 98,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 13.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "qualidade"
+      ],
+      "autor": "stablyai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "anthropics-claude-agent-sdk-python",
+      "nome": "anthropics/claude-agent-sdk-python",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "SDK oficial da Anthropic p/ construir agentes com o loop e as ferramentas do Claude Code em Python (tools customizadas como MCP in-process, hooks, permissões)",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Wrapper Python MIT; uso do SDK regido pelos Commercial Terms da Anthropic e o CLI embutido não é aberto",
+      "como_integrar": "pip install claude-agent-sdk; conferir os termos comerciais antes de produto",
+      "sinalizacao": "⚠️ Híbrido — Python MIT; uso/CLI sob termos comerciais da Anthropic",
+      "rea": false,
+      "estrelas": 8940,
+      "forks": 1613,
+      "ultimo_push": "2026-12-31T22:20:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.5,
+        "forks": 10.2,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp"
+      ],
+      "autor": "anthropics",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "arize-ai-phoenix",
+      "nome": "Arize-ai/phoenix",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Observabilidade e avaliação de agentes self-hosted: traces OpenTelemetry/OpenInference, datasets, experimentos e avaliadores, com MCP/CLI p/ o agente consultar traces",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Servidor Elastic License 2.0 (ELv2, source-available: sem oferecer como serviço hospedado a terceiros); pacotes cliente/OTel Apache-2.0",
+      "como_integrar": "pip install arize-phoenix + phoenix serve ou Docker; instrumentar com OpenInference/OTel",
+      "sinalizacao": "⚠️ Híbrido — servidor ELv2; clientes Apache-2.0, conferir o pacote",
+      "rea": false,
+      "estrelas": 12907,
+      "forks": 1471,
+      "ultimo_push": "2027-01-01T20:52:07Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.9,
+        "forks": 10.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "dados",
+        "mcp"
+      ],
+      "autor": "Arize-ai",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "shadcn-ui",
       "nome": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
@@ -4320,6 +4551,139 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "ueberdosis-tiptap",
+      "nome": "ueberdosis/tiptap",
+      "url": "https://github.com/ueberdosis/tiptap",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Editor rich-text headless sobre ProseMirror p/ React, Vue ou vanilla: componentes e extensões p/ o agente montar editor tipo Notion/CMS com UI própria; tem skill oficial p/ agentes",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Núcleo e extensões do repo MIT; Pro Extensions (colaboração, comentários, IA) e Tiptap Cloud pagos por assinatura",
+      "como_integrar": "npm @tiptap/core + extensões + binding do framework; UI do projeto",
+      "sinalizacao": "⚠️ Híbrido — núcleo MIT; Pro/Cloud pagos, conferir item a item",
+      "rea": false,
+      "estrelas": 39439,
+      "forks": 3272,
+      "ultimo_push": "2027-01-01T20:42:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 39.0,
+        "forks": 11.2,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "design-system",
+        "react",
+        "skills",
+        "vue"
+      ],
+      "autor": "ueberdosis",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "unocss-unocss",
+      "nome": "unocss/unocss",
+      "url": "https://github.com/unocss/unocss",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Motor de CSS atômico sob demanda, sem utilitários no núcleo (tudo via presets): alternativa de estilo ao Tailwind, com attributify, shortcuts e ícones como classe",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Plugin Vite/Nuxt/Astro/Webpack/PostCSS ou CLI; presets em uno.config",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 18989,
+      "forks": 1056,
+      "ultimo_push": "2026-12-31T08:58:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 36.3,
+        "forks": 9.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "css",
+        "icones"
+      ],
+      "autor": "unocss",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "kobaltedev-kobalte",
+      "nome": "kobaltedev/kobalte",
+      "url": "https://github.com/kobaltedev/kobalte",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Primitivos headless acessíveis (estilo Radix) p/ SolidJS: componentes com acessibilidade pronta p/ o agente estilizar livre; cobre a stack Solid",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm @kobalte/core em projeto Solid",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 1941,
+      "forks": 164,
+      "ultimo_push": "2027-01-01T17:13:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 75,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 27.9,
+        "forks": 7.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "agentes",
+        "design-system"
+      ],
+      "autor": "kobaltedev",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "visgl-deck-gl",
+      "nome": "visgl/deck.gl",
+      "url": "https://github.com/visgl/deck.gl",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Visualização de grandes conjuntos de dados em GPU (WebGL2/WebGPU) por camadas compostas: mapas e dataviz pesada além de D3/Recharts/MapLibre",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm deck.gl (JS puro ou React) ou Python pydeck",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 14976,
+      "forks": 2350,
+      "ultimo_push": "2027-01-01T03:56:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.5,
+        "forks": 10.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "dados",
+        "react"
+      ],
+      "autor": "visgl",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "motion",
       "nome": "Motion",
       "url": "https://motion.dev/",
@@ -5419,6 +5783,107 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "oframe-ogl",
+      "nome": "oframe/ogl",
+      "url": "https://github.com/oframe/ogl",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "WebGL mínimo (~29 KB, zero dependências), API próxima do Three.js mas colada no WebGL: shaders próprios e animação 3d leve p/ hero/landing sem engine inteira",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Unlicense (domínio público, texto no README oficial)",
+      "como_integrar": "npm ogl, import ESM ou CDN; exemplos oficiais como base",
+      "sinalizacao": "✅ Código aberto — Unlicense",
+      "rea": false,
+      "estrelas": 4806,
+      "forks": 259,
+      "ultimo_push": "2025-04-13T07:51:49Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.3,
+        "forks": 7.7,
+        "atividade": 3.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao",
+        "api",
+        "landing"
+      ],
+      "autor": "oframe",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "argyleink-gl-flip",
+      "nome": "argyleink/gl-flip",
+      "url": "https://github.com/argyleink/gl-flip",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Transições FLIP interruptíveis com física de mola em WebGL2 e zero dependências: elementos DOM reais voam/morfam com shaders de animação e voltam ao DOM; fallback WAAPI e prefers-reduced-motion",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Importar src/index.js (ES modules; ainda fora do npm) — nicho promissor, API jovem",
+      "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+      "rea": false,
+      "estrelas": 99,
+      "forks": 0,
+      "ultimo_push": "2026-12-31T13:16:00Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 57,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 17.0,
+        "forks": 0.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao",
+        "api"
+      ],
+      "autor": "argyleink",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "oframe-ogpu",
+      "nome": "oframe/ogpu",
+      "url": "https://github.com/oframe/ogpu",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Framework WebGPU mínimo (sucessor espiritual do OGL), shaders WGSL à mão e AGENTS.md como fonte de verdade: starter 3d/animação feito p/ agentes crescerem o código",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Unlicense (domínio público)",
+      "como_integrar": "Clonar como base do app (Vite, ES modules); exige navegador com WebGPU; sem API estável por design",
+      "sinalizacao": "✅ Código aberto — Unlicense (nicho promissor)",
+      "rea": false,
+      "estrelas": 173,
+      "forks": 11,
+      "ultimo_push": "2026-12-17T10:27:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 19.0,
+        "forks": 3.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "animacao",
+        "api"
+      ],
+      "autor": "oframe",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "hyperframes",
       "nome": "HyperFrames",
       "url": "https://github.com/heygen-com/hyperframes",
@@ -6413,6 +6878,77 @@
         "video"
       ],
       "autor": "ffmpegwasm",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "shinyobjectz-raea",
+      "nome": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Engine local p/ agentes criarem vídeo, motion graphics, 3D e jogos escrevendo TypeScript/Solid/Three.js, com render na GPU do usuário e CLI/MCP",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "FSL-1.1-ALv2 (source-available: qualquer uso exceto produto concorrente; cada versão vira Apache-2.0 após 2 anos)",
+      "como_integrar": "CLI/skill/MCP do projeto seguindo os termos; revisar o instalador antes de executar",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1-ALv2)",
+      "rea": true,
+      "estrelas": 10251,
+      "forks": 726,
+      "ultimo_push": "2027-01-01T21:24:12Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 71,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.1,
+        "forks": 9.1,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "animacao",
+        "mcp",
+        "skills",
+        "typescript",
+        "video"
+      ],
+      "autor": "shinyobjectz",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "browser-use-video-use",
+      "nome": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Skill p/ agente editar vídeo real a partir da transcrição: corta pausas e vícios de linguagem, aplica color grade, legendas e overlays, com autoavaliação dos cortes",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (transcrição via ElevenLabs exige chave/termos próprios)",
+      "como_integrar": "Clonar e registrar como skill; requer FFmpeg; revisar install.md antes de usar",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 32992,
+      "forks": 3806,
+      "ultimo_push": "2026-10-08T22:17:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 87,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.4,
+        "forks": 11.4,
+        "atividade": 12.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "skills",
+        "video"
+      ],
+      "autor": "browser-use",
       "verificado_em": "2027-01-01"
     },
     {
@@ -7470,6 +8006,40 @@
         "video"
       ],
       "autor": "images.nasa.gov",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "iconoir",
+      "nome": "Iconoir",
+      "url": "https://iconoir.com/docs/faq",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Ícones SVG de traço fino e estilo mais leve que os conjuntos dominantes (1.383 ícones + variantes sólidas) p/ interfaces de agentes",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT, incluindo uso comercial (FAQ oficial)",
+      "como_integrar": "Pacotes React/React Native/Vue/Solid/Flutter, CSS ou SVG avulso",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "agentes",
+        "css",
+        "icones",
+        "react",
+        "vue"
+      ],
+      "autor": "iconoir.com",
       "verificado_em": "2027-01-01"
     },
     {
@@ -8603,6 +9173,72 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "meituan-longcat-longcat-video",
+      "nome": "meituan-longcat/LongCat-Video",
+      "url": "https://github.com/meituan-longcat/LongCat-Video",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo de vídeo 13,6B (texto→vídeo, imagem→vídeo e continuação) focado em vídeos longos sem deriva de cor/qualidade; IA generativa com pesos abertos",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no código e nos pesos (model card oficial no Hugging Face), sem direitos sobre marcas/patentes da Meituan",
+      "como_integrar": "Checkpoint no Hugging Face, scripts oficiais ou Diffusers; exige GPU compatível",
+      "sinalizacao": "✅ Código aberto — MIT (código e pesos)",
+      "rea": false,
+      "estrelas": 10019,
+      "forks": 1792,
+      "ultimo_push": "2026-11-15T02:57:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.0,
+        "forks": 10.4,
+        "atividade": 12.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "ia-generativa",
+        "imagem",
+        "qualidade",
+        "video"
+      ],
+      "autor": "meituan-longcat",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "minimax-h3",
+      "nome": "MiniMax H3",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo de vídeo com áudio sincronizado, alternativa de alta capacidade aos modelos já catalogados; IA generativa com pesos públicos sob licença comunitária",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MiniMax H3 Community License: exclui EUA, UE, Reino Unido e Coreia do Sul; uso comercial acima de US$ 20 milhões/ano exige autorização separada",
+      "como_integrar": "Checkpoint oficial no Hugging Face ou ComfyUI, conferindo território, receita e avisos antes do uso",
+      "sinalizacao": "⚠️ Híbrido — licença comunitária restritiva por território/receita",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "audio",
+        "ia-generativa",
+        "video"
+      ],
+      "autor": "huggingface.co",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "public-apis-public-apis",
       "nome": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
@@ -9509,6 +10145,73 @@
         "login"
       ],
       "autor": "pncp.gov.br",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "okfn-brasil-querido-diario",
+      "nome": "okfn-brasil/querido-diario",
+      "url": "https://github.com/okfn-brasil/querido-diario",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Busca e monitoramento de diários oficiais municipais brasileiros em texto pesquisável, via plataforma e API: dados p/ agentes de pesquisa cívica, jornalismo e fiscalização",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Código MIT e informações da plataforma CC BY 4.0, salvo licença específica indicada (docs oficiais)",
+      "como_integrar": "API pública documentada da Open Knowledge Brasil ou repositórios MIT do ecossistema",
+      "sinalizacao": "✅ Código aberto — MIT (código) e CC BY 4.0 (dados)",
+      "rea": false,
+      "estrelas": 1443,
+      "forks": 508,
+      "ultimo_push": "2026-10-12T22:11:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 72,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 26.8,
+        "forks": 8.6,
+        "atividade": 12.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "documentacao"
+      ],
+      "autor": "okfn-brasil",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "openaq-api",
+      "nome": "OpenAQ API",
+      "url": "https://docs.openaq.org/about/terms",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Dados globais de qualidade do ar por estação (PM2.5, PM10, NO2, O3) via API p/ agentes montarem dashboards ambientais, alertas e análises de saúde pública",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Chave gratuita e atribuição obrigatórias; cada fonte de dados tem licença própria (CC, governamental aberta ou termos próprios); API hospedada não pode duplicar/concorrer com a oferta central",
+      "como_integrar": "API v3 com header X-API-Key; conferir o campo de licença de cada localidade antes de publicar",
+      "sinalizacao": "⚠️ Híbrido — licença varia por fonte de dados; atribuição obrigatória",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "qualidade"
+      ],
+      "autor": "docs.openaq.org",
       "verificado_em": "2027-01-01"
     },
     {
@@ -10602,6 +11305,73 @@
       "verificado_em": "2027-01-01"
     },
     {
+      "id": "grafana-k6",
+      "nome": "grafana/k6",
+      "url": "https://github.com/grafana/k6/",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Teste de carga e performance como código em JavaScript/TypeScript (HTTP, WebSockets, gRPC, browser) p/ agentes validarem SLOs e regressões em CI",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "AGPL-3.0 (copyleft forte; Grafana Cloud k6 é serviço pago separado)",
+      "como_integrar": "Binário único; scripts JS/TS com thresholds que falham o pipeline, local/CI/Kubernetes",
+      "sinalizacao": "✅ Código aberto — AGPL-3.0 (copyleft)",
+      "rea": false,
+      "estrelas": 32670,
+      "forks": 1796,
+      "ultimo_push": "2027-01-01T19:05:24Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 89,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.3,
+        "forks": 10.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "performance",
+        "qualidade",
+        "testes",
+        "typescript"
+      ],
+      "autor": "grafana",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "vale-cli-vale",
+      "nome": "vale-cli/vale",
+      "url": "https://github.com/vale-cli/vale",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Linter de prosa ciente de marcação (Markdown, HTML, reStructuredText) com regras YAML de estilo: qualidade e documentação consistentes, sem texto com cara de IA",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "CLI local/CI (vale sync + vale docs/), GitHub Action oficial e LSP",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 6595,
+      "forks": 253,
+      "ultimo_push": "2027-01-01T20:35:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.4,
+        "forks": 7.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "documentacao",
+        "qualidade"
+      ],
+      "autor": "vale-cli",
+      "verificado_em": "2027-01-01"
+    },
+    {
       "id": "sindresorhus-awesome",
       "nome": "sindresorhus/awesome",
       "url": "https://github.com/sindresorhus/awesome",
@@ -11323,6 +12093,38 @@
         "design-system"
       ],
       "autor": "alexpate",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "bestofjs-bestofjs",
+      "nome": "bestofjs/bestofjs",
+      "url": "https://github.com/bestofjs/bestofjs",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Curadoria viva de ~3.000 projetos JavaScript/web com tendências diárias de estrelas: lista p/ agentes descobrirem bibliotecas em ascensão além das listas estáticas",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (site/repo); projetos catalogados têm licenças próprias",
+      "como_integrar": "Consultar bestofjs.org por tags/tendências e o ranking semanal",
+      "sinalizacao": "✅ Código aberto — MIT (curadoria); ⚠️ conferir cada projeto",
+      "rea": false,
+      "estrelas": 3142,
+      "forks": 166,
+      "ultimo_push": "2027-01-01T12:52:09Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 74,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 29.7,
+        "forks": 7.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "curadoria"
+      ],
+      "autor": "bestofjs",
       "verificado_em": "2027-01-01"
     }
   ]

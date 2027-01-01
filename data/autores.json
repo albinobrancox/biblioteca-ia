@@ -35,6 +35,12 @@
    "opentimelineio-otio"
   ]
  },
+ "Arize-ai": {
+  "count": 1,
+  "ids": [
+   "arize-ai-phoenix"
+  ]
+ },
  "Augani": {
   "count": 1,
   "ids": [
@@ -413,9 +419,10 @@
   ]
  },
  "anthropics": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "anthropics-skills"
+   "anthropics-skills",
+   "anthropics-claude-agent-sdk-python"
   ]
  },
  "antithesishq": {
@@ -437,9 +444,10 @@
   ]
  },
  "argyleink": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "argyleink-open-props"
+   "argyleink-open-props",
+   "argyleink-gl-flip"
   ]
  },
  "ast-grep": {
@@ -510,6 +518,12 @@
    "benchflow-ai-awesome-evals"
   ]
  },
+ "bestofjs": {
+  "count": 1,
+  "ids": [
+   "bestofjs-bestofjs"
+  ]
+ },
  "bilalgursen": {
   "count": 1,
   "ids": [
@@ -536,9 +550,10 @@
   ]
  },
  "browser-use": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "browser-use-browser-use"
+   "browser-use-browser-use",
+   "browser-use-video-use"
   ]
  },
  "bryntay": {
@@ -599,6 +614,12 @@
   "count": 1,
   "ids": [
    "wikimedia-commons"
+  ]
+ },
+ "coreyhaines31": {
+  "count": 1,
+  "ids": [
+   "coreyhaines31-marketingskills"
   ]
  },
  "crewAIInc": {
@@ -673,6 +694,12 @@
    "docling-project-docling"
   ]
  },
+ "docs.openaq.org": {
+  "count": 1,
+  "ids": [
+   "openaq-api"
+  ]
+ },
  "docusaurus.io": {
   "count": 1,
   "ids": [
@@ -713,6 +740,12 @@
   "count": 1,
   "ids": [
    "elementalsouls-claude-bughunter"
+  ]
+ },
+ "emilkowalski": {
+  "count": 1,
+  "ids": [
+   "emilkowalski-skills"
   ]
  },
  "eslint.org": {
@@ -868,6 +901,19 @@
    "googleanalytics-google-analytics-mcp"
   ]
  },
+ "googleapis": {
+  "count": 1,
+  "ids": [
+   "googleapis-mcp-toolbox"
+  ]
+ },
+ "grafana": {
+  "count": 2,
+  "ids": [
+   "grafana-mcp-grafana",
+   "grafana-k6"
+  ]
+ },
  "gsap.com": {
   "count": 2,
   "ids": [
@@ -926,9 +972,10 @@
   ]
  },
  "huggingface.co": {
-  "count": 2,
+  "count": 3,
   "ids": [
    "cohere-transcribe-2",
+   "minimax-h3",
    "hugging-face-hub-datasets"
   ]
  },
@@ -948,6 +995,12 @@
   "count": 1,
   "ids": [
    "iconify"
+  ]
+ },
+ "iconoir.com": {
+  "count": 1,
+  "ids": [
+   "iconoir"
   ]
  },
  "images.nasa.gov": {
@@ -996,6 +1049,12 @@
   "count": 1,
   "ids": [
    "knadh-oat"
+  ]
+ },
+ "kobaltedev": {
+  "count": 1,
+  "ids": [
+   "kobaltedev-kobalte"
   ]
  },
  "land-book.com": {
@@ -1087,6 +1146,12 @@
   "count": 1,
   "ids": [
    "mattpocock-skills"
+  ]
+ },
+ "meituan-longcat": {
+  "count": 1,
+  "ids": [
+   "meituan-longcat-longcat-video"
   ]
  },
  "mem0ai": {
@@ -1242,6 +1307,19 @@
   "count": 1,
   "ids": [
    "obsidianmd-obsidian-skills"
+  ]
+ },
+ "oframe": {
+  "count": 2,
+  "ids": [
+   "oframe-ogl",
+   "oframe-ogpu"
+  ]
+ },
+ "okfn-brasil": {
+  "count": 1,
+  "ids": [
+   "okfn-brasil-querido-diario"
   ]
  },
  "onepagelove.com": {
@@ -1600,6 +1678,12 @@
    "shadertoy"
   ]
  },
+ "shinyobjectz": {
+  "count": 1,
+  "ids": [
+   "shinyobjectz-raea"
+  ]
+ },
  "shoelace-style": {
   "count": 1,
   "ids": [
@@ -1658,6 +1742,12 @@
   "count": 1,
   "ids": [
    "software-mansion-typegpu"
+  ]
+ },
+ "stablyai": {
+  "count": 1,
+  "ids": [
+   "stablyai-orca"
   ]
  },
  "storybook.js.org": {
@@ -1782,6 +1872,12 @@
    "codrops"
   ]
  },
+ "ueberdosis": {
+  "count": 1,
+  "ids": [
+   "ueberdosis-tiptap"
+  ]
+ },
  "ui.aceternity.com": {
   "count": 1,
   "ids": [
@@ -1812,6 +1908,12 @@
    "unicorn-studio"
   ]
  },
+ "unocss": {
+  "count": 1,
+  "ids": [
+   "unocss-unocss"
+  ]
+ },
  "unsplash.com": {
   "count": 1,
   "ids": [
@@ -1822,6 +1924,12 @@
   "count": 1,
   "ids": [
    "context7-upstash-context7"
+  ]
+ },
+ "vale-cli": {
+  "count": 1,
+  "ids": [
+   "vale-cli-vale"
   ]
  },
  "vercel": {
@@ -1848,6 +1956,12 @@
   "count": 1,
   "ids": [
    "ragas-deepeval"
+  ]
+ },
+ "visgl": {
+  "count": 1,
+  "ids": [
+   "visgl-deck-gl"
   ]
  },
  "vitest.dev": {

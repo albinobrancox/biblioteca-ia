@@ -1,6 +1,6 @@
 {
  "tag": "audio",
- "total": 24,
+ "total": 25,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -385,6 +385,27 @@
     "audio"
    ],
    "autor": "opengameart.org"
+  },
+  {
+   "id": "minimax-h3",
+   "nome": "MiniMax H3",
+   "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de vídeo com áudio sincronizado, alternativa de alta capacidade aos modelos já catalogados; IA generativa com pesos públicos sob licença comunitária",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MiniMax H3 Community License: exclui EUA, UE, Reino Unido e Coreia do Sul; uso comercial acima de US$ 20 milhões/ano exige autorização separada",
+   "como_integrar": "Checkpoint oficial no Hugging Face ou ComfyUI, conferindo território, receita e avisos antes do uso",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária restritiva por território/receita",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "huggingface.co"
   },
   {
    "id": "huggingface-diffusers-js",
