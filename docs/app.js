@@ -774,33 +774,42 @@ $('montar-preview-copy').addEventListener('click',async()=>{
     :'Não consegui copiar — selecione o texto da prévia e copie com Ctrl+C.');
 });
 
-/* Compartilhar seleção por link: prompt + ids com papel e frente na URL.
-   Abrir restaura exatamente, validando ids; nenhuma chamada de IA. */
-/** @type {Record<string,string>} */
-const PAPEL_CODIGO={'Maior nota':'m','Alternativa':'a','Curinga de nicho':'c'};
+/* Copiar ferramentas: texto curto e legível da seleção atual, para colar
+   onde quiser. A restauração por link (?projeto=&sel=) segue funcionando
+   para links já compartilhados — ver restaurarDoLink abaixo. */
 /** @type {Record<string,string>} */
 const CODIGO_PAPEL={m:'Maior nota',a:'Alternativa',c:'Curinga de nicho'};
+/** @type {Record<string,string>} */
+const PAPEL_CURTO={'Maior nota':'maior nota','Alternativa':'alternativa','Curinga de nicho':'curinga'};
 /** @returns {string} */
-function linkDaSelecao(){
-  const p=new URLSearchParams(location.search);
-  p.set('projeto',montarPrompt);
-  const partes=[];
-  if(montarResultado)for(const g of montarResultado.frentes)
-    for(const e of g.escolhas)
-      partes.push(g.frente.id+'~'+(PAPEL_CODIGO[e.papel]||'a')+'~'+e.item.id);
-  p.set('sel',partes.join(','));
-  return location.origin+location.pathname+'?'+p.toString()+'#montar';
+function textoDasFerramentas(){
+  const linha=/** @param {Escolha} e */ e=>{
+    const licenca=(e.item.licenca_ou_condicoes||'').split(';')[0].trim();
+    return '- '+e.item.nome+' ('+(PAPEL_CURTO[e.papel]||e.papel.toLowerCase())+
+      ', nota '+e.item.score+(licenca?', '+licenca:'')+')'+
+      (e.item.url?' — '+e.item.url:'');
+  };
+  const frentes=montarResultado?montarResultado.frentes:[];
+  const corpo=frentes.length>1
+    ? frentes.map(g=>g.frente.label+':\n'+g.escolhas.map(linha).join('\n')).join('\n\n')
+    : montarSelecao.map(linha).join('\n');
+  return 'Projeto: '+montarPrompt+'\n'+corpo;
 }
+/** @type {ReturnType<typeof setTimeout>|undefined} */ let montarShareTimer;
 $('montar-share').addEventListener('click',async()=>{
   if(!montarSelecao.length)return;
-  const link=linkDaSelecao();
-  if(await copiarTexto(link)){
+  const btn=/** @type {HTMLButtonElement} */($('montar-share'));
+  const texto=textoDasFerramentas();
+  if(await copiarTexto(texto)){
     $('montar-link').hidden=true;
-    montarStatus('Link copiado. Quem abrir vê esta seleção, sem gastar IA.');
+    btn.textContent='Copiado';
+    clearTimeout(montarShareTimer);
+    montarShareTimer=setTimeout(()=>{btn.textContent='Copiar ferramentas';},2500);
+    montarStatus('Ferramentas copiadas. Cole onde quiser.');
   }else{
-    const input=/** @type {HTMLInputElement} */($('montar-link'));
-    input.value=link;input.hidden=false;input.focus();input.select();
-    montarStatus('Copiar automático falhou — copie o link abaixo.');
+    const area=/** @type {HTMLTextAreaElement} */($('montar-link'));
+    area.value=texto;area.hidden=false;area.focus();area.select();
+    montarStatus('Copiar automático falhou — copie o texto abaixo.');
   }
 });
 /** Restaura a seleção de ?projeto=&sel= . Id inválido é ignorado.

@@ -347,10 +347,10 @@
       <button class="btn primary" id="montar-go" type="button">Montar seleção</button>
       <button class="btn" id="montar-ia" type="button" hidden>Refinar com IA</button>
       <button class="btn" id="montar-copy" type="button" hidden>Copiar prompt para o agente</button>
-      <button class="btn" id="montar-share" type="button" hidden>Copiar link</button>
+      <button class="btn" id="montar-share" type="button" hidden>Copiar ferramentas</button>
     </div>
     <p class="montar-status" id="montar-status" aria-live="polite"></p>
-    <input id="montar-link" type="text" readonly hidden aria-label="Link da seleção para copiar manualmente">
+    <textarea id="montar-link" rows="6" readonly hidden aria-label="Ferramentas selecionadas para copiar manualmente"></textarea>
     <details class="montar-preview" id="montar-preview" hidden>
       <summary>Ver o prompt gerado</summary>
       <button class="btn" id="montar-preview-copy" type="button" style="margin:12px 0">Copiar</button>
@@ -487,6 +487,6 @@
   </div>
 </dialog>
 
-<script src="app.js?v=2026-12-30-7" defer></script>
+<script src="app.js?v=2027-01-01-1" defer></script>
 </body>
 </html>
