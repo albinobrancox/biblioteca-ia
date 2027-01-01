@@ -129,7 +129,7 @@ def playbooks():
     pasta = ROOT / 'playbooks'
     return [{'nome': f.stem,
              'titulo': f.read_text(encoding='utf-8').splitlines()[0].lstrip('# '),
-             'url': 'https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/playbooks/' + f.name}
+             'url': 'https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/playbooks/' + f.name}
             for f in sorted(pasta.glob('*.md'))]
 
 FERRAMENTAS = [

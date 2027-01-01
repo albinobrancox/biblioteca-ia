@@ -32,7 +32,7 @@ const env = {
   },
 };
 
-const ORIGEM = "https://albinobrancox.github.io";
+const ORIGEM = "https://deivid-wce.github.io";
 const chamar = (body, origin = ORIGEM) =>
   worker.fetch(new Request("https://biblioteca-ia-ia.exemplo.workers.dev/", {
     method: "POST",

@@ -134,7 +134,7 @@ def main():
     destaques = [resumo(i) for i in ordenados if i['faixa'] == 'destaque']
     grava('data/destaques.json',
           {'total': len(destaques), 'gerado_em': hoje, 'itens': destaques})
-    base = 'https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/'
+    base = 'https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/'
     grava('data/api.json', {
         'nome': 'Biblioteca IA — API estática',
         'versao': 1, 'gerado_em': hoje, 'total': len(items),

@@ -45,7 +45,7 @@ como_integrar}]}`. Erros são JSON com `erro` e status 400/404/429.
 
 ## API estática (GitHub raw)
 
-Base: `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/`
+Base: `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/`
 Índice machine-readable: [`data/api.json`](data/api.json).
 
 | Arquivo | Conteúdo |
@@ -61,7 +61,7 @@ Base: `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/`
 
 ```bash
 # Top da tag video, só código aberto, sem baixar o catálogo
-curl -s https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/por-tag/video.json \
+curl -s https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/data/por-tag/video.json \
   | jq -r '.itens[] | select(.sinalizacao|startswith("✅")) | "\(.score)\t\(.id)"' | head
 ```
 

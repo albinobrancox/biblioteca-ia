@@ -626,7 +626,7 @@ function mostrarSelecao(r,manterDescartados){
     r.playbooks.forEach((pb,i)=>{
       if(i)p.append(document.createTextNode(' · '));
       const a=el('a','',pb[1]);
-      a.href='https://github.com/albinobrancox/biblioteca-ia/blob/main/playbooks/'+pb[0]+'.md';
+      a.href='https://github.com/deivid-wce/biblioteca-ia/blob/main/playbooks/'+pb[0]+'.md';
       a.rel='noopener noreferrer';p.append(a);
     });
     box.append(p);
@@ -643,7 +643,7 @@ function promptDaSelecao(){
     ' Como integrar: '+e.item.como_integrar+'.');
   return 'Objetivo\n'+montarPrompt+'\n\n'+
     'Antes de começar, consulte a Biblioteca IA '+
-    '(https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt) e siga o AGENTS.md.\n\n'+
+    '(https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/llms.txt) e siga o AGENTS.md.\n\n'+
     'Stack e ferramentas (sugeridas pela plataforma)\n'+linhas.join('\n')+'\n\n'+
     'Regras\n'+
     '- Respeite a licença e a sinalização de cada item: código aberto, reutilizar seguindo a licença; '+

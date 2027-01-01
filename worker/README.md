@@ -32,7 +32,7 @@ não muda).
 
 ## Proteções
 
-- POST de IA só aceita a origem `https://albinobrancox.github.io` (CORS); GET de leitura pública é aberto (dado já público), com limite de 60/min por IP.
+- POST de IA só aceita a origem `https://deivid-wce.github.io` (CORS); GET de leitura pública é aberto (dado já público), com limite de 60/min por IP.
 - Prompt limitado a 600 caracteres; saída limitada a 700 tokens / 9 itens.
 - Rate limit simples por IP (10/minuto, best-effort).
 - O modelo só escolhe entre candidatos reais do catálogo público;

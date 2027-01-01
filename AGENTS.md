@@ -20,7 +20,7 @@ Antes de iniciar ou planejar um projeto, consulte este acervo para:
 6. **API pública** (`API.md`): Worker `GET https://biblioteca-ia.albinobrancox.workers.dev/stats|/buscar?q=&tag=&categoria=&faixa=&nota_min=&aberto=1&limite=|/item/<id>|/recomendar?objetivo=` (sem chave/IA) ou estática `data/api.json`, `data/por-tag/<tag>.json`, `data/destaques.json`. Fluxo: stats/buscar → item dos finalistas → recomendar.
 7. **MCP local** (`python3 mcp/biblioteca_mcp.py`, só stdlib): `buscar_recursos(termo, categoria, licenca, tag, faixa, score_minimo, somente_codigo_aberto, limite)`, `detalhar_recurso(id_ou_nome)` (item completo), `comparar_recursos(ids)` (2–5 lado a lado), `recomendar(objetivo, somente_codigo_aberto)` (maior nota + alternativa + curinga), `listar_playbooks()`. Fluxo: buscar → detalhar/comparar os finalistas → recomendar.
 
-URLs brutas públicas (sem login nem chave), base `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/`:
+URLs brutas públicas (sem login nem chave), base `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/`:
 
 - `llms.txt` · `AGENTS.md` · `data/stats.json` · `data/busca.json` · `data/tags.json`
 - `data/catalogo.json` · `data/catalogo.jsonl` · `catalogo.md` · `mcp/biblioteca_mcp.py`

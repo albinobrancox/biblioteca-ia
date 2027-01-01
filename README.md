@@ -6,7 +6,7 @@ A ideia é simples: **antes de iniciar um projeto, o agente consulta esta biblio
 
 ## Acesso rápido
 
-- **Interface web:** https://albinobrancox.github.io/biblioteca-ia/
+- **Interface web:** https://deivid-wce.github.io/biblioteca-ia/
 - **Catálogo completo (Markdown):** [catalogo.md](catalogo.md)
 - **Catálogo para agentes (JSON):** [data/catalogo.json](data/catalogo.json)
 - **Catálogo em linhas (JSONL):** [data/catalogo.jsonl](data/catalogo.jsonl)
@@ -19,18 +19,18 @@ A ideia é simples: **antes de iniciar um projeto, o agente consulta esta biblio
 
 Aponte o agente para estas URLs públicas, sem nenhuma chave ou login:
 
-- `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt`
-- `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md`
-- `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/catalogo.json`
-- `https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/catalogo.md`
+- `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/llms.txt`
+- `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/AGENTS.md`
+- `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/data/catalogo.json`
+- `https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/catalogo.md`
 
 Prompt pronto para colar no início de outro projeto:
 
 ```text
 Antes de começar, consulte a Biblioteca IA em
-https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/llms.txt
+https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/llms.txt
 e siga as instruções de
-https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/AGENTS.md
+https://raw.githubusercontent.com/deivid-wce/biblioteca-ia/main/AGENTS.md
 Use data/catalogo.json para escolher skills, efeitos, assets e boas práticas
 adequados a este projeto, respeitando a licença e a sinalização de cada item.
 ```
@@ -38,14 +38,14 @@ adequados a este projeto, respeitando a licença e a sinalização de cada item.
 ### Opção 2 — clonar ou usar como submódulo
 
 ```bash
-git clone https://github.com/albinobrancox/biblioteca-ia.git
+git clone https://github.com/deivid-wce/biblioteca-ia.git
 # ou, dentro de outro projeto:
-git submodule add https://github.com/albinobrancox/biblioteca-ia.git biblioteca-ia
+git submodule add https://github.com/deivid-wce/biblioteca-ia.git biblioteca-ia
 ```
 
 ### Opção 3 — GitHub MCP
 
-Agentes com acesso ao servidor MCP oficial do GitHub podem ler este repositório (`albinobrancox/biblioteca-ia`) diretamente pelas ferramentas de leitura de arquivos e busca de código.
+Agentes com acesso ao servidor MCP oficial do GitHub podem ler este repositório (`deivid-wce/biblioteca-ia`) diretamente pelas ferramentas de leitura de arquivos e busca de código.
 
 ## Sinalização de licenças
 
