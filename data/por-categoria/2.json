@@ -662,9 +662,9 @@
    "verificado_em": "2027-01-01"
   },
   {
-   "id": "ragas-deepeval",
-   "nome": "Ragas / DeepEval",
-   "url": "https://github.com/vibrantlabsai/ragas",
+   "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+   "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
    "categoria_id": 2,
    "categoria": "Boas práticas e infraestrutura para agentes/IA",
    "descricao": "Métricas/testes de RAG e LLM apps",
@@ -673,25 +673,23 @@
    "como_integrar": "Dependência",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
-   "estrelas": 16734,
-   "forks": 2010,
-   "ultimo_push": "2026-12-30T21:35:12Z",
-   "metricas_coletadas_em": "2026-12-30",
-   "score": 83,
-   "faixa": "sólido",
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 88,
+   "faixa": "destaque",
    "score_detalhe": {
-    "estrelas": 35.9,
-    "forks": 10.5,
-    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0
+    "integracao": 7.0,
+    "renormalizado_sem_metricas": true
    },
    "tags": [
     "agentes",
     "ia-generativa",
     "testes"
    ],
-   "autor": "vibrantlabsai",
+   "autor": "confident-ai",
    "verificado_em": "2027-01-01"
   },
   {

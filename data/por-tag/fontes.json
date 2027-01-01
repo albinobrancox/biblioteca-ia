@@ -1,6 +1,6 @@
 {
  "tag": "fontes",
- "total": 8,
+ "total": 9,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -111,6 +111,26 @@
     "fontes"
    ],
    "autor": "kenney.nl"
+  },
+  {
+   "id": "google-fonts",
+   "nome": "Google Fonts",
+   "url": "https://fonts.google.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fontes e famílias tipográficas web p/ design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Maioria SIL OFL 1.1; algumas Apache/UFL",
+   "como_integrar": "Self-host/embed; checar família",
+   "sinalizacao": "✅ Código aberto — OFL (maioria)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "fontes"
+   ],
+   "autor": "fonts.google.com"
   },
   {
    "id": "fontsource",

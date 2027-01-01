@@ -1222,6 +1222,27 @@
    "autor": "google"
   },
   {
+   "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+   "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Métricas/testes de RAG e LLM apps",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "testes"
+   ],
+   "autor": "confident-ai"
+  },
+  {
    "id": "ag-ui-protocol-ag-ui",
    "nome": "ag-ui-protocol/ag-ui",
    "url": "https://github.com/ag-ui-protocol/ag-ui",
@@ -1980,27 +2001,6 @@
     "testes"
    ],
    "autor": "promptfoo"
-  },
-  {
-   "id": "ragas-deepeval",
-   "nome": "Ragas / DeepEval",
-   "url": "https://github.com/vibrantlabsai/ragas",
-   "categoria_id": 2,
-   "categoria": "Boas práticas e infraestrutura para agentes/IA",
-   "descricao": "Métricas/testes de RAG e LLM apps",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "Apache-2.0",
-   "como_integrar": "Dependência",
-   "sinalizacao": "✅ Código aberto — Apache-2.0",
-   "rea": false,
-   "score": 83,
-   "faixa": "sólido",
-   "tags": [
-    "agentes",
-    "ia-generativa",
-    "testes"
-   ],
-   "autor": "vibrantlabsai"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -3411,9 +3411,9 @@
    "autor": "unicorn.studio"
   },
   {
-   "id": "github-mcp-registry-docker-mcp-catalog",
-   "nome": "GitHub MCP Registry / Docker MCP Catalog",
-   "url": "https://github.com/mcp",
+   "id": "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog",
+   "nome": "GitHub MCP Registry](https://github.com/mcp) / [Docker MCP Catalog",
+   "url": "https://hub.docker.com/mcp",
    "categoria_id": 1,
    "categoria": "Skills para agentes de IA e sua usabilidade",
    "descricao": "Catálogos curados/containerizados de MCP servers",
@@ -3430,7 +3430,7 @@
     "mcp",
     "skills"
    ],
-   "autor": "github.com"
+   "autor": "hub.docker.com"
   },
   {
    "id": "regards-design",

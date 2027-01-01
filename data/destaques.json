@@ -1,5 +1,5 @@
 {
- "total": 129,
+ "total": 131,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -1694,6 +1694,27 @@
    "autor": "google"
   },
   {
+   "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+   "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Métricas/testes de RAG e LLM apps",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "testes"
+   ],
+   "autor": "confident-ai"
+  },
+  {
    "id": "ag-ui-protocol-ag-ui",
    "nome": "ag-ui-protocol/ag-ui",
    "url": "https://github.com/ag-ui-protocol/ag-ui",
@@ -1800,6 +1821,26 @@
     "ia-generativa"
    ],
    "autor": "huggingface"
+  },
+  {
+   "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
+   "nome": "CogVideoX](https://github.com/zai-org/CogVideo) / [LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Vídeo generativo aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
+   "como_integrar": "Pesos/ComfyUI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
   },
   {
    "id": "bark",

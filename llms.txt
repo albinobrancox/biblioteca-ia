@@ -2,7 +2,7 @@
 
 > Acervo categorizado de recursos para projetos desenvolvidos por IA/agentes: skills, efeitos de frontend/página/vídeo, bancos de mídia/assets, ferramentas, dados e boas práticas. Agentes devem consultar este acervo antes de iniciar um projeto e respeitar a licença/sinalização de cada item.
 >
-> Catálogo v2: 373 recursos em 10 categorias — 260 ✅ código aberto, 57 REA, 56 ⚠️ híbrido. Cada item tem score 0–100 transparente (estrelas/forks/atividade/licença/integração; ver scripts/pontuar.py) e faixa: destaque, sólido, nicho ou experimental. Licenças e métricas conferidas em 2027-01-01.
+> Catálogo v2: 372 recursos em 10 categorias — 259 ✅ código aberto, 57 REA, 56 ⚠️ híbrido. Cada item tem score 0–100 transparente (estrelas/forks/atividade/licença/integração; ver scripts/pontuar.py) e faixa: destaque, sólido, nicho ou experimental. Licenças e métricas conferidas em 2027-01-01.
 
 ## Para agentes
 

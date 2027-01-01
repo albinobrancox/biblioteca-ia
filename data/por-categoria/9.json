@@ -285,40 +285,6 @@
    "verificado_em": "2027-01-01"
   },
   {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 82,
-   "faixa": "sólido",
-   "score_detalhe": {
-    "licenca": 40.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 15,
-    "baseline_neutro_popularidade": 10
-   },
-   "tags": [
-    "acessibilidade",
-    "design-system",
-    "documentacao",
-    "qualidade",
-    "testes"
-   ],
-   "autor": "storybook.js.org",
-   "verificado_em": "2027-01-01"
-  },
-  {
    "id": "style-dictionary",
    "nome": "Style Dictionary",
    "url": "https://styledictionary.com/",
@@ -475,7 +441,7 @@
   {
    "id": "dependabot-github",
    "nome": "Dependabot (GitHub)",
-   "url": null,
+   "url": "https://github.com/dependabot/dependabot-core",
    "categoria_id": 9,
    "categoria": "Qualidade de projeto",
    "descricao": "Alertas/PRs de dependências",
@@ -484,22 +450,23 @@
    "como_integrar": "Ativar no repo",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 44,
-   "faixa": "experimental",
+   "estrelas": 5939,
+   "forks": 1661,
+   "ultimo_push": "2027-01-01T12:47:00Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 67,
+   "faixa": "sólido",
    "score_detalhe": {
-    "licenca": 8.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 8,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 32.0,
+    "forks": 10.3,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
    },
    "tags": [
     "qualidade"
    ],
-   "autor": null,
+   "autor": "dependabot",
    "verificado_em": "2027-01-01"
   },
   {

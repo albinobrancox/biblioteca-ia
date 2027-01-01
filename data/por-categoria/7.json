@@ -165,7 +165,7 @@
   {
    "id": "flux-1-2-dev-black-forest-labs",
    "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
-   "url": null,
+   "url": "https://github.com/black-forest-labs/flux",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Texto→imagem de maior qualidade",
@@ -174,30 +174,31 @@
    "como_integrar": "Só uso não comercial ou licença paga",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 44,
-   "faixa": "experimental",
+   "estrelas": 26116,
+   "forks": 1947,
+   "ultimo_push": "2026-12-30T04:52:08Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 73,
+   "faixa": "sólido",
    "score_detalhe": {
-    "licenca": 8.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 8,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 37.5,
+    "forks": 10.5,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
     "imagem",
     "qualidade"
    ],
-   "autor": null,
+   "autor": "black-forest-labs",
    "verificado_em": "2027-01-01"
   },
   {
    "id": "sdxl-stability-ai",
    "nome": "SDXL (Stability AI)",
-   "url": null,
+   "url": "https://github.com/Stability-AI/generative-models",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
@@ -206,29 +207,30 @@
    "como_integrar": "Pesos via HF/ComfyUI",
    "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
    "rea": false,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 62,
-   "faixa": "nicho",
+   "estrelas": 27388,
+   "forks": 3089,
+   "ultimo_push": "2027-01-01T18:35:51Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
    "score_detalhe": {
-    "licenca": 24.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 10,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 37.7,
+    "forks": 11.1,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
     "imagem"
    ],
-   "autor": null,
+   "autor": "Stability-AI",
    "verificado_em": "2027-01-01"
   },
   {
    "id": "stable-diffusion-3-5",
    "nome": "Stable Diffusion 3.5",
-   "url": null,
+   "url": "https://github.com/Stability-AI/sd3.5",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Texto→imagem",
@@ -237,23 +239,24 @@
    "como_integrar": "Pesos após registro/termos",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 44,
-   "faixa": "experimental",
+   "estrelas": 1548,
+   "forks": 149,
+   "ultimo_push": "2027-01-01T11:36:00Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 59,
+   "faixa": "nicho",
    "score_detalhe": {
-    "licenca": 8.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 8,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 27.1,
+    "forks": 6.9,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
     "imagem"
    ],
-   "autor": null,
+   "autor": "Stability-AI",
    "verificado_em": "2027-01-01"
   },
   {
@@ -290,9 +293,9 @@
    "verificado_em": "2027-01-01"
   },
   {
-   "id": "cogvideox-ltx-video",
-   "nome": "CogVideoX / LTX-Video",
-   "url": "https://github.com/zai-org/CogVideo",
+   "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
+   "nome": "CogVideoX](https://github.com/zai-org/CogVideo) / [LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Vídeo generativo aberto",
@@ -301,30 +304,28 @@
    "como_integrar": "Pesos/ComfyUI",
    "sinalizacao": "✅ Código aberto — Apache-2.0",
    "rea": false,
-   "estrelas": 13446,
-   "forks": 1442,
-   "ultimo_push": "2026-12-30T17:37:38Z",
-   "metricas_coletadas_em": "2026-12-30",
-   "score": 82,
-   "faixa": "sólido",
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 88,
+   "faixa": "destaque",
    "score_detalhe": {
-    "estrelas": 35.1,
-    "forks": 10.1,
-    "atividade": 15.0,
     "licenca": 15.0,
-    "integracao": 7.0
+    "integracao": 7.0,
+    "renormalizado_sem_metricas": true
    },
    "tags": [
     "ia-generativa",
     "video"
    ],
-   "autor": "zai-org",
+   "autor": "Lightricks",
    "verificado_em": "2027-01-01"
   },
   {
    "id": "hunyuanvideo-tencent",
    "nome": "HunyuanVideo (Tencent)",
-   "url": null,
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Vídeo generativo",
@@ -333,23 +334,24 @@
    "como_integrar": "Só conforme termos",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 44,
-   "faixa": "experimental",
+   "estrelas": 13018,
+   "forks": 1461,
+   "ultimo_push": "2027-01-01T20:21:50Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 70,
+   "faixa": "sólido",
    "score_detalhe": {
-    "licenca": 8.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 8,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 34.9,
+    "forks": 10.1,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
    },
    "tags": [
     "ia-generativa",
     "video"
    ],
-   "autor": null,
+   "autor": "Tencent-Hunyuan",
    "verificado_em": "2027-01-01"
   },
   {
@@ -483,7 +485,7 @@
   {
    "id": "musicgen-audiocraft-meta",
    "nome": "MusicGen/AudioCraft (Meta)",
-   "url": null,
+   "url": "https://github.com/facebookresearch/audiocraft",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
    "descricao": "Texto→música/efeitos",
@@ -492,23 +494,24 @@
    "como_integrar": "Só não comercial nos pesos",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
    "rea": true,
-   "estrelas": null,
-   "forks": null,
-   "ultimo_push": null,
-   "metricas_coletadas_em": null,
-   "score": 60,
-   "faixa": "nicho",
+   "estrelas": 24145,
+   "forks": 2752,
+   "ultimo_push": "2027-01-01T21:31:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
    "score_detalhe": {
-    "licenca": 24.0,
-    "integracao": 17.5,
-    "clareza_sinalizacao": 8,
-    "baseline_neutro_popularidade": 10
+    "estrelas": 37.2,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
    },
    "tags": [
     "audio",
     "ia-generativa"
    ],
-   "autor": null,
+   "autor": "facebookresearch",
    "verificado_em": "2027-01-01"
   },
   {

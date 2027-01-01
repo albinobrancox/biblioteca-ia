@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 373,
+  "total": 372,
   "categorias": [
     {
       "id": 1,
@@ -923,9 +923,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "github-mcp-registry-docker-mcp-catalog",
-      "nome": "GitHub MCP Registry / Docker MCP Catalog",
-      "url": "https://github.com/mcp",
+      "id": "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog",
+      "nome": "GitHub MCP Registry](https://github.com/mcp) / [Docker MCP Catalog",
+      "url": "https://hub.docker.com/mcp",
       "categoria_id": 1,
       "categoria": "Skills para agentes de IA e sua usabilidade",
       "descricao": "Catálogos curados/containerizados de MCP servers",
@@ -952,7 +952,7 @@
         "mcp",
         "skills"
       ],
-      "autor": "github.com",
+      "autor": "hub.docker.com",
       "verificado_em": "2027-01-01"
     },
     {
@@ -2513,9 +2513,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "ragas-deepeval",
-      "nome": "Ragas / DeepEval",
-      "url": "https://github.com/vibrantlabsai/ragas",
+      "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+      "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+      "url": "https://github.com/confident-ai/deepeval",
       "categoria_id": 2,
       "categoria": "Boas práticas e infraestrutura para agentes/IA",
       "descricao": "Métricas/testes de RAG e LLM apps",
@@ -2524,25 +2524,23 @@
       "como_integrar": "Dependência",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": 16734,
-      "forks": 2010,
-      "ultimo_push": "2026-12-30T21:35:12Z",
-      "metricas_coletadas_em": "2026-12-30",
-      "score": 83,
-      "faixa": "sólido",
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
       "score_detalhe": {
-        "estrelas": 35.9,
-        "forks": 10.5,
-        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
       },
       "tags": [
         "agentes",
         "ia-generativa",
         "testes"
       ],
-      "autor": "vibrantlabsai",
+      "autor": "confident-ai",
       "verificado_em": "2027-01-01"
     },
     {
@@ -3359,7 +3357,7 @@
       "url": "https://www.radix-ui.com/",
       "categoria_id": 3,
       "categoria": "Frontend",
-      "descricao": "Primitivas acessíveis sem estilo",
+      "descricao": "Primitivas React sem estilo, com acessibilidade, p/ componentes de design system",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência",
@@ -3377,7 +3375,11 @@
         "clareza_sinalizacao": 15,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "acessibilidade",
+        "design-system",
+        "react"
+      ],
       "autor": "radix-ui.com",
       "verificado_em": "2027-01-01"
     },
@@ -3756,7 +3758,7 @@
       "url": "https://storybook.js.org/",
       "categoria_id": 3,
       "categoria": "Frontend",
-      "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+      "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Dependência dev",
@@ -3775,6 +3777,7 @@
         "baseline_neutro_popularidade": 10
       },
       "tags": [
+        "acessibilidade",
         "design-system",
         "documentacao",
         "testes"
@@ -3788,7 +3791,7 @@
       "url": "https://tanstack.com/",
       "categoria_id": 3,
       "categoria": "Frontend",
-      "descricao": "Tabelas e data-fetching headless",
+      "descricao": "Tabelas e data-fetching headless em React/TypeScript, p/ dados",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT nos dois pacotes (TanStack/table e TanStack/query)",
       "como_integrar": "Dependência",
@@ -3806,7 +3809,11 @@
         "clareza_sinalizacao": 15,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "dados",
+        "react",
+        "typescript"
+      ],
       "autor": "tanstack.com",
       "verificado_em": "2027-01-01"
     },
@@ -4748,9 +4755,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "three-js-exemplos",
-      "nome": "Three.js + exemplos",
-      "url": "https://threejs.org/",
+      "id": "three-js-https-threejs-org-exemplos",
+      "nome": "Three.js](https://threejs.org/) + [exemplos",
+      "url": "https://threejs.org/examples/",
       "categoria_id": 4,
       "categoria": "Efeitos de página e animação web",
       "descricao": "WebGL/3D, shaders, pós-processamento",
@@ -6332,9 +6339,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "shotstack-creatomate-json2video",
-      "nome": "Shotstack / Creatomate / JSON2Video",
-      "url": "https://shotstack.io/",
+      "id": "shotstack-https-shotstack-io-creatomate-json2video",
+      "nome": "Shotstack](https://shotstack.io/) / [Creatomate / JSON2Video",
+      "url": "https://creatomate.com/",
       "categoria_id": 5,
       "categoria": "Efeitos de vídeo e motion",
       "descricao": "APIs hospedadas de renderização de vídeo",
@@ -6360,7 +6367,7 @@
         "api",
         "video"
       ],
-      "autor": "shotstack.io",
+      "autor": "creatomate.com",
       "verificado_em": "2027-01-01"
     },
     {
@@ -7110,7 +7117,7 @@
       "url": "https://tabler.io/icons",
       "categoria_id": 6,
       "categoria": "Bancos de mídia e assets",
-      "descricao": "Maior set outline MIT",
+      "descricao": "Maior set de ícones outline MIT p/ design system",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "MIT",
       "como_integrar": "Pacote",
@@ -7128,7 +7135,10 @@
         "clareza_sinalizacao": 15,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "design-system",
+        "icones"
+      ],
       "autor": "tabler.io",
       "verificado_em": "2027-01-01"
     },
@@ -7229,7 +7239,7 @@
       "url": "https://simpleicons.org/",
       "categoria_id": 6,
       "categoria": "Bancos de mídia e assets",
-      "descricao": "Logos de marcas (uso só referencial, trademark dos donos)",
+      "descricao": "Ícones de logos de marcas p/ design system (uso só referencial, trademark dos donos)",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "CC0 (ícones); marcas são dos titulares",
       "como_integrar": "Pacote com cautela de marca",
@@ -7247,7 +7257,10 @@
         "clareza_sinalizacao": 15,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "design-system",
+        "icones"
+      ],
       "autor": "simpleicons.org",
       "verificado_em": "2027-01-01"
     },
@@ -7257,7 +7270,7 @@
       "url": "https://fonts.google.com/",
       "categoria_id": 6,
       "categoria": "Bancos de mídia e assets",
-      "descricao": "Famílias tipográficas web",
+      "descricao": "Fontes e famílias tipográficas web p/ design system",
       "codigo_aberto": "sim",
       "licenca_ou_condicoes": "Maioria SIL OFL 1.1; algumas Apache/UFL",
       "como_integrar": "Self-host/embed; checar família",
@@ -7275,7 +7288,10 @@
         "clareza_sinalizacao": 15,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "design-system",
+        "fontes"
+      ],
       "autor": "fonts.google.com",
       "verificado_em": "2027-01-01"
     },
@@ -7562,7 +7578,7 @@
       "url": "https://freesound.org/",
       "categoria_id": 6,
       "categoria": "Bancos de mídia e assets",
-      "descricao": "SFX/ambiences",
+      "descricao": "Áudio: SFX/ambiences",
       "codigo_aberto": "parcial",
       "licenca_ou_condicoes": "Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial",
       "como_integrar": "Filtrar CC0/CC BY; conta p/ baixar",
@@ -7580,7 +7596,9 @@
         "clareza_sinalizacao": 10,
         "baseline_neutro_popularidade": 10
       },
-      "tags": [],
+      "tags": [
+        "audio"
+      ],
       "autor": "freesound.org",
       "verificado_em": "2027-01-01"
     },
@@ -8205,7 +8223,7 @@
     {
       "id": "flux-1-2-dev-black-forest-labs",
       "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
-      "url": null,
+      "url": "https://github.com/black-forest-labs/flux",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Texto→imagem de maior qualidade",
@@ -8214,30 +8232,31 @@
       "como_integrar": "Só uso não comercial ou licença paga",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 44,
-      "faixa": "experimental",
+      "estrelas": 26116,
+      "forks": 1947,
+      "ultimo_push": "2026-12-30T04:52:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 73,
+      "faixa": "sólido",
       "score_detalhe": {
-        "licenca": 8.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 8,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 37.5,
+        "forks": 10.5,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
         "imagem",
         "qualidade"
       ],
-      "autor": null,
+      "autor": "black-forest-labs",
       "verificado_em": "2027-01-01"
     },
     {
       "id": "sdxl-stability-ai",
       "nome": "SDXL (Stability AI)",
-      "url": null,
+      "url": "https://github.com/Stability-AI/generative-models",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
@@ -8246,29 +8265,30 @@
       "como_integrar": "Pesos via HF/ComfyUI",
       "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
       "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 62,
-      "faixa": "nicho",
+      "estrelas": 27388,
+      "forks": 3089,
+      "ultimo_push": "2027-01-01T18:35:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
       "score_detalhe": {
-        "licenca": 24.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 10,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 37.7,
+        "forks": 11.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
         "imagem"
       ],
-      "autor": null,
+      "autor": "Stability-AI",
       "verificado_em": "2027-01-01"
     },
     {
       "id": "stable-diffusion-3-5",
       "nome": "Stable Diffusion 3.5",
-      "url": null,
+      "url": "https://github.com/Stability-AI/sd3.5",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Texto→imagem",
@@ -8277,23 +8297,24 @@
       "como_integrar": "Pesos após registro/termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 44,
-      "faixa": "experimental",
+      "estrelas": 1548,
+      "forks": 149,
+      "ultimo_push": "2027-01-01T11:36:00Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 59,
+      "faixa": "nicho",
       "score_detalhe": {
-        "licenca": 8.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 8,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 27.1,
+        "forks": 6.9,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
         "imagem"
       ],
-      "autor": null,
+      "autor": "Stability-AI",
       "verificado_em": "2027-01-01"
     },
     {
@@ -8330,9 +8351,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "cogvideox-ltx-video",
-      "nome": "CogVideoX / LTX-Video",
-      "url": "https://github.com/zai-org/CogVideo",
+      "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
+      "nome": "CogVideoX](https://github.com/zai-org/CogVideo) / [LTX-Video",
+      "url": "https://github.com/Lightricks/LTX-Video",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Vídeo generativo aberto",
@@ -8341,30 +8362,28 @@
       "como_integrar": "Pesos/ComfyUI",
       "sinalizacao": "✅ Código aberto — Apache-2.0",
       "rea": false,
-      "estrelas": 13446,
-      "forks": 1442,
-      "ultimo_push": "2026-12-30T17:37:38Z",
-      "metricas_coletadas_em": "2026-12-30",
-      "score": 82,
-      "faixa": "sólido",
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 88,
+      "faixa": "destaque",
       "score_detalhe": {
-        "estrelas": 35.1,
-        "forks": 10.1,
-        "atividade": 15.0,
         "licenca": 15.0,
-        "integracao": 7.0
+        "integracao": 7.0,
+        "renormalizado_sem_metricas": true
       },
       "tags": [
         "ia-generativa",
         "video"
       ],
-      "autor": "zai-org",
+      "autor": "Lightricks",
       "verificado_em": "2027-01-01"
     },
     {
       "id": "hunyuanvideo-tencent",
       "nome": "HunyuanVideo (Tencent)",
-      "url": null,
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Vídeo generativo",
@@ -8373,23 +8392,24 @@
       "como_integrar": "Só conforme termos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 44,
-      "faixa": "experimental",
+      "estrelas": 13018,
+      "forks": 1461,
+      "ultimo_push": "2027-01-01T20:21:50Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 70,
+      "faixa": "sólido",
       "score_detalhe": {
-        "licenca": 8.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 8,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 34.9,
+        "forks": 10.1,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 7.0
       },
       "tags": [
         "ia-generativa",
         "video"
       ],
-      "autor": null,
+      "autor": "Tencent-Hunyuan",
       "verificado_em": "2027-01-01"
     },
     {
@@ -8523,7 +8543,7 @@
     {
       "id": "musicgen-audiocraft-meta",
       "nome": "MusicGen/AudioCraft (Meta)",
-      "url": null,
+      "url": "https://github.com/facebookresearch/audiocraft",
       "categoria_id": 7,
       "categoria": "IA generativa aplicada a projetos",
       "descricao": "Texto→música/efeitos",
@@ -8532,23 +8552,24 @@
       "como_integrar": "Só não comercial nos pesos",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 60,
-      "faixa": "nicho",
+      "estrelas": 24145,
+      "forks": 2752,
+      "ultimo_push": "2027-01-01T21:31:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
       "score_detalhe": {
-        "licenca": 24.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 8,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 37.2,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
       },
       "tags": [
         "audio",
         "ia-generativa"
       ],
-      "autor": null,
+      "autor": "facebookresearch",
       "verificado_em": "2027-01-01"
     },
     {
@@ -10497,40 +10518,6 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "storybook-2",
-      "nome": "Storybook",
-      "url": "https://storybook.js.org/",
-      "categoria_id": 9,
-      "categoria": "Qualidade de projeto",
-      "descricao": "Docs/testes/a11y de componentes",
-      "codigo_aberto": "sim",
-      "licenca_ou_condicoes": "MIT",
-      "como_integrar": "Dependência dev",
-      "sinalizacao": "✅ Código aberto — MIT",
-      "rea": false,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 82,
-      "faixa": "sólido",
-      "score_detalhe": {
-        "licenca": 40.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 15,
-        "baseline_neutro_popularidade": 10
-      },
-      "tags": [
-        "acessibilidade",
-        "design-system",
-        "documentacao",
-        "qualidade",
-        "testes"
-      ],
-      "autor": "storybook.js.org",
-      "verificado_em": "2027-01-01"
-    },
-    {
       "id": "style-dictionary",
       "nome": "Style Dictionary",
       "url": "https://styledictionary.com/",
@@ -10687,7 +10674,7 @@
     {
       "id": "dependabot-github",
       "nome": "Dependabot (GitHub)",
-      "url": null,
+      "url": "https://github.com/dependabot/dependabot-core",
       "categoria_id": 9,
       "categoria": "Qualidade de projeto",
       "descricao": "Alertas/PRs de dependências",
@@ -10696,22 +10683,23 @@
       "como_integrar": "Ativar no repo",
       "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
       "rea": true,
-      "estrelas": null,
-      "forks": null,
-      "ultimo_push": null,
-      "metricas_coletadas_em": null,
-      "score": 44,
-      "faixa": "experimental",
+      "estrelas": 5939,
+      "forks": 1661,
+      "ultimo_push": "2027-01-01T12:47:00Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 67,
+      "faixa": "sólido",
       "score_detalhe": {
-        "licenca": 8.0,
-        "integracao": 17.5,
-        "clareza_sinalizacao": 8,
-        "baseline_neutro_popularidade": 10
+        "estrelas": 32.0,
+        "forks": 10.3,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 7.0
       },
       "tags": [
         "qualidade"
       ],
-      "autor": null,
+      "autor": "dependabot",
       "verificado_em": "2027-01-01"
     },
     {
@@ -11679,9 +11667,9 @@
       "verificado_em": "2027-01-01"
     },
     {
-      "id": "dribbble-behance",
-      "nome": "Dribbble / Behance",
-      "url": "https://dribbble.com/",
+      "id": "dribbble-https-dribbble-com-behance",
+      "nome": "Dribbble](https://dribbble.com/) / [Behance",
+      "url": "https://www.behance.net/",
       "categoria_id": 10,
       "categoria": "Curadorias e meta-recursos",
       "descricao": "Portfólios/conceitos/case studies",
@@ -11705,7 +11693,7 @@
       "tags": [
         "curadoria"
       ],
-      "autor": "dribbble.com",
+      "autor": "behance.net",
       "verificado_em": "2027-01-01"
     },
     {

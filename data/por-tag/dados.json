@@ -1,6 +1,6 @@
 {
  "tag": "dados",
- "total": 48,
+ "total": 49,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -455,6 +455,27 @@
     "design-system"
    ],
    "autor": "ant.design"
+  },
+  {
+   "id": "tanstack-table-query",
+   "nome": "TanStack Table/Query",
+   "url": "https://tanstack.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Tabelas e data-fetching headless em React/TypeScript, p/ dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT nos dois pacotes (TanStack/table e TanStack/query)",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "dados",
+    "react",
+    "typescript"
+   ],
+   "autor": "tanstack.com"
   },
   {
    "id": "wikidata-query-service",

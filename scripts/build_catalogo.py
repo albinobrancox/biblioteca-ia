@@ -13,7 +13,7 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:80]
 
 def clean(s):
-    s = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', s)
+    s = re.sub(r'\[(.+)\]\([^)]+\)', r'\1', s)  # nome pode ter [dev] dentro do link
     return s.replace('**', '').replace('`', '').strip()
 
 def main():
@@ -32,7 +32,7 @@ def main():
             if len(cells) != 6:
                 continue
             nome_cell, desc, aberto, licenca, integracao, sinal = cells
-            link = re.search(r'\[([^\]]+)\]\((https?://[^)]+)\)', nome_cell)
+            link = re.search(r'\[(.+)\]\((https?://[^)]+)\)', nome_cell)
             nome = clean(nome_cell)
             status = {'sim': 'sim', 'não': 'nao', 'nao': 'nao',
                       'parcial': 'parcial', 'verificar': 'verificar'}.get(aberto.lower(), aberto.lower())

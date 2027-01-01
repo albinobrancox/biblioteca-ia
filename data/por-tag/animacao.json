@@ -456,9 +456,9 @@
    "autor": "getopenscreen"
   },
   {
-   "id": "three-js-exemplos",
-   "nome": "Three.js + exemplos",
-   "url": "https://threejs.org/",
+   "id": "three-js-https-threejs-org-exemplos",
+   "nome": "Three.js](https://threejs.org/) + [exemplos",
+   "url": "https://threejs.org/examples/",
    "categoria_id": 4,
    "categoria": "Efeitos de página e animação web",
    "descricao": "WebGL/3D, shaders, pós-processamento",
@@ -1523,9 +1523,9 @@
    "autor": "lottiefiles.com"
   },
   {
-   "id": "shotstack-creatomate-json2video",
-   "nome": "Shotstack / Creatomate / JSON2Video",
-   "url": "https://shotstack.io/",
+   "id": "shotstack-https-shotstack-io-creatomate-json2video",
+   "nome": "Shotstack](https://shotstack.io/) / [Creatomate / JSON2Video",
+   "url": "https://creatomate.com/",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
    "descricao": "APIs hospedadas de renderização de vídeo",
@@ -1541,7 +1541,7 @@
     "api",
     "video"
    ],
-   "autor": "shotstack.io"
+   "autor": "creatomate.com"
   },
   {
    "id": "gsap",

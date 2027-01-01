@@ -310,9 +310,9 @@
    "verificado_em": "2027-01-01"
   },
   {
-   "id": "dribbble-behance",
-   "nome": "Dribbble / Behance",
-   "url": "https://dribbble.com/",
+   "id": "dribbble-https-dribbble-com-behance",
+   "nome": "Dribbble](https://dribbble.com/) / [Behance",
+   "url": "https://www.behance.net/",
    "categoria_id": 10,
    "categoria": "Curadorias e meta-recursos",
    "descricao": "Portfólios/conceitos/case studies",
@@ -336,7 +336,7 @@
    "tags": [
     "curadoria"
    ],
-   "autor": "dribbble.com",
+   "autor": "behance.net",
    "verificado_em": "2027-01-01"
   },
   {

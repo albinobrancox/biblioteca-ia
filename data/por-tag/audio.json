@@ -1,6 +1,6 @@
 {
  "tag": "audio",
- "total": 25,
+ "total": 26,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -301,6 +301,26 @@
    "autor": "ffmpegwasm"
   },
   {
+   "id": "musicgen-audiocraft-meta",
+   "nome": "MusicGen/AudioCraft (Meta)",
+   "url": "https://github.com/facebookresearch/audiocraft",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→música/efeitos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; pesos CC-BY-NC (não comercial)",
+   "como_integrar": "Só não comercial nos pesos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "ia-generativa"
+   ],
+   "autor": "facebookresearch"
+  },
+  {
    "id": "lightricks-ltx-2",
    "nome": "Lightricks/LTX-2",
    "url": "https://github.com/Lightricks/LTX-2",
@@ -366,6 +386,25 @@
     "video"
    ],
    "autor": "images.nasa.gov"
+  },
+  {
+   "id": "freesound",
+   "nome": "Freesound",
+   "url": "https://freesound.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Áudio: SFX/ambiences",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial",
+   "como_integrar": "Filtrar CC0/CC BY; conta p/ baixar",
+   "sinalizacao": "⚠️ Verificar cada som; evitar NC/Sampling+ em uso comercial",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "audio"
+   ],
+   "autor": "freesound.org"
   },
   {
    "id": "opengameart",
@@ -448,26 +487,6 @@
     "ia-generativa"
    ],
    "autor": "rhasspy"
-  },
-  {
-   "id": "musicgen-audiocraft-meta",
-   "nome": "MusicGen/AudioCraft (Meta)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→música/efeitos",
-   "codigo_aberto": "parcial",
-   "licenca_ou_condicoes": "Código MIT; pesos CC-BY-NC (não comercial)",
-   "como_integrar": "Só não comercial nos pesos",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 60,
-   "faixa": "nicho",
-   "tags": [
-    "audio",
-    "ia-generativa"
-   ],
-   "autor": null
   },
   {
    "id": "sandai-org-magi-2",

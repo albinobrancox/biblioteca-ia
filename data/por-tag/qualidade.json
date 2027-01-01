@@ -1,6 +1,6 @@
 {
  "tag": "qualidade",
- "total": 46,
+ "total": 45,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -521,29 +521,6 @@
    "autor": "GoogleChrome"
   },
   {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "acessibilidade",
-    "design-system",
-    "documentacao",
-    "qualidade",
-    "testes"
-   ],
-   "autor": "storybook.js.org"
-  },
-  {
    "id": "style-dictionary",
    "nome": "Style Dictionary",
    "url": "https://styledictionary.com/",
@@ -793,6 +770,27 @@
    "autor": "antithesishq"
   },
   {
+   "id": "flux-1-2-dev-black-forest-labs",
+   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem de maior qualidade",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença não comercial dos pesos",
+   "como_integrar": "Só uso não comercial ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade"
+   ],
+   "autor": "black-forest-labs"
+  },
+  {
    "id": "openaq-api",
    "nome": "OpenAQ API",
    "url": "https://docs.openaq.org/about/terms",
@@ -877,6 +875,25 @@
    "autor": "open-meteo.com"
   },
   {
+   "id": "dependabot-github",
+   "nome": "Dependabot (GitHub)",
+   "url": "https://github.com/dependabot/dependabot-core",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Alertas/PRs de dependências",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Recurso da plataforma GitHub",
+   "como_integrar": "Ativar no repo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
+   "rea": true,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "dependabot"
+  },
+  {
    "id": "mokevnin-dev-quality-gates",
    "nome": "mokevnin/dev-quality-gates",
    "url": "https://github.com/mokevnin/dev-quality-gates",
@@ -917,46 +934,6 @@
     "qualidade"
    ],
    "autor": "w3.org"
-  },
-  {
-   "id": "flux-1-2-dev-black-forest-labs",
-   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem de maior qualidade",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Licença não comercial dos pesos",
-   "como_integrar": "Só uso não comercial ou licença paga",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "imagem",
-    "qualidade"
-   ],
-   "autor": null
-  },
-  {
-   "id": "dependabot-github",
-   "nome": "Dependabot (GitHub)",
-   "url": null,
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Alertas/PRs de dependências",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Recurso da plataforma GitHub",
-   "como_integrar": "Ativar no repo",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (serviço)",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "qualidade"
-   ],
-   "autor": null
   }
  ]
 }

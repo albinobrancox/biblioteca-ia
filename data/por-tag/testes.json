@@ -1,6 +1,6 @@
 {
  "tag": "testes",
- "total": 16,
+ "total": 15,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -48,6 +48,27 @@
    "autor": "grafana"
   },
   {
+   "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+   "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Métricas/testes de RAG e LLM apps",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "testes"
+   ],
+   "autor": "confident-ai"
+  },
+  {
    "id": "mswjs-msw-mock-service-worker",
    "nome": "mswjs/msw (Mock Service Worker)",
    "url": "https://github.com/mswjs/msw",
@@ -91,33 +112,12 @@
    "autor": "promptfoo"
   },
   {
-   "id": "ragas-deepeval",
-   "nome": "Ragas / DeepEval",
-   "url": "https://github.com/vibrantlabsai/ragas",
-   "categoria_id": 2,
-   "categoria": "Boas práticas e infraestrutura para agentes/IA",
-   "descricao": "Métricas/testes de RAG e LLM apps",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "Apache-2.0",
-   "como_integrar": "Dependência",
-   "sinalizacao": "✅ Código aberto — Apache-2.0",
-   "rea": false,
-   "score": 83,
-   "faixa": "sólido",
-   "tags": [
-    "agentes",
-    "ia-generativa",
-    "testes"
-   ],
-   "autor": "vibrantlabsai"
-  },
-  {
    "id": "storybook",
    "nome": "Storybook",
    "url": "https://storybook.js.org/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+   "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Dependência dev",
@@ -126,6 +126,7 @@
    "score": 82,
    "faixa": "sólido",
    "tags": [
+    "acessibilidade",
     "design-system",
     "documentacao",
     "testes"
@@ -192,29 +193,6 @@
     "testes"
    ],
    "autor": "testing-library.com"
-  },
-  {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "acessibilidade",
-    "design-system",
-    "documentacao",
-    "qualidade",
-    "testes"
-   ],
-   "autor": "storybook.js.org"
   },
   {
    "id": "schemathesis-schemathesis",

@@ -1,6 +1,6 @@
 {
  "tag": "documentacao",
- "total": 13,
+ "total": 12,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -142,28 +142,7 @@
    "url": "https://storybook.js.org/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "design-system",
-    "documentacao",
-    "testes"
-   ],
-   "autor": "storybook.js.org"
-  },
-  {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
+   "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Dependência dev",
@@ -175,7 +154,6 @@
     "acessibilidade",
     "design-system",
     "documentacao",
-    "qualidade",
     "testes"
    ],
    "autor": "storybook.js.org"

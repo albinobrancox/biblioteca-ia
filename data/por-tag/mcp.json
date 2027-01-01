@@ -1254,9 +1254,9 @@
    "autor": "unicorn.studio"
   },
   {
-   "id": "github-mcp-registry-docker-mcp-catalog",
-   "nome": "GitHub MCP Registry / Docker MCP Catalog",
-   "url": "https://github.com/mcp",
+   "id": "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog",
+   "nome": "GitHub MCP Registry](https://github.com/mcp) / [Docker MCP Catalog",
+   "url": "https://hub.docker.com/mcp",
    "categoria_id": 1,
    "categoria": "Skills para agentes de IA e sua usabilidade",
    "descricao": "Catálogos curados/containerizados de MCP servers",
@@ -1273,7 +1273,7 @@
     "mcp",
     "skills"
    ],
-   "autor": "github.com"
+   "autor": "hub.docker.com"
   },
   {
    "id": "regards-design",

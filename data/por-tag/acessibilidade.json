@@ -1,6 +1,6 @@
 {
  "tag": "acessibilidade",
- "total": 12,
+ "total": 13,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -118,6 +118,49 @@
    "autor": "adobe"
   },
   {
+   "id": "radix-ui",
+   "nome": "Radix UI",
+   "url": "https://www.radix-ui.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas React sem estilo, com acessibilidade, p/ componentes de design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "react"
+   ],
+   "autor": "radix-ui.com"
+  },
+  {
+   "id": "storybook",
+   "nome": "Storybook",
+   "url": "https://storybook.js.org/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "documentacao",
+    "testes"
+   ],
+   "autor": "storybook.js.org"
+  },
+  {
    "id": "lighthouse-lighthouse-ci",
    "nome": "Lighthouse / Lighthouse CI",
    "url": "https://github.com/GoogleChrome/lighthouse-ci",
@@ -138,29 +181,6 @@
     "seo"
    ],
    "autor": "GoogleChrome"
-  },
-  {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "acessibilidade",
-    "design-system",
-    "documentacao",
-    "qualidade",
-    "testes"
-   ],
-   "autor": "storybook.js.org"
   },
   {
    "id": "axe-core",

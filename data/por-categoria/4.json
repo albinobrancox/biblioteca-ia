@@ -67,9 +67,9 @@
    "verificado_em": "2027-01-01"
   },
   {
-   "id": "three-js-exemplos",
-   "nome": "Three.js + exemplos",
-   "url": "https://threejs.org/",
+   "id": "three-js-https-threejs-org-exemplos",
+   "nome": "Three.js](https://threejs.org/) + [exemplos",
+   "url": "https://threejs.org/examples/",
    "categoria_id": 4,
    "categoria": "Efeitos de página e animação web",
    "descricao": "WebGL/3D, shaders, pós-processamento",

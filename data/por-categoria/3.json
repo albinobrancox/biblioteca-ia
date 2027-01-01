@@ -71,7 +71,7 @@
    "url": "https://www.radix-ui.com/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Primitivas acessíveis sem estilo",
+   "descricao": "Primitivas React sem estilo, com acessibilidade, p/ componentes de design system",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Dependência",
@@ -89,7 +89,11 @@
     "clareza_sinalizacao": 15,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "react"
+   ],
    "autor": "radix-ui.com",
    "verificado_em": "2027-01-01"
   },
@@ -468,7 +472,7 @@
    "url": "https://storybook.js.org/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+   "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Dependência dev",
@@ -487,6 +491,7 @@
     "baseline_neutro_popularidade": 10
    },
    "tags": [
+    "acessibilidade",
     "design-system",
     "documentacao",
     "testes"
@@ -500,7 +505,7 @@
    "url": "https://tanstack.com/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Tabelas e data-fetching headless",
+   "descricao": "Tabelas e data-fetching headless em React/TypeScript, p/ dados",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT nos dois pacotes (TanStack/table e TanStack/query)",
    "como_integrar": "Dependência",
@@ -518,7 +523,11 @@
     "clareza_sinalizacao": 15,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "dados",
+    "react",
+    "typescript"
+   ],
    "autor": "tanstack.com",
    "verificado_em": "2027-01-01"
   },

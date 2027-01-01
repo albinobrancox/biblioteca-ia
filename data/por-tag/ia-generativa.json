@@ -281,6 +281,27 @@
    "autor": "processing"
   },
   {
+   "id": "ragas-https-github-com-vibrantlabsai-ragas-deepeval",
+   "nome": "Ragas](https://github.com/vibrantlabsai/ragas) / [DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Métricas/testes de RAG e LLM apps",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "testes"
+   ],
+   "autor": "confident-ai"
+  },
+  {
    "id": "copilotkit-copilotkit",
    "nome": "CopilotKit/CopilotKit",
    "url": "https://github.com/CopilotKit/CopilotKit",
@@ -345,6 +366,26 @@
     "ia-generativa"
    ],
    "autor": "huggingface"
+  },
+  {
+   "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
+   "nome": "CogVideoX](https://github.com/zai-org/CogVideo) / [LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Vídeo generativo aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
+   "como_integrar": "Pesos/ComfyUI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
   },
   {
    "id": "bark",
@@ -639,27 +680,6 @@
    "autor": "Tongyi-MAI"
   },
   {
-   "id": "ragas-deepeval",
-   "nome": "Ragas / DeepEval",
-   "url": "https://github.com/vibrantlabsai/ragas",
-   "categoria_id": 2,
-   "categoria": "Boas práticas e infraestrutura para agentes/IA",
-   "descricao": "Métricas/testes de RAG e LLM apps",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "Apache-2.0",
-   "como_integrar": "Dependência",
-   "sinalizacao": "✅ Código aberto — Apache-2.0",
-   "rea": false,
-   "score": 83,
-   "faixa": "sólido",
-   "tags": [
-    "agentes",
-    "ia-generativa",
-    "testes"
-   ],
-   "autor": "vibrantlabsai"
-  },
-  {
    "id": "qwen3-tts",
    "nome": "Qwen3-TTS",
    "url": "https://github.com/QwenLM/Qwen3-TTS",
@@ -717,26 +737,6 @@
     "ia-generativa"
    ],
    "autor": "ambientcg.com"
-  },
-  {
-   "id": "cogvideox-ltx-video",
-   "nome": "CogVideoX / LTX-Video",
-   "url": "https://github.com/zai-org/CogVideo",
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Vídeo generativo aberto",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
-   "como_integrar": "Pesos/ComfyUI",
-   "sinalizacao": "✅ Código aberto — Apache-2.0",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "ia-generativa",
-    "video"
-   ],
-   "autor": "zai-org"
   },
   {
    "id": "magenta-realtime-3",
@@ -800,6 +800,46 @@
     "imagem"
    ],
    "autor": "baidu"
+  },
+  {
+   "id": "sdxl-stability-ai",
+   "nome": "SDXL (Stability AI)",
+   "url": "https://github.com/Stability-AI/generative-models",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
+   "como_integrar": "Pesos via HF/ComfyUI",
+   "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Stability-AI"
+  },
+  {
+   "id": "musicgen-audiocraft-meta",
+   "nome": "MusicGen/AudioCraft (Meta)",
+   "url": "https://github.com/facebookresearch/audiocraft",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→música/efeitos",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código MIT; pesos CC-BY-NC (não comercial)",
+   "como_integrar": "Só não comercial nos pesos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "ia-generativa"
+   ],
+   "autor": "facebookresearch"
   },
   {
    "id": "lightricks-ltx-2",
@@ -951,6 +991,27 @@
    "autor": "dubzzz"
   },
   {
+   "id": "flux-1-2-dev-black-forest-labs",
+   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem de maior qualidade",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença não comercial dos pesos",
+   "como_integrar": "Só uso não comercial ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade"
+   ],
+   "autor": "black-forest-labs"
+  },
+  {
    "id": "tencent-hunyuan-hunyuan3d-2-1",
    "nome": "Tencent-Hunyuan/Hunyuan3D-2.1",
    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
@@ -968,6 +1029,26 @@
     "3d",
     "ia-generativa",
     "imagem"
+   ],
+   "autor": "Tencent-Hunyuan"
+  },
+  {
+   "id": "hunyuanvideo-tencent",
+   "nome": "HunyuanVideo (Tencent)",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Vídeo generativo",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Tencent Hunyuan Community License",
+   "como_integrar": "Só conforme termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 70,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "video"
    ],
    "autor": "Tencent-Hunyuan"
   },
@@ -1039,26 +1120,6 @@
    "autor": "allenai"
   },
   {
-   "id": "sdxl-stability-ai",
-   "nome": "SDXL (Stability AI)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
-   "codigo_aberto": "parcial",
-   "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
-   "como_integrar": "Pesos via HF/ComfyUI",
-   "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
-   "rea": false,
-   "score": 62,
-   "faixa": "nicho",
-   "tags": [
-    "ia-generativa",
-    "imagem"
-   ],
-   "autor": null
-  },
-  {
    "id": "minimax-h3",
    "nome": "MiniMax H3",
    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
@@ -1122,24 +1183,24 @@
    "autor": "rhasspy"
   },
   {
-   "id": "musicgen-audiocraft-meta",
-   "nome": "MusicGen/AudioCraft (Meta)",
-   "url": null,
+   "id": "stable-diffusion-3-5",
+   "nome": "Stable Diffusion 3.5",
+   "url": "https://github.com/Stability-AI/sd3.5",
    "categoria_id": 7,
    "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→música/efeitos",
-   "codigo_aberto": "parcial",
-   "licenca_ou_condicoes": "Código MIT; pesos CC-BY-NC (não comercial)",
-   "como_integrar": "Só não comercial nos pesos",
+   "descricao": "Texto→imagem",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
+   "como_integrar": "Pesos após registro/termos",
    "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
    "rea": true,
-   "score": 60,
+   "score": 59,
    "faixa": "nicho",
    "tags": [
-    "audio",
-    "ia-generativa"
+    "ia-generativa",
+    "imagem"
    ],
-   "autor": null
+   "autor": "Stability-AI"
   },
   {
    "id": "sandai-org-magi-2",
@@ -1182,67 +1243,6 @@
     "audio",
     "ia-generativa",
     "imagem",
-    "video"
-   ],
-   "autor": null
-  },
-  {
-   "id": "flux-1-2-dev-black-forest-labs",
-   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem de maior qualidade",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Licença não comercial dos pesos",
-   "como_integrar": "Só uso não comercial ou licença paga",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "imagem",
-    "qualidade"
-   ],
-   "autor": null
-  },
-  {
-   "id": "stable-diffusion-3-5",
-   "nome": "Stable Diffusion 3.5",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
-   "como_integrar": "Pesos após registro/termos",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "imagem"
-   ],
-   "autor": null
-  },
-  {
-   "id": "hunyuanvideo-tencent",
-   "nome": "HunyuanVideo (Tencent)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Vídeo generativo",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Tencent Hunyuan Community License",
-   "como_integrar": "Só conforme termos",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
     "video"
    ],
    "autor": null

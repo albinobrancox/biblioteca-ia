@@ -1,5 +1,5 @@
 {
- "total": 373,
+ "total": 372,
  "gerado_em": "2027-01-01",
  "por_categoria": {
   "1": 54,
@@ -10,17 +10,17 @@
   "6": 35,
   "7": 37,
   "8": 30,
-  "9": 36,
+  "9": 35,
   "10": 24
  },
  "por_faixa": {
-  "sólido": 177,
-  "nicho": 43,
-  "destaque": 129,
-  "experimental": 24
+  "sólido": 179,
+  "nicho": 42,
+  "destaque": 131,
+  "experimental": 20
  },
- "codigo_aberto": 260,
+ "codigo_aberto": 259,
  "rea": 57,
  "verificar": 56,
- "com_metricas_github": 246
+ "com_metricas_github": 250
 }

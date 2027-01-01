@@ -199,6 +199,26 @@
    "autor": "mifi"
   },
   {
+   "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
+   "nome": "CogVideoX](https://github.com/zai-org/CogVideo) / [LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Vídeo generativo aberto",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
+   "como_integrar": "Pesos/ComfyUI",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
+  },
+  {
    "id": "real-esrgan",
    "nome": "Real-ESRGAN",
    "url": "https://github.com/xinntao/Real-ESRGAN",
@@ -519,26 +539,6 @@
    "autor": "WyattBlue"
   },
   {
-   "id": "cogvideox-ltx-video",
-   "nome": "CogVideoX / LTX-Video",
-   "url": "https://github.com/zai-org/CogVideo",
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Vídeo generativo aberto",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "Apache-2.0 (conferir versão/pesos)",
-   "como_integrar": "Pesos/ComfyUI",
-   "sinalizacao": "✅ Código aberto — Apache-2.0",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "ia-generativa",
-    "video"
-   ],
-   "autor": "zai-org"
-  },
-  {
    "id": "vanilagy-mediabunny",
    "nome": "Vanilagy/mediabunny",
    "url": "https://github.com/Vanilagy/mediabunny",
@@ -760,6 +760,26 @@
    "autor": "shinyobjectz"
   },
   {
+   "id": "hunyuanvideo-tencent",
+   "nome": "HunyuanVideo (Tencent)",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Vídeo generativo",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Tencent Hunyuan Community License",
+   "como_integrar": "Só conforme termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 70,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Tencent-Hunyuan"
+  },
+  {
    "id": "nasa-image-and-video-library",
    "nome": "NASA Image and Video Library",
    "url": "https://images.nasa.gov/",
@@ -958,9 +978,9 @@
    "autor": "lottiefiles.com"
   },
   {
-   "id": "shotstack-creatomate-json2video",
-   "nome": "Shotstack / Creatomate / JSON2Video",
-   "url": "https://shotstack.io/",
+   "id": "shotstack-https-shotstack-io-creatomate-json2video",
+   "nome": "Shotstack](https://shotstack.io/) / [Creatomate / JSON2Video",
+   "url": "https://creatomate.com/",
    "categoria_id": 5,
    "categoria": "Efeitos de vídeo e motion",
    "descricao": "APIs hospedadas de renderização de vídeo",
@@ -976,7 +996,7 @@
     "api",
     "video"
    ],
-   "autor": "shotstack.io"
+   "autor": "creatomate.com"
   },
   {
    "id": "pexels",
@@ -1064,26 +1084,6 @@
     "video"
    ],
    "autor": "remotion.dev"
-  },
-  {
-   "id": "hunyuanvideo-tencent",
-   "nome": "HunyuanVideo (Tencent)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Vídeo generativo",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Tencent Hunyuan Community License",
-   "como_integrar": "Só conforme termos",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "video"
-   ],
-   "autor": null
   }
  ]
 }

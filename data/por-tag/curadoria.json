@@ -631,9 +631,9 @@
    "autor": "fluyeporlaweb"
   },
   {
-   "id": "github-mcp-registry-docker-mcp-catalog",
-   "nome": "GitHub MCP Registry / Docker MCP Catalog",
-   "url": "https://github.com/mcp",
+   "id": "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog",
+   "nome": "GitHub MCP Registry](https://github.com/mcp) / [Docker MCP Catalog",
+   "url": "https://hub.docker.com/mcp",
    "categoria_id": 1,
    "categoria": "Skills para agentes de IA e sua usabilidade",
    "descricao": "Catálogos curados/containerizados de MCP servers",
@@ -650,7 +650,7 @@
     "mcp",
     "skills"
    ],
-   "autor": "github.com"
+   "autor": "hub.docker.com"
   },
   {
    "id": "gsap-demos-showcase",
@@ -789,9 +789,9 @@
    "autor": "refero.design"
   },
   {
-   "id": "dribbble-behance",
-   "nome": "Dribbble / Behance",
-   "url": "https://dribbble.com/",
+   "id": "dribbble-https-dribbble-com-behance",
+   "nome": "Dribbble](https://dribbble.com/) / [Behance",
+   "url": "https://www.behance.net/",
    "categoria_id": 10,
    "categoria": "Curadorias e meta-recursos",
    "descricao": "Portfólios/conceitos/case studies",
@@ -805,7 +805,7 @@
    "tags": [
     "curadoria"
    ],
-   "autor": "dribbble.com"
+   "autor": "behance.net"
   },
   {
    "id": "css-design-awards-the-fwa",

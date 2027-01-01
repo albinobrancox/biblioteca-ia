@@ -251,11 +251,29 @@
   "estrelas": 839,
   "forks": 76
  },
+ "Stability-AI/generative-models": {
+  "arquivado": false,
+  "atualizado_em": "2027-01-01T18:35:51Z",
+  "estrelas": 27388,
+  "forks": 3089
+ },
+ "Stability-AI/sd3.5": {
+  "arquivado": false,
+  "atualizado_em": "2027-01-01T11:36:00Z",
+  "estrelas": 1548,
+  "forks": 149
+ },
  "Tencent-Hunyuan/Hunyuan3D-2.1": {
   "arquivado": false,
   "atualizado_em": "2027-01-01T18:27:20Z",
   "estrelas": 5026,
   "forks": 728
+ },
+ "Tencent-Hunyuan/HunyuanVideo": {
+  "arquivado": false,
+  "atualizado_em": "2027-01-01T20:21:50Z",
+  "estrelas": 13018,
+  "forks": 1461
  },
  "TencentARC/GFPGAN": {
   "arquivado": false,
@@ -599,6 +617,12 @@
   "estrelas": 27348,
   "forks": 3680
  },
+ "dependabot/dependabot-core": {
+  "arquivado": false,
+  "atualizado_em": "2027-01-01T12:47:00Z",
+  "estrelas": 5939,
+  "forks": 1661
+ },
  "dequelabs/axe-core": {
   "arquivado": false,
   "atualizado_em": "2026-12-30T03:55:48Z",
@@ -658,6 +682,12 @@
   "atualizado_em": "2026-12-30T04:57:45Z",
   "estrelas": 181813,
   "forks": 22974
+ },
+ "facebookresearch/audiocraft": {
+  "arquivado": false,
+  "atualizado_em": "2027-01-01T21:31:10Z",
+  "estrelas": 24145,
+  "forks": 2752
  },
  "ffmpegwasm/ffmpeg.wasm": {
   "arquivado": false,

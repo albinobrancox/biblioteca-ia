@@ -152,8 +152,9 @@
   ]
  },
  "Lightricks": {
-  "count": 1,
+  "count": 2,
   "ids": [
+   "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
    "lightricks-ltx-2"
   ]
  },
@@ -231,9 +232,17 @@
    "sandai-org-magi-2"
   ]
  },
- "Tencent-Hunyuan": {
-  "count": 1,
+ "Stability-AI": {
+  "count": 2,
   "ids": [
+   "sdxl-stability-ai",
+   "stable-diffusion-3-5"
+  ]
+ },
+ "Tencent-Hunyuan": {
+  "count": 2,
+  "ids": [
+   "hunyuanvideo-tencent",
    "tencent-hunyuan-hunyuan3d-2-1"
   ]
  },
@@ -512,6 +521,12 @@
    "base-dos-dados"
   ]
  },
+ "behance.net": {
+  "count": 1,
+  "ids": [
+   "dribbble-https-dribbble-com-behance"
+  ]
+ },
  "benchflow-ai": {
   "count": 1,
   "ids": [
@@ -537,9 +552,10 @@
   ]
  },
  "black-forest-labs": {
-  "count": 2,
+  "count": 3,
   "ids": [
    "flux-1-schnell",
+   "flux-1-2-dev-black-forest-labs",
    "flux-2-klein-4b-black-forest-labs"
   ]
  },
@@ -616,10 +632,22 @@
    "wikimedia-commons"
   ]
  },
+ "confident-ai": {
+  "count": 1,
+  "ids": [
+   "ragas-https-github-com-vibrantlabsai-ragas-deepeval"
+  ]
+ },
  "coreyhaines31": {
   "count": 1,
   "ids": [
    "coreyhaines31-marketingskills"
+  ]
+ },
+ "creatomate.com": {
+  "count": 1,
+  "ids": [
+   "shotstack-https-shotstack-io-creatomate-json2video"
   ]
  },
  "crewAIInc": {
@@ -676,6 +704,12 @@
    "haystack"
   ]
  },
+ "dependabot": {
+  "count": 1,
+  "ids": [
+   "dependabot-github"
+  ]
+ },
  "dequelabs": {
   "count": 1,
   "ids": [
@@ -704,12 +738,6 @@
   "count": 1,
   "ids": [
    "docusaurus"
-  ]
- },
- "dribbble.com": {
-  "count": 1,
-  "ids": [
-   "dribbble-behance"
   ]
  },
  "dubzzz": {
@@ -758,6 +786,12 @@
   "count": 1,
   "ids": [
    "prompts-chat"
+  ]
+ },
+ "facebookresearch": {
+  "count": 1,
+  "ids": [
+   "musicgen-audiocraft-meta"
   ]
  },
  "ffmpeg.org": {
@@ -858,12 +892,6 @@
    "github-spec-kit"
   ]
  },
- "github.com": {
-  "count": 1,
-  "ids": [
-   "github-mcp-registry-docker-mcp-catalog"
-  ]
- },
  "gitleaks": {
   "count": 1,
   "ids": [
@@ -961,6 +989,12 @@
   "count": 1,
   "ids": [
    "magenta-realtime-3"
+  ]
+ },
+ "hub.docker.com": {
+  "count": 1,
+  "ids": [
+   "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog"
   ]
  },
  "huggingface": {
@@ -1690,12 +1724,6 @@
    "shoelace-style-webawesome"
   ]
  },
- "shotstack.io": {
-  "count": 1,
-  "ids": [
-   "shotstack-creatomate-json2video"
-  ]
- },
  "si.edu": {
   "count": 1,
   "ids": [
@@ -1751,10 +1779,9 @@
   ]
  },
  "storybook.js.org": {
-  "count": 2,
+  "count": 1,
   "ids": [
-   "storybook",
-   "storybook-2"
+   "storybook"
   ]
  },
  "storyset.com": {
@@ -1839,7 +1866,7 @@
  "threejs.org": {
   "count": 1,
   "ids": [
-   "three-js-exemplos"
+   "three-js-https-threejs-org-exemplos"
   ]
  },
  "threlte": {
@@ -1952,12 +1979,6 @@
    "viacep"
   ]
  },
- "vibrantlabsai": {
-  "count": 1,
-  "ids": [
-   "ragas-deepeval"
-  ]
- },
  "visgl": {
   "count": 1,
   "ids": [
@@ -2016,12 +2037,6 @@
   "count": 1,
   "ids": [
    "xyflow-react-flow-svelte-flow-vue-flow"
-  ]
- },
- "zai-org": {
-  "count": 1,
-  "ids": [
-   "cogvideox-ltx-video"
   ]
  },
  "zizmorcore": {

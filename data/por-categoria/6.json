@@ -161,7 +161,7 @@
    "url": "https://tabler.io/icons",
    "categoria_id": 6,
    "categoria": "Bancos de mídia e assets",
-   "descricao": "Maior set outline MIT",
+   "descricao": "Maior set de ícones outline MIT p/ design system",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Pacote",
@@ -179,7 +179,10 @@
     "clareza_sinalizacao": 15,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "design-system",
+    "icones"
+   ],
    "autor": "tabler.io",
    "verificado_em": "2027-01-01"
   },
@@ -280,7 +283,7 @@
    "url": "https://simpleicons.org/",
    "categoria_id": 6,
    "categoria": "Bancos de mídia e assets",
-   "descricao": "Logos de marcas (uso só referencial, trademark dos donos)",
+   "descricao": "Ícones de logos de marcas p/ design system (uso só referencial, trademark dos donos)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "CC0 (ícones); marcas são dos titulares",
    "como_integrar": "Pacote com cautela de marca",
@@ -298,7 +301,10 @@
     "clareza_sinalizacao": 15,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "design-system",
+    "icones"
+   ],
    "autor": "simpleicons.org",
    "verificado_em": "2027-01-01"
   },
@@ -308,7 +314,7 @@
    "url": "https://fonts.google.com/",
    "categoria_id": 6,
    "categoria": "Bancos de mídia e assets",
-   "descricao": "Famílias tipográficas web",
+   "descricao": "Fontes e famílias tipográficas web p/ design system",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "Maioria SIL OFL 1.1; algumas Apache/UFL",
    "como_integrar": "Self-host/embed; checar família",
@@ -326,7 +332,10 @@
     "clareza_sinalizacao": 15,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "design-system",
+    "fontes"
+   ],
    "autor": "fonts.google.com",
    "verificado_em": "2027-01-01"
   },
@@ -613,7 +622,7 @@
    "url": "https://freesound.org/",
    "categoria_id": 6,
    "categoria": "Bancos de mídia e assets",
-   "descricao": "SFX/ambiences",
+   "descricao": "Áudio: SFX/ambiences",
    "codigo_aberto": "parcial",
    "licenca_ou_condicoes": "Por som: CC0, CC BY 4.0 ou CC BY-NC 4.0 (legado: Sampling+); NC veda uso comercial",
    "como_integrar": "Filtrar CC0/CC BY; conta p/ baixar",
@@ -631,7 +640,9 @@
     "clareza_sinalizacao": 10,
     "baseline_neutro_popularidade": 10
    },
-   "tags": [],
+   "tags": [
+    "audio"
+   ],
    "autor": "freesound.org",
    "verificado_em": "2027-01-01"
   },

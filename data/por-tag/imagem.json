@@ -385,6 +385,26 @@
    "autor": "googleanalytics"
   },
   {
+   "id": "sdxl-stability-ai",
+   "nome": "SDXL (Stability AI)",
+   "url": "https://github.com/Stability-AI/generative-models",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
+   "como_integrar": "Pesos via HF/ComfyUI",
+   "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Stability-AI"
+  },
+  {
    "id": "qwenlm-qwen-image",
    "nome": "QwenLM/Qwen-Image",
    "url": "https://github.com/QwenLM/Qwen-Image",
@@ -487,6 +507,27 @@
     "imagem"
    ],
    "autor": "ZhengPeng7"
+  },
+  {
+   "id": "flux-1-2-dev-black-forest-labs",
+   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem de maior qualidade",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Licença não comercial dos pesos",
+   "como_integrar": "Só uso não comercial ou licença paga",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "qualidade"
+   ],
+   "autor": "black-forest-labs"
   },
   {
    "id": "tencent-hunyuan-hunyuan3d-2-1",
@@ -601,26 +642,6 @@
    "autor": "vostoklabs"
   },
   {
-   "id": "sdxl-stability-ai",
-   "nome": "SDXL (Stability AI)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem, ecossistema enorme de fine-tunes",
-   "codigo_aberto": "parcial",
-   "licenca_ou_condicoes": "Pesos sob CreativeML Open RAIL++-M (2023): uso comercial e hospedagem permitidos, sem teto de receita; restrições de uso (Attachment A) devem ser repassadas; saídas sem reivindicação da Stability",
-   "como_integrar": "Pesos via HF/ComfyUI",
-   "sinalizacao": "⚠️ Pesos abertos com restrições de uso — repassar o Attachment A ao redistribuir/hospedar",
-   "rea": false,
-   "score": 62,
-   "faixa": "nicho",
-   "tags": [
-    "ia-generativa",
-    "imagem"
-   ],
-   "autor": null
-  },
-  {
    "id": "huggingface-diffusers-js",
    "nome": "huggingface/diffusers.js",
    "url": "https://github.com/huggingface/diffusers.js",
@@ -641,6 +662,26 @@
     "video"
    ],
    "autor": "huggingface"
+  },
+  {
+   "id": "stable-diffusion-3-5",
+   "nome": "Stable Diffusion 3.5",
+   "url": "https://github.com/Stability-AI/sd3.5",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Texto→imagem",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
+   "como_integrar": "Pesos após registro/termos",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 59,
+   "faixa": "nicho",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Stability-AI"
   },
   {
    "id": "cleveland-museum-of-art-open-access",
@@ -809,47 +850,6 @@
     "imagem"
    ],
    "autor": "storyset.com"
-  },
-  {
-   "id": "flux-1-2-dev-black-forest-labs",
-   "nome": "FLUX.1/2 [dev] (Black Forest Labs)",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem de maior qualidade",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Licença não comercial dos pesos",
-   "como_integrar": "Só uso não comercial ou licença paga",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "imagem",
-    "qualidade"
-   ],
-   "autor": null
-  },
-  {
-   "id": "stable-diffusion-3-5",
-   "nome": "Stable Diffusion 3.5",
-   "url": null,
-   "categoria_id": 7,
-   "categoria": "IA generativa aplicada a projetos",
-   "descricao": "Texto→imagem",
-   "codigo_aberto": "nao",
-   "licenca_ou_condicoes": "Stability Community License: grátis comercial abaixo de limite de receita; acima, pago",
-   "como_integrar": "Pesos após registro/termos",
-   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
-   "rea": true,
-   "score": 44,
-   "faixa": "experimental",
-   "tags": [
-    "ia-generativa",
-    "imagem"
-   ],
-   "autor": null
   }
  ]
 }

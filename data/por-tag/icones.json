@@ -1,6 +1,6 @@
 {
  "tag": "icones",
- "total": 9,
+ "total": 11,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -41,6 +41,26 @@
     "icones"
    ],
    "autor": "lucide.dev"
+  },
+  {
+   "id": "tabler-icons",
+   "nome": "Tabler Icons",
+   "url": "https://tabler.io/icons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Maior set de ícones outline MIT p/ design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "icones"
+   ],
+   "autor": "tabler.io"
   },
   {
    "id": "heroicons",
@@ -99,6 +119,26 @@
     "icones"
    ],
    "autor": "fonts.google.com"
+  },
+  {
+   "id": "simple-icons",
+   "nome": "Simple Icons",
+   "url": "https://simpleicons.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones de logos de marcas p/ design system (uso só referencial, trademark dos donos)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 (ícones); marcas são dos titulares",
+   "como_integrar": "Pacote com cautela de marca",
+   "sinalizacao": "✅ CC0; ⚠️ não implicar endosso",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "icones"
+   ],
+   "autor": "simpleicons.org"
   },
   {
    "id": "iconoir",

@@ -1,6 +1,6 @@
 {
  "tag": "design-system",
- "total": 35,
+ "total": 38,
  "gerado_em": "2027-01-01",
  "itens": [
   {
@@ -231,6 +231,27 @@
    "autor": "alexpate"
   },
   {
+   "id": "radix-ui",
+   "nome": "Radix UI",
+   "url": "https://www.radix-ui.com/",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas React sem estilo, com acessibilidade, p/ componentes de design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "design-system",
+    "react"
+   ],
+   "autor": "radix-ui.com"
+  },
+  {
    "id": "ant-design",
    "nome": "Ant Design",
    "url": "https://ant.design/",
@@ -315,7 +336,7 @@
    "url": "https://storybook.js.org/",
    "categoria_id": 3,
    "categoria": "Frontend",
-   "descricao": "Workshop/docs/testes de componentes (ver cat. 9)",
+   "descricao": "Workshop de componentes: documentação de design system, testes e acessibilidade (a11y)",
    "codigo_aberto": "sim",
    "licenca_ou_condicoes": "MIT",
    "como_integrar": "Dependência dev",
@@ -324,6 +345,7 @@
    "score": 82,
    "faixa": "sólido",
    "tags": [
+    "acessibilidade",
     "design-system",
     "documentacao",
     "testes"
@@ -352,6 +374,66 @@
    "autor": "nuxt"
   },
   {
+   "id": "tabler-icons",
+   "nome": "Tabler Icons",
+   "url": "https://tabler.io/icons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Maior set de ícones outline MIT p/ design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Pacote",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "icones"
+   ],
+   "autor": "tabler.io"
+  },
+  {
+   "id": "simple-icons",
+   "nome": "Simple Icons",
+   "url": "https://simpleicons.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones de logos de marcas p/ design system (uso só referencial, trademark dos donos)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 (ícones); marcas são dos titulares",
+   "como_integrar": "Pacote com cautela de marca",
+   "sinalizacao": "✅ CC0; ⚠️ não implicar endosso",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "icones"
+   ],
+   "autor": "simpleicons.org"
+  },
+  {
+   "id": "google-fonts",
+   "nome": "Google Fonts",
+   "url": "https://fonts.google.com/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fontes e famílias tipográficas web p/ design system",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Maioria SIL OFL 1.1; algumas Apache/UFL",
+   "como_integrar": "Self-host/embed; checar família",
+   "sinalizacao": "✅ Código aberto — OFL (maioria)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "fontes"
+   ],
+   "autor": "fonts.google.com"
+  },
+  {
    "id": "vitest",
    "nome": "Vitest",
    "url": "https://vitest.dev/",
@@ -371,29 +453,6 @@
     "testes"
    ],
    "autor": "vitest.dev"
-  },
-  {
-   "id": "storybook-2",
-   "nome": "Storybook",
-   "url": "https://storybook.js.org/",
-   "categoria_id": 9,
-   "categoria": "Qualidade de projeto",
-   "descricao": "Docs/testes/a11y de componentes",
-   "codigo_aberto": "sim",
-   "licenca_ou_condicoes": "MIT",
-   "como_integrar": "Dependência dev",
-   "sinalizacao": "✅ Código aberto — MIT",
-   "rea": false,
-   "score": 82,
-   "faixa": "sólido",
-   "tags": [
-    "acessibilidade",
-    "design-system",
-    "documentacao",
-    "qualidade",
-    "testes"
-   ],
-   "autor": "storybook.js.org"
   },
   {
    "id": "skeletonlabs-skeleton",
