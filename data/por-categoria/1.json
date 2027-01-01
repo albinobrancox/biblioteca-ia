@@ -32,7 +32,7 @@
     "testes"
    ],
    "autor": "agents.md",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "llms-txt",
@@ -64,7 +64,7 @@
     "skills"
    ],
    "autor": "llmstxt.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "agent-skills-agentskills-io",
@@ -95,7 +95,7 @@
     "skills"
    ],
    "autor": "agentskills.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "anthropics-skills",
@@ -128,7 +128,7 @@
     "skills"
    ],
    "autor": "anthropics",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "morluto-rea",
@@ -161,7 +161,7 @@
     "skills"
    ],
    "autor": "morluto",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mattpocock-skills",
@@ -194,7 +194,7 @@
     "skills"
    ],
    "autor": "mattpocock",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "obra-superpowers",
@@ -227,7 +227,7 @@
     "skills"
    ],
    "autor": "obra",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -263,7 +263,7 @@
     "skills"
    ],
    "autor": "nextlevelbuilder",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "leonxlnx-taste-skill",
@@ -298,7 +298,7 @@
     "video"
    ],
    "autor": "Leonxlnx",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "pbakaus-impeccable",
@@ -335,7 +335,7 @@
     "skills"
    ],
    "autor": "pbakaus",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tt-a1i-archify",
@@ -369,7 +369,7 @@
     "video"
    ],
    "autor": "tt-a1i",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "addyosmani-agent-skills",
@@ -401,7 +401,7 @@
     "skills"
    ],
    "autor": "addyosmani",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "voltagent-claude-code-skills",
@@ -434,7 +434,7 @@
     "skills"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "composiohq-awesome-claude-skills",
@@ -468,7 +468,7 @@
     "skills"
    ],
    "autor": "ComposioHQ",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "sagargupta16-awesome-skills",
@@ -501,7 +501,7 @@
     "skills"
    ],
    "autor": "Sagargupta16",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "skillmatic-ai-awesome-agent-skills",
@@ -534,7 +534,7 @@
     "skills"
    ],
    "autor": "skillmatic-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "patrickjs-awesome-cursorrules",
@@ -567,7 +567,7 @@
     "skills"
    ],
    "autor": "PatrickJS",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "prompts-chat",
@@ -601,7 +601,7 @@
     "skills"
    ],
    "autor": "f",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "fabric",
@@ -634,7 +634,7 @@
     "skills"
    ],
    "autor": "danielmiessler",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "official-mcp-registry",
@@ -667,7 +667,7 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -701,7 +701,7 @@
     "skills"
    ],
    "autor": "punkpeye",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "modelcontextprotocol-servers",
@@ -733,7 +733,7 @@
     "skills"
    ],
    "autor": "modelcontextprotocol",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "context7-upstash-context7",
@@ -768,7 +768,7 @@
     "skills"
    ],
    "autor": "upstash",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "microsoft-playwright-mcp",
@@ -801,7 +801,7 @@
     "skills"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "github-github-mcp-server",
@@ -834,7 +834,7 @@
     "skills"
    ],
    "autor": "github",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mcp-brasil-mcp-brasil",
@@ -868,7 +868,7 @@
     "skills"
    ],
    "autor": "Mcp-Brasil",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "github-mcp-registry-docker-mcp-catalog",
@@ -901,7 +901,7 @@
     "skills"
    ],
    "autor": "github.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vercel-labs-skills",
@@ -933,7 +933,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -968,7 +968,7 @@
     "skills"
    ],
    "autor": "ChromeDevTools",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "google-skills",
@@ -1001,7 +1001,7 @@
     "skills"
    ],
    "autor": "google",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "k-dense-ai-scientific-agent-skills",
@@ -1034,7 +1034,7 @@
     "skills"
    ],
    "autor": "K-Dense-AI",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vercel-labs-agent-desktop",
@@ -1069,7 +1069,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "trailofbits-skills",
@@ -1101,7 +1101,7 @@
     "skills"
    ],
    "autor": "trailofbits",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "deusdata-codebase-memory-mcp",
@@ -1135,7 +1135,7 @@
     "skills"
    ],
    "autor": "DeusData",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "nvidia-skillspector",
@@ -1170,7 +1170,7 @@
     "skills"
    ],
    "autor": "NVIDIA",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dietrichgebert-ponytail",
@@ -1202,7 +1202,7 @@
     "skills"
    ],
    "autor": "DietrichGebert",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mksglu-context-mode",
@@ -1235,7 +1235,7 @@
     "skills"
    ],
    "autor": "mksglu",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mvanhorn-last30days-skill",
@@ -1267,7 +1267,7 @@
     "skills"
    ],
    "autor": "mvanhorn",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "sickn33-agentic-awesome-skills",
@@ -1301,7 +1301,7 @@
     "skills"
    ],
    "autor": "sickn33",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "cloudflare-security-audit-skill",
@@ -1333,7 +1333,7 @@
     "skills"
    ],
    "autor": "cloudflare",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "googleanalytics-google-analytics-mcp",
@@ -1369,7 +1369,303 @@
     "skills"
    ],
    "autor": "googleanalytics",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "affaan-m-ecc",
+   "nome": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Harness completo p/ agentes de código: centenas de skills, subagentes, hooks, regras e memória, com adaptadores p/ Claude Code, Codex, Cursor e OpenCode",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); app hospedado Pro é serviço pago à parte",
+   "como_integrar": "Plugin/instalador oficial selecionando só os perfis necessários; hooks executam automaticamente — revisar antes de usar e baixar só da fonte oficial",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 332635,
+   "forks": 48378,
+   "ultimo_push": "2026-12-31T19:35:13Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 97,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 45,
+    "forks": 15.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "affaan-m",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "panniantong-agent-reach",
+   "nome": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "CLI + skill de pesquisa p/ agente ler/buscar em X, Reddit, YouTube, GitHub, Bilibili e outras plataformas sem taxa de API da ferramenta",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; cada canal exige conta/cookies e termos próprios; versão Cloud hospedada é paga e separada",
+   "como_integrar": "Instalar do release oficial do GitHub (o pacote agent-reach no PyPI é de outro autor — não usar); revisar a skill antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 131724,
+   "forks": 11820,
+   "ultimo_push": "2026-12-31T19:33:14Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 96,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 43.5,
+    "forks": 13.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "skills"
+   ],
+   "autor": "Panniantong",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "mishafyi-openfigma-mcp",
+   "nome": "mishafyi/OpenFigma-MCP",
+   "url": "https://github.com/mishafyi/OpenFigma-MCP",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP local + plugin do Figma desktop (72 ferramentas) p/ agente ler, desenhar e editar arquivos Figma/FigJam sem chave de API nem relay",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; telemetria anônima p/ Google Analytics, desligável com DO_NOT_TRACK=1",
+   "como_integrar": "Pacote npm oficial @mishafyi/openfigma-mcp + plugin de desenvolvimento no Figma; skill opcional; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor, dez/2026)",
+   "rea": false,
+   "estrelas": 14,
+   "forks": 1,
+   "ultimo_push": "2026-12-31T15:26:15Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 51,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 10.0,
+    "forks": 1.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "skills"
+   ],
+   "autor": "mishafyi",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "juliusbrussee-caveman",
+   "nome": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill e proxy local que encurta respostas e saídas de ferramentas de agentes de código, mantendo código, comandos e erros exatos; economia de tokens em sessões longas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no repositório inteiro desde a 3.0.0; Caveman Cloud é serviço hospedado comercial separado",
+   "como_integrar": "Skill via npx skills add JuliusBrussee/caveman -g ou CLI completa; revisar skill/scripts e permissões do proxy antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 129829,
+   "forks": 7628,
+   "ultimo_push": "2027-01-01T13:38:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 96,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 43.4,
+    "forks": 12.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "JuliusBrussee",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "cursor-plugins",
+   "nome": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Especificação e catálogo oficial de plugins do Cursor: cada plugin empacota skills, rules, subagentes, hooks e servidores MCP num manifesto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sem LICENSE na raiz; README declara MIT e há LICENSE por plugin (inclusive third_party); serviços chamados via MCP têm termos próprios",
+   "como_integrar": "Marketplace do Cursor ou referência de formato p/ empacotar skills e MCP; revisar código e hooks de cada plugin antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença por plugin; conferir o LICENSE da pasta antes de reutilizar",
+   "rea": false,
+   "estrelas": 34196,
+   "forks": 3640,
+   "ultimo_push": "2027-01-01T13:38:21Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 38.5,
+    "forks": 11.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "cursor",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "elementalsouls-claude-bughunter",
+   "nome": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Bundle de 88 skills de bug hunting e red-team externo autorizado p/ agentes, com comandos, classes de vulnerabilidade e gates de escopo/validação",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dual: código MIT; conteúdo das skills, wordlists e docs CC BY 4.0 com crédito ao autor",
+   "como_integrar": "Plugin do agente ou cópia das skills; revisar scripts e usar só em ativos próprios ou com autorização escrita",
+   "sinalizacao": "⚠️ Híbrido — MIT (código) e CC BY 4.0 (conteúdo)",
+   "rea": false,
+   "estrelas": 41440,
+   "forks": 3599,
+   "ultimo_push": "2027-01-01T13:02:59Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 39.2,
+    "forks": 11.3,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "elementalsouls",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "google-labs-code-stitch-skills",
+   "nome": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais do Google Stitch no padrão Agent Skills (design/build/utilities) p/ o agente gerar e editar telas via MCP do Stitch",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 nas skills; serviço Stitch/MCP hospedado pelo Google, exige conta/chave própria",
+   "como_integrar": "npx skills add google-labs-code/stitch-skills + MCP stitch no agente; chave só em variável de ambiente, nunca no git; revisar skills antes de usar",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 nas skills; serviço proprietário à parte",
+   "rea": false,
+   "estrelas": 19276,
+   "forks": 1672,
+   "ultimo_push": "2027-01-01T18:14:17Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.4,
+    "forks": 10.3,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "google-labs-code",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "obsidianmd-obsidian-skills",
+   "nome": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais p/ o agente trabalhar com Obsidian e formatos abertos (Markdown, Bases, JSON Canvas): notas e conhecimento do projeto fora do chat",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT nas skills; app Obsidian proprietário, formatos abertos",
+   "como_integrar": "Plugin oficial do agente ou instalar as skills do GitHub; revisar antes de usar",
+   "sinalizacao": "⚠️ Híbrido — MIT nas skills; app fechado, dados em formatos abertos",
+   "rea": false,
+   "estrelas": 60418,
+   "forks": 4186,
+   "ultimo_push": "2027-01-01T18:58:58Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.6,
+    "forks": 11.6,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "obsidianmd",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "prefecthq-fastmcp",
+   "nome": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Framework Python p/ construir servidores e clientes MCP com decoradores (tools/resources/prompts); a v1 virou base do SDK oficial Python do MCP",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Biblioteca Python no próprio servidor MCP; revisar código de terceiros antes de rodar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 29202,
+   "forks": 2889,
+   "ultimo_push": "2027-01-01T18:58:13Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 37.9,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "PrefectHQ",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "tag": "curadoria",
- "total": 36,
- "gerado_em": "2026-12-31",
+ "total": 41,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -281,6 +281,49 @@
    "autor": "ComposioHQ"
   },
   {
+   "id": "alexpate-awesome-design-systems",
+   "nome": "alexpate/awesome-design-systems",
+   "url": "https://github.com/alexpate/awesome-design-systems",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria ampla de design systems reais, marcando componentes, voz/tom, kit de design e código público",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense na lista; cada design system linkado tem licença própria",
+   "como_integrar": "Índice/link p/ escolher referências; conferir a licença de cada sistema antes de reutilizar",
+   "sinalizacao": "✅ Aberto — Unlicense (lista)",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "alexpate"
+  },
+  {
+   "id": "cursor-plugins",
+   "nome": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Especificação e catálogo oficial de plugins do Cursor: cada plugin empacota skills, rules, subagentes, hooks e servidores MCP num manifesto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sem LICENSE na raiz; README declara MIT e há LICENSE por plugin (inclusive third_party); serviços chamados via MCP têm termos próprios",
+   "como_integrar": "Marketplace do Cursor ou referência de formato p/ empacotar skills e MCP; revisar código e hooks de cada plugin antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença por plugin; conferir o LICENSE da pasta antes de reutilizar",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "cursor"
+  },
+  {
    "id": "piotrkulpinski-open-source-alternatives",
    "nome": "piotrkulpinski/open-source-alternatives",
    "url": "https://github.com/piotrkulpinski/open-source-alternatives",
@@ -298,6 +341,26 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski"
+  },
+  {
+   "id": "benchflow-ai-awesome-evals",
+   "nome": "benchflow-ai/awesome-evals",
+   "url": "https://github.com/benchflow-ai/awesome-evals",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria anotada sobre avaliação de agentes (540+ links, 143 notas): papers, ferramentas, benchmarks e playbook executável de evals",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados mantêm licenças próprias",
+   "como_integrar": "Leitura direta em Markdown; PATTERNS.md como referência de evals no projeto",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 70,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "benchflow-ai"
   },
   {
    "id": "dados-gov-br",
@@ -382,6 +445,28 @@
     "design-system"
    ],
    "autor": "shoelace-style"
+  },
+  {
+   "id": "mokevnin-dev-quality-gates",
+   "nome": "mokevnin/dev-quality-gates",
+   "url": "https://github.com/mokevnin/dev-quality-gates",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria opinativa de quality gates: uma ferramenta recomendada por tarefa (lint, testes, segredos, CI, hooks), com limites declarados e critério de falhar o build",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista)",
+   "como_integrar": "Apontar o agente p/ o guia de adoção do repo ou consultar o JSON de ferramentas",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 64,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "mokevnin"
   },
   {
    "id": "vostoklabs-ui-catalogue",
@@ -740,6 +825,27 @@
     "curadoria"
    ],
    "autor": "onepagelove.com"
+  },
+  {
+   "id": "regards-design",
+   "nome": "regards.design",
+   "url": "https://www.regards.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Biblioteca de 3.190+ seções de 340+ sites buscáveis por aparência (editorial, glassy, brutalist), tipo de seção e interações gravadas, com MCP p/ o agente buscar no meio da tarefa",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Serviço hospedado comercial: plano Free com limites diários/mensais e planos pagos; MCP incluído em todos os planos",
+   "como_integrar": "Conectar o MCP na conta e usar como referência de layout; não redistribuir o acervo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp"
+   ],
+   "autor": "regards.design"
   }
  ]
 }

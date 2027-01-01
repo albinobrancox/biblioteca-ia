@@ -1,7 +1,7 @@
 {
  "tag": "agentes",
- "total": 104,
- "gerado_em": "2026-12-31",
+ "total": 145,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "morluto-rea",
@@ -67,6 +67,26 @@
     "skills"
    ],
    "autor": "DietrichGebert"
+  },
+  {
+   "id": "affaan-m-ecc",
+   "nome": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Harness completo p/ agentes de código: centenas de skills, subagentes, hooks, regras e memória, com adaptadores p/ Claude Code, Codex, Cursor e OpenCode",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (repositório); app hospedado Pro é serviço pago à parte",
+   "como_integrar": "Plugin/instalador oficial selecionando só os perfis necessários; hooks executam automaticamente — revisar antes de usar e baixar só da fonte oficial",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 97,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "affaan-m"
   },
   {
    "id": "github-spec-kit",
@@ -178,6 +198,47 @@
    "autor": "pbakaus"
   },
   {
+   "id": "panniantong-agent-reach",
+   "nome": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "CLI + skill de pesquisa p/ agente ler/buscar em X, Reddit, YouTube, GitHub, Bilibili e outras plataformas sem taxa de API da ferramenta",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; cada canal exige conta/cookies e termos próprios; versão Cloud hospedada é paga e separada",
+   "como_integrar": "Instalar do release oficial do GitHub (o pacote agent-reach no PyPI é de outro autor — não usar); revisar a skill antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "skills"
+   ],
+   "autor": "Panniantong"
+  },
+  {
+   "id": "juliusbrussee-caveman",
+   "nome": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill e proxy local que encurta respostas e saídas de ferramentas de agentes de código, mantendo código, comandos e erros exatos; economia de tokens em sessões longas",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no repositório inteiro desde a 3.0.0; Caveman Cloud é serviço hospedado comercial separado",
+   "como_integrar": "Skill via npx skills add JuliusBrussee/caveman -g ou CLI completa; revisar skill/scripts e permissões do proxy antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "JuliusBrussee"
+  },
+  {
    "id": "thedotmack-claude-mem",
    "nome": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
@@ -196,6 +257,27 @@
     "dados"
    ],
    "autor": "thedotmack"
+  },
+  {
+   "id": "browser-use-browser-use",
+   "nome": "browser-use/browser-use",
+   "url": "https://github.com/browser-use/browser-use",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Agente de navegador open-source (Python/TypeScript) que executa tarefas em navegador real via CDP, local ou na nuvem do fornecedor",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca); Browser Use Cloud e modelo hospedado são pagos",
+   "como_integrar": "Dependência Python com versão fixada (releases quebram API com frequência); respeitar termos e lei dos sites acessados",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "typescript"
+   ],
+   "autor": "browser-use"
   },
   {
    "id": "hyperframes",
@@ -219,6 +301,29 @@
     "video"
    ],
    "autor": "heygen-com"
+  },
+  {
+   "id": "d4vinci-scrapling",
+   "nome": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "D4Vinci"
   },
   {
    "id": "tt-a1i-archify",
@@ -369,6 +474,47 @@
    "autor": "cloudflare"
   },
   {
+   "id": "headroomlabs-ai-headroom",
+   "nome": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Camada local de compressão de contexto p/ agentes: reduz saídas de ferramentas, logs, JSON e chunks de RAG antes do LLM, com originais recuperáveis sob demanda",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no núcleo (biblioteca, proxy, MCP); add-on Enterprise/Teams é oferta separada fora do repo",
+   "como_integrar": "Biblioteca PyPI/npm, proxy local ou servidor MCP de compressão",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp"
+   ],
+   "autor": "headroomlabs-ai"
+  },
+  {
+   "id": "n8n-io-n8n",
+   "nome": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Automação visual + código com agentes de IA nativos, cliente/servidor MCP e 1.500+ integrações, self-host ou cloud",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sustainable Use License 1.0 no núcleo (uso interno/não comercial); arquivos .ee. sob licença Enterprise",
+   "como_integrar": "Self-host via Docker/npm ou cloud; expor/consumir fluxos via MCP",
+   "sinalizacao": "⚠️ Híbrido — licença varia por arquivo (SUL no núcleo, Enterprise nos .ee.)",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "n8n-io"
+  },
+  {
    "id": "sickn33-agentic-awesome-skills",
    "nome": "sickn33/agentic-awesome-skills",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
@@ -496,6 +642,27 @@
    "autor": "Graphify-Labs"
   },
   {
+   "id": "bytedance-deer-flow",
+   "nome": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Harness de agente de longo horizonte (pesquisa, código e criação) com subagentes, sandbox, memória, skills e gateway de mensagens",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; integrações BytePlus/Volcengine, se usadas, têm termos comerciais próprios",
+   "como_integrar": "Self-host do repositório (Python) com o provedor de modelo configurado",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "bytedance"
+  },
+  {
    "id": "penpot",
    "nome": "Penpot",
    "url": "https://github.com/penpot/penpot",
@@ -517,6 +684,51 @@
     "saas"
    ],
    "autor": "penpot"
+  },
+  {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs"
+  },
+  {
+   "id": "firecrawl-firecrawl",
+   "nome": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+   "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+   "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "firecrawl"
   },
   {
    "id": "vercel-labs-skills",
@@ -648,6 +860,29 @@
     "vue"
    ],
    "autor": "xyflow"
+  },
+  {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t"
   },
   {
    "id": "vercel-labs-agent-desktop",
@@ -970,6 +1205,54 @@
    "autor": "thesysdev"
   },
   {
+   "id": "opendatalab-mineru",
+   "nome": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+   "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem",
+    "skills"
+   ],
+   "autor": "opendatalab"
+  },
+  {
+   "id": "googlechrome-modern-web-guidance",
+   "nome": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+   "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+   "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "api",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "GoogleChrome"
+  },
+  {
    "id": "fabric",
    "nome": "Fabric",
    "url": "https://github.com/danielmiessler/fabric",
@@ -1115,6 +1398,48 @@
    "autor": "upstash"
   },
   {
+   "id": "obsidianmd-obsidian-skills",
+   "nome": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais p/ o agente trabalhar com Obsidian e formatos abertos (Markdown, Bases, JSON Canvas): notas e conhecimento do projeto fora do chat",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT nas skills; app Obsidian proprietário, formatos abertos",
+   "como_integrar": "Plugin oficial do agente ou instalar as skills do GitHub; revisar antes de usar",
+   "sinalizacao": "⚠️ Híbrido — MIT nas skills; app fechado, dados em formatos abertos",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "obsidianmd"
+  },
+  {
+   "id": "prefecthq-fastmcp",
+   "nome": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Framework Python p/ construir servidores e clientes MCP com decoradores (tools/resources/prompts); a v1 virou base do SDK oficial Python do MCP",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Biblioteca Python no próprio servidor MCP; revisar código de terceiros antes de rodar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "PrefectHQ"
+  },
+  {
    "id": "google-adk",
    "nome": "Google ADK",
    "url": "https://github.com/google/adk-python",
@@ -1190,6 +1515,28 @@
     "agentes"
    ],
    "autor": "letta-ai"
+  },
+  {
+   "id": "vincentwei1021-video-shotcraft",
+   "nome": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agentes que monta promo de vídeo de produto em Remotion a partir de capturas reais da página, com receitas de planos, corte no beat e sound design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código/docs); áudio Freesound por arquivo (CC0/CC BY, manter créditos) e Remotion com licença própria",
+   "como_integrar": "npx skills add Vincentwei1021/video-shotcraft; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ áudio por arquivo e licença do Remotion",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "Vincentwei1021"
   },
   {
    "id": "pydantic-ai",
@@ -1417,6 +1764,29 @@
    "autor": "strands-agents"
   },
   {
+   "id": "nexu-io-openmotion",
+   "nome": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+   "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "nexu-io"
+  },
+  {
    "id": "webpro-nl-knip",
    "nome": "webpro-nl/knip",
    "url": "https://github.com/webpro-nl/knip",
@@ -1503,6 +1873,26 @@
    "autor": "getopenscreen"
   },
   {
+   "id": "elementalsouls-claude-bughunter",
+   "nome": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Bundle de 88 skills de bug hunting e red-team externo autorizado p/ agentes, com comandos, classes de vulnerabilidade e gates de escopo/validação",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dual: código MIT; conteúdo das skills, wordlists e docs CC BY 4.0 com crédito ao autor",
+   "como_integrar": "Plugin do agente ou cópia das skills; revisar scripts e usar só em ativos próprios ou com autorização escrita",
+   "sinalizacao": "⚠️ Híbrido — MIT (código) e CC BY 4.0 (conteúdo)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "skills"
+   ],
+   "autor": "elementalsouls"
+  },
+  {
    "id": "langfuse",
    "nome": "Langfuse",
    "url": "https://github.com/langfuse/langfuse",
@@ -1547,6 +1937,49 @@
    "autor": "openfilm"
   },
   {
+   "id": "augani-openreel-video",
+   "nome": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "video"
+   ],
+   "autor": "Augani"
+  },
+  {
+   "id": "wikidata-query-service",
+   "nome": "Wikidata + Query Service",
+   "url": "https://query.wikidata.org",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo de conhecimento com 120M+ itens: consultas SPARQL, API de entidades JSON/RDF e dumps completos de dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 nos dados, sem atribuição exigida",
+   "como_integrar": "GET/POST SPARQL sem chave, com User-Agent identificável e respeito a 429",
+   "sinalizacao": "✅ Aberto — CC0 (dados)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "query.wikidata.org"
+  },
+  {
    "id": "ossf-scorecard",
    "nome": "ossf/scorecard",
    "url": "https://github.com/ossf/scorecard",
@@ -1587,6 +2020,46 @@
     "qualidade"
    ],
    "autor": "openhackai"
+  },
+  {
+   "id": "astral-sh-ty",
+   "nome": "astral-sh/ty",
+   "url": "https://github.com/astral-sh/ty",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Type checker e language server Python em Rust (equipe do uv/Ruff), alternativa rápida a mypy/Pyright p/ validar código gerado por agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "uvx ty check no CI/pre-commit e LSP no editor",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "astral-sh"
+  },
+  {
+   "id": "future-agi-omega",
+   "nome": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript p/ agentes de longa duração e times multiagente, com memória, agendamento/webhooks, retomada após crash e teto de gasto compartilhado",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI via npm ou pacotes SDK/memória; fixar versão (benchmarks são internos do autor, não auditados)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "future-agi"
   },
   {
    "id": "trailofbits-skills",
@@ -1690,6 +2163,52 @@
    "autor": "e2b-dev"
   },
   {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen"
+  },
+  {
+   "id": "knadh-oat",
+   "nome": "knadh/oat",
+   "url": "https://github.com/knadh/oat",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Biblioteca de UI semântica e ultraleve (cerca de 10 KB de CSS+JS), zero dependências e sem framework/build; contraponto de nicho ao ecossistema React/Tailwind, com skill de agente no repo",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Incluir CSS/JS via CDN, npm ou download e escrever HTML semântico",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "knadh"
+  },
+  {
    "id": "agent-skills-agentskills-io",
    "nome": "Agent Skills (agentskills.io)",
    "url": "https://agentskills.io/",
@@ -1729,6 +2248,28 @@
     "skills"
    ],
    "autor": "mksglu"
+  },
+  {
+   "id": "cursor-plugins",
+   "nome": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Especificação e catálogo oficial de plugins do Cursor: cada plugin empacota skills, rules, subagentes, hooks e servidores MCP num manifesto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sem LICENSE na raiz; README declara MIT e há LICENSE por plugin (inclusive third_party); serviços chamados via MCP têm termos próprios",
+   "como_integrar": "Marketplace do Cursor ou referência de formato p/ empacotar skills e MCP; revisar código e hooks de cada plugin antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença por plugin; conferir o LICENSE da pasta antes de reutilizar",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "cursor"
   },
   {
    "id": "evermind-ai-everos",
@@ -1776,6 +2317,67 @@
    "autor": "0xsline"
   },
   {
+   "id": "google-labs-code-stitch-skills",
+   "nome": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais do Google Stitch no padrão Agent Skills (design/build/utilities) p/ o agente gerar e editar telas via MCP do Stitch",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 nas skills; serviço Stitch/MCP hospedado pelo Google, exige conta/chave própria",
+   "como_integrar": "npx skills add google-labs-code/stitch-skills + MCP stitch no agente; chave só em variável de ambiente, nunca no git; revisar skills antes de usar",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 nas skills; serviço proprietário à parte",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "google-labs-code"
+  },
+  {
+   "id": "vercel-eve",
+   "nome": "vercel/eve",
+   "url": "https://github.com/vercel/eve",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript filesystem-first da Vercel p/ agentes duráveis: agente é um diretório, com memória, sandbox e evals embutidos; alternativa de estilo ao Mastra",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx eve@latest init e deploy na Vercel ou Node próprio",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "vercel"
+  },
+  {
+   "id": "aidenybai-react-grab",
+   "nome": "aidenybai/react-grab",
+   "url": "https://github.com/aidenybai/react-grab",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Em desenvolvimento, copiar um elemento da UI React gerando contexto com componente e arquivo/linha p/ colar no agente de código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx grab@latest init na raiz (Next/Vite/Webpack), só em desenvolvimento",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "react"
+   ],
+   "autor": "aidenybai"
+  },
+  {
    "id": "inspect-ai",
    "nome": "Inspect AI",
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
@@ -1793,6 +2395,72 @@
     "agentes"
    ],
    "autor": "UKGovernmentBEIS"
+  },
+  {
+   "id": "software-mansion-typegpu",
+   "nome": "software-mansion/TypeGPU",
+   "url": "https://github.com/software-mansion/TypeGPU",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Toolkit WebGPU type-safe p/ escrever shaders em TypeScript ('use gpu' vira WGSL), com skill p/ agentes de código no pacote",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; pré-1.0 (0.12.x)",
+   "como_integrar": "npm i typegpu (+ unplugin-typegpu no bundler) fixando a versão",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "typescript"
+   ],
+   "autor": "software-mansion"
+  },
+  {
+   "id": "opentimelineio-otio",
+   "nome": "OpenTimelineIO (OTIO)",
+   "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "video"
+   ],
+   "autor": "AcademySoftwareFoundation"
+  },
+  {
+   "id": "flux-2-klein-4b-black-forest-labs",
+   "nome": "FLUX.2 klein 4B (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de geração e edição de imagem rápida (multi-referência) p/ agente gerar/editar assets localmente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 nos pesos do 4B e no código; atenção: o 9B é FLUX Non-Commercial — não confundir o checkpoint",
+   "como_integrar": "Diffusers (Flux2KleinPipeline), ComfyUI ou API oficial da BFL",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (pesos 4B)",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "black-forest-labs"
   },
   {
    "id": "leonxlnx-cinetic",
@@ -1816,6 +2484,29 @@
     "video"
    ],
    "autor": "Leonxlnx"
+  },
+  {
+   "id": "dubzzz-fast-check",
+   "nome": "dubzzz/fast-check",
+   "url": "https://github.com/dubzzz/fast-check",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes baseados em propriedades p/ JavaScript/TypeScript: geração de entradas, shrinking e testes de modelo, além dos exemplos fixos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev com Vitest/Jest; agente escreve propriedades/invariantes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "dubzzz"
   },
   {
    "id": "mirabase-mirabase",
@@ -1945,6 +2636,27 @@
    "autor": "Jakubantalik"
   },
   {
+   "id": "21ar-open-ui",
+   "nome": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Biblioteca de 2.400+ interações reais gravadas de 500+ apps (tap, swipe, drag, transições de animação), cada uma com guia p/ o agente estudar e adaptar o padrão aos próprios componentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; as gravações são de interfaces de terceiros — referência de padrão, não reusar os assets",
+   "como_integrar": "Apontar o agente p/ o repo (AI.md e índice de guias) ou navegar a galeria; não é dependência instalável",
+   "sinalizacao": "⚠️ Híbrido — MIT (repo); assets de terceiros só como referência",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "design-system"
+   ],
+   "autor": "21ar"
+  },
+  {
    "id": "microsoft-agent-framework",
    "nome": "Microsoft Agent Framework",
    "url": "https://github.com/microsoft/agent-framework",
@@ -1962,6 +2674,29 @@
     "agentes"
    ],
    "autor": "microsoft"
+  },
+  {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller"
   },
   {
    "id": "agents-md",
@@ -1983,6 +2718,26 @@
     "testes"
    ],
    "autor": "agents.md"
+  },
+  {
+   "id": "benchflow-ai-awesome-evals",
+   "nome": "benchflow-ai/awesome-evals",
+   "url": "https://github.com/benchflow-ai/awesome-evals",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria anotada sobre avaliação de agentes (540+ links, 143 notas): papers, ferramentas, benchmarks e playbook executável de evals",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados mantêm licenças próprias",
+   "como_integrar": "Leitura direta em Markdown; PATTERNS.md como referência de evals no projeto",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 70,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "benchflow-ai"
   },
   {
    "id": "skillmatic-ai-awesome-agent-skills",
@@ -2028,6 +2783,29 @@
    "autor": "registry.modelcontextprotocol.io"
   },
   {
+   "id": "givemotion-givemotion",
+   "nome": "givemotion/givemotion",
+   "url": "https://github.com/givemotion/givemotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+   "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "givemotion"
+  },
+  {
    "id": "velornlabs-velorn",
    "nome": "VelornLabs/velorn",
    "url": "https://github.com/VelornLabs/velorn",
@@ -2068,6 +2846,28 @@
     "agentes"
    ],
    "autor": "guardrails-ai"
+  },
+  {
+   "id": "mokevnin-dev-quality-gates",
+   "nome": "mokevnin/dev-quality-gates",
+   "url": "https://github.com/mokevnin/dev-quality-gates",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria opinativa de quality gates: uma ferramenta recomendada por tarefa (lint, testes, segredos, CI, hooks), com limites declarados e critério de falhar o build",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista)",
+   "como_integrar": "Apontar o agente p/ o guia de adoção do repo ou consultar o JSON de ferramentas",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "score": 64,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "mokevnin"
   },
   {
    "id": "llms-txt",
@@ -2112,6 +2912,26 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "openiconlibrary",
+   "nome": "OpenIconLibrary",
+   "url": "https://openiconlibrary.com/page/licensing",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Busca em 325 mil+ ícones SVG de 363 packs abertos, com recoloração, export SVG/PNG/WebP e licença visível por item",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Padrão próprio permite uso pessoal/comercial sem atribuição (sem revenda standalone), mas há itens CC0, CC-BY/CC-BY-SA e MIT/Apache/GPL",
+   "como_integrar": "Busca e download manual pelo agente; conferir a licença na página de cada ícone antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por pack/ícone",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "icones"
+   ],
+   "autor": "openiconlibrary.com"
   },
   {
    "id": "aloth-awesome-ai-agents",
@@ -2177,6 +2997,50 @@
    "autor": "Sagargupta16"
   },
   {
+   "id": "mishafyi-openfigma-mcp",
+   "nome": "mishafyi/OpenFigma-MCP",
+   "url": "https://github.com/mishafyi/OpenFigma-MCP",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP local + plugin do Figma desktop (72 ferramentas) p/ agente ler, desenhar e editar arquivos Figma/FigJam sem chave de API nem relay",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; telemetria anônima p/ Google Analytics, desligável com DO_NOT_TRACK=1",
+   "como_integrar": "Pacote npm oficial @mishafyi/openfigma-mcp + plugin de desenvolvimento no Figma; skill opcional; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor, dez/2026)",
+   "rea": false,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "skills"
+   ],
+   "autor": "mishafyi"
+  },
+  {
+   "id": "unicorn-studio",
+   "nome": "Unicorn Studio",
+   "url": "https://www.unicorn.studio/docs/faqs/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+   "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "unicorn.studio"
+  },
+  {
    "id": "github-mcp-registry-docker-mcp-catalog",
    "nome": "GitHub MCP Registry / Docker MCP Catalog",
    "url": "https://github.com/mcp",
@@ -2197,6 +3061,27 @@
     "skills"
    ],
    "autor": "github.com"
+  },
+  {
+   "id": "regards-design",
+   "nome": "regards.design",
+   "url": "https://www.regards.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Biblioteca de 3.190+ seções de 340+ sites buscáveis por aparência (editorial, glassy, brutalist), tipo de seção e interações gravadas, com MCP p/ o agente buscar no meio da tarefa",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Serviço hospedado comercial: plano Free com limites diários/mensais e planos pagos; MCP incluído em todos os planos",
+   "como_integrar": "Conectar o MCP na conta e usar como referência de layout; não redistribuir o acervo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp"
+   ],
+   "autor": "regards.design"
   }
  ]
 }

@@ -1,8 +1,52 @@
 {
  "tag": "typescript",
- "total": 5,
- "gerado_em": "2026-12-31",
+ "total": 13,
+ "gerado_em": "2027-01-01",
  "itens": [
+  {
+   "id": "browser-use-browser-use",
+   "nome": "browser-use/browser-use",
+   "url": "https://github.com/browser-use/browser-use",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Agente de navegador open-source (Python/TypeScript) que executa tarefas em navegador real via CDP, local ou na nuvem do fornecedor",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca); Browser Use Cloud e modelo hospedado são pagos",
+   "como_integrar": "Dependência Python com versão fixada (releases quebram API com frequência); respeitar termos e lei dos sites acessados",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "typescript"
+   ],
+   "autor": "browser-use"
+  },
+  {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs"
+  },
   {
    "id": "babylonjs-babylon-js",
    "nome": "BabylonJS/Babylon.js",
@@ -47,6 +91,26 @@
    "autor": "ag-ui-protocol"
   },
   {
+   "id": "openai-codex-security",
+   "nome": "openai/codex-security",
+   "url": "https://github.com/openai/codex-security",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "CLI/SDK de segurança com IA que encontra, valida e ajuda a corrigir vulnerabilidades, com relatórios e GitHub Action",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; uso exige acesso a modelo/conta e pode gerar custo",
+   "como_integrar": "npm install --global @openai/codex-security ou SDK TypeScript/Action; relatórios podem conter código, revisar antes de compartilhar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "qualidade",
+    "typescript"
+   ],
+   "autor": "openai"
+  },
+  {
    "id": "strands-agents-aws",
    "nome": "Strands Agents (AWS)",
    "url": "https://github.com/strands-agents/harness-sdk",
@@ -89,6 +153,26 @@
    "autor": "eslint.org"
   },
   {
+   "id": "future-agi-omega",
+   "nome": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript p/ agentes de longa duração e times multiagente, com memória, agendamento/webhooks, retomada após crash e teto de gasto compartilhado",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI via npm ou pacotes SDK/memória; fixar versão (benchmarks são internos do autor, não auditados)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "future-agi"
+  },
+  {
    "id": "vanilagy-mediabunny",
    "nome": "Vanilagy/mediabunny",
    "url": "https://github.com/Vanilagy/mediabunny",
@@ -109,6 +193,92 @@
     "video"
    ],
    "autor": "Vanilagy"
+  },
+  {
+   "id": "vercel-eve",
+   "nome": "vercel/eve",
+   "url": "https://github.com/vercel/eve",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript filesystem-first da Vercel p/ agentes duráveis: agente é um diretório, com memória, sandbox e evals embutidos; alternativa de estilo ao Mastra",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx eve@latest init e deploy na Vercel ou Node próprio",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "vercel"
+  },
+  {
+   "id": "software-mansion-typegpu",
+   "nome": "software-mansion/TypeGPU",
+   "url": "https://github.com/software-mansion/TypeGPU",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Toolkit WebGPU type-safe p/ escrever shaders em TypeScript ('use gpu' vira WGSL), com skill p/ agentes de código no pacote",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; pré-1.0 (0.12.x)",
+   "como_integrar": "npm i typegpu (+ unplugin-typegpu no bundler) fixando a versão",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "typescript"
+   ],
+   "autor": "software-mansion"
+  },
+  {
+   "id": "dubzzz-fast-check",
+   "nome": "dubzzz/fast-check",
+   "url": "https://github.com/dubzzz/fast-check",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes baseados em propriedades p/ JavaScript/TypeScript: geração de entradas, shrinking e testes de modelo, além dos exemplos fixos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev com Vitest/Jest; agente escreve propriedades/invariantes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "dubzzz"
+  },
+  {
+   "id": "antithesishq-bombadil",
+   "nome": "antithesishq/bombadil",
+   "url": "https://github.com/antithesishq/bombadil",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes property-based de UI web/terminal: explora a interface sozinho e valida propriedades, achando bugs de sequência que teste roteirizado não pega",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; ainda 0.x",
+   "como_integrar": "Especificação TypeScript + execução local/CI (há GitHub Action)",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "antithesishq"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "tag": "ia-generativa",
- "total": 43,
- "gerado_em": "2026-12-31",
+ "total": 57,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "markitdown",
@@ -113,6 +113,27 @@
    "autor": "Comfy-Org"
   },
   {
+   "id": "headroomlabs-ai-headroom",
+   "nome": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Camada local de compressão de contexto p/ agentes: reduz saídas de ferramentas, logs, JSON e chunks de RAG antes do LLM, com originais recuperáveis sob demanda",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no núcleo (biblioteca, proxy, MCP); add-on Enterprise/Teams é oferta separada fora do repo",
+   "como_integrar": "Biblioteca PyPI/npm, proxy local ou servidor MCP de compressão",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp"
+   ],
+   "autor": "headroomlabs-ai"
+  },
+  {
    "id": "whisper",
    "nome": "Whisper",
    "url": "https://github.com/openai/whisper",
@@ -131,6 +152,27 @@
     "ia-generativa"
    ],
    "autor": "openai"
+  },
+  {
+   "id": "bytedance-deer-flow",
+   "nome": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Harness de agente de longo horizonte (pesquisa, código e criação) com subagentes, sandbox, memória, skills e gateway de mensagens",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; integrações BytePlus/Volcengine, se usadas, têm termos comerciais próprios",
+   "como_integrar": "Self-host do repositório (Python) com o provedor de modelo configurado",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "bytedance"
   },
   {
    "id": "openbmb-voxcpm",
@@ -152,6 +194,26 @@
     "ia-generativa"
    ],
    "autor": "OpenBMB"
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "nome": "Cohere Transcribe 2",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "ASR aberto em 14 idiomas (inclui português), com timestamps por palavra e detecção de idioma; versão Nano leve p/ edge, alternativa ao Whisper",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (pesos abertos: 2B e Nano 450M)",
+   "como_integrar": "Transformers/vLLM locais ou API de transcrição da Cohere",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "ia-generativa"
+   ],
+   "autor": "huggingface.co"
   },
   {
    "id": "nvidia-skillspector",
@@ -364,6 +426,30 @@
    "autor": "TencentARC"
   },
   {
+   "id": "opendatalab-mineru",
+   "nome": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+   "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem",
+    "skills"
+   ],
+   "autor": "opendatalab"
+  },
+  {
    "id": "ace-music-ace-step-1-5",
    "nome": "ACE-Music/ACE-Step-1.5",
    "url": "https://github.com/ACE-Music/ACE-Step-1.5",
@@ -425,6 +511,28 @@
     "imagem"
    ],
    "autor": "microsoft"
+  },
+  {
+   "id": "nvidia-garak",
+   "nome": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de vulnerabilidades de LLM (red teaming) com 190+ probes: prompt injection, jailbreak, vazamento de dados e alucinação; complementa promptfoo/Inspect",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install garak apontando p/ modelo local ou endpoint REST; chaves só via variável de ambiente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "dados",
+    "ia-generativa",
+    "prompts",
+    "qualidade"
+   ],
+   "autor": "NVIDIA"
   },
   {
    "id": "flux-1-schnell",
@@ -694,6 +802,154 @@
    "autor": "baidu"
   },
   {
+   "id": "lightricks-ltx-2",
+   "nome": "Lightricks/LTX-2",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+   "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+   "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
+  },
+  {
+   "id": "qwenlm-qwen-image",
+   "nome": "QwenLM/Qwen-Image",
+   "url": "https://github.com/QwenLM/Qwen-Image",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo aberto 20B de geração/edição de imagem (checkpoints 2512/Edit-2511) com renderização de texto forte, via Diffusers ou ComfyUI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos desses checkpoints; versões hospedadas posteriores não herdam a licença",
+   "como_integrar": "Diffusers/ComfyUI com GPU grande ou quantização; conferir o card de cada checkpoint",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (checkpoints citados)",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "QwenLM"
+  },
+  {
+   "id": "baidu-unlimited-svg",
+   "nome": "baidu/Unlimited-SVG",
+   "url": "https://github.com/baidu/Unlimited-SVG",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo multimodal que redesenha qualquer imagem como SVG estruturado e editável (logos, diagramas, prints p/ frontend), não trace de pixels",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (código e pesos); inferência exige trust_remote_code — revisar o código antes de usar",
+   "como_integrar": "Transformers ou vLLM locais com GPU NVIDIA, extraindo o bloco SVG da saída",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu"
+  },
+  {
+   "id": "flux-2-klein-4b-black-forest-labs",
+   "nome": "FLUX.2 klein 4B (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de geração e edição de imagem rápida (multi-referência) p/ agente gerar/editar assets localmente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 nos pesos do 4B e no código; atenção: o 9B é FLUX Non-Commercial — não confundir o checkpoint",
+   "como_integrar": "Diffusers (Flux2KleinPipeline), ComfyUI ou API oficial da BFL",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (pesos 4B)",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "black-forest-labs"
+  },
+  {
+   "id": "zhengpeng7-birefnet",
+   "nome": "ZhengPeng7/BiRefNet",
+   "url": "https://github.com/ZhengPeng7/BiRefNet",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação e remoção de fundo de imagem em alta resolução (general/HR/matting/lite), alternativa forte ao rembg",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos lançados da v1; v2 usa backbone com licença própria",
+   "como_integrar": "Transformers (trust_remote_code, revisar), ONNX ou ComfyUI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "ZhengPeng7"
+  },
+  {
+   "id": "dubzzz-fast-check",
+   "nome": "dubzzz/fast-check",
+   "url": "https://github.com/dubzzz/fast-check",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes baseados em propriedades p/ JavaScript/TypeScript: geração de entradas, shrinking e testes de modelo, além dos exemplos fixos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev com Vitest/Jest; agente escreve propriedades/invariantes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "dubzzz"
+  },
+  {
+   "id": "tencent-hunyuan-hunyuan3d-2-1",
+   "nome": "Tencent-Hunyuan/Hunyuan3D-2.1",
+   "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Imagem→asset 3D com textura PBR pronta p/ produção, pesos e código de treino públicos; alternativa ao TRELLIS.2",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Tencent Hunyuan 3D 2.1 Community License: não vale na UE/Reino Unido/Coreia do Sul, exige licença p/ quem tinha 1M+ usuários mensais no lançamento e veda melhorar outro modelo com as saídas",
+   "como_integrar": "Rodar local (shape ~10 GB VRAM, textura bem mais); manter Notice e cópia da licença ao redistribuir",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária com restrições por região/escala",
+   "rea": false,
+   "score": 72,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Tencent-Hunyuan"
+  },
+  {
    "id": "smithsonian-open-access",
    "nome": "Smithsonian Open Access",
    "url": "https://www.si.edu/openaccess/faq",
@@ -736,6 +992,29 @@
     "ia-generativa"
    ],
    "autor": "huggingface.co"
+  },
+  {
+   "id": "allenai-objaverse-xl",
+   "nome": "allenai/objaverse-xl",
+   "url": "https://github.com/allenai/objaverse-xl",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Dataset de 10M+ objetos 3D com scripts/API de download p/ cenas, jogos e treino de modelos de imagem/3D",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Conjunto sob ODC-By v1.0, mas cada objeto tem licença própria (inclui variantes NC/SA e dados Polycam só não-comerciais); scripts Apache-2.0",
+   "como_integrar": "Baixar via scripts/API filtrando os metadados de licença de cada objeto antes de qualquer uso comercial",
+   "sinalizacao": "⚠️ Licença por objeto — conferir o item específico antes de usar",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "allenai"
   },
   {
    "id": "sdxl-stability-ai",
@@ -818,6 +1097,28 @@
     "ia-generativa"
    ],
    "autor": null
+  },
+  {
+   "id": "sandai-org-magi-2",
+   "nome": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera vídeo e trilha sonora estéreo na mesma passada (texto, imagem ou referências); referência de arquitetura áudio-vídeo conjunto, exige cluster de GPUs",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "MAGI Model Community License v1.0: uso não comercial livre; uso comercial exige licença escrita separada; proibido treinar outros modelos com ele ou com as saídas",
+   "como_integrar": "Só estudo/referência ou licença comercial com a Sand AI; não usar em produto sem acordo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (licença comunitária restritiva)",
+   "rea": true,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "SandAI-org"
   },
   {
    "id": "midjourney-runway-elevenlabs-suno-referencia",

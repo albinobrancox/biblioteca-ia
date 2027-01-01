@@ -31,7 +31,7 @@
     "agentes"
    ],
    "autor": "langchain-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "langchain",
@@ -63,7 +63,7 @@
     "ia-generativa"
    ],
    "autor": "langchain-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "crewai",
@@ -94,7 +94,7 @@
     "agentes"
    ],
    "autor": "crewAIInc",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openai-agents-sdk",
@@ -126,7 +126,7 @@
     "mcp"
    ],
    "autor": "openai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "microsoft-agent-framework",
@@ -157,7 +157,7 @@
     "agentes"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "autogen",
@@ -188,7 +188,7 @@
     "agentes"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "google-adk",
@@ -219,7 +219,7 @@
     "agentes"
    ],
    "autor": "google",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "pydantic-ai",
@@ -250,7 +250,7 @@
     "agentes"
    ],
    "autor": "pydantic",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mastra",
@@ -281,7 +281,7 @@
     "agentes"
    ],
    "autor": "mastra-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vercel-ai-sdk",
@@ -312,7 +312,7 @@
     "agentes"
    ],
    "autor": "vercel",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "smolagents",
@@ -344,7 +344,7 @@
     "curadoria"
    ],
    "autor": "huggingface",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "agno",
@@ -375,7 +375,7 @@
     "agentes"
    ],
    "autor": "agno-agi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "llamaindex",
@@ -407,7 +407,7 @@
     "dados"
    ],
    "autor": "run-llama",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "haystack",
@@ -438,7 +438,7 @@
     "agentes"
    ],
    "autor": "deepset-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ragflow",
@@ -469,7 +469,7 @@
     "agentes"
    ],
    "autor": "infiniflow",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dify",
@@ -501,7 +501,7 @@
     "ia-generativa"
    ],
    "autor": "langgenius",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mem0",
@@ -532,7 +532,7 @@
     "agentes"
    ],
    "autor": "mem0ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "letta",
@@ -563,7 +563,7 @@
     "agentes"
    ],
    "autor": "letta-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "langfuse",
@@ -595,7 +595,7 @@
     "prompts"
    ],
    "autor": "langfuse",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "promptfoo",
@@ -628,7 +628,7 @@
     "testes"
    ],
    "autor": "promptfoo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "inspect-ai",
@@ -659,7 +659,7 @@
     "agentes"
    ],
    "autor": "UKGovernmentBEIS",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ragas-deepeval",
@@ -692,7 +692,7 @@
     "testes"
    ],
    "autor": "vibrantlabsai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "guardrails-ai",
@@ -723,7 +723,7 @@
     "agentes"
    ],
    "autor": "guardrails-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "nemo-guardrails",
@@ -754,7 +754,7 @@
     "agentes"
    ],
    "autor": "NVIDIA-NeMo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "github-spec-kit",
@@ -785,7 +785,7 @@
     "agentes"
    ],
    "autor": "github",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "a2aproject-a2a",
@@ -817,7 +817,7 @@
     "mcp"
    ],
    "autor": "a2aproject",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "e2b-dev-e2b",
@@ -848,7 +848,7 @@
     "agentes"
    ],
    "autor": "e2b-dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "graphify-labs-graphify",
@@ -882,7 +882,7 @@
     "skills"
    ],
    "autor": "Graphify-Labs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ag-ui-protocol-ag-ui",
@@ -916,7 +916,7 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "getzep-graphiti",
@@ -949,7 +949,7 @@
     "mcp"
    ],
    "autor": "getzep",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "opensandbox-group-opensandbox",
@@ -982,7 +982,7 @@
     "mcp"
    ],
    "autor": "opensandbox-group",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mirabase-mirabase",
@@ -1014,7 +1014,7 @@
     "mcp"
    ],
    "autor": "mirabase",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "strands-agents-aws",
@@ -1048,7 +1048,7 @@
     "typescript"
    ],
    "autor": "strands-agents",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "evermind-ai-everos",
@@ -1081,7 +1081,7 @@
     "skills"
    ],
    "autor": "EverMind-AI",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "thedotmack-claude-mem",
@@ -1113,7 +1113,7 @@
     "dados"
    ],
    "autor": "thedotmack",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tencentcloud-cubesandbox",
@@ -1145,7 +1145,202 @@
     "documentacao"
    ],
    "autor": "TencentCloud",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "bytedance-deer-flow",
+   "nome": "bytedance/deer-flow",
+   "url": "https://github.com/bytedance/deer-flow",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Harness de agente de longo horizonte (pesquisa, código e criação) com subagentes, sandbox, memória, skills e gateway de mensagens",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; integrações BytePlus/Volcengine, se usadas, têm termos comerciais próprios",
+   "como_integrar": "Self-host do repositório (Python) com o provedor de modelo configurado",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 88187,
+   "forks": 12639,
+   "ultimo_push": "2026-12-31T19:26:47Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.0,
+    "forks": 13.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "bytedance",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "browser-use-browser-use",
+   "nome": "browser-use/browser-use",
+   "url": "https://github.com/browser-use/browser-use",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Agente de navegador open-source (Python/TypeScript) que executa tarefas em navegador real via CDP, local ou na nuvem do fornecedor",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca); Browser Use Cloud e modelo hospedado são pagos",
+   "como_integrar": "Dependência Python com versão fixada (releases quebram API com frequência); respeitar termos e lei dos sites acessados",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 124769,
+   "forks": 14045,
+   "ultimo_push": "2026-12-31T19:23:40Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 96,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 43.3,
+    "forks": 13.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "typescript"
+   ],
+   "autor": "browser-use",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "future-agi-omega",
+   "nome": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript p/ agentes de longa duração e times multiagente, com memória, agendamento/webhooks, retomada após crash e teto de gasto compartilhado",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "CLI via npm ou pacotes SDK/memória; fixar versão (benchmarks são internos do autor, não auditados)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 8534,
+   "forks": 184,
+   "ultimo_push": "2027-01-01T13:36:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.4,
+    "forks": 7.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "future-agi",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "headroomlabs-ai-headroom",
+   "nome": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Camada local de compressão de contexto p/ agentes: reduz saídas de ferramentas, logs, JSON e chunks de RAG antes do LLM, com originais recuperáveis sob demanda",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no núcleo (biblioteca, proxy, MCP); add-on Enterprise/Teams é oferta separada fora do repo",
+   "como_integrar": "Biblioteca PyPI/npm, proxy local ou servidor MCP de compressão",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 82893,
+   "forks": 6605,
+   "ultimo_push": "2027-01-01T13:37:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 94,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 41.8,
+    "forks": 12.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp"
+   ],
+   "autor": "headroomlabs-ai",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "vercel-eve",
+   "nome": "vercel/eve",
+   "url": "https://github.com/vercel/eve",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Framework TypeScript filesystem-first da Vercel p/ agentes duráveis: agente é um diretório, com memória, sandbox e evals embutidos; alternativa de estilo ao Mastra",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npx eve@latest init e deploy na Vercel ou Node próprio",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 6360,
+   "forks": 730,
+   "ultimo_push": "2027-01-01T16:05:42Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.3,
+    "forks": 9.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "vercel",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "n8n-io-n8n",
+   "nome": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Automação visual + código com agentes de IA nativos, cliente/servidor MCP e 1.500+ integrações, self-host ou cloud",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sustainable Use License 1.0 no núcleo (uso interno/não comercial); arquivos .ee. sob licença Enterprise",
+   "como_integrar": "Self-host via Docker/npm ou cloud; expor/consumir fluxos via MCP",
+   "sinalizacao": "⚠️ Híbrido — licença varia por arquivo (SUL no núcleo, Enterprise nos .ee.)",
+   "rea": false,
+   "estrelas": 216231,
+   "forks": 62084,
+   "ultimo_push": "2027-01-01T19:29:04Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 94,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 45,
+    "forks": 15,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "n8n-io",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

@@ -31,7 +31,7 @@
     "testes"
    ],
    "autor": "playwright.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vitest",
@@ -63,7 +63,7 @@
     "testes"
    ],
    "autor": "vitest.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "testing-library",
@@ -94,7 +94,7 @@
     "testes"
    ],
    "autor": "testing-library.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "eslint-typescript-eslint",
@@ -125,7 +125,7 @@
     "typescript"
    ],
    "autor": "eslint.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "prettier",
@@ -155,7 +155,7 @@
     "qualidade"
    ],
    "autor": "prettier.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "biome",
@@ -185,7 +185,7 @@
     "qualidade"
    ],
    "autor": "biomejs.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "axe-core",
@@ -217,7 +217,7 @@
     "qualidade"
    ],
    "autor": "dequelabs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "pa11y",
@@ -248,7 +248,7 @@
     "qualidade"
    ],
    "autor": "pa11y.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "lighthouse-lighthouse-ci",
@@ -282,7 +282,7 @@
     "seo"
    ],
    "autor": "GoogleChrome",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "storybook-2",
@@ -316,7 +316,7 @@
     "testes"
    ],
    "autor": "storybook.js.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "style-dictionary",
@@ -347,7 +347,7 @@
     "qualidade"
    ],
    "autor": "styledictionary.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "gitleaks",
@@ -378,7 +378,7 @@
     "qualidade"
    ],
    "autor": "gitleaks",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "semgrep",
@@ -408,7 +408,7 @@
     "qualidade"
    ],
    "autor": "semgrep.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "trivy-osv-scanner",
@@ -439,7 +439,7 @@
     "qualidade"
    ],
    "autor": "aquasecurity",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "renovate",
@@ -470,7 +470,7 @@
     "qualidade"
    ],
    "autor": "renovatebot",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dependabot-github",
@@ -500,7 +500,7 @@
     "qualidade"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "docusaurus",
@@ -531,7 +531,7 @@
     "qualidade"
    ],
    "autor": "docusaurus.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "wcag-wai-aria-authoring-practices",
@@ -562,7 +562,7 @@
     "qualidade"
    ],
    "autor": "w3.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "oxc-oxlint-oxfmt",
@@ -593,7 +593,7 @@
     "qualidade"
    ],
    "autor": "oxc-project",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "webpro-nl-knip",
@@ -626,7 +626,7 @@
     "qualidade"
    ],
    "autor": "webpro-nl",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ossf-scorecard",
@@ -660,7 +660,7 @@
     "qualidade"
    ],
    "autor": "ossf",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "zizmorcore-zizmor",
@@ -691,7 +691,7 @@
     "qualidade"
    ],
    "autor": "zizmorcore",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ast-grep-ast-grep",
@@ -723,7 +723,7 @@
     "qualidade"
    ],
    "autor": "ast-grep",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openhackai-openhack",
@@ -755,7 +755,7 @@
     "qualidade"
    ],
    "autor": "openhackai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mswjs-msw-mock-service-worker",
@@ -789,7 +789,308 @@
     "testes"
    ],
    "autor": "mswjs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "googlechrome-modern-web-guidance",
+   "nome": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+   "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+   "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+   "rea": false,
+   "estrelas": 32150,
+   "forks": 1453,
+   "ultimo_push": "2026-12-31T19:08:01Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.3,
+    "forks": 10.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "api",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "GoogleChrome",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "astral-sh-ty",
+   "nome": "astral-sh/ty",
+   "url": "https://github.com/astral-sh/ty",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Type checker e language server Python em Rust (equipe do uv/Ruff), alternativa rápida a mypy/Pyright p/ validar código gerado por agentes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "uvx ty check no CI/pre-commit e LSP no editor",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 20795,
+   "forks": 382,
+   "ultimo_push": "2026-12-31T14:44:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.7,
+    "forks": 8.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "qualidade"
+   ],
+   "autor": "astral-sh",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "antithesishq-bombadil",
+   "nome": "antithesishq/bombadil",
+   "url": "https://github.com/antithesishq/bombadil",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes property-based de UI web/terminal: explora a interface sozinho e valida propriedades, achando bugs de sequência que teste roteirizado não pega",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; ainda 0.x",
+   "como_integrar": "Especificação TypeScript + execução local/CI (há GitHub Action)",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "estrelas": 4580,
+   "forks": 161,
+   "ultimo_push": "2026-12-31T19:28:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 75,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.1,
+    "forks": 7.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "antithesishq",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "guidepup-guidepup",
+   "nome": "guidepup/guidepup",
+   "url": "https://github.com/guidepup/guidepup",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Automação de leitores de tela reais (NVDA/Orca/VoiceOver) com uma API só, p/ testes de acessibilidade do que o usuário realmente ouve",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @guidepup/guidepup com Playwright/Jest e setup de CI próprio",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 619,
+   "forks": 26,
+   "ultimo_push": "2026-12-29T19:50:12Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 68,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 23.7,
+    "forks": 4.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "api",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "guidepup",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "astral-sh-ruff",
+   "nome": "astral-sh/ruff",
+   "url": "https://github.com/astral-sh/ruff",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Linter e formatador Python em Rust com 900+ regras, substituindo Flake8/Black/isort num binário só; qualidade de código no CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "uv add --dev ruff; ruff check e ruff format no CI/pre-commit, config no pyproject.toml",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 52406,
+   "forks": 2894,
+   "ultimo_push": "2027-01-01T13:24:51Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.1,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "astral-sh",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "nvidia-garak",
+   "nome": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de vulnerabilidades de LLM (red teaming) com 190+ probes: prompt injection, jailbreak, vazamento de dados e alucinação; complementa promptfoo/Inspect",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install garak apontando p/ modelo local ou endpoint REST; chaves só via variável de ambiente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 13846,
+   "forks": 2044,
+   "ultimo_push": "2027-01-01T12:55:57Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.2,
+    "forks": 10.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "dados",
+    "ia-generativa",
+    "prompts",
+    "qualidade"
+   ],
+   "autor": "NVIDIA",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "openai-codex-security",
+   "nome": "openai/codex-security",
+   "url": "https://github.com/openai/codex-security",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "CLI/SDK de segurança com IA que encontra, valida e ajuda a corrigir vulnerabilidades, com relatórios e GitHub Action",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; uso exige acesso a modelo/conta e pode gerar custo",
+   "como_integrar": "npm install --global @openai/codex-security ou SDK TypeScript/Action; relatórios podem conter código, revisar antes de compartilhar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 14971,
+   "forks": 1277,
+   "ultimo_push": "2027-01-01T19:19:02Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 85,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 35.5,
+    "forks": 9.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "qualidade",
+    "typescript"
+   ],
+   "autor": "openai",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "dubzzz-fast-check",
+   "nome": "dubzzz/fast-check",
+   "url": "https://github.com/dubzzz/fast-check",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Testes baseados em propriedades p/ JavaScript/TypeScript: geração de entradas, shrinking e testes de modelo, além dos exemplos fixos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Dependência dev com Vitest/Jest; agente escreve propriedades/invariantes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 5528,
+   "forks": 226,
+   "ultimo_push": "2027-01-01T15:03:17Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 76,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.8,
+    "forks": 7.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "qualidade",
+    "testes",
+    "typescript"
+   ],
+   "autor": "dubzzz",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "schemathesis-schemathesis",
+   "nome": "schemathesis/schemathesis",
+   "url": "https://github.com/schemathesis/schemathesis",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Fuzzing e teste de APIs OpenAPI/GraphQL/gRPC/SOAP a partir do schema, incluindo fluxos stateful e violações de contrato",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI, pytest ou GitHub Action; envia requisições reais que alteram dados, usar só em dev/staging",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 3964,
+   "forks": 258,
+   "ultimo_push": "2027-01-01T05:12:34Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.6,
+    "forks": 7.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "dados",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "schemathesis",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

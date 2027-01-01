@@ -1,7 +1,7 @@
 {
  "tag": "api",
- "total": 45,
- "gerado_em": "2026-12-31",
+ "total": 64,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "markitdown",
@@ -27,6 +27,48 @@
    "autor": "microsoft"
   },
   {
+   "id": "panniantong-agent-reach",
+   "nome": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "CLI + skill de pesquisa p/ agente ler/buscar em X, Reddit, YouTube, GitHub, Bilibili e outras plataformas sem taxa de API da ferramenta",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; cada canal exige conta/cookies e termos próprios; versão Cloud hospedada é paga e separada",
+   "como_integrar": "Instalar do release oficial do GitHub (o pacote agent-reach no PyPI é de outro autor — não usar); revisar a skill antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "skills"
+   ],
+   "autor": "Panniantong"
+  },
+  {
+   "id": "browser-use-browser-use",
+   "nome": "browser-use/browser-use",
+   "url": "https://github.com/browser-use/browser-use",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Agente de navegador open-source (Python/TypeScript) que executa tarefas em navegador real via CDP, local ou na nuvem do fornecedor",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (biblioteca); Browser Use Cloud e modelo hospedado são pagos",
+   "como_integrar": "Dependência Python com versão fixada (releases quebram API com frequência); respeitar termos e lei dos sites acessados",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "typescript"
+   ],
+   "autor": "browser-use"
+  },
+  {
    "id": "public-apis-public-apis",
    "nome": "public-apis/public-apis",
    "url": "https://github.com/public-apis/public-apis",
@@ -47,6 +89,29 @@
     "login"
    ],
    "autor": "public-apis"
+  },
+  {
+   "id": "d4vinci-scrapling",
+   "nome": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "D4Vinci"
   },
   {
    "id": "unclecode-crawl4ai",
@@ -115,6 +180,28 @@
    "autor": "OpenBMB"
   },
   {
+   "id": "firecrawl-firecrawl",
+   "nome": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+   "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+   "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "firecrawl"
+  },
+  {
    "id": "duckdb-duckdb",
    "nome": "duckdb/duckdb",
    "url": "https://github.com/duckdb/duckdb",
@@ -134,6 +221,49 @@
     "dados"
    ],
    "autor": "duckdb"
+  },
+  {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t"
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "nome": "Cohere Transcribe 2",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "ASR aberto em 14 idiomas (inclui português), com timestamps por palavra e detecção de idioma; versão Nano leve p/ edge, alternativa ao Whisper",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (pesos abertos: 2B e Nano 450M)",
+   "como_integrar": "Transformers/vLLM locais ou API de transcrição da Cohere",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "api",
+    "ia-generativa"
+   ],
+   "autor": "huggingface.co"
   },
   {
    "id": "jsonplaceholder",
@@ -176,6 +306,54 @@
     "dados"
    ],
    "autor": "awesomedata"
+  },
+  {
+   "id": "opendatalab-mineru",
+   "nome": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+   "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem",
+    "skills"
+   ],
+   "autor": "opendatalab"
+  },
+  {
+   "id": "googlechrome-modern-web-guidance",
+   "nome": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+   "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+   "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "api",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "GoogleChrome"
   },
   {
    "id": "ace-music-ace-step-1-5",
@@ -265,6 +443,27 @@
     "testes"
    ],
    "autor": "mswjs"
+  },
+  {
+   "id": "wikidata-query-service",
+   "nome": "Wikidata + Query Service",
+   "url": "https://query.wikidata.org",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo de conhecimento com 120M+ itens: consultas SPARQL, API de entidades JSON/RDF e dumps completos de dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 nos dados, sem atribuição exigida",
+   "como_integrar": "GET/POST SPARQL sem chave, com User-Agent identificável e respeito a 429",
+   "sinalizacao": "✅ Aberto — CC0 (dados)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "query.wikidata.org"
   },
   {
    "id": "ossf-scorecard",
@@ -359,6 +558,72 @@
    "autor": "chakra-ui"
   },
   {
+   "id": "lightricks-ltx-2",
+   "nome": "Lightricks/LTX-2",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+   "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+   "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
+  },
+  {
+   "id": "schemathesis-schemathesis",
+   "nome": "schemathesis/schemathesis",
+   "url": "https://github.com/schemathesis/schemathesis",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Fuzzing e teste de APIs OpenAPI/GraphQL/gRPC/SOAP a partir do schema, incluindo fluxos stateful e violações de contrato",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI, pytest ou GitHub Action; envia requisições reais que alteram dados, usar só em dev/staging",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "schemathesis"
+  },
+  {
+   "id": "opentimelineio-otio",
+   "nome": "OpenTimelineIO (OTIO)",
+   "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "video"
+   ],
+   "autor": "AcademySoftwareFoundation"
+  },
+  {
    "id": "dicebear-dicebear",
    "nome": "dicebear/dicebear",
    "url": "https://github.com/dicebear/dicebear",
@@ -378,6 +643,28 @@
     "mcp"
    ],
    "autor": "dicebear"
+  },
+  {
+   "id": "flux-2-klein-4b-black-forest-labs",
+   "nome": "FLUX.2 klein 4B (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de geração e edição de imagem rápida (multi-referência) p/ agente gerar/editar assets localmente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 nos pesos do 4B e no código; atenção: o 9B é FLUX Non-Commercial — não confundir o checkpoint",
+   "como_integrar": "Diffusers (Flux2KleinPipeline), ComfyUI ou API oficial da BFL",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (pesos 4B)",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "black-forest-labs"
   },
   {
    "id": "iconify",
@@ -608,6 +895,28 @@
    "autor": "si.edu"
   },
   {
+   "id": "nasa-image-and-video-library",
+   "nome": "NASA Image and Video Library",
+   "url": "https://images.nasa.gov/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos, vídeos e áudios de missões espaciais em alta resolução, com API REST pública de busca",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Mídia NASA em geral sem copyright nos EUA, com regras de uso; itens de terceiros variam",
+   "como_integrar": "API sem chave (images-api.nasa.gov), baixar original e creditar NASA/centro; evitar logos/insígnias",
+   "sinalizacao": "⚠️ Híbrido — conferir crédito e origem de cada item",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "imagem",
+    "video"
+   ],
+   "autor": "images.nasa.gov"
+  },
+  {
    "id": "dados-gov-br",
    "nome": "dados.gov.br",
    "url": "https://dados.gov.br/",
@@ -712,6 +1021,48 @@
    "autor": "basedosdados.org"
   },
   {
+   "id": "gbif-api",
+   "nome": "GBIF API",
+   "url": "https://techdocs.gbif.org/en/openapi/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "API de dados de biodiversidade: bilhões de registros de ocorrência de espécies + taxonomia p/ mapas, ciência e projetos de nicho",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados por dataset: CC0, CC BY ou CC BY-NC; leitura sem chave",
+   "como_integrar": "REST JSON em api.gbif.org, filtrando por licença na consulta p/ uso comercial",
+   "sinalizacao": "⚠️ Licença por dataset — filtrar CC0/CC BY antes de usar",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados"
+   ],
+   "autor": "techdocs.gbif.org"
+  },
+  {
+   "id": "guidepup-guidepup",
+   "nome": "guidepup/guidepup",
+   "url": "https://github.com/guidepup/guidepup",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Automação de leitores de tela reais (NVDA/Orca/VoiceOver) com uma API só, p/ testes de acessibilidade do que o usuário realmente ouve",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @guidepup/guidepup com Playwright/Jest e setup de CI próprio",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 68,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "api",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "guidepup"
+  },
+  {
    "id": "official-mcp-registry",
    "nome": "Official MCP Registry",
    "url": "https://registry.modelcontextprotocol.io/",
@@ -732,6 +1083,29 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io"
+  },
+  {
+   "id": "allenai-objaverse-xl",
+   "nome": "allenai/objaverse-xl",
+   "url": "https://github.com/allenai/objaverse-xl",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Dataset de 10M+ objetos 3D com scripts/API de download p/ cenas, jogos e treino de modelos de imagem/3D",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Conjunto sob ODC-By v1.0, mas cada objeto tem licença própria (inclui variantes NC/SA e dados Polycam só não-comerciais); scripts Apache-2.0",
+   "como_integrar": "Baixar via scripts/API filtrando os metadados de licença de cada objeto antes de qualquer uso comercial",
+   "sinalizacao": "⚠️ Licença por objeto — conferir o item específico antes de usar",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "allenai"
   },
   {
    "id": "open-meteo",
@@ -775,6 +1149,27 @@
    "autor": "kaggle.com"
   },
   {
+   "id": "pncp-api-de-consultas",
+   "nome": "PNCP — API de consultas",
+   "url": "https://pncp.gov.br/api/consulta",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Licitações, contratações, atas e contratos de todos os entes públicos do Brasil (Lei 14.133/2021): base p/ alertas de editais e análise de compras públicas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados oficiais públicos, sem licença CC nomeada; consulta pública, escrita credenciada",
+   "como_integrar": "REST/JSON sem autenticação p/ consultar (UF, município, modalidade, datas), paginando com calma",
+   "sinalizacao": "⚠️ Híbrido — consulta pública; conferir condições antes de redistribuir em massa",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "login"
+   ],
+   "autor": "pncp.gov.br"
+  },
+  {
    "id": "cleveland-museum-of-art-open-access",
    "nome": "Cleveland Museum of Art Open Access",
    "url": "https://github.com/ClevelandMuseumArt/openaccess",
@@ -794,6 +1189,28 @@
     "imagem"
    ],
    "autor": "ClevelandMuseumArt"
+  },
+  {
+   "id": "mishafyi-openfigma-mcp",
+   "nome": "mishafyi/OpenFigma-MCP",
+   "url": "https://github.com/mishafyi/OpenFigma-MCP",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP local + plugin do Figma desktop (72 ferramentas) p/ agente ler, desenhar e editar arquivos Figma/FigJam sem chave de API nem relay",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; telemetria anônima p/ Google Analytics, desligável com DO_NOT_TRACK=1",
+   "como_integrar": "Pacote npm oficial @mishafyi/openfigma-mcp + plugin de desenvolvimento no Figma; skill opcional; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor, dez/2026)",
+   "rea": false,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "skills"
+   ],
+   "autor": "mishafyi"
   },
   {
    "id": "lottiefiles",

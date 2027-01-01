@@ -1,7 +1,7 @@
 {
  "tag": "prompts",
- "total": 8,
- "gerado_em": "2026-12-31",
+ "total": 10,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "openmontageinc-openmontage",
@@ -115,6 +115,50 @@
     "skills"
    ],
    "autor": "danielmiessler"
+  },
+  {
+   "id": "prefecthq-fastmcp",
+   "nome": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Framework Python p/ construir servidores e clientes MCP com decoradores (tools/resources/prompts); a v1 virou base do SDK oficial Python do MCP",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Biblioteca Python no próprio servidor MCP; revisar código de terceiros antes de rodar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "PrefectHQ"
+  },
+  {
+   "id": "nvidia-garak",
+   "nome": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de vulnerabilidades de LLM (red teaming) com 190+ probes: prompt injection, jailbreak, vazamento de dados e alucinação; complementa promptfoo/Inspect",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install garak apontando p/ modelo local ou endpoint REST; chaves só via variável de ambiente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "dados",
+    "ia-generativa",
+    "prompts",
+    "qualidade"
+   ],
+   "autor": "NVIDIA"
   },
   {
    "id": "promptfoo",

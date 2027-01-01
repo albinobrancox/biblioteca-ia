@@ -34,7 +34,7 @@
     "video"
    ],
    "autor": "Comfy-Org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "invokeai",
@@ -66,7 +66,7 @@
     "imagem"
    ],
    "autor": "invoke-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "automatic1111-sd-webui",
@@ -97,7 +97,7 @@
     "ia-generativa"
    ],
    "autor": "AUTOMATIC1111",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "hugging-face-diffusers",
@@ -128,7 +128,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "flux-1-schnell",
@@ -160,7 +160,7 @@
     "imagem"
    ],
    "autor": "black-forest-labs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "flux-1-2-dev-black-forest-labs",
@@ -192,7 +192,7 @@
     "qualidade"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "sdxl-stability-ai",
@@ -223,7 +223,7 @@
     "imagem"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "stable-diffusion-3-5",
@@ -254,7 +254,7 @@
     "imagem"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "wan-2-1-2-2",
@@ -287,7 +287,7 @@
     "video"
    ],
    "autor": "Wan-Video",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "cogvideox-ltx-video",
@@ -319,7 +319,7 @@
     "video"
    ],
    "autor": "zai-org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "hunyuanvideo-tencent",
@@ -350,7 +350,7 @@
     "video"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "whisper",
@@ -382,7 +382,7 @@
     "ia-generativa"
    ],
    "autor": "openai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "kokoro",
@@ -414,7 +414,7 @@
     "ia-generativa"
    ],
    "autor": "hexgrad",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "piper",
@@ -446,7 +446,7 @@
     "ia-generativa"
    ],
    "autor": "rhasspy",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "bark",
@@ -478,7 +478,7 @@
     "ia-generativa"
    ],
    "autor": "suno-ai",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "musicgen-audiocraft-meta",
@@ -509,7 +509,7 @@
     "ia-generativa"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "rembg",
@@ -540,7 +540,7 @@
     "ia-generativa"
    ],
    "autor": "danielgatis",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "real-esrgan",
@@ -573,7 +573,7 @@
     "video"
    ],
    "autor": "xinntao",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "gfpgan",
@@ -604,7 +604,7 @@
     "ia-generativa"
    ],
    "autor": "TencentARC",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -638,7 +638,7 @@
     "video"
    ],
    "autor": null,
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "qwen3-tts",
@@ -670,7 +670,7 @@
     "ia-generativa"
    ],
    "autor": "QwenLM",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ace-music-ace-step-1-5",
@@ -704,7 +704,7 @@
     "video"
    ],
    "autor": "ACE-Music",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "magenta-realtime-3",
@@ -736,7 +736,7 @@
     "prompts"
    ],
    "autor": "hf.co",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tongyi-mai-z-image",
@@ -768,7 +768,7 @@
     "imagem"
    ],
    "autor": "Tongyi-MAI",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openbmb-voxcpm",
@@ -801,7 +801,7 @@
     "ia-generativa"
    ],
    "autor": "OpenBMB",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "microsoft-trellis-2",
@@ -834,7 +834,7 @@
     "imagem"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "huggingface-diffusers-js",
@@ -868,7 +868,269 @@
     "video"
    ],
    "autor": "huggingface",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "flux-2-klein-4b-black-forest-labs",
+   "nome": "FLUX.2 klein 4B (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo de geração e edição de imagem rápida (multi-referência) p/ agente gerar/editar assets localmente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 nos pesos do 4B e no código; atenção: o 9B é FLUX Non-Commercial — não confundir o checkpoint",
+   "como_integrar": "Diffusers (Flux2KleinPipeline), ComfyUI ou API oficial da BFL",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (pesos 4B)",
+   "rea": false,
+   "estrelas": 2968,
+   "forks": 237,
+   "ultimo_push": "2026-12-31T16:18:24Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 29.5,
+    "forks": 7.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "black-forest-labs",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "lightricks-ltx-2",
+   "nome": "Lightricks/LTX-2",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+   "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+   "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+   "rea": false,
+   "estrelas": 10892,
+   "forks": 1775,
+   "ultimo_push": "2026-12-31T17:00:19Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 34.3,
+    "forks": 10.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "baidu-unlimited-svg",
+   "nome": "baidu/Unlimited-SVG",
+   "url": "https://github.com/baidu/Unlimited-SVG",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo multimodal que redesenha qualquer imagem como SVG estruturado e editável (logos, diagramas, prints p/ frontend), não trace de pixels",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (código e pesos); inferência exige trust_remote_code — revisar o código antes de usar",
+   "como_integrar": "Transformers ou vLLM locais com GPU NVIDIA, extraindo o bloco SVG da saída",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 6378,
+   "forks": 555,
+   "ultimo_push": "2027-01-01T13:06:22Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.3,
+    "forks": 8.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "baidu",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "cohere-transcribe-2",
+   "nome": "Cohere Transcribe 2",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "ASR aberto em 14 idiomas (inclui português), com timestamps por palavra e detecção de idioma; versão Nano leve p/ edge, alternativa ao Whisper",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (pesos abertos: 2B e Nano 450M)",
+   "como_integrar": "Transformers/vLLM locais ou API de transcrição da Cohere",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "api",
+    "ia-generativa"
+   ],
+   "autor": "huggingface.co",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "sandai-org-magi-2",
+   "nome": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera vídeo e trilha sonora estéreo na mesma passada (texto, imagem ou referências); referência de arquitetura áudio-vídeo conjunto, exige cluster de GPUs",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "MAGI Model Community License v1.0: uso não comercial livre; uso comercial exige licença escrita separada; proibido treinar outros modelos com ele ou com as saídas",
+   "como_integrar": "Só estudo/referência ou licença comercial com a Sand AI; não usar em produto sem acordo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (licença comunitária restritiva)",
+   "rea": true,
+   "estrelas": 839,
+   "forks": 76,
+   "ultimo_push": "2027-01-01T13:30:57Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 54,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 24.8,
+    "forks": 6.0,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "SandAI-org",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "qwenlm-qwen-image",
+   "nome": "QwenLM/Qwen-Image",
+   "url": "https://github.com/QwenLM/Qwen-Image",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo aberto 20B de geração/edição de imagem (checkpoints 2512/Edit-2511) com renderização de texto forte, via Diffusers ou ComfyUI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos desses checkpoints; versões hospedadas posteriores não herdam a licença",
+   "como_integrar": "Diffusers/ComfyUI com GPU grande ou quantização; conferir o card de cada checkpoint",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (checkpoints citados)",
+   "rea": false,
+   "estrelas": 8573,
+   "forks": 591,
+   "ultimo_push": "2027-01-01T13:52:13Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.4,
+    "forks": 8.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "QwenLM",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "tencent-hunyuan-hunyuan3d-2-1",
+   "nome": "Tencent-Hunyuan/Hunyuan3D-2.1",
+   "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Imagem→asset 3D com textura PBR pronta p/ produção, pesos e código de treino públicos; alternativa ao TRELLIS.2",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Tencent Hunyuan 3D 2.1 Community License: não vale na UE/Reino Unido/Coreia do Sul, exige licença p/ quem tinha 1M+ usuários mensais no lançamento e veda melhorar outro modelo com as saídas",
+   "como_integrar": "Rodar local (shape ~10 GB VRAM, textura bem mais); manter Notice e cópia da licença ao redistribuir",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária com restrições por região/escala",
+   "rea": false,
+   "estrelas": 5026,
+   "forks": 728,
+   "ultimo_push": "2027-01-01T18:27:20Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 72,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.4,
+    "forks": 9.1,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Tencent-Hunyuan",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "zhengpeng7-birefnet",
+   "nome": "ZhengPeng7/BiRefNet",
+   "url": "https://github.com/ZhengPeng7/BiRefNet",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação e remoção de fundo de imagem em alta resolução (general/HR/matting/lite), alternativa forte ao rembg",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no código e nos pesos lançados da v1; v2 usa backbone com licença própria",
+   "como_integrar": "Transformers (trust_remote_code, revisar), ONNX ou ComfyUI",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 4590,
+   "forks": 368,
+   "ultimo_push": "2026-12-31T22:46:49Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 76,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.1,
+    "forks": 8.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "ZhengPeng7",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

@@ -31,7 +31,7 @@
     "curadoria"
    ],
    "autor": "sindresorhus",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "0ex-more-awesome",
@@ -62,7 +62,7 @@
     "curadoria"
    ],
    "autor": "0ex",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "fluyeporlaweb-awesome-design-stack",
@@ -94,7 +94,7 @@
     "skills"
    ],
    "autor": "fluyeporlaweb",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "awesome-design-resources-bryntay",
@@ -125,7 +125,7 @@
     "curadoria"
    ],
    "autor": "bryntay",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "awwwards",
@@ -155,7 +155,7 @@
     "curadoria"
    ],
    "autor": "awwwards.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "land-book-lapa-ninja",
@@ -186,7 +186,7 @@
     "landing"
    ],
    "autor": "land-book.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "godly-recent",
@@ -217,7 +217,7 @@
     "curadoria"
    ],
    "autor": "godly.website",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "siteinspire",
@@ -247,7 +247,7 @@
     "curadoria"
    ],
    "autor": "siteinspire.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mobbin",
@@ -277,7 +277,7 @@
     "curadoria"
    ],
    "autor": "mobbin.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "refero",
@@ -307,7 +307,7 @@
     "curadoria"
    ],
    "autor": "refero.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dribbble-behance",
@@ -337,7 +337,7 @@
     "curadoria"
    ],
    "autor": "dribbble.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "css-design-awards-the-fwa",
@@ -368,7 +368,7 @@
     "curadoria"
    ],
    "autor": "cssdesignawards.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "one-page-love",
@@ -398,7 +398,7 @@
     "curadoria"
    ],
    "autor": "onepagelove.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "voltagent-awesome-design-md",
@@ -430,7 +430,7 @@
     "curadoria"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dukeluo-awesome-awesome-ai",
@@ -461,7 +461,7 @@
     "curadoria"
    ],
    "autor": "dukeluo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vostoklabs-ui-catalogue",
@@ -496,7 +496,7 @@
     "video"
    ],
    "autor": "vostoklabs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "awesome-selfhosted-awesome-selfhosted",
@@ -529,7 +529,7 @@
     "saas"
    ],
    "autor": "awesome-selfhosted",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "piotrkulpinski-open-source-alternatives",
@@ -560,7 +560,7 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "aloth-awesome-ai-agents",
@@ -593,7 +593,138 @@
     "dados"
    ],
    "autor": "aloth",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "benchflow-ai-awesome-evals",
+   "nome": "benchflow-ai/awesome-evals",
+   "url": "https://github.com/benchflow-ai/awesome-evals",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria anotada sobre avaliação de agentes (540+ links, 143 notas): papers, ferramentas, benchmarks e playbook executável de evals",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados mantêm licenças próprias",
+   "como_integrar": "Leitura direta em Markdown; PATTERNS.md como referência de evals no projeto",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "estrelas": 1567,
+   "forks": 250,
+   "ultimo_push": "2026-12-31T12:01:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 70,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 27.1,
+    "forks": 7.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "agentes",
+    "curadoria"
+   ],
+   "autor": "benchflow-ai",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "mokevnin-dev-quality-gates",
+   "nome": "mokevnin/dev-quality-gates",
+   "url": "https://github.com/mokevnin/dev-quality-gates",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria opinativa de quality gates: uma ferramenta recomendada por tarefa (lint, testes, segredos, CI, hooks), com limites declarados e critério de falhar o build",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0-1.0 (lista)",
+   "como_integrar": "Apontar o agente p/ o guia de adoção do repo ou consultar o JSON de ferramentas",
+   "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+   "rea": false,
+   "estrelas": 454,
+   "forks": 31,
+   "ultimo_push": "2026-12-27T15:04:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 64,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "estrelas": 22.6,
+    "forks": 4.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "mokevnin",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "regards-design",
+   "nome": "regards.design",
+   "url": "https://www.regards.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Biblioteca de 3.190+ seções de 340+ sites buscáveis por aparência (editorial, glassy, brutalist), tipo de seção e interações gravadas, com MCP p/ o agente buscar no meio da tarefa",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Serviço hospedado comercial: plano Free com limites diários/mensais e planos pagos; MCP incluído em todos os planos",
+   "como_integrar": "Conectar o MCP na conta e usar como referência de layout; não redistribuir o acervo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 13.8,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp"
+   ],
+   "autor": "regards.design",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "alexpate-awesome-design-systems",
+   "nome": "alexpate/awesome-design-systems",
+   "url": "https://github.com/alexpate/awesome-design-systems",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria ampla de design systems reais, marcando componentes, voz/tom, kit de design e código público",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense na lista; cada design system linkado tem licença própria",
+   "como_integrar": "Índice/link p/ escolher referências; conferir a licença de cada sistema antes de reutilizar",
+   "sinalizacao": "✅ Aberto — Unlicense (lista)",
+   "rea": false,
+   "estrelas": 26658,
+   "forks": 1727,
+   "ultimo_push": "2027-01-01T18:04:44Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 83,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 37.6,
+    "forks": 10.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 5.5
+   },
+   "tags": [
+    "audio",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "alexpate",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

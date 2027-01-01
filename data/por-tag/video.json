@@ -1,7 +1,7 @@
 {
  "tag": "video",
- "total": 35,
- "gerado_em": "2026-12-31",
+ "total": 46,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "leonxlnx-taste-skill",
@@ -156,6 +156,29 @@
    "autor": "ggml-org"
   },
   {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t"
+  },
+  {
    "id": "losslesscut",
    "nome": "LosslessCut",
    "url": "https://github.com/mifi/lossless-cut",
@@ -239,6 +262,28 @@
    "autor": "airbnb"
   },
   {
+   "id": "vincentwei1021-video-shotcraft",
+   "nome": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agentes que monta promo de vídeo de produto em Remotion a partir de capturas reais da página, com receitas de planos, corte no beat e sound design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código/docs); áudio Freesound por arquivo (CC0/CC BY, manter créditos) e Remotion com licença própria",
+   "como_integrar": "npx skills add Vincentwei1021/video-shotcraft; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ áudio por arquivo e licença do Remotion",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "Vincentwei1021"
+  },
+  {
    "id": "wan-2-1-2-2",
    "nome": "Wan 2.1/2.2",
    "url": "https://github.com/Wan-Video/Wan2.1",
@@ -258,6 +303,29 @@
     "video"
    ],
    "autor": "Wan-Video"
+  },
+  {
+   "id": "nexu-io-openmotion",
+   "nome": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+   "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "nexu-io"
   },
   {
    "id": "moviepy",
@@ -387,6 +455,48 @@
    "autor": "openfilm"
   },
   {
+   "id": "augani-openreel-video",
+   "nome": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "video"
+   ],
+   "autor": "Augani"
+  },
+  {
+   "id": "wyattblue-auto-editor",
+   "nome": "WyattBlue/auto-editor",
+   "url": "https://github.com/WyattBlue/auto-editor",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "CLI que corta silêncios e trechos parados de vídeo automaticamente e exporta a timeline p/ Premiere/Resolve/Final Cut/Shotcut/Kdenlive/OTIO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Binário das releases do GitHub por CLI; conferir --help da versão (flags mudam)",
+   "sinalizacao": "✅ Aberto — Unlicense",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "WyattBlue"
+  },
+  {
    "id": "cogvideox-ltx-video",
    "nome": "CogVideoX / LTX-Video",
    "url": "https://github.com/zai-org/CogVideo",
@@ -429,6 +539,27 @@
    "autor": "Vanilagy"
   },
   {
+   "id": "ffmpegwasm-ffmpeg-wasm",
+   "nome": "ffmpegwasm/ffmpeg.wasm",
+   "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "FFmpeg em WebAssembly: converter, cortar e comprimir áudio/vídeo 100% no navegador, sem upload",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper JS MIT; core distribuído compilado com GPL/libx264, obrigações variam por build/pacote",
+   "como_integrar": "npm i @ffmpeg/ffmpeg @ffmpeg/util + core via CDN; multithread exige COOP/COEP",
+   "sinalizacao": "⚠️ Híbrido — MIT no wrapper, GPL no core; conferir o build antes de distribuir",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "audio",
+    "video"
+   ],
+   "autor": "ffmpegwasm"
+  },
+  {
    "id": "0xsline-openchatcut",
    "nome": "0xsline/OpenChatCut",
    "url": "https://github.com/0xsline/OpenChatCut",
@@ -453,6 +584,28 @@
    "autor": "0xsline"
   },
   {
+   "id": "lightricks-ltx-2",
+   "nome": "Lightricks/LTX-2",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+   "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+   "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
+  },
+  {
    "id": "editly",
    "nome": "Editly",
    "url": "https://github.com/mifi/editly",
@@ -471,6 +624,28 @@
     "video"
    ],
    "autor": "mifi"
+  },
+  {
+   "id": "opentimelineio-otio",
+   "nome": "OpenTimelineIO (OTIO)",
+   "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "video"
+   ],
+   "autor": "AcademySoftwareFoundation"
   },
   {
    "id": "revideo",
@@ -514,6 +689,51 @@
     "video"
    ],
    "autor": "Leonxlnx"
+  },
+  {
+   "id": "nasa-image-and-video-library",
+   "nome": "NASA Image and Video Library",
+   "url": "https://images.nasa.gov/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos, vídeos e áudios de missões espaciais em alta resolução, com API REST pública de busca",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Mídia NASA em geral sem copyright nos EUA, com regras de uso; itens de terceiros variam",
+   "como_integrar": "API sem chave (images-api.nasa.gov), baixar original e creditar NASA/centro; evitar logos/insígnias",
+   "sinalizacao": "⚠️ Híbrido — conferir crédito e origem de cada item",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "imagem",
+    "video"
+   ],
+   "autor": "images.nasa.gov"
+  },
+  {
+   "id": "givemotion-givemotion",
+   "nome": "givemotion/givemotion",
+   "url": "https://github.com/givemotion/givemotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+   "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "givemotion"
   },
   {
    "id": "remocn",
@@ -603,6 +823,28 @@
     "video"
    ],
    "autor": "huggingface"
+  },
+  {
+   "id": "sandai-org-magi-2",
+   "nome": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera vídeo e trilha sonora estéreo na mesma passada (texto, imagem ou referências); referência de arquitetura áudio-vídeo conjunto, exige cluster de GPUs",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "MAGI Model Community License v1.0: uso não comercial livre; uso comercial exige licença escrita separada; proibido treinar outros modelos com ele ou com as saídas",
+   "como_integrar": "Só estudo/referência ou licença comercial com a Sand AI; não usar em produto sem acordo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (licença comunitária restritiva)",
+   "rea": true,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "SandAI-org"
   },
   {
    "id": "lottiefiles",

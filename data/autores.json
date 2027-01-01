@@ -11,6 +11,12 @@
    "0xsline-openchatcut"
   ]
  },
+ "21ar": {
+  "count": 1,
+  "ids": [
+   "21ar-open-ui"
+  ]
+ },
  "ACE-Music": {
   "count": 1,
   "ids": [
@@ -21,6 +27,18 @@
   "count": 1,
   "ids": [
    "automatic1111-sd-webui"
+  ]
+ },
+ "AcademySoftwareFoundation": {
+  "count": 1,
+  "ids": [
+   "opentimelineio-otio"
+  ]
+ },
+ "Augani": {
+  "count": 1,
+  "ids": [
+   "augani-openreel-video"
   ]
  },
  "BabylonJS": {
@@ -59,6 +77,12 @@
    "copilotkit-copilotkit"
   ]
  },
+ "D4Vinci": {
+  "count": 1,
+  "ids": [
+   "d4vinci-scrapling"
+  ]
+ },
  "DavidHDev": {
   "count": 1,
   "ids": [
@@ -84,9 +108,10 @@
   ]
  },
  "GoogleChrome": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "lighthouse-lighthouse-ci"
+   "lighthouse-lighthouse-ci",
+   "googlechrome-modern-web-guidance"
   ]
  },
  "Graphify-Labs": {
@@ -99,6 +124,12 @@
   "count": 1,
   "ids": [
    "jakubantalik-transitions-dev"
+  ]
+ },
+ "JuliusBrussee": {
+  "count": 1,
+  "ids": [
+   "juliusbrussee-caveman"
   ]
  },
  "K-Dense-AI": {
@@ -114,6 +145,12 @@
    "leonxlnx-cinetic"
   ]
  },
+ "Lightricks": {
+  "count": 1,
+  "ids": [
+   "lightricks-ltx-2"
+  ]
+ },
  "Mcp-Brasil": {
   "count": 1,
   "ids": [
@@ -121,9 +158,10 @@
   ]
  },
  "NVIDIA": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "nvidia-skillspector"
+   "nvidia-skillspector",
+   "nvidia-garak"
   ]
  },
  "NVIDIA-NeMo": {
@@ -150,22 +188,47 @@
    "openmontageinc-openmontage"
   ]
  },
+ "Panniantong": {
+  "count": 1,
+  "ids": [
+   "panniantong-agent-reach"
+  ]
+ },
  "PatrickJS": {
   "count": 1,
   "ids": [
    "patrickjs-awesome-cursorrules"
   ]
  },
- "QwenLM": {
+ "PrefectHQ": {
   "count": 1,
   "ids": [
-   "qwen3-tts"
+   "prefecthq-fastmcp"
+  ]
+ },
+ "QwenLM": {
+  "count": 2,
+  "ids": [
+   "qwen3-tts",
+   "qwenlm-qwen-image"
   ]
  },
  "Sagargupta16": {
   "count": 1,
   "ids": [
    "sagargupta16-awesome-skills"
+  ]
+ },
+ "SandAI-org": {
+  "count": 1,
+  "ids": [
+   "sandai-org-magi-2"
+  ]
+ },
+ "Tencent-Hunyuan": {
+  "count": 1,
+  "ids": [
+   "tencent-hunyuan-hunyuan3d-2-1"
   ]
  },
  "TencentARC": {
@@ -210,6 +273,12 @@
    "velornlabs-velorn"
   ]
  },
+ "Vincentwei1021": {
+  "count": 1,
+  "ids": [
+   "vincentwei1021-video-shotcraft"
+  ]
+ },
  "VoltAgent": {
   "count": 2,
   "ids": [
@@ -221,6 +290,18 @@
   "count": 1,
   "ids": [
    "wan-2-1-2-2"
+  ]
+ },
+ "WyattBlue": {
+  "count": 1,
+  "ids": [
+   "wyattblue-auto-editor"
+  ]
+ },
+ "ZhengPeng7": {
+  "count": 1,
+  "ids": [
+   "zhengpeng7-birefnet"
   ]
  },
  "Zulko": {
@@ -247,6 +328,12 @@
    "adobe-react-spectrum"
   ]
  },
+ "affaan-m": {
+  "count": 1,
+  "ids": [
+   "affaan-m-ecc"
+  ]
+ },
  "ag-ui-protocol": {
   "count": 1,
   "ids": [
@@ -271,10 +358,28 @@
    "agno"
   ]
  },
+ "aidenybai": {
+  "count": 1,
+  "ids": [
+   "aidenybai-react-grab"
+  ]
+ },
  "airbnb": {
   "count": 1,
   "ids": [
    "lottie-lottie-web"
+  ]
+ },
+ "alexpate": {
+  "count": 1,
+  "ids": [
+   "alexpate-awesome-design-systems"
+  ]
+ },
+ "allenai": {
+  "count": 1,
+  "ids": [
+   "allenai-objaverse-xl"
   ]
  },
  "aloth": {
@@ -313,6 +418,12 @@
    "anthropics-skills"
   ]
  },
+ "antithesishq": {
+  "count": 1,
+  "ids": [
+   "antithesishq-bombadil"
+  ]
+ },
  "api.bcb.gov.br": {
   "count": 1,
   "ids": [
@@ -325,10 +436,23 @@
    "trivy-osv-scanner"
   ]
  },
+ "argyleink": {
+  "count": 1,
+  "ids": [
+   "argyleink-open-props"
+  ]
+ },
  "ast-grep": {
   "count": 1,
   "ids": [
    "ast-grep-ast-grep"
+  ]
+ },
+ "astral-sh": {
+  "count": 2,
+  "ids": [
+   "astral-sh-ty",
+   "astral-sh-ruff"
   ]
  },
  "auto-animate.formkit.com": {
@@ -356,8 +480,9 @@
   ]
  },
  "baidu": {
-  "count": 1,
+  "count": 2,
   "ids": [
+   "baidu-unlimited-svg",
    "baidu-unlimited-ocr"
   ]
  },
@@ -379,6 +504,18 @@
    "base-dos-dados"
   ]
  },
+ "benchflow-ai": {
+  "count": 1,
+  "ids": [
+   "benchflow-ai-awesome-evals"
+  ]
+ },
+ "bilalgursen": {
+  "count": 1,
+  "ids": [
+   "bilalgursen-liquid-glass"
+  ]
+ },
  "biomejs.dev": {
   "count": 1,
   "ids": [
@@ -386,9 +523,10 @@
   ]
  },
  "black-forest-labs": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "flux-1-schnell"
+   "flux-1-schnell",
+   "flux-2-klein-4b-black-forest-labs"
   ]
  },
  "brasilapi.com.br": {
@@ -397,10 +535,22 @@
    "brasilapi"
   ]
  },
+ "browser-use": {
+  "count": 1,
+  "ids": [
+   "browser-use-browser-use"
+  ]
+ },
  "bryntay": {
   "count": 1,
   "ids": [
    "awesome-design-resources-bryntay"
+  ]
+ },
+ "bytedance": {
+  "count": 1,
+  "ids": [
+   "bytedance-deer-flow"
   ]
  },
  "cgbookcase.com": {
@@ -463,6 +613,18 @@
    "css-design-awards-the-fwa"
   ]
  },
+ "cursor": {
+  "count": 1,
+  "ids": [
+   "cursor-plugins"
+  ]
+ },
+ "d3": {
+  "count": 1,
+  "ids": [
+   "d3-d3-d3"
+  ]
+ },
  "dados.gov.br": {
   "count": 1,
   "ids": [
@@ -523,6 +685,12 @@
    "dribbble-behance"
   ]
  },
+ "dubzzz": {
+  "count": 1,
+  "ids": [
+   "dubzzz-fast-check"
+  ]
+ },
  "duckdb": {
   "count": 1,
   "ids": [
@@ -541,6 +709,12 @@
    "e2b-dev-e2b"
   ]
  },
+ "elementalsouls": {
+  "count": 1,
+  "ids": [
+   "elementalsouls-claude-bughunter"
+  ]
+ },
  "eslint.org": {
   "count": 1,
   "ids": [
@@ -557,6 +731,24 @@
   "count": 1,
   "ids": [
    "ffmpeg"
+  ]
+ },
+ "ffmpegwasm": {
+  "count": 1,
+  "ids": [
+   "ffmpegwasm-ffmpeg-wasm"
+  ]
+ },
+ "firecrawl": {
+  "count": 1,
+  "ids": [
+   "firecrawl-firecrawl"
+  ]
+ },
+ "flohoeller": {
+  "count": 1,
+  "ids": [
+   "flohoeller-affectui"
   ]
  },
  "fluyeporlaweb": {
@@ -594,6 +786,12 @@
   "count": 1,
   "ids": [
    "freesound"
+  ]
+ },
+ "future-agi": {
+  "count": 1,
+  "ids": [
+   "future-agi-omega"
   ]
  },
  "getbootstrap.com": {
@@ -639,6 +837,12 @@
    "gitleaks"
   ]
  },
+ "givemotion": {
+  "count": 1,
+  "ids": [
+   "givemotion-givemotion"
+  ]
+ },
  "godly.website": {
   "count": 1,
   "ids": [
@@ -650,6 +854,12 @@
   "ids": [
    "google-skills",
    "google-adk"
+  ]
+ },
+ "google-labs-code": {
+  "count": 1,
+  "ids": [
+   "google-labs-code-stitch-skills"
   ]
  },
  "googleanalytics": {
@@ -669,6 +879,18 @@
   "count": 1,
   "ids": [
    "guardrails-ai"
+  ]
+ },
+ "guidepup": {
+  "count": 1,
+  "ids": [
+   "guidepup-guidepup"
+  ]
+ },
+ "headroomlabs-ai": {
+  "count": 1,
+  "ids": [
+   "headroomlabs-ai-headroom"
   ]
  },
  "heroicons.com": {
@@ -704,15 +926,34 @@
   ]
  },
  "huggingface.co": {
+  "count": 2,
+  "ids": [
+   "cohere-transcribe-2",
+   "hugging-face-hub-datasets"
+  ]
+ },
+ "huntabyte": {
   "count": 1,
   "ids": [
-   "hugging-face-hub-datasets"
+   "huntabyte-bits-ui"
+  ]
+ },
+ "ibelick": {
+  "count": 1,
+  "ids": [
+   "ibelick-motion-primitives"
   ]
  },
  "iconify": {
   "count": 1,
   "ids": [
    "iconify"
+  ]
+ },
+ "images.nasa.gov": {
+  "count": 1,
+  "ids": [
+   "nasa-image-and-video-library"
   ]
  },
  "infiniflow": {
@@ -733,6 +974,12 @@
    "jsonplaceholder"
   ]
  },
+ "jub0t": {
+  "count": 1,
+  "ids": [
+   "jub0t-concat"
+  ]
+ },
  "kaggle.com": {
   "count": 1,
   "ids": [
@@ -743,6 +990,12 @@
   "count": 1,
   "ids": [
    "kenney"
+  ]
+ },
+ "knadh": {
+  "count": 1,
+  "ids": [
+   "knadh-oat"
   ]
  },
  "land-book.com": {
@@ -818,6 +1071,12 @@
    "mantine"
   ]
  },
+ "maplibre": {
+  "count": 1,
+  "ids": [
+   "maplibre-gl-js"
+  ]
+ },
  "mastra-ai": {
   "count": 1,
   "ids": [
@@ -883,6 +1142,12 @@
    "mirabase-mirabase"
   ]
  },
+ "mishafyi": {
+  "count": 1,
+  "ids": [
+   "mishafyi-openfigma-mcp"
+  ]
+ },
  "mksglu": {
   "count": 1,
   "ids": [
@@ -899,6 +1164,12 @@
   "count": 1,
   "ids": [
    "modelcontextprotocol-servers"
+  ]
+ },
+ "mokevnin": {
+  "count": 1,
+  "ids": [
+   "mokevnin-dev-quality-gates"
   ]
  },
  "morluto": {
@@ -937,10 +1208,22 @@
    "mvanhorn-last30days-skill"
   ]
  },
+ "n8n-io": {
+  "count": 1,
+  "ids": [
+   "n8n-io-n8n"
+  ]
+ },
  "nextlevelbuilder": {
   "count": 1,
   "ids": [
    "nextlevelbuilder-ui-ux-pro-max-skill"
+  ]
+ },
+ "nexu-io": {
+  "count": 1,
+  "ids": [
+   "nexu-io-openmotion"
   ]
  },
  "nuxt": {
@@ -953,6 +1236,12 @@
   "count": 1,
   "ids": [
    "obra-superpowers"
+  ]
+ },
+ "obsidianmd": {
+  "count": 1,
+  "ids": [
+   "obsidianmd-obsidian-skills"
   ]
  },
  "onepagelove.com": {
@@ -968,16 +1257,35 @@
   ]
  },
  "openai": {
-  "count": 2,
+  "count": 3,
   "ids": [
    "openai-agents-sdk",
-   "whisper"
+   "whisper",
+   "openai-codex-security"
   ]
  },
  "openalex.org": {
   "count": 1,
   "ids": [
    "openalex"
+  ]
+ },
+ "openclipart.org": {
+  "count": 1,
+  "ids": [
+   "openclipart"
+  ]
+ },
+ "opendatalab": {
+  "count": 1,
+  "ids": [
+   "opendatalab-mineru"
+  ]
+ },
+ "opendoodles.com": {
+  "count": 1,
+  "ids": [
+   "open-doodles"
   ]
  },
  "openfilm": {
@@ -996,6 +1304,12 @@
   "count": 1,
   "ids": [
    "openhackai-openhack"
+  ]
+ },
+ "openiconlibrary.com": {
+  "count": 1,
+  "ids": [
+   "openiconlibrary"
   ]
  },
  "openlibrary.org": {
@@ -1070,6 +1384,12 @@
    "pexels"
   ]
  },
+ "phaserjs": {
+  "count": 1,
+  "ids": [
+   "phaser"
+  ]
+ },
  "phosphoricons.com": {
   "count": 1,
   "ids": [
@@ -1104,6 +1424,12 @@
   "count": 1,
   "ids": [
    "react-three-fiber-drei"
+  ]
+ },
+ "pncp.gov.br": {
+  "count": 1,
+  "ids": [
+   "pncp-api-de-consultas"
   ]
  },
  "polyhaven.com": {
@@ -1160,6 +1486,12 @@
    "quaternius"
   ]
  },
+ "query.wikidata.org": {
+  "count": 1,
+  "ids": [
+   "wikidata-query-service"
+  ]
+ },
  "radix-ui.com": {
   "count": 1,
   "ids": [
@@ -1188,6 +1520,12 @@
   "count": 1,
   "ids": [
    "refero"
+  ]
+ },
+ "regards.design": {
+  "count": 1,
+  "ids": [
+   "regards-design"
   ]
  },
  "registry.modelcontextprotocol.io": {
@@ -1230,6 +1568,12 @@
   "count": 1,
   "ids": [
    "llamaindex"
+  ]
+ },
+ "schemathesis": {
+  "count": 1,
+  "ids": [
+   "schemathesis-schemathesis"
   ]
  },
  "semgrep.dev": {
@@ -1310,6 +1654,12 @@
    "skillmatic-ai-awesome-agent-skills"
   ]
  },
+ "software-mansion": {
+  "count": 1,
+  "ids": [
+   "software-mansion-typegpu"
+  ]
+ },
  "storybook.js.org": {
   "count": 2,
   "ids": [
@@ -1360,6 +1710,12 @@
    "tanstack-table-query"
   ]
  },
+ "techdocs.gbif.org": {
+  "count": 1,
+  "ids": [
+   "gbif-api"
+  ]
+ },
  "tengbao": {
   "count": 1,
   "ids": [
@@ -1370,6 +1726,12 @@
   "count": 1,
   "ids": [
    "testing-library"
+  ]
+ },
+ "theatre-js": {
+  "count": 1,
+  "ids": [
+   "theatre-js"
   ]
  },
  "thedotmack": {
@@ -1388,6 +1750,12 @@
   "count": 1,
   "ids": [
    "three-js-exemplos"
+  ]
+ },
+ "threlte": {
+  "count": 1,
+  "ids": [
+   "threlte-threlte"
   ]
  },
  "trailofbits": {
@@ -1438,6 +1806,12 @@
    "undraw"
   ]
  },
+ "unicorn.studio": {
+  "count": 1,
+  "ids": [
+   "unicorn-studio"
+  ]
+ },
  "unsplash.com": {
   "count": 1,
   "ids": [
@@ -1451,9 +1825,10 @@
   ]
  },
  "vercel": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "vercel-ai-sdk"
+   "vercel-ai-sdk",
+   "vercel-eve"
   ]
  },
  "vercel-labs": {
@@ -1503,6 +1878,18 @@
   "count": 1,
   "ids": [
    "webpro-nl-knip"
+  ]
+ },
+ "withastro": {
+  "count": 1,
+  "ids": [
+   "astro-withastro-astro"
+  ]
+ },
+ "withevergrow": {
+  "count": 1,
+  "ids": [
+   "withevergrow-withicons"
   ]
  },
  "xinntao": {

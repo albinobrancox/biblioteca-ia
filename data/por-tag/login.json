@@ -1,7 +1,7 @@
 {
  "tag": "login",
- "total": 3,
- "gerado_em": "2026-12-31",
+ "total": 4,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "public-apis-public-apis",
@@ -69,6 +69,27 @@
     "video"
    ],
    "autor": "VelornLabs"
+  },
+  {
+   "id": "pncp-api-de-consultas",
+   "nome": "PNCP — API de consultas",
+   "url": "https://pncp.gov.br/api/consulta",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Licitações, contratações, atas e contratos de todos os entes públicos do Brasil (Lei 14.133/2021): base p/ alertas de editais e análise de compras públicas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados oficiais públicos, sem licença CC nomeada; consulta pública, escrita credenciada",
+   "como_integrar": "REST/JSON sem autenticação p/ consultar (UF, município, modalidade, datas), paginando com calma",
+   "sinalizacao": "⚠️ Híbrido — consulta pública; conferir condições antes de redistribuir em massa",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "login"
+   ],
+   "autor": "pncp.gov.br"
   }
  ]
 }

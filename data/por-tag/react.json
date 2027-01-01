@@ -1,8 +1,31 @@
 {
  "tag": "react",
- "total": 22,
- "gerado_em": "2026-12-31",
+ "total": 30,
+ "gerado_em": "2027-01-01",
  "itens": [
+  {
+   "id": "astro-withastro-astro",
+   "nome": "Astro (withastro/astro)",
+   "url": "https://github.com/withastro/astro",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Framework de sites de conteúdo com ilhas interativas e pouco JavaScript enviado; mistura React/Vue/Svelte só onde precisa, ótimo p/ landing e documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm create astro@latest; integrações via astro add",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "documentacao",
+    "landing",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withastro"
+  },
   {
    "id": "shadcn-ui",
    "nome": "shadcn/ui",
@@ -265,6 +288,52 @@
    "autor": "skeletonlabs"
   },
   {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen"
+  },
+  {
+   "id": "knadh-oat",
+   "nome": "knadh/oat",
+   "url": "https://github.com/knadh/oat",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Biblioteca de UI semântica e ultraleve (cerca de 10 KB de CSS+JS), zero dependências e sem framework/build; contraponto de nicho ao ecossistema React/Tailwind, com skill de agente no repo",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Incluir CSS/JS via CDN, npm ou download e escrever HTML semântico",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "knadh"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -287,6 +356,72 @@
     "vue"
    ],
    "autor": "chakra-ui"
+  },
+  {
+   "id": "aidenybai-react-grab",
+   "nome": "aidenybai/react-grab",
+   "url": "https://github.com/aidenybai/react-grab",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Em desenvolvimento, copiar um elemento da UI React gerando contexto com componente e arquivo/linha p/ colar no agente de código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx grab@latest init na raiz (Next/Vite/Webpack), só em desenvolvimento",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "react"
+   ],
+   "autor": "aidenybai"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte"
+  },
+  {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick"
   },
   {
    "id": "iconify",
@@ -334,6 +469,29 @@
     "skills"
    ],
    "autor": "Jakubantalik"
+  },
+  {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -460,6 +618,31 @@
     "vue"
    ],
    "autor": "primevue.org"
+  },
+  {
+   "id": "withevergrow-withicons",
+   "nome": "withevergrow/withicons",
+   "url": "https://github.com/withevergrow/withicons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+   "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "icones",
+    "mcp",
+    "react",
+    "skills",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withevergrow"
   },
   {
    "id": "remotion",

@@ -1,7 +1,7 @@
 {
  "tag": "icones",
- "total": 5,
- "gerado_em": "2026-12-31",
+ "total": 7,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "lucide",
@@ -103,6 +103,51 @@
     "vue"
    ],
    "autor": "iconify"
+  },
+  {
+   "id": "openiconlibrary",
+   "nome": "OpenIconLibrary",
+   "url": "https://openiconlibrary.com/page/licensing",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Busca em 325 mil+ ícones SVG de 363 packs abertos, com recoloração, export SVG/PNG/WebP e licença visível por item",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Padrão próprio permite uso pessoal/comercial sem atribuição (sem revenda standalone), mas há itens CC0, CC-BY/CC-BY-SA e MIT/Apache/GPL",
+   "como_integrar": "Busca e download manual pelo agente; conferir a licença na página de cada ícone antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença varia por pack/ícone",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "icones"
+   ],
+   "autor": "openiconlibrary.com"
+  },
+  {
+   "id": "withevergrow-withicons",
+   "nome": "withevergrow/withicons",
+   "url": "https://github.com/withevergrow/withicons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+   "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "icones",
+    "mcp",
+    "react",
+    "skills",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withevergrow"
   }
  ]
 }

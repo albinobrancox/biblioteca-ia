@@ -1,7 +1,7 @@
 {
  "tag": "acessibilidade",
- "total": 8,
- "gerado_em": "2026-12-31",
+ "total": 11,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "pbakaus-impeccable",
@@ -70,6 +70,30 @@
     "skills"
    ],
    "autor": "vercel-labs"
+  },
+  {
+   "id": "googlechrome-modern-web-guidance",
+   "nome": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+   "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+   "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "api",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "GoogleChrome"
   },
   {
    "id": "adobe-react-spectrum",
@@ -157,6 +181,50 @@
     "qualidade"
    ],
    "autor": "dequelabs"
+  },
+  {
+   "id": "huntabyte-bits-ui",
+   "nome": "huntabyte/bits-ui",
+   "url": "https://github.com/huntabyte/bits-ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "svelte"
+   ],
+   "autor": "huntabyte"
+  },
+  {
+   "id": "guidepup-guidepup",
+   "nome": "guidepup/guidepup",
+   "url": "https://github.com/guidepup/guidepup",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Automação de leitores de tela reais (NVDA/Orca/VoiceOver) com uma API só, p/ testes de acessibilidade do que o usuário realmente ouve",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm @guidepup/guidepup com Playwright/Jest e setup de CI próprio",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 68,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "api",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "guidepup"
   },
   {
    "id": "wcag-wai-aria-authoring-practices",

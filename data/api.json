@@ -1,8 +1,8 @@
 {
  "nome": "Biblioteca IA — API estática",
  "versao": 1,
- "gerado_em": "2026-12-31",
- "total": 277,
+ "gerado_em": "2027-01-01",
+ "total": 349,
  "documentacao": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/API.md",
  "endpoints": {
   "stats": "https://raw.githubusercontent.com/albinobrancox/biblioteca-ia/main/data/stats.json",

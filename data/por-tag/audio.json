@@ -1,7 +1,7 @@
 {
  "tag": "audio",
- "total": 18,
- "gerado_em": "2026-12-31",
+ "total": 24,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "markitdown",
@@ -67,6 +67,29 @@
     "ia-generativa"
    ],
    "autor": "openai"
+  },
+  {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs"
   },
   {
    "id": "openbmb-voxcpm",
@@ -150,6 +173,27 @@
     "ia-generativa"
    ],
    "autor": "QwenLM"
+  },
+  {
+   "id": "alexpate-awesome-design-systems",
+   "nome": "alexpate/awesome-design-systems",
+   "url": "https://github.com/alexpate/awesome-design-systems",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria ampla de design systems reais, marcando componentes, voz/tom, kit de design e código público",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense na lista; cada design system linkado tem licença própria",
+   "como_integrar": "Índice/link p/ escolher referências; conferir a licença de cada sistema antes de reutilizar",
+   "sinalizacao": "✅ Aberto — Unlicense (lista)",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "alexpate"
   },
   {
    "id": "kenney",
@@ -236,6 +280,49 @@
    "autor": "hexgrad"
   },
   {
+   "id": "ffmpegwasm-ffmpeg-wasm",
+   "nome": "ffmpegwasm/ffmpeg.wasm",
+   "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "FFmpeg em WebAssembly: converter, cortar e comprimir áudio/vídeo 100% no navegador, sem upload",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper JS MIT; core distribuído compilado com GPL/libx264, obrigações variam por build/pacote",
+   "como_integrar": "npm i @ffmpeg/ffmpeg @ffmpeg/util + core via CDN; multithread exige COOP/COEP",
+   "sinalizacao": "⚠️ Híbrido — MIT no wrapper, GPL no core; conferir o build antes de distribuir",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "audio",
+    "video"
+   ],
+   "autor": "ffmpegwasm"
+  },
+  {
+   "id": "lightricks-ltx-2",
+   "nome": "Lightricks/LTX-2",
+   "url": "https://github.com/Lightricks/LTX-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+   "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+   "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "Lightricks"
+  },
+  {
    "id": "leonxlnx-cinetic",
    "nome": "Leonxlnx/cinetic",
    "url": "https://github.com/Leonxlnx/cinetic",
@@ -257,6 +344,28 @@
     "video"
    ],
    "autor": "Leonxlnx"
+  },
+  {
+   "id": "nasa-image-and-video-library",
+   "nome": "NASA Image and Video Library",
+   "url": "https://images.nasa.gov/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Fotos, vídeos e áudios de missões espaciais em alta resolução, com API REST pública de busca",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Mídia NASA em geral sem copyright nos EUA, com regras de uso; itens de terceiros variam",
+   "como_integrar": "API sem chave (images-api.nasa.gov), baixar original e creditar NASA/centro; evitar logos/insígnias",
+   "sinalizacao": "⚠️ Híbrido — conferir crédito e origem de cada item",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "audio",
+    "imagem",
+    "video"
+   ],
+   "autor": "images.nasa.gov"
   },
   {
    "id": "opengameart",
@@ -338,6 +447,28 @@
     "ia-generativa"
    ],
    "autor": null
+  },
+  {
+   "id": "sandai-org-magi-2",
+   "nome": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Modelo que gera vídeo e trilha sonora estéreo na mesma passada (texto, imagem ou referências); referência de arquitetura áudio-vídeo conjunto, exige cluster de GPUs",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "MAGI Model Community License v1.0: uso não comercial livre; uso comercial exige licença escrita separada; proibido treinar outros modelos com ele ou com as saídas",
+   "como_integrar": "Só estudo/referência ou licença comercial com a Sand AI; não usar em produto sem acordo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (licença comunitária restritiva)",
+   "rea": true,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "audio",
+    "ia-generativa",
+    "imagem",
+    "video"
+   ],
+   "autor": "SandAI-org"
   },
   {
    "id": "pixabay",

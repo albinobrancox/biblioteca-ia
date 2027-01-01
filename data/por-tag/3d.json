@@ -1,7 +1,7 @@
 {
  "tag": "3d",
- "total": 16,
- "gerado_em": "2026-12-31",
+ "total": 24,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "pixijs-pixijs",
@@ -22,6 +22,29 @@
     "animacao"
    ],
    "autor": "pixijs"
+  },
+  {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs"
   },
   {
    "id": "processing-p5-js",
@@ -109,6 +132,25 @@
    "autor": "microsoft"
   },
   {
+   "id": "maplibre-gl-js",
+   "nome": "MapLibre GL JS",
+   "url": "https://github.com/maplibre/maplibre-gl-js",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Mapas vetoriais interativos WebGL no navegador com estilo por JSON (fork aberto do Mapbox GL v1)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause no código; tiles/dados do provedor têm licença própria",
+   "como_integrar": "npm i maplibre-gl + fonte de tiles com atribuição (ex.: OpenStreetMap)",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause (tiles à parte)",
+   "rea": false,
+   "score": 85,
+   "faixa": "destaque",
+   "tags": [
+    "3d"
+   ],
+   "autor": "maplibre"
+  },
+  {
    "id": "three-js-exemplos",
    "nome": "Three.js + exemplos",
    "url": "https://threejs.org/",
@@ -190,6 +232,30 @@
    "autor": "cgbookcase.com"
   },
   {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen"
+  },
+  {
    "id": "vanta-js",
    "nome": "Vanta.js",
    "url": "https://github.com/tengbao/vanta",
@@ -234,6 +300,49 @@
    "autor": "0xsline"
   },
   {
+   "id": "theatre-js",
+   "nome": "Theatre.js",
+   "url": "https://github.com/theatre-js/theatre",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Editor visual de keyframes/timeline no navegador p/ animar DOM, Three.js/R3F e variáveis: motion design ajustável sem reescrever código",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "@theatre/core Apache-2.0; @theatre/studio AGPL-3.0 (varia por pacote)",
+   "como_integrar": "npm i @theatre/core em produção; studio só em desenvolvimento, sem distribuir sem cumprir a AGPL",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 no core, AGPL-3.0 no studio",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "theatre-js"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte"
+  },
+  {
    "id": "fournarin-claymation",
    "nome": "fournarin/claymation",
    "url": "https://github.com/fournarin/claymation",
@@ -254,6 +363,27 @@
     "skills"
    ],
    "autor": "fournarin"
+  },
+  {
+   "id": "tencent-hunyuan-hunyuan3d-2-1",
+   "nome": "Tencent-Hunyuan/Hunyuan3D-2.1",
+   "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Imagem→asset 3D com textura PBR pronta p/ produção, pesos e código de treino públicos; alternativa ao TRELLIS.2",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Tencent Hunyuan 3D 2.1 Community License: não vale na UE/Reino Unido/Coreia do Sul, exige licença p/ quem tinha 1M+ usuários mensais no lançamento e veda melhorar outro modelo com as saídas",
+   "como_integrar": "Rodar local (shape ~10 GB VRAM, textura bem mais); manter Notice e cópia da licença ao redistribuir",
+   "sinalizacao": "⚠️ Híbrido — licença comunitária com restrições por região/escala",
+   "rea": false,
+   "score": 72,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "Tencent-Hunyuan"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -303,6 +433,29 @@
    "autor": "si.edu"
   },
   {
+   "id": "allenai-objaverse-xl",
+   "nome": "allenai/objaverse-xl",
+   "url": "https://github.com/allenai/objaverse-xl",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Dataset de 10M+ objetos 3D com scripts/API de download p/ cenas, jogos e treino de modelos de imagem/3D",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Conjunto sob ODC-By v1.0, mas cada objeto tem licença própria (inclui variantes NC/SA e dados Polycam só não-comerciais); scripts Apache-2.0",
+   "como_integrar": "Baixar via scripts/API filtrando os metadados de licença de cada objeto antes de qualquer uso comercial",
+   "sinalizacao": "⚠️ Licença por objeto — conferir o item específico antes de usar",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "allenai"
+  },
+  {
    "id": "codrops",
    "nome": "Codrops",
    "url": "https://tympanus.net/codrops/",
@@ -342,6 +495,28 @@
     "3d"
    ],
    "autor": "quaternius.com"
+  },
+  {
+   "id": "unicorn-studio",
+   "nome": "Unicorn Studio",
+   "url": "https://www.unicorn.studio/docs/faqs/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+   "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "unicorn.studio"
   }
  ]
 }

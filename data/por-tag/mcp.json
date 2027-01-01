@@ -1,7 +1,7 @@
 {
  "tag": "mcp",
- "total": 39,
- "gerado_em": "2026-12-31",
+ "total": 54,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "morluto-rea",
@@ -25,6 +25,29 @@
    "autor": "morluto"
   },
   {
+   "id": "d4vinci-scrapling",
+   "nome": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "D4Vinci"
+  },
+  {
    "id": "unclecode-crawl4ai",
    "nome": "unclecode/crawl4ai",
    "url": "https://github.com/unclecode/crawl4ai",
@@ -45,6 +68,47 @@
     "mcp"
    ],
    "autor": "unclecode"
+  },
+  {
+   "id": "headroomlabs-ai-headroom",
+   "nome": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Camada local de compressão de contexto p/ agentes: reduz saídas de ferramentas, logs, JSON e chunks de RAG antes do LLM, com originais recuperáveis sob demanda",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no núcleo (biblioteca, proxy, MCP); add-on Enterprise/Teams é oferta separada fora do repo",
+   "como_integrar": "Biblioteca PyPI/npm, proxy local ou servidor MCP de compressão",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa",
+    "mcp"
+   ],
+   "autor": "headroomlabs-ai"
+  },
+  {
+   "id": "n8n-io-n8n",
+   "nome": "n8n-io/n8n",
+   "url": "https://github.com/n8n-io/n8n",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Automação visual + código com agentes de IA nativos, cliente/servidor MCP e 1.500+ integrações, self-host ou cloud",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sustainable Use License 1.0 no núcleo (uso interno/não comercial); arquivos .ee. sob licença Enterprise",
+   "como_integrar": "Self-host via Docker/npm ou cloud; expor/consumir fluxos via MCP",
+   "sinalizacao": "⚠️ Híbrido — licença varia por arquivo (SUL no núcleo, Enterprise nos .ee.)",
+   "rea": false,
+   "score": 94,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "mcp"
+   ],
+   "autor": "n8n-io"
   },
   {
    "id": "sickn33-agentic-awesome-skills",
@@ -158,6 +222,28 @@
    "autor": "penpot"
   },
   {
+   "id": "firecrawl-firecrawl",
+   "nome": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+   "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+   "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "firecrawl"
+  },
+  {
    "id": "chromedevtools-chrome-devtools-mcp",
    "nome": "ChromeDevTools/chrome-devtools-mcp",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
@@ -201,6 +287,29 @@
     "react"
    ],
    "autor": "ui.shadcn.com"
+  },
+  {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t"
   },
   {
    "id": "vercel-labs-agent-desktop",
@@ -461,6 +570,28 @@
    "autor": "upstash"
   },
   {
+   "id": "prefecthq-fastmcp",
+   "nome": "PrefectHQ/fastmcp",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Framework Python p/ construir servidores e clientes MCP com decoradores (tools/resources/prompts); a v1 virou base do SDK oficial Python do MCP",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Biblioteca Python no próprio servidor MCP; revisar código de terceiros antes de rodar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "mcp",
+    "prompts",
+    "skills"
+   ],
+   "autor": "PrefectHQ"
+  },
+  {
    "id": "getzep-graphiti",
    "nome": "getzep/graphiti",
    "url": "https://github.com/getzep/graphiti",
@@ -502,6 +633,29 @@
     "typescript"
    ],
    "autor": "strands-agents"
+  },
+  {
+   "id": "nexu-io-openmotion",
+   "nome": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+   "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "nexu-io"
   },
   {
    "id": "webpro-nl-knip",
@@ -572,6 +726,28 @@
    "autor": "openfilm"
   },
   {
+   "id": "augani-openreel-video",
+   "nome": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "video"
+   ],
+   "autor": "Augani"
+  },
+  {
    "id": "ossf-scorecard",
    "nome": "ossf/scorecard",
    "url": "https://github.com/ossf/scorecard",
@@ -639,6 +815,28 @@
    "autor": "mksglu"
   },
   {
+   "id": "cursor-plugins",
+   "nome": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Especificação e catálogo oficial de plugins do Cursor: cada plugin empacota skills, rules, subagentes, hooks e servidores MCP num manifesto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Sem LICENSE na raiz; README declara MIT e há LICENSE por plugin (inclusive third_party); serviços chamados via MCP têm termos próprios",
+   "como_integrar": "Marketplace do Cursor ou referência de formato p/ empacotar skills e MCP; revisar código e hooks de cada plugin antes de usar",
+   "sinalizacao": "⚠️ Híbrido — licença por plugin; conferir o LICENSE da pasta antes de reutilizar",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp",
+    "skills"
+   ],
+   "autor": "cursor"
+  },
+  {
    "id": "evermind-ai-everos",
    "nome": "EverMind-AI/EverOS",
    "url": "https://github.com/EverMind-AI/EverOS",
@@ -682,6 +880,27 @@
     "video"
    ],
    "autor": "0xsline"
+  },
+  {
+   "id": "google-labs-code-stitch-skills",
+   "nome": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skills oficiais do Google Stitch no padrão Agent Skills (design/build/utilities) p/ o agente gerar e editar telas via MCP do Stitch",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Apache-2.0 nas skills; serviço Stitch/MCP hospedado pelo Google, exige conta/chave própria",
+   "como_integrar": "npx skills add google-labs-code/stitch-skills + MCP stitch no agente; chave só em variável de ambiente, nunca no git; revisar skills antes de usar",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 nas skills; serviço proprietário à parte",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "google-labs-code"
   },
   {
    "id": "dicebear-dicebear",
@@ -745,6 +964,29 @@
     "skills"
    ],
    "autor": "Mcp-Brasil"
+  },
+  {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller"
   },
   {
    "id": "base-dos-dados",
@@ -834,6 +1076,75 @@
    "autor": "UXCentury"
   },
   {
+   "id": "withevergrow-withicons",
+   "nome": "withevergrow/withicons",
+   "url": "https://github.com/withevergrow/withicons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+   "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "icones",
+    "mcp",
+    "react",
+    "skills",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withevergrow"
+  },
+  {
+   "id": "mishafyi-openfigma-mcp",
+   "nome": "mishafyi/OpenFigma-MCP",
+   "url": "https://github.com/mishafyi/OpenFigma-MCP",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Servidor MCP local + plugin do Figma desktop (72 ferramentas) p/ agente ler, desenhar e editar arquivos Figma/FigJam sem chave de API nem relay",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; telemetria anônima p/ Google Analytics, desligável com DO_NOT_TRACK=1",
+   "como_integrar": "Pacote npm oficial @mishafyi/openfigma-mcp + plugin de desenvolvimento no Figma; skill opcional; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor, dez/2026)",
+   "rea": false,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "agentes",
+    "api",
+    "mcp",
+    "skills"
+   ],
+   "autor": "mishafyi"
+  },
+  {
+   "id": "unicorn-studio",
+   "nome": "Unicorn Studio",
+   "url": "https://www.unicorn.studio/docs/faqs/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+   "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "unicorn.studio"
+  },
+  {
    "id": "github-mcp-registry-docker-mcp-catalog",
    "nome": "GitHub MCP Registry / Docker MCP Catalog",
    "url": "https://github.com/mcp",
@@ -854,6 +1165,27 @@
     "skills"
    ],
    "autor": "github.com"
+  },
+  {
+   "id": "regards-design",
+   "nome": "regards.design",
+   "url": "https://www.regards.design/",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Biblioteca de 3.190+ seções de 340+ sites buscáveis por aparência (editorial, glassy, brutalist), tipo de seção e interações gravadas, com MCP p/ o agente buscar no meio da tarefa",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Serviço hospedado comercial: plano Free com limites diários/mensais e planos pagos; MCP incluído em todos os planos",
+   "como_integrar": "Conectar o MCP na conta e usar como referência de layout; não redistribuir o acervo",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "mcp"
+   ],
+   "autor": "regards.design"
   }
  ]
 }

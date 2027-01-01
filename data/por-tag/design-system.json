@@ -1,7 +1,7 @@
 {
  "tag": "design-system",
- "total": 26,
- "gerado_em": "2026-12-31",
+ "total": 33,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -185,6 +185,27 @@
     "react"
    ],
    "autor": "adobe"
+  },
+  {
+   "id": "alexpate-awesome-design-systems",
+   "nome": "alexpate/awesome-design-systems",
+   "url": "https://github.com/alexpate/awesome-design-systems",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria ampla de design systems reais, marcando componentes, voz/tom, kit de design e código público",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense na lista; cada design system linkado tem licença própria",
+   "como_integrar": "Índice/link p/ escolher referências; conferir a licença de cada sistema antes de reutilizar",
+   "sinalizacao": "✅ Aberto — Unlicense (lista)",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "audio",
+    "curadoria",
+    "design-system"
+   ],
+   "autor": "alexpate"
   },
   {
    "id": "ant-design",
@@ -374,6 +395,30 @@
    "autor": "skeletonlabs"
   },
   {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -396,6 +441,74 @@
     "vue"
    ],
    "autor": "chakra-ui"
+  },
+  {
+   "id": "huntabyte-bits-ui",
+   "nome": "huntabyte/bits-ui",
+   "url": "https://github.com/huntabyte/bits-ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "svelte"
+   ],
+   "autor": "huntabyte"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte"
+  },
+  {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick"
   },
   {
    "id": "magic-ui",
@@ -441,6 +554,50 @@
     "vue"
    ],
    "autor": "iconify"
+  },
+  {
+   "id": "21ar-open-ui",
+   "nome": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Biblioteca de 2.400+ interações reais gravadas de 500+ apps (tap, swipe, drag, transições de animação), cada uma com guia p/ o agente estudar e adaptar o padrão aos próprios componentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; as gravações são de interfaces de terceiros — referência de padrão, não reusar os assets",
+   "como_integrar": "Apontar o agente p/ o repo (AI.md e índice de guias) ou navegar a galeria; não é dependência instalável",
+   "sinalizacao": "⚠️ Híbrido — MIT (repo); assets de terceiros só como referência",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "design-system"
+   ],
+   "autor": "21ar"
+  },
+  {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller"
   },
   {
    "id": "davidhdev-canvas-ui",

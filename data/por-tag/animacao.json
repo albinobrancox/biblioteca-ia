@@ -1,7 +1,7 @@
 {
  "tag": "animacao",
- "total": 56,
- "gerado_em": "2026-12-31",
+ "total": 73,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "pbakaus-impeccable",
@@ -94,6 +94,29 @@
    "autor": "pixijs"
   },
   {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs"
+  },
+  {
    "id": "opencut",
    "nome": "OpenCut",
    "url": "https://github.com/OpenCut-app/editor",
@@ -152,6 +175,29 @@
     "video"
    ],
    "autor": "ggml-org"
+  },
+  {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t"
   },
   {
    "id": "processing-p5-js",
@@ -276,6 +322,51 @@
     "video"
    ],
    "autor": "airbnb"
+  },
+  {
+   "id": "vincentwei1021-video-shotcraft",
+   "nome": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agentes que monta promo de vídeo de produto em Remotion a partir de capturas reais da página, com receitas de planos, corte no beat e sound design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código/docs); áudio Freesound por arquivo (CC0/CC BY, manter créditos) e Remotion com licença própria",
+   "como_integrar": "npx skills add Vincentwei1021/video-shotcraft; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ áudio por arquivo e licença do Remotion",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "Vincentwei1021"
+  },
+  {
+   "id": "nexu-io-openmotion",
+   "nome": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+   "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "nexu-io"
   },
   {
    "id": "moviepy",
@@ -503,6 +594,48 @@
    "autor": "openfilm"
   },
   {
+   "id": "augani-openreel-video",
+   "nome": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "video"
+   ],
+   "autor": "Augani"
+  },
+  {
+   "id": "wyattblue-auto-editor",
+   "nome": "WyattBlue/auto-editor",
+   "url": "https://github.com/WyattBlue/auto-editor",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "CLI que corta silêncios e trechos parados de vídeo automaticamente e exporta a timeline p/ Premiere/Resolve/Final Cut/Shotcut/Kdenlive/OTIO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Binário das releases do GitHub por CLI; conferir --help da versão (flags mudam)",
+   "sinalizacao": "✅ Aberto — Unlicense",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "WyattBlue"
+  },
+  {
    "id": "vanilagy-mediabunny",
    "nome": "Vanilagy/mediabunny",
    "url": "https://github.com/Vanilagy/mediabunny",
@@ -564,6 +697,47 @@
    "autor": "tsparticles"
   },
   {
+   "id": "ffmpegwasm-ffmpeg-wasm",
+   "nome": "ffmpegwasm/ffmpeg.wasm",
+   "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "FFmpeg em WebAssembly: converter, cortar e comprimir áudio/vídeo 100% no navegador, sem upload",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper JS MIT; core distribuído compilado com GPL/libx264, obrigações variam por build/pacote",
+   "como_integrar": "npm i @ffmpeg/ffmpeg @ffmpeg/util + core via CDN; multithread exige COOP/COEP",
+   "sinalizacao": "⚠️ Híbrido — MIT no wrapper, GPL no core; conferir o build antes de distribuir",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "audio",
+    "video"
+   ],
+   "autor": "ffmpegwasm"
+  },
+  {
+   "id": "argyleink-open-props",
+   "nome": "argyleink/open-props",
+   "url": "https://github.com/argyleink/open-props",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Tokens de design como CSS custom properties (cores, tamanhos, sombras, easings, animações) sem framework — alternativa CSS puro ao Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i open-props + import do CSS (ou pacotes individuais) e uso via var(--size-4)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "argyleink"
+  },
+  {
    "id": "0xsline-openchatcut",
    "nome": "0xsline/OpenChatCut",
    "url": "https://github.com/0xsline/OpenChatCut",
@@ -588,6 +762,71 @@
    "autor": "0xsline"
   },
   {
+   "id": "theatre-js",
+   "nome": "Theatre.js",
+   "url": "https://github.com/theatre-js/theatre",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Editor visual de keyframes/timeline no navegador p/ animar DOM, Three.js/R3F e variáveis: motion design ajustável sem reescrever código",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "@theatre/core Apache-2.0; @theatre/studio AGPL-3.0 (varia por pacote)",
+   "como_integrar": "npm i @theatre/core em produção; studio só em desenvolvimento, sem distribuir sem cumprir a AGPL",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 no core, AGPL-3.0 no studio",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "theatre-js"
+  },
+  {
+   "id": "software-mansion-typegpu",
+   "nome": "software-mansion/TypeGPU",
+   "url": "https://github.com/software-mansion/TypeGPU",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Toolkit WebGPU type-safe p/ escrever shaders em TypeScript ('use gpu' vira WGSL), com skill p/ agentes de código no pacote",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; pré-1.0 (0.12.x)",
+   "como_integrar": "npm i typegpu (+ unplugin-typegpu no bundler) fixando a versão",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "typescript"
+   ],
+   "autor": "software-mansion"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte"
+  },
+  {
    "id": "editly",
    "nome": "Editly",
    "url": "https://github.com/mifi/editly",
@@ -606,6 +845,28 @@
     "video"
    ],
    "autor": "mifi"
+  },
+  {
+   "id": "opentimelineio-otio",
+   "nome": "OpenTimelineIO (OTIO)",
+   "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "video"
+   ],
+   "autor": "AcademySoftwareFoundation"
   },
   {
    "id": "dicebear-dicebear",
@@ -694,6 +955,29 @@
    "autor": "fournarin"
   },
   {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick"
+  },
+  {
    "id": "magic-ui",
    "nome": "Magic UI",
    "url": "https://magicui.design/",
@@ -736,6 +1020,27 @@
     "skills"
    ],
    "autor": "Jakubantalik"
+  },
+  {
+   "id": "21ar-open-ui",
+   "nome": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Biblioteca de 2.400+ interações reais gravadas de 500+ apps (tap, swipe, drag, transições de animação), cada uma com guia p/ o agente estudar e adaptar o padrão aos próprios componentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; as gravações são de interfaces de terceiros — referência de padrão, não reusar os assets",
+   "como_integrar": "Apontar o agente p/ o repo (AI.md e índice de guias) ou navegar a galeria; não é dependência instalável",
+   "sinalizacao": "⚠️ Híbrido — MIT (repo); assets de terceiros só como referência",
+   "rea": false,
+   "score": 73,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "design-system"
+   ],
+   "autor": "21ar"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -781,6 +1086,29 @@
     "react"
    ],
    "autor": "reactbits.dev"
+  },
+  {
+   "id": "givemotion-givemotion",
+   "nome": "givemotion/givemotion",
+   "url": "https://github.com/givemotion/givemotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+   "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "givemotion"
   },
   {
    "id": "motion",
@@ -991,6 +1319,53 @@
     "css"
    ],
    "autor": "animate.style"
+  },
+  {
+   "id": "withevergrow-withicons",
+   "nome": "withevergrow/withicons",
+   "url": "https://github.com/withevergrow/withicons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+   "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "icones",
+    "mcp",
+    "react",
+    "skills",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withevergrow"
+  },
+  {
+   "id": "unicorn-studio",
+   "nome": "Unicorn Studio",
+   "url": "https://www.unicorn.studio/docs/faqs/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+   "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "score": 51,
+   "faixa": "nicho",
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "unicorn.studio"
   },
   {
    "id": "lottiefiles",

@@ -34,7 +34,7 @@
     "login"
    ],
    "autor": "public-apis",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "brasilapi",
@@ -65,7 +65,7 @@
     "dados"
    ],
    "autor": "brasilapi.com.br",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ibge-servico-de-dados",
@@ -96,7 +96,7 @@
     "dados"
    ],
    "autor": "servicodados.ibge.gov.br",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "banco-central-dados-abertos-sgs",
@@ -127,7 +127,7 @@
     "dados"
    ],
    "autor": "api.bcb.gov.br",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "dados-gov-br",
@@ -159,7 +159,7 @@
     "dados"
    ],
    "autor": "dados.gov.br",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "viacep",
@@ -190,7 +190,7 @@
     "dados"
    ],
    "autor": "viacep.com.br",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openstreetmap-nominatim",
@@ -221,7 +221,7 @@
     "dados"
    ],
    "autor": "openstreetmap.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "open-meteo",
@@ -253,7 +253,7 @@
     "qualidade"
    ],
    "autor": "open-meteo.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "open-library-gutendex",
@@ -285,7 +285,7 @@
     "dados"
    ],
    "autor": "openlibrary.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "met-museum-open-access-art-institute-of-chicago",
@@ -316,7 +316,7 @@
     "dados"
    ],
    "autor": "metmuseum.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "jsonplaceholder",
@@ -348,7 +348,7 @@
     "testes"
    ],
    "autor": "jsonplaceholder.typicode.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "coingecko",
@@ -379,7 +379,7 @@
     "dados"
    ],
    "autor": "coingecko.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "hugging-face-hub-datasets",
@@ -411,7 +411,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface.co",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "kaggle-datasets",
@@ -442,7 +442,7 @@
     "dados"
    ],
    "autor": "kaggle.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "awesome-public-datasets",
@@ -475,7 +475,7 @@
     "dados"
    ],
    "autor": "awesomedata",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "markitdown",
@@ -510,7 +510,7 @@
     "imagem"
    ],
    "autor": "microsoft",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "duckdb-duckdb",
@@ -543,7 +543,7 @@
     "dados"
    ],
    "autor": "duckdb",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "docling-project-docling",
@@ -577,7 +577,7 @@
     "mcp"
    ],
    "autor": "docling-project",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "base-dos-dados",
@@ -609,7 +609,7 @@
     "mcp"
    ],
    "autor": "basedosdados.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "unclecode-crawl4ai",
@@ -643,7 +643,7 @@
     "mcp"
    ],
    "autor": "unclecode",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openalex",
@@ -675,7 +675,7 @@
     "dados"
    ],
    "autor": "openalex.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "baidu-unlimited-ocr",
@@ -709,7 +709,207 @@
     "imagem"
    ],
    "autor": "baidu",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "firecrawl-firecrawl",
+   "nome": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+   "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+   "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+   "rea": false,
+   "estrelas": 227213,
+   "forks": 11845,
+   "ultimo_push": "2026-12-31T19:35:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 45,
+    "forks": 13.0,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "firecrawl",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "gbif-api",
+   "nome": "GBIF API",
+   "url": "https://techdocs.gbif.org/en/openapi/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "API de dados de biodiversidade: bilhões de registros de ocorrência de espécies + taxonomia p/ mapas, ciência e projetos de nicho",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados por dataset: CC0, CC BY ou CC BY-NC; leitura sem chave",
+   "como_integrar": "REST JSON em api.gbif.org, filtrando por licença na consulta p/ uso comercial",
+   "sinalizacao": "⚠️ Licença por dataset — filtrar CC0/CC BY antes de usar",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "api",
+    "dados"
+   ],
+   "autor": "techdocs.gbif.org",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "opendatalab-mineru",
+   "nome": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+   "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+   "rea": false,
+   "estrelas": 90888,
+   "forks": 7298,
+   "ultimo_push": "2027-01-01T13:38:15Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 88,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.1,
+    "forks": 12.3,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem",
+    "skills"
+   ],
+   "autor": "opendatalab",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "d4vinci-scrapling",
+   "nome": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "estrelas": 111266,
+   "forks": 11750,
+   "ultimo_push": "2027-01-01T13:38:52Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 96,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.8,
+    "forks": 13.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "D4Vinci",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "wikidata-query-service",
+   "nome": "Wikidata + Query Service",
+   "url": "https://query.wikidata.org",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo de conhecimento com 120M+ itens: consultas SPARQL, API de entidades JSON/RDF e dumps completos de dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 nos dados, sem atribuição exigida",
+   "como_integrar": "GET/POST SPARQL sem chave, com User-Agent identificável e respeito a 429",
+   "sinalizacao": "✅ Aberto — CC0 (dados)",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 40.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 15,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "query.wikidata.org",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "pncp-api-de-consultas",
+   "nome": "PNCP — API de consultas",
+   "url": "https://pncp.gov.br/api/consulta",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Licitações, contratações, atas e contratos de todos os entes públicos do Brasil (Lei 14.133/2021): base p/ alertas de editais e análise de compras públicas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados oficiais públicos, sem licença CC nomeada; consulta pública, escrita credenciada",
+   "como_integrar": "REST/JSON sem autenticação p/ consultar (UF, município, modalidade, datas), paginando com calma",
+   "sinalizacao": "⚠️ Híbrido — consulta pública; conferir condições antes de redistribuir em massa",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 62,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "api",
+    "dados",
+    "login"
+   ],
+   "autor": "pncp.gov.br",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "tag": "performance",
- "total": 3,
- "gerado_em": "2026-12-31",
+ "total": 4,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "pbakaus-impeccable",
@@ -50,6 +50,30 @@
     "skills"
    ],
    "autor": "ChromeDevTools"
+  },
+  {
+   "id": "googlechrome-modern-web-guidance",
+   "nome": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+   "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+   "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "acessibilidade",
+    "agentes",
+    "api",
+    "performance",
+    "qualidade",
+    "skills"
+   ],
+   "autor": "GoogleChrome"
   },
   {
    "id": "lighthouse-lighthouse-ci",

@@ -33,7 +33,7 @@
     "vue"
    ],
    "autor": "motion.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "gsap",
@@ -64,7 +64,7 @@
     "scroll"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "three-js-exemplos",
@@ -95,7 +95,7 @@
     "animacao"
    ],
    "autor": "threejs.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "react-three-fiber-drei",
@@ -128,7 +128,7 @@
     "react"
    ],
    "autor": "pmndrs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "lenis",
@@ -159,7 +159,7 @@
     "scroll"
    ],
    "autor": "lenis.darkroom.engineering",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "anime-js",
@@ -189,7 +189,7 @@
     "animacao"
    ],
    "autor": "animejs.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "codrops",
@@ -222,7 +222,7 @@
     "scroll"
    ],
    "autor": "tympanus.net",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "shadertoy",
@@ -252,7 +252,7 @@
     "animacao"
    ],
    "autor": "shadertoy.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "codepen",
@@ -283,7 +283,7 @@
     "css"
    ],
    "autor": "codepen.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vanta-js",
@@ -315,7 +315,7 @@
     "animacao"
    ],
    "autor": "tengbao",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tsparticles",
@@ -346,7 +346,7 @@
     "animacao"
    ],
    "autor": "tsparticles",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "animate-css",
@@ -377,7 +377,7 @@
     "css"
    ],
    "autor": "animate.style",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "autoanimate",
@@ -407,7 +407,7 @@
     "animacao"
    ],
    "autor": "auto-animate.formkit.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "react-spring",
@@ -438,7 +438,7 @@
     "react"
    ],
    "autor": "react-spring.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "aos",
@@ -470,7 +470,7 @@
     "scroll"
    ],
    "autor": "michalsnik",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "barba-js",
@@ -500,7 +500,7 @@
     "animacao"
    ],
    "autor": "barba.js.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "lygia",
@@ -531,7 +531,7 @@
     "animacao"
    ],
    "autor": "patriciogonzalezvivo",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "gsap-demos-showcase",
@@ -562,7 +562,7 @@
     "curadoria"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "paper-shaders",
@@ -593,7 +593,7 @@
     "react"
    ],
    "autor": "shaders.paper.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "pixijs-pixijs",
@@ -625,7 +625,7 @@
     "animacao"
    ],
    "autor": "pixijs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "uxcentury-open-bone",
@@ -658,7 +658,7 @@
     "mcp"
    ],
    "autor": "UXCentury",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "processing-p5-js",
@@ -692,7 +692,7 @@
     "ia-generativa"
    ],
    "autor": "processing",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -728,7 +728,7 @@
     "vue"
    ],
    "autor": "DavidHDev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "babylonjs-babylon-js",
@@ -761,7 +761,7 @@
     "typescript"
    ],
    "autor": "BabylonJS",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "rive-app-rive-wasm",
@@ -793,7 +793,7 @@
     "react"
    ],
    "autor": "rive-app",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "fournarin-claymation",
@@ -827,7 +827,7 @@
     "skills"
    ],
    "autor": "fournarin",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "jakubantalik-transitions-dev",
@@ -862,7 +862,244 @@
     "skills"
    ],
    "autor": "Jakubantalik",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "software-mansion-typegpu",
+   "nome": "software-mansion/TypeGPU",
+   "url": "https://github.com/software-mansion/TypeGPU",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Toolkit WebGPU type-safe p/ escrever shaders em TypeScript ('use gpu' vira WGSL), com skill p/ agentes de código no pacote",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; pré-1.0 (0.12.x)",
+   "como_integrar": "npm i typegpu (+ unplugin-typegpu no bundler) fixando a versão",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 3409,
+   "forks": 161,
+   "ultimo_push": "2026-12-30T03:33:08Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.0,
+    "forks": 7.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "typescript"
+   ],
+   "autor": "software-mansion",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 3382,
+   "forks": 178,
+   "ultimo_push": "2026-12-31T10:02:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.0,
+    "forks": 7.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "unicorn-studio",
+   "nome": "Unicorn Studio",
+   "url": "https://www.unicorn.studio/docs/faqs/",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+   "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 51,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 8.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 8,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "mcp"
+   ],
+   "autor": "unicorn.studio",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "21ar-open-ui",
+   "nome": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Biblioteca de 2.400+ interações reais gravadas de 500+ apps (tap, swipe, drag, transições de animação), cada uma com guia p/ o agente estudar e adaptar o padrão aos próprios componentes",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; as gravações são de interfaces de terceiros — referência de padrão, não reusar os assets",
+   "como_integrar": "Apontar o agente p/ o repo (AI.md e índice de guias) ou navegar a galeria; não é dependência instalável",
+   "sinalizacao": "⚠️ Híbrido — MIT (repo); assets de terceiros só como referência",
+   "rea": false,
+   "estrelas": 7013,
+   "forks": 772,
+   "ultimo_push": "2027-01-01T13:37:46Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 73,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.7,
+    "forks": 9.2,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "design-system"
+   ],
+   "autor": "21ar",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "estrelas": 7384,
+   "forks": 347,
+   "ultimo_push": "2027-01-01T13:27:26Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 75,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.8,
+    "forks": 8.1,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "theatre-js",
+   "nome": "Theatre.js",
+   "url": "https://github.com/theatre-js/theatre",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Editor visual de keyframes/timeline no navegador p/ animar DOM, Three.js/R3F e variáveis: motion design ajustável sem reescrever código",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "@theatre/core Apache-2.0; @theatre/studio AGPL-3.0 (varia por pacote)",
+   "como_integrar": "npm i @theatre/core em produção; studio só em desenvolvimento, sem distribuir sem cumprir a AGPL",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 no core, AGPL-3.0 no studio",
+   "rea": false,
+   "estrelas": 13496,
+   "forks": 571,
+   "ultimo_push": "2027-01-01T17:02:38Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 35.1,
+    "forks": 8.8,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao"
+   ],
+   "autor": "theatre-js",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "phaser",
+   "nome": "Phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 41257,
+   "forks": 7278,
+   "ultimo_push": "2027-01-01T19:04:15Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 39.2,
+    "forks": 12.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "animacao",
+    "audio",
+    "typescript"
+   ],
+   "autor": "phaserjs",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

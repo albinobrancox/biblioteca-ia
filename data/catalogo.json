@@ -10,7 +10,7 @@
   ],
   "titulo": "Biblioteca de recursos para projetos desenvolvidos por IA/agentes",
   "descricao": "Acervo categorizado de skills, efeitos, assets, ferramentas e boas práticas para agentes consultarem antes de iniciar um projeto.",
-  "total": 277,
+  "total": 349,
   "categorias": [
     {
       "id": 1,
@@ -84,7 +84,7 @@
         "testes"
       ],
       "autor": "agents.md",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "llms-txt",
@@ -116,7 +116,7 @@
         "skills"
       ],
       "autor": "llmstxt.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "agent-skills-agentskills-io",
@@ -147,7 +147,7 @@
         "skills"
       ],
       "autor": "agentskills.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "anthropics-skills",
@@ -180,7 +180,7 @@
         "skills"
       ],
       "autor": "anthropics",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "morluto-rea",
@@ -213,7 +213,7 @@
         "skills"
       ],
       "autor": "morluto",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mattpocock-skills",
@@ -246,7 +246,7 @@
         "skills"
       ],
       "autor": "mattpocock",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "obra-superpowers",
@@ -279,7 +279,7 @@
         "skills"
       ],
       "autor": "obra",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -315,7 +315,7 @@
         "skills"
       ],
       "autor": "nextlevelbuilder",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "leonxlnx-taste-skill",
@@ -350,7 +350,7 @@
         "video"
       ],
       "autor": "Leonxlnx",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pbakaus-impeccable",
@@ -387,7 +387,7 @@
         "skills"
       ],
       "autor": "pbakaus",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tt-a1i-archify",
@@ -421,7 +421,7 @@
         "video"
       ],
       "autor": "tt-a1i",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "addyosmani-agent-skills",
@@ -453,7 +453,7 @@
         "skills"
       ],
       "autor": "addyosmani",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "voltagent-claude-code-skills",
@@ -486,7 +486,7 @@
         "skills"
       ],
       "autor": "VoltAgent",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "composiohq-awesome-claude-skills",
@@ -520,7 +520,7 @@
         "skills"
       ],
       "autor": "ComposioHQ",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "sagargupta16-awesome-skills",
@@ -553,7 +553,7 @@
         "skills"
       ],
       "autor": "Sagargupta16",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "skillmatic-ai-awesome-agent-skills",
@@ -586,7 +586,7 @@
         "skills"
       ],
       "autor": "skillmatic-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "patrickjs-awesome-cursorrules",
@@ -619,7 +619,7 @@
         "skills"
       ],
       "autor": "PatrickJS",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "prompts-chat",
@@ -653,7 +653,7 @@
         "skills"
       ],
       "autor": "f",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "fabric",
@@ -686,7 +686,7 @@
         "skills"
       ],
       "autor": "danielmiessler",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "official-mcp-registry",
@@ -719,7 +719,7 @@
         "skills"
       ],
       "autor": "registry.modelcontextprotocol.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "punkpeye-awesome-mcp-servers",
@@ -753,7 +753,7 @@
         "skills"
       ],
       "autor": "punkpeye",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "modelcontextprotocol-servers",
@@ -785,7 +785,7 @@
         "skills"
       ],
       "autor": "modelcontextprotocol",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "context7-upstash-context7",
@@ -820,7 +820,7 @@
         "skills"
       ],
       "autor": "upstash",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "microsoft-playwright-mcp",
@@ -853,7 +853,7 @@
         "skills"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "github-github-mcp-server",
@@ -886,7 +886,7 @@
         "skills"
       ],
       "autor": "github",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mcp-brasil-mcp-brasil",
@@ -920,7 +920,7 @@
         "skills"
       ],
       "autor": "Mcp-Brasil",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "github-mcp-registry-docker-mcp-catalog",
@@ -953,7 +953,7 @@
         "skills"
       ],
       "autor": "github.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vercel-labs-skills",
@@ -985,7 +985,7 @@
         "skills"
       ],
       "autor": "vercel-labs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "chromedevtools-chrome-devtools-mcp",
@@ -1020,7 +1020,7 @@
         "skills"
       ],
       "autor": "ChromeDevTools",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "google-skills",
@@ -1053,7 +1053,7 @@
         "skills"
       ],
       "autor": "google",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "k-dense-ai-scientific-agent-skills",
@@ -1086,7 +1086,7 @@
         "skills"
       ],
       "autor": "K-Dense-AI",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vercel-labs-agent-desktop",
@@ -1121,7 +1121,7 @@
         "skills"
       ],
       "autor": "vercel-labs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "trailofbits-skills",
@@ -1153,7 +1153,7 @@
         "skills"
       ],
       "autor": "trailofbits",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "deusdata-codebase-memory-mcp",
@@ -1187,7 +1187,7 @@
         "skills"
       ],
       "autor": "DeusData",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "nvidia-skillspector",
@@ -1222,7 +1222,7 @@
         "skills"
       ],
       "autor": "NVIDIA",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dietrichgebert-ponytail",
@@ -1254,7 +1254,7 @@
         "skills"
       ],
       "autor": "DietrichGebert",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mksglu-context-mode",
@@ -1287,7 +1287,7 @@
         "skills"
       ],
       "autor": "mksglu",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mvanhorn-last30days-skill",
@@ -1319,7 +1319,7 @@
         "skills"
       ],
       "autor": "mvanhorn",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "sickn33-agentic-awesome-skills",
@@ -1353,7 +1353,7 @@
         "skills"
       ],
       "autor": "sickn33",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "cloudflare-security-audit-skill",
@@ -1385,7 +1385,7 @@
         "skills"
       ],
       "autor": "cloudflare",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "googleanalytics-google-analytics-mcp",
@@ -1421,7 +1421,303 @@
         "skills"
       ],
       "autor": "googleanalytics",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "affaan-m-ecc",
+      "nome": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Harness completo p/ agentes de código: centenas de skills, subagentes, hooks, regras e memória, com adaptadores p/ Claude Code, Codex, Cursor e OpenCode",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (repositório); app hospedado Pro é serviço pago à parte",
+      "como_integrar": "Plugin/instalador oficial selecionando só os perfis necessários; hooks executam automaticamente — revisar antes de usar e baixar só da fonte oficial",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 332635,
+      "forks": 48378,
+      "ultimo_push": "2026-12-31T19:35:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 97,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 15.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "affaan-m",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "panniantong-agent-reach",
+      "nome": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "CLI + skill de pesquisa p/ agente ler/buscar em X, Reddit, YouTube, GitHub, Bilibili e outras plataformas sem taxa de API da ferramenta",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT; cada canal exige conta/cookies e termos próprios; versão Cloud hospedada é paga e separada",
+      "como_integrar": "Instalar do release oficial do GitHub (o pacote agent-reach no PyPI é de outro autor — não usar); revisar a skill antes",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 131724,
+      "forks": 11820,
+      "ultimo_push": "2026-12-31T19:33:14Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.5,
+        "forks": 13.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "skills"
+      ],
+      "autor": "Panniantong",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "mishafyi-openfigma-mcp",
+      "nome": "mishafyi/OpenFigma-MCP",
+      "url": "https://github.com/mishafyi/OpenFigma-MCP",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Servidor MCP local + plugin do Figma desktop (72 ferramentas) p/ agente ler, desenhar e editar arquivos Figma/FigJam sem chave de API nem relay",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT; telemetria anônima p/ Google Analytics, desligável com DO_NOT_TRACK=1",
+      "como_integrar": "Pacote npm oficial @mishafyi/openfigma-mcp + plugin de desenvolvimento no Figma; skill opcional; revisar antes de usar",
+      "sinalizacao": "✅ Código aberto — MIT (nicho promissor, dez/2026)",
+      "rea": false,
+      "estrelas": 14,
+      "forks": 1,
+      "ultimo_push": "2026-12-31T15:26:15Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 10.0,
+        "forks": 1.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "mcp",
+        "skills"
+      ],
+      "autor": "mishafyi",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "juliusbrussee-caveman",
+      "nome": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skill e proxy local que encurta respostas e saídas de ferramentas de agentes de código, mantendo código, comandos e erros exatos; economia de tokens em sessões longas",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 no repositório inteiro desde a 3.0.0; Caveman Cloud é serviço hospedado comercial separado",
+      "como_integrar": "Skill via npx skills add JuliusBrussee/caveman -g ou CLI completa; revisar skill/scripts e permissões do proxy antes de usar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 129829,
+      "forks": 7628,
+      "ultimo_push": "2027-01-01T13:38:10Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.4,
+        "forks": 12.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "JuliusBrussee",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "cursor-plugins",
+      "nome": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Especificação e catálogo oficial de plugins do Cursor: cada plugin empacota skills, rules, subagentes, hooks e servidores MCP num manifesto",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Sem LICENSE na raiz; README declara MIT e há LICENSE por plugin (inclusive third_party); serviços chamados via MCP têm termos próprios",
+      "como_integrar": "Marketplace do Cursor ou referência de formato p/ empacotar skills e MCP; revisar código e hooks de cada plugin antes de usar",
+      "sinalizacao": "⚠️ Híbrido — licença por plugin; conferir o LICENSE da pasta antes de reutilizar",
+      "rea": false,
+      "estrelas": 34196,
+      "forks": 3640,
+      "ultimo_push": "2027-01-01T13:38:21Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 38.5,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 5.5
+      },
+      "tags": [
+        "agentes",
+        "curadoria",
+        "mcp",
+        "skills"
+      ],
+      "autor": "cursor",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "elementalsouls-claude-bughunter",
+      "nome": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Bundle de 88 skills de bug hunting e red-team externo autorizado p/ agentes, com comandos, classes de vulnerabilidade e gates de escopo/validação",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Dual: código MIT; conteúdo das skills, wordlists e docs CC BY 4.0 com crédito ao autor",
+      "como_integrar": "Plugin do agente ou cópia das skills; revisar scripts e usar só em ativos próprios ou com autorização escrita",
+      "sinalizacao": "⚠️ Híbrido — MIT (código) e CC BY 4.0 (conteúdo)",
+      "rea": false,
+      "estrelas": 41440,
+      "forks": 3599,
+      "ultimo_push": "2027-01-01T13:02:59Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 39.2,
+        "forks": 11.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "elementalsouls",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "google-labs-code-stitch-skills",
+      "nome": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skills oficiais do Google Stitch no padrão Agent Skills (design/build/utilities) p/ o agente gerar e editar telas via MCP do Stitch",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Apache-2.0 nas skills; serviço Stitch/MCP hospedado pelo Google, exige conta/chave própria",
+      "como_integrar": "npx skills add google-labs-code/stitch-skills + MCP stitch no agente; chave só em variável de ambiente, nunca no git; revisar skills antes de usar",
+      "sinalizacao": "⚠️ Híbrido — Apache-2.0 nas skills; serviço proprietário à parte",
+      "rea": false,
+      "estrelas": 19276,
+      "forks": 1672,
+      "ultimo_push": "2027-01-01T18:14:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 36.4,
+        "forks": 10.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "skills"
+      ],
+      "autor": "google-labs-code",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "obsidianmd-obsidian-skills",
+      "nome": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Skills oficiais p/ o agente trabalhar com Obsidian e formatos abertos (Markdown, Bases, JSON Canvas): notas e conhecimento do projeto fora do chat",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT nas skills; app Obsidian proprietário, formatos abertos",
+      "como_integrar": "Plugin oficial do agente ou instalar as skills do GitHub; revisar antes de usar",
+      "sinalizacao": "⚠️ Híbrido — MIT nas skills; app fechado, dados em formatos abertos",
+      "rea": false,
+      "estrelas": 60418,
+      "forks": 4186,
+      "ultimo_push": "2027-01-01T18:58:58Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.6,
+        "forks": 11.6,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "skills"
+      ],
+      "autor": "obsidianmd",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "prefecthq-fastmcp",
+      "nome": "PrefectHQ/fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "categoria_id": 1,
+      "categoria": "Skills para agentes de IA e sua usabilidade",
+      "descricao": "Framework Python p/ construir servidores e clientes MCP com decoradores (tools/resources/prompts); a v1 virou base do SDK oficial Python do MCP",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "Biblioteca Python no próprio servidor MCP; revisar código de terceiros antes de rodar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 29202,
+      "forks": 2889,
+      "ultimo_push": "2027-01-01T18:58:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 37.9,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "mcp",
+        "prompts",
+        "skills"
+      ],
+      "autor": "PrefectHQ",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "langgraph",
@@ -1452,7 +1748,7 @@
         "agentes"
       ],
       "autor": "langchain-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "langchain",
@@ -1484,7 +1780,7 @@
         "ia-generativa"
       ],
       "autor": "langchain-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "crewai",
@@ -1515,7 +1811,7 @@
         "agentes"
       ],
       "autor": "crewAIInc",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openai-agents-sdk",
@@ -1547,7 +1843,7 @@
         "mcp"
       ],
       "autor": "openai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "microsoft-agent-framework",
@@ -1578,7 +1874,7 @@
         "agentes"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "autogen",
@@ -1609,7 +1905,7 @@
         "agentes"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "google-adk",
@@ -1640,7 +1936,7 @@
         "agentes"
       ],
       "autor": "google",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pydantic-ai",
@@ -1671,7 +1967,7 @@
         "agentes"
       ],
       "autor": "pydantic",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mastra",
@@ -1702,7 +1998,7 @@
         "agentes"
       ],
       "autor": "mastra-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vercel-ai-sdk",
@@ -1733,7 +2029,7 @@
         "agentes"
       ],
       "autor": "vercel",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "smolagents",
@@ -1765,7 +2061,7 @@
         "curadoria"
       ],
       "autor": "huggingface",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "agno",
@@ -1796,7 +2092,7 @@
         "agentes"
       ],
       "autor": "agno-agi",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "llamaindex",
@@ -1828,7 +2124,7 @@
         "dados"
       ],
       "autor": "run-llama",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "haystack",
@@ -1859,7 +2155,7 @@
         "agentes"
       ],
       "autor": "deepset-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ragflow",
@@ -1890,7 +2186,7 @@
         "agentes"
       ],
       "autor": "infiniflow",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dify",
@@ -1922,7 +2218,7 @@
         "ia-generativa"
       ],
       "autor": "langgenius",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mem0",
@@ -1953,7 +2249,7 @@
         "agentes"
       ],
       "autor": "mem0ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "letta",
@@ -1984,7 +2280,7 @@
         "agentes"
       ],
       "autor": "letta-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "langfuse",
@@ -2016,7 +2312,7 @@
         "prompts"
       ],
       "autor": "langfuse",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "promptfoo",
@@ -2049,7 +2345,7 @@
         "testes"
       ],
       "autor": "promptfoo",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "inspect-ai",
@@ -2080,7 +2376,7 @@
         "agentes"
       ],
       "autor": "UKGovernmentBEIS",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ragas-deepeval",
@@ -2113,7 +2409,7 @@
         "testes"
       ],
       "autor": "vibrantlabsai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "guardrails-ai",
@@ -2144,7 +2440,7 @@
         "agentes"
       ],
       "autor": "guardrails-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "nemo-guardrails",
@@ -2175,7 +2471,7 @@
         "agentes"
       ],
       "autor": "NVIDIA-NeMo",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "github-spec-kit",
@@ -2206,7 +2502,7 @@
         "agentes"
       ],
       "autor": "github",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "a2aproject-a2a",
@@ -2238,7 +2534,7 @@
         "mcp"
       ],
       "autor": "a2aproject",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "e2b-dev-e2b",
@@ -2269,7 +2565,7 @@
         "agentes"
       ],
       "autor": "e2b-dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "graphify-labs-graphify",
@@ -2303,7 +2599,7 @@
         "skills"
       ],
       "autor": "Graphify-Labs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ag-ui-protocol-ag-ui",
@@ -2337,7 +2633,7 @@
         "typescript"
       ],
       "autor": "ag-ui-protocol",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "getzep-graphiti",
@@ -2370,7 +2666,7 @@
         "mcp"
       ],
       "autor": "getzep",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "opensandbox-group-opensandbox",
@@ -2403,7 +2699,7 @@
         "mcp"
       ],
       "autor": "opensandbox-group",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mirabase-mirabase",
@@ -2435,7 +2731,7 @@
         "mcp"
       ],
       "autor": "mirabase",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "strands-agents-aws",
@@ -2469,7 +2765,7 @@
         "typescript"
       ],
       "autor": "strands-agents",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "evermind-ai-everos",
@@ -2502,7 +2798,7 @@
         "skills"
       ],
       "autor": "EverMind-AI",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "thedotmack-claude-mem",
@@ -2534,7 +2830,7 @@
         "dados"
       ],
       "autor": "thedotmack",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tencentcloud-cubesandbox",
@@ -2566,7 +2862,202 @@
         "documentacao"
       ],
       "autor": "TencentCloud",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "bytedance-deer-flow",
+      "nome": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Harness de agente de longo horizonte (pesquisa, código e criação) com subagentes, sandbox, memória, skills e gateway de mensagens",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT; integrações BytePlus/Volcengine, se usadas, têm termos comerciais próprios",
+      "como_integrar": "Self-host do repositório (Python) com o provedor de modelo configurado",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 88187,
+      "forks": 12639,
+      "ultimo_push": "2026-12-31T19:26:47Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.0,
+        "forks": 13.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "ia-generativa",
+        "skills"
+      ],
+      "autor": "bytedance",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "browser-use-browser-use",
+      "nome": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Agente de navegador open-source (Python/TypeScript) que executa tarefas em navegador real via CDP, local ou na nuvem do fornecedor",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (biblioteca); Browser Use Cloud e modelo hospedado são pagos",
+      "como_integrar": "Dependência Python com versão fixada (releases quebram API com frequência); respeitar termos e lei dos sites acessados",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 124769,
+      "forks": 14045,
+      "ultimo_push": "2026-12-31T19:23:40Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 43.3,
+        "forks": 13.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "typescript"
+      ],
+      "autor": "browser-use",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "future-agi-omega",
+      "nome": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Framework TypeScript p/ agentes de longa duração e times multiagente, com memória, agendamento/webhooks, retomada após crash e teto de gasto compartilhado",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "CLI via npm ou pacotes SDK/memória; fixar versão (benchmarks são internos do autor, não auditados)",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 8534,
+      "forks": 184,
+      "ultimo_push": "2027-01-01T13:36:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 81,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.4,
+        "forks": 7.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "typescript"
+      ],
+      "autor": "future-agi",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "headroomlabs-ai-headroom",
+      "nome": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Camada local de compressão de contexto p/ agentes: reduz saídas de ferramentas, logs, JSON e chunks de RAG antes do LLM, com originais recuperáveis sob demanda",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 no núcleo (biblioteca, proxy, MCP); add-on Enterprise/Teams é oferta separada fora do repo",
+      "como_integrar": "Biblioteca PyPI/npm, proxy local ou servidor MCP de compressão",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 82893,
+      "forks": 6605,
+      "ultimo_push": "2027-01-01T13:37:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 41.8,
+        "forks": 12.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "ia-generativa",
+        "mcp"
+      ],
+      "autor": "headroomlabs-ai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "vercel-eve",
+      "nome": "vercel/eve",
+      "url": "https://github.com/vercel/eve",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Framework TypeScript filesystem-first da Vercel p/ agentes duráveis: agente é um diretório, com memória, sandbox e evals embutidos; alternativa de estilo ao Mastra",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "npx eve@latest init e deploy na Vercel ou Node próprio",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 6360,
+      "forks": 730,
+      "ultimo_push": "2027-01-01T16:05:42Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.3,
+        "forks": 9.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "typescript"
+      ],
+      "autor": "vercel",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "n8n-io-n8n",
+      "nome": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "categoria_id": 2,
+      "categoria": "Boas práticas e infraestrutura para agentes/IA",
+      "descricao": "Automação visual + código com agentes de IA nativos, cliente/servidor MCP e 1.500+ integrações, self-host ou cloud",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Sustainable Use License 1.0 no núcleo (uso interno/não comercial); arquivos .ee. sob licença Enterprise",
+      "como_integrar": "Self-host via Docker/npm ou cloud; expor/consumir fluxos via MCP",
+      "sinalizacao": "⚠️ Híbrido — licença varia por arquivo (SUL no núcleo, Enterprise nos .ee.)",
+      "rea": false,
+      "estrelas": 216231,
+      "forks": 62084,
+      "ultimo_push": "2027-01-01T19:29:04Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 94,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 15,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "mcp"
+      ],
+      "autor": "n8n-io",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "shadcn-ui",
@@ -2599,7 +3090,7 @@
         "react"
       ],
       "autor": "ui.shadcn.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tailwind-css",
@@ -2629,7 +3120,7 @@
         "css"
       ],
       "autor": "tailwindcss.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "radix-ui",
@@ -2657,7 +3148,7 @@
       },
       "tags": [],
       "autor": "radix-ui.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "material-ui-mui",
@@ -2687,7 +3178,7 @@
         "react"
       ],
       "autor": "mui.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ant-design",
@@ -2718,7 +3209,7 @@
         "design-system"
       ],
       "autor": "ant.design",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mantine",
@@ -2748,7 +3239,7 @@
         "design-system"
       ],
       "autor": "mantine.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "chakra-ui",
@@ -2778,7 +3269,7 @@
         "design-system"
       ],
       "autor": "chakra-ui.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vuetify",
@@ -2808,7 +3299,7 @@
         "vue"
       ],
       "autor": "vuetifyjs.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "primevue-primereact",
@@ -2839,7 +3330,7 @@
         "vue"
       ],
       "autor": "primevue.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "magic-ui",
@@ -2871,7 +3362,7 @@
         "landing"
       ],
       "autor": "magicui.design",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "react-bits",
@@ -2903,7 +3394,7 @@
         "react"
       ],
       "autor": "reactbits.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "aceternity-ui",
@@ -2934,7 +3425,7 @@
         "landing"
       ],
       "autor": "ui.aceternity.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tailwind-plus",
@@ -2964,7 +3455,7 @@
         "css"
       ],
       "autor": "tailwindcss.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "bootstrap",
@@ -2995,7 +3486,7 @@
         "design-system"
       ],
       "autor": "getbootstrap.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "daisyui",
@@ -3026,7 +3517,7 @@
         "design-system"
       ],
       "autor": "daisyui.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "storybook",
@@ -3058,7 +3549,7 @@
         "testes"
       ],
       "autor": "storybook.js.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tanstack-table-query",
@@ -3086,7 +3577,7 @@
       },
       "tags": [],
       "autor": "tanstack.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "recharts",
@@ -3116,7 +3607,7 @@
         "react"
       ],
       "autor": "recharts.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "base-ui",
@@ -3148,7 +3639,7 @@
         "react"
       ],
       "autor": "base-ui.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "meta-astryx",
@@ -3183,7 +3674,7 @@
         "react"
       ],
       "autor": "meta",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "shoelace-style-webawesome",
@@ -3216,7 +3707,7 @@
         "design-system"
       ],
       "autor": "shoelace-style",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "adobe-react-spectrum",
@@ -3250,7 +3741,7 @@
         "react"
       ],
       "autor": "adobe",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "nuxt-ui",
@@ -3283,7 +3774,7 @@
         "vue"
       ],
       "autor": "nuxt",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "skeletonlabs-skeleton",
@@ -3317,7 +3808,7 @@
         "svelte"
       ],
       "autor": "skeletonlabs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "chakra-ui-ark",
@@ -3353,7 +3844,7 @@
         "vue"
       ],
       "autor": "chakra-ui",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "copilotkit-copilotkit",
@@ -3387,7 +3878,7 @@
         "react"
       ],
       "autor": "CopilotKit",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openui-thesys",
@@ -3424,7 +3915,7 @@
         "vue"
       ],
       "autor": "thesysdev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "penpot",
@@ -3459,7 +3950,7 @@
         "saas"
       ],
       "autor": "penpot",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "xyflow-react-flow-svelte-flow-vue-flow",
@@ -3495,7 +3986,7 @@
         "vue"
       ],
       "autor": "xyflow",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "chenglou-pretext",
@@ -3526,7 +4017,307 @@
         "fontes"
       ],
       "autor": "chenglou",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "aidenybai-react-grab",
+      "nome": "aidenybai/react-grab",
+      "url": "https://github.com/aidenybai/react-grab",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Em desenvolvimento, copiar um elemento da UI React gerando contexto com componente e arquivo/linha p/ colar no agente de código",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npx grab@latest init na raiz (Next/Vite/Webpack), só em desenvolvimento",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 7814,
+      "forks": 346,
+      "ultimo_push": "2026-12-31T09:32:28Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.1,
+        "forks": 8.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "react"
+      ],
+      "autor": "aidenybai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "huntabyte-bits-ui",
+      "nome": "huntabyte/bits-ui",
+      "url": "https://github.com/huntabyte/bits-ui",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 3733,
+      "forks": 281,
+      "ultimo_push": "2026-12-30T10:09:11Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.3,
+        "forks": 7.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "css",
+        "design-system",
+        "svelte"
+      ],
+      "autor": "huntabyte",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "argyleink-open-props",
+      "nome": "argyleink/open-props",
+      "url": "https://github.com/argyleink/open-props",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Tokens de design como CSS custom properties (cores, tamanhos, sombras, easings, animações) sem framework — alternativa CSS puro ao Tailwind",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i open-props + import do CSS (ou pacotes individuais) e uso via var(--size-4)",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 5646,
+      "forks": 226,
+      "ultimo_push": "2026-12-31T13:04:24Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.9,
+        "forks": 7.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "css"
+      ],
+      "autor": "argyleink",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "bilalgursen-liquid-glass",
+      "nome": "bilalgursen/liquid-glass",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 8549,
+      "forks": 490,
+      "ultimo_push": "2027-01-01T13:31:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.4,
+        "forks": 8.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 8.5
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "css",
+        "design-system",
+        "react",
+        "skills"
+      ],
+      "autor": "bilalgursen",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "flohoeller-affectui",
+      "nome": "flohoeller/affectui",
+      "url": "https://github.com/flohoeller/affectui",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+      "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+      "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+      "rea": false,
+      "estrelas": 3238,
+      "forks": 214,
+      "ultimo_push": "2027-01-01T13:31:40Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 71,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 29.8,
+        "forks": 7.4,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "css",
+        "design-system",
+        "mcp",
+        "react"
+      ],
+      "autor": "flohoeller",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "knadh-oat",
+      "nome": "knadh/oat",
+      "url": "https://github.com/knadh/oat",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Biblioteca de UI semântica e ultraleve (cerca de 10 KB de CSS+JS), zero dependências e sem framework/build; contraponto de nicho ao ecossistema React/Tailwind, com skill de agente no repo",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Incluir CSS/JS via CDN, npm ou download e escrever HTML semântico",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 5789,
+      "forks": 270,
+      "ultimo_push": "2027-01-01T09:24:35Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.9,
+        "forks": 7.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "css",
+        "react",
+        "skills"
+      ],
+      "autor": "knadh",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "astro-withastro-astro",
+      "nome": "Astro (withastro/astro)",
+      "url": "https://github.com/withastro/astro",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Framework de sites de conteúdo com ilhas interativas e pouco JavaScript enviado; mistura React/Vue/Svelte só onde precisa, ótimo p/ landing e documentação",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm create astro@latest; integrações via astro add",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 65151,
+      "forks": 4034,
+      "ultimo_push": "2027-01-01T19:09:14Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.9,
+        "forks": 11.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "documentacao",
+        "landing",
+        "react",
+        "svelte",
+        "vue"
+      ],
+      "autor": "withastro",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "d3-d3-d3",
+      "nome": "D3 (d3/d3)",
+      "url": "https://github.com/d3/d3",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Visualização de dados sob medida em SVG/Canvas/HTML (escalas, eixos, layouts, geo), alternativa aos gráficos prontos",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "ISC",
+      "como_integrar": "npm i d3 ou módulos d3-* isolados",
+      "sinalizacao": "✅ Código aberto — ISC",
+      "rea": false,
+      "estrelas": 114297,
+      "forks": 22635,
+      "ultimo_push": "2027-01-01T18:47:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 97,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.9,
+        "forks": 13.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "dados"
+      ],
+      "autor": "d3",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "maplibre-gl-js",
+      "nome": "MapLibre GL JS",
+      "url": "https://github.com/maplibre/maplibre-gl-js",
+      "categoria_id": 3,
+      "categoria": "Frontend",
+      "descricao": "Mapas vetoriais interativos WebGL no navegador com estilo por JSON (fork aberto do Mapbox GL v1)",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "BSD-3-Clause no código; tiles/dados do provedor têm licença própria",
+      "como_integrar": "npm i maplibre-gl + fonte de tiles com atribuição (ex.: OpenStreetMap)",
+      "sinalizacao": "✅ Código aberto — BSD-3-Clause (tiles à parte)",
+      "rea": false,
+      "estrelas": 12502,
+      "forks": 1480,
+      "ultimo_push": "2027-01-01T18:27:58Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 34.8,
+        "forks": 10.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d"
+      ],
+      "autor": "maplibre",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "motion",
@@ -3559,7 +4350,7 @@
         "vue"
       ],
       "autor": "motion.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "gsap",
@@ -3590,7 +4381,7 @@
         "scroll"
       ],
       "autor": "gsap.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "three-js-exemplos",
@@ -3621,7 +4412,7 @@
         "animacao"
       ],
       "autor": "threejs.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "react-three-fiber-drei",
@@ -3654,7 +4445,7 @@
         "react"
       ],
       "autor": "pmndrs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lenis",
@@ -3685,7 +4476,7 @@
         "scroll"
       ],
       "autor": "lenis.darkroom.engineering",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "anime-js",
@@ -3715,7 +4506,7 @@
         "animacao"
       ],
       "autor": "animejs.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "codrops",
@@ -3748,7 +4539,7 @@
         "scroll"
       ],
       "autor": "tympanus.net",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "shadertoy",
@@ -3778,7 +4569,7 @@
         "animacao"
       ],
       "autor": "shadertoy.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "codepen",
@@ -3809,7 +4600,7 @@
         "css"
       ],
       "autor": "codepen.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vanta-js",
@@ -3841,7 +4632,7 @@
         "animacao"
       ],
       "autor": "tengbao",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tsparticles",
@@ -3872,7 +4663,7 @@
         "animacao"
       ],
       "autor": "tsparticles",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "animate-css",
@@ -3903,7 +4694,7 @@
         "css"
       ],
       "autor": "animate.style",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "autoanimate",
@@ -3933,7 +4724,7 @@
         "animacao"
       ],
       "autor": "auto-animate.formkit.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "react-spring",
@@ -3964,7 +4755,7 @@
         "react"
       ],
       "autor": "react-spring.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "aos",
@@ -3996,7 +4787,7 @@
         "scroll"
       ],
       "autor": "michalsnik",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "barba-js",
@@ -4026,7 +4817,7 @@
         "animacao"
       ],
       "autor": "barba.js.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lygia",
@@ -4057,7 +4848,7 @@
         "animacao"
       ],
       "autor": "patriciogonzalezvivo",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "gsap-demos-showcase",
@@ -4088,7 +4879,7 @@
         "curadoria"
       ],
       "autor": "gsap.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "paper-shaders",
@@ -4119,7 +4910,7 @@
         "react"
       ],
       "autor": "shaders.paper.design",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pixijs-pixijs",
@@ -4151,7 +4942,7 @@
         "animacao"
       ],
       "autor": "pixijs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "uxcentury-open-bone",
@@ -4184,7 +4975,7 @@
         "mcp"
       ],
       "autor": "UXCentury",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "processing-p5-js",
@@ -4218,7 +5009,7 @@
         "ia-generativa"
       ],
       "autor": "processing",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "davidhdev-canvas-ui",
@@ -4254,7 +5045,7 @@
         "vue"
       ],
       "autor": "DavidHDev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "babylonjs-babylon-js",
@@ -4287,7 +5078,7 @@
         "typescript"
       ],
       "autor": "BabylonJS",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "rive-app-rive-wasm",
@@ -4319,7 +5110,7 @@
         "react"
       ],
       "autor": "rive-app",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "fournarin-claymation",
@@ -4353,7 +5144,7 @@
         "skills"
       ],
       "autor": "fournarin",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "jakubantalik-transitions-dev",
@@ -4388,7 +5179,244 @@
         "skills"
       ],
       "autor": "Jakubantalik",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "software-mansion-typegpu",
+      "nome": "software-mansion/TypeGPU",
+      "url": "https://github.com/software-mansion/TypeGPU",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Toolkit WebGPU type-safe p/ escrever shaders em TypeScript ('use gpu' vira WGSL), com skill p/ agentes de código no pacote",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT; pré-1.0 (0.12.x)",
+      "como_integrar": "npm i typegpu (+ unplugin-typegpu no bundler) fixando a versão",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 3409,
+      "forks": 161,
+      "ultimo_push": "2026-12-30T03:33:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.0,
+        "forks": 7.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "skills",
+        "typescript"
+      ],
+      "autor": "software-mansion",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "threlte-threlte",
+      "nome": "threlte/threlte",
+      "url": "https://github.com/threlte/threlte",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 3382,
+      "forks": 178,
+      "ultimo_push": "2026-12-31T10:02:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.0,
+        "forks": 7.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao",
+        "design-system",
+        "react",
+        "svelte"
+      ],
+      "autor": "threlte",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "unicorn-studio",
+      "nome": "Unicorn Studio",
+      "url": "https://www.unicorn.studio/docs/faqs/",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Estúdio visual de shaders/motion WebGL com MCP p/ agentes (Claude/Cursor/Codex) e embed via SDK",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "Proprietária: código/SDK são IP proprietária, uso comercial só no plano Legend, proibido redistribuir SDK/cenas",
+      "como_integrar": "Publicar a cena e embutir via SDK/npm unicornstudio, ou conectar o agente via MCP oficial",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 51,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "animacao",
+        "mcp"
+      ],
+      "autor": "unicorn.studio",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "21ar-open-ui",
+      "nome": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Biblioteca de 2.400+ interações reais gravadas de 500+ apps (tap, swipe, drag, transições de animação), cada uma com guia p/ o agente estudar e adaptar o padrão aos próprios componentes",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT no repo; as gravações são de interfaces de terceiros — referência de padrão, não reusar os assets",
+      "como_integrar": "Apontar o agente p/ o repo (AI.md e índice de guias) ou navegar a galeria; não é dependência instalável",
+      "sinalizacao": "⚠️ Híbrido — MIT (repo); assets de terceiros só como referência",
+      "rea": false,
+      "estrelas": 7013,
+      "forks": 772,
+      "ultimo_push": "2027-01-01T13:37:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 73,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.7,
+        "forks": 9.2,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "design-system"
+      ],
+      "autor": "21ar",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "ibelick-motion-primitives",
+      "nome": "ibelick/motion-primitives",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+      "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+      "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+      "rea": false,
+      "estrelas": 7384,
+      "forks": 347,
+      "ultimo_push": "2027-01-01T13:27:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 75,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.8,
+        "forks": 8.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "css",
+        "design-system",
+        "documentacao",
+        "react"
+      ],
+      "autor": "ibelick",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "theatre-js",
+      "nome": "Theatre.js",
+      "url": "https://github.com/theatre-js/theatre",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Editor visual de keyframes/timeline no navegador p/ animar DOM, Three.js/R3F e variáveis: motion design ajustável sem reescrever código",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "@theatre/core Apache-2.0; @theatre/studio AGPL-3.0 (varia por pacote)",
+      "como_integrar": "npm i @theatre/core em produção; studio só em desenvolvimento, sem distribuir sem cumprir a AGPL",
+      "sinalizacao": "⚠️ Híbrido — Apache-2.0 no core, AGPL-3.0 no studio",
+      "rea": false,
+      "estrelas": 13496,
+      "forks": 571,
+      "ultimo_push": "2027-01-01T17:02:38Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 35.1,
+        "forks": 8.8,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "animacao"
+      ],
+      "autor": "theatre-js",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "phaser",
+      "nome": "Phaser",
+      "url": "https://github.com/phaserjs/phaser",
+      "categoria_id": 4,
+      "categoria": "Efeitos de página e animação web",
+      "descricao": "Framework de jogos 2D HTML5 (Canvas/WebGL) com física, sprites, tilemaps e áudio: base completa p/ jogo web gerado por agente",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm i phaser; cenas em JavaScript/TypeScript",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 41257,
+      "forks": 7278,
+      "ultimo_push": "2027-01-01T19:04:15Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 39.2,
+        "forks": 12.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "agentes",
+        "animacao",
+        "audio",
+        "typescript"
+      ],
+      "autor": "phaserjs",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "hyperframes",
@@ -4423,7 +5451,7 @@
         "video"
       ],
       "autor": "heygen-com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "motion-canvas",
@@ -4454,7 +5482,7 @@
         "video"
       ],
       "autor": "motioncanvas.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "revideo",
@@ -4486,7 +5514,7 @@
         "video"
       ],
       "autor": "midrender",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "manim",
@@ -4517,7 +5545,7 @@
         "video"
       ],
       "autor": "manim.community",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "moviepy",
@@ -4549,7 +5577,7 @@
         "video"
       ],
       "autor": "Zulko",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "editly",
@@ -4581,7 +5609,7 @@
         "video"
       ],
       "autor": "mifi",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ffmpeg",
@@ -4612,7 +5640,7 @@
         "video"
       ],
       "autor": "ffmpeg.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "remotion",
@@ -4644,7 +5672,7 @@
         "video"
       ],
       "autor": "remotion.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "remocn",
@@ -4676,7 +5704,7 @@
         "video"
       ],
       "autor": "remocn.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lottie-lottie-web",
@@ -4708,7 +5736,7 @@
         "video"
       ],
       "autor": "airbnb",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lottiefiles",
@@ -4740,7 +5768,7 @@
         "video"
       ],
       "autor": "lottiefiles.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "whisper-cpp",
@@ -4772,7 +5800,7 @@
         "video"
       ],
       "autor": "ggml-org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "opencut",
@@ -4804,7 +5832,7 @@
         "video"
       ],
       "autor": "OpenCut-app",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "losslesscut",
@@ -4836,7 +5864,7 @@
         "video"
       ],
       "autor": "mifi",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "shotstack-creatomate-json2video",
@@ -4868,7 +5896,7 @@
         "video"
       ],
       "autor": "shotstack.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openfilm",
@@ -4904,7 +5932,7 @@
         "video"
       ],
       "autor": "openfilm",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openmontageinc-openmontage",
@@ -4938,7 +5966,7 @@
         "video"
       ],
       "autor": "OpenMontageInc",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vanilagy-mediabunny",
@@ -4972,7 +6000,7 @@
         "video"
       ],
       "autor": "Vanilagy",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "getopenscreen-openscreen",
@@ -5007,7 +6035,7 @@
         "video"
       ],
       "autor": "getopenscreen",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "leonxlnx-cinetic",
@@ -5042,7 +6070,7 @@
         "video"
       ],
       "autor": "Leonxlnx",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "0xsline-openchatcut",
@@ -5078,7 +6106,7 @@
         "video"
       ],
       "autor": "0xsline",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "velornlabs-velorn",
@@ -5113,7 +6141,279 @@
         "video"
       ],
       "autor": "VelornLabs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "nexu-io-openmotion",
+      "nome": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+      "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 21867,
+      "forks": 2206,
+      "ultimo_push": "2026-12-31T19:24:33Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 84,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 36.8,
+        "forks": 10.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "mcp",
+        "skills",
+        "video"
+      ],
+      "autor": "nexu-io",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "augani-openreel-video",
+      "nome": "Augani/openreel-video",
+      "url": "https://github.com/Augani/openreel-video",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 6928,
+      "forks": 1078,
+      "ultimo_push": "2026-12-31T18:27:43Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.6,
+        "forks": 9.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "mcp",
+        "video"
+      ],
+      "autor": "Augani",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "jub0t-concat",
+      "nome": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+      "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+      "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+      "rea": false,
+      "estrelas": 31289,
+      "forks": 3809,
+      "ultimo_push": "2027-01-01T13:38:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.2,
+        "forks": 11.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "api",
+        "mcp",
+        "video"
+      ],
+      "autor": "jub0t",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "vincentwei1021-video-shotcraft",
+      "nome": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Skill p/ agentes que monta promo de vídeo de produto em Remotion a partir de capturas reais da página, com receitas de planos, corte no beat e sound design",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código/docs); áudio Freesound por arquivo (CC0/CC BY, manter créditos) e Remotion com licença própria",
+      "como_integrar": "npx skills add Vincentwei1021/video-shotcraft; revisar a skill antes de usar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ áudio por arquivo e licença do Remotion",
+      "rea": false,
+      "estrelas": 30227,
+      "forks": 2781,
+      "ultimo_push": "2027-01-01T13:38:29Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.0,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "skills",
+        "video"
+      ],
+      "autor": "Vincentwei1021",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "givemotion-givemotion",
+      "nome": "givemotion/givemotion",
+      "url": "https://github.com/givemotion/givemotion",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+      "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+      "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+      "rea": false,
+      "estrelas": 637,
+      "forks": 79,
+      "ultimo_push": "2027-01-01T07:47:33Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 23.8,
+        "forks": 6.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "css",
+        "skills",
+        "video"
+      ],
+      "autor": "givemotion",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "wyattblue-auto-editor",
+      "nome": "WyattBlue/auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "CLI que corta silêncios e trechos parados de vídeo automaticamente e exporta a timeline p/ Premiere/Resolve/Final Cut/Shotcut/Kdenlive/OTIO",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Unlicense (domínio público)",
+      "como_integrar": "Binário das releases do GitHub por CLI; conferir --help da versão (flags mudam)",
+      "sinalizacao": "✅ Aberto — Unlicense",
+      "rea": false,
+      "estrelas": 6730,
+      "forks": 894,
+      "ultimo_push": "2027-01-01T19:12:00Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.5,
+        "forks": 9.4,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "video"
+      ],
+      "autor": "WyattBlue",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "opentimelineio-otio",
+      "nome": "OpenTimelineIO (OTIO)",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 2203,
+      "forks": 393,
+      "ultimo_push": "2027-01-01T18:48:08Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 28.4,
+        "forks": 8.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "animacao",
+        "api",
+        "video"
+      ],
+      "autor": "AcademySoftwareFoundation",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "ffmpegwasm-ffmpeg-wasm",
+      "nome": "ffmpegwasm/ffmpeg.wasm",
+      "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+      "categoria_id": 5,
+      "categoria": "Efeitos de vídeo e motion",
+      "descricao": "FFmpeg em WebAssembly: converter, cortar e comprimir áudio/vídeo 100% no navegador, sem upload",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Wrapper JS MIT; core distribuído compilado com GPL/libx264, obrigações variam por build/pacote",
+      "como_integrar": "npm i @ffmpeg/ffmpeg @ffmpeg/util + core via CDN; multithread exige COOP/COEP",
+      "sinalizacao": "⚠️ Híbrido — MIT no wrapper, GPL no core; conferir o build antes de distribuir",
+      "rea": false,
+      "estrelas": 18142,
+      "forks": 1141,
+      "ultimo_push": "2027-01-01T16:39:28Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 80,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 36.2,
+        "forks": 9.8,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "audio",
+        "video"
+      ],
+      "autor": "ffmpegwasm",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "kenney",
@@ -5145,7 +6445,7 @@
         "fontes"
       ],
       "autor": "kenney.nl",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "poly-haven",
@@ -5176,7 +6476,7 @@
         "ia-generativa"
       ],
       "autor": "polyhaven.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ambientcg",
@@ -5206,7 +6506,7 @@
         "ia-generativa"
       ],
       "autor": "ambientcg.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "quaternius",
@@ -5236,7 +6536,7 @@
         "3d"
       ],
       "autor": "quaternius.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lucide",
@@ -5266,7 +6566,7 @@
         "icones"
       ],
       "autor": "lucide.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tabler-icons",
@@ -5294,7 +6594,7 @@
       },
       "tags": [],
       "autor": "tabler.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "heroicons",
@@ -5325,7 +6625,7 @@
         "icones"
       ],
       "autor": "heroicons.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "phosphor-icons",
@@ -5355,7 +6655,7 @@
         "icones"
       ],
       "autor": "phosphoricons.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "material-symbols",
@@ -5385,7 +6685,7 @@
         "icones"
       ],
       "autor": "fonts.google.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "simple-icons",
@@ -5413,7 +6713,7 @@
       },
       "tags": [],
       "autor": "simpleicons.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "google-fonts",
@@ -5441,7 +6741,7 @@
       },
       "tags": [],
       "autor": "fonts.google.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "fontsource",
@@ -5471,7 +6771,7 @@
         "fontes"
       ],
       "autor": "fontsource.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "unsplash",
@@ -5502,7 +6802,7 @@
         "imagem"
       ],
       "autor": "unsplash.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pexels",
@@ -5534,7 +6834,7 @@
         "video"
       ],
       "autor": "pexels.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pixabay",
@@ -5567,7 +6867,7 @@
         "video"
       ],
       "autor": "pixabay.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openverse",
@@ -5597,7 +6897,7 @@
         "api"
       ],
       "autor": "openverse.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "wikimedia-commons",
@@ -5627,7 +6927,7 @@
         "api"
       ],
       "autor": "commons.wikimedia.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "undraw",
@@ -5657,7 +6957,7 @@
         "imagem"
       ],
       "autor": "undraw.co",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "storyset",
@@ -5688,7 +6988,7 @@
         "imagem"
       ],
       "autor": "storyset.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "open-peeps-humaaans",
@@ -5718,7 +7018,7 @@
         "imagem"
       ],
       "autor": "openpeeps.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "freesound",
@@ -5746,7 +7046,7 @@
       },
       "tags": [],
       "autor": "freesound.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "opengameart",
@@ -5776,7 +7076,7 @@
         "audio"
       ],
       "autor": "opengameart.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "iconify",
@@ -5812,7 +7112,7 @@
         "vue"
       ],
       "autor": "iconify",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "fontshare",
@@ -5843,7 +7143,7 @@
         "fontes"
       ],
       "autor": "fontshare.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dicebear-dicebear",
@@ -5876,7 +7176,7 @@
         "mcp"
       ],
       "autor": "dicebear",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "smithsonian-open-access",
@@ -5910,7 +7210,7 @@
         "imagem"
       ],
       "autor": "si.edu",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "cgbookcase",
@@ -5941,7 +7241,7 @@
         "imagem"
       ],
       "autor": "cgbookcase.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "cleveland-museum-of-art-open-access",
@@ -5974,7 +7274,203 @@
         "imagem"
       ],
       "autor": "ClevelandMuseumArt",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "open-doodles",
+      "nome": "Open Doodles",
+      "url": "https://www.opendoodles.com/",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Ilustrações rabiscadas à mão de Pablo Stanley (SVG/PNG, alguns GIFs), estilo sketch bem diferente de unDraw/Storyset",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0 (assets), sem restrição de copyright",
+      "como_integrar": "Baixar SVG/PNG direto do site e recolorir no projeto",
+      "sinalizacao": "✅ Aberto — CC0",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "imagem"
+      ],
+      "autor": "opendoodles.com",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "allenai-objaverse-xl",
+      "nome": "allenai/objaverse-xl",
+      "url": "https://github.com/allenai/objaverse-xl",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Dataset de 10M+ objetos 3D com scripts/API de download p/ cenas, jogos e treino de modelos de imagem/3D",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Conjunto sob ODC-By v1.0, mas cada objeto tem licença própria (inclui variantes NC/SA e dados Polycam só não-comerciais); scripts Apache-2.0",
+      "como_integrar": "Baixar via scripts/API filtrando os metadados de licença de cada objeto antes de qualquer uso comercial",
+      "sinalizacao": "⚠️ Licença por objeto — conferir o item específico antes de usar",
+      "rea": false,
+      "estrelas": 1430,
+      "forks": 92,
+      "ultimo_push": "2026-12-31T13:37:59Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 67,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 26.8,
+        "forks": 6.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "3d",
+        "api",
+        "dados",
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "allenai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "withevergrow-withicons",
+      "nome": "withevergrow/withicons",
+      "url": "https://github.com/withevergrow/withicons",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+      "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+      "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+      "rea": false,
+      "estrelas": 29,
+      "forks": 2,
+      "ultimo_push": "2026-12-31T08:09:06Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 54,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 12.5,
+        "forks": 1.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "animacao",
+        "icones",
+        "mcp",
+        "react",
+        "skills",
+        "svelte",
+        "vue"
+      ],
+      "autor": "withevergrow",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "openiconlibrary",
+      "nome": "OpenIconLibrary",
+      "url": "https://openiconlibrary.com/page/licensing",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Busca em 325 mil+ ícones SVG de 363 packs abertos, com recoloração, export SVG/PNG/WebP e licença visível por item",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Padrão próprio permite uso pessoal/comercial sem atribuição (sem revenda standalone), mas há itens CC0, CC-BY/CC-BY-SA e MIT/Apache/GPL",
+      "como_integrar": "Busca e download manual pelo agente; conferir a licença na página de cada ícone antes de usar",
+      "sinalizacao": "⚠️ Híbrido — licença varia por pack/ícone",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "agentes",
+        "icones"
+      ],
+      "autor": "openiconlibrary.com",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "openclipart",
+      "nome": "Openclipart",
+      "url": "https://openclipart.org/",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "180 mil+ cliparts vetoriais SVG editáveis p/ ilustração e material gráfico rápido",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0 1.0 em todo o acervo",
+      "como_integrar": "Download SVG/PNG direto; cuidado só com marcas/personagens retratados (CC0 não cobre trademark)",
+      "sinalizacao": "✅ Aberto — CC0 1.0",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "imagem"
+      ],
+      "autor": "openclipart.org",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "nasa-image-and-video-library",
+      "nome": "NASA Image and Video Library",
+      "url": "https://images.nasa.gov/",
+      "categoria_id": 6,
+      "categoria": "Bancos de mídia e assets",
+      "descricao": "Fotos, vídeos e áudios de missões espaciais em alta resolução, com API REST pública de busca",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Mídia NASA em geral sem copyright nos EUA, com regras de uso; itens de terceiros variam",
+      "como_integrar": "API sem chave (images-api.nasa.gov), baixar original e creditar NASA/centro; evitar logos/insígnias",
+      "sinalizacao": "⚠️ Híbrido — conferir crédito e origem de cada item",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "audio",
+        "imagem",
+        "video"
+      ],
+      "autor": "images.nasa.gov",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "comfyui",
@@ -6008,7 +7504,7 @@
         "video"
       ],
       "autor": "Comfy-Org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "invokeai",
@@ -6040,7 +7536,7 @@
         "imagem"
       ],
       "autor": "invoke-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "automatic1111-sd-webui",
@@ -6071,7 +7567,7 @@
         "ia-generativa"
       ],
       "autor": "AUTOMATIC1111",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "hugging-face-diffusers",
@@ -6102,7 +7598,7 @@
         "ia-generativa"
       ],
       "autor": "huggingface",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "flux-1-schnell",
@@ -6134,7 +7630,7 @@
         "imagem"
       ],
       "autor": "black-forest-labs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "flux-1-2-dev-black-forest-labs",
@@ -6166,7 +7662,7 @@
         "qualidade"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "sdxl-stability-ai",
@@ -6197,7 +7693,7 @@
         "imagem"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "stable-diffusion-3-5",
@@ -6228,7 +7724,7 @@
         "imagem"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "wan-2-1-2-2",
@@ -6261,7 +7757,7 @@
         "video"
       ],
       "autor": "Wan-Video",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "cogvideox-ltx-video",
@@ -6293,7 +7789,7 @@
         "video"
       ],
       "autor": "zai-org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "hunyuanvideo-tencent",
@@ -6324,7 +7820,7 @@
         "video"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "whisper",
@@ -6356,7 +7852,7 @@
         "ia-generativa"
       ],
       "autor": "openai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "kokoro",
@@ -6388,7 +7884,7 @@
         "ia-generativa"
       ],
       "autor": "hexgrad",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "piper",
@@ -6420,7 +7916,7 @@
         "ia-generativa"
       ],
       "autor": "rhasspy",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "bark",
@@ -6452,7 +7948,7 @@
         "ia-generativa"
       ],
       "autor": "suno-ai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "musicgen-audiocraft-meta",
@@ -6483,7 +7979,7 @@
         "ia-generativa"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "rembg",
@@ -6514,7 +8010,7 @@
         "ia-generativa"
       ],
       "autor": "danielgatis",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "real-esrgan",
@@ -6547,7 +8043,7 @@
         "video"
       ],
       "autor": "xinntao",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "gfpgan",
@@ -6578,7 +8074,7 @@
         "ia-generativa"
       ],
       "autor": "TencentARC",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -6612,7 +8108,7 @@
         "video"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "qwen3-tts",
@@ -6644,7 +8140,7 @@
         "ia-generativa"
       ],
       "autor": "QwenLM",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ace-music-ace-step-1-5",
@@ -6678,7 +8174,7 @@
         "video"
       ],
       "autor": "ACE-Music",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "magenta-realtime-3",
@@ -6710,7 +8206,7 @@
         "prompts"
       ],
       "autor": "hf.co",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "tongyi-mai-z-image",
@@ -6742,7 +8238,7 @@
         "imagem"
       ],
       "autor": "Tongyi-MAI",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openbmb-voxcpm",
@@ -6775,7 +8271,7 @@
         "ia-generativa"
       ],
       "autor": "OpenBMB",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "microsoft-trellis-2",
@@ -6808,7 +8304,7 @@
         "imagem"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "huggingface-diffusers-js",
@@ -6842,7 +8338,269 @@
         "video"
       ],
       "autor": "huggingface",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "flux-2-klein-4b-black-forest-labs",
+      "nome": "FLUX.2 klein 4B (Black Forest Labs)",
+      "url": "https://github.com/black-forest-labs/flux2",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo de geração e edição de imagem rápida (multi-referência) p/ agente gerar/editar assets localmente",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 nos pesos do 4B e no código; atenção: o 9B é FLUX Non-Commercial — não confundir o checkpoint",
+      "como_integrar": "Diffusers (Flux2KleinPipeline), ComfyUI ou API oficial da BFL",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (pesos 4B)",
+      "rea": false,
+      "estrelas": 2968,
+      "forks": 237,
+      "ultimo_push": "2026-12-31T16:18:24Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 77,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 29.5,
+        "forks": 7.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "black-forest-labs",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "lightricks-ltx-2",
+      "nome": "Lightricks/LTX-2",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo áudio-vídeo generativo que gera vídeo com áudio sincronizado num passe só; linha sucessora do LTX-Video",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Código Apache-2.0, pesos sob LTX-2.x Community License: uso comercial com receita anual a partir de US$ 10 milhões exige acordo pago",
+      "como_integrar": "Pipelines Python do repositório (ltx_pipelines), ComfyUI ou API oficial",
+      "sinalizacao": "⚠️ Pesos com licença comunitária restritiva por receita — conferir a versão exata",
+      "rea": false,
+      "estrelas": 10892,
+      "forks": 1775,
+      "ultimo_push": "2026-12-31T17:00:19Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 34.3,
+        "forks": 10.4,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "audio",
+        "ia-generativa",
+        "video"
+      ],
+      "autor": "Lightricks",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "baidu-unlimited-svg",
+      "nome": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo multimodal que redesenha qualquer imagem como SVG estruturado e editável (logos, diagramas, prints p/ frontend), não trace de pixels",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT (código e pesos); inferência exige trust_remote_code — revisar o código antes de usar",
+      "como_integrar": "Transformers ou vLLM locais com GPU NVIDIA, extraindo o bloco SVG da saída",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 6378,
+      "forks": 555,
+      "ultimo_push": "2027-01-01T13:06:22Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 32.3,
+        "forks": 8.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "baidu",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "nome": "Cohere Transcribe 2",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "ASR aberto em 14 idiomas (inclui português), com timestamps por palavra e detecção de idioma; versão Nano leve p/ edge, alternativa ao Whisper",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (pesos abertos: 2B e Nano 450M)",
+      "como_integrar": "Transformers/vLLM locais ou API de transcrição da Cohere",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 90,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "ia-generativa"
+      ],
+      "autor": "huggingface.co",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "sandai-org-magi-2",
+      "nome": "SandAI-org/MAGI-2",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo que gera vídeo e trilha sonora estéreo na mesma passada (texto, imagem ou referências); referência de arquitetura áudio-vídeo conjunto, exige cluster de GPUs",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "MAGI Model Community License v1.0: uso não comercial livre; uso comercial exige licença escrita separada; proibido treinar outros modelos com ele ou com as saídas",
+      "como_integrar": "Só estudo/referência ou licença comercial com a Sand AI; não usar em produto sem acordo",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (licença comunitária restritiva)",
+      "rea": true,
+      "estrelas": 839,
+      "forks": 76,
+      "ultimo_push": "2027-01-01T13:30:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 54,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 24.8,
+        "forks": 6.0,
+        "atividade": 15.0,
+        "licenca": 3.0,
+        "integracao": 5.5
+      },
+      "tags": [
+        "audio",
+        "ia-generativa",
+        "imagem",
+        "video"
+      ],
+      "autor": "SandAI-org",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "qwenlm-qwen-image",
+      "nome": "QwenLM/Qwen-Image",
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Modelo aberto 20B de geração/edição de imagem (checkpoints 2512/Edit-2511) com renderização de texto forte, via Diffusers ou ComfyUI",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 no código e nos pesos desses checkpoints; versões hospedadas posteriores não herdam a licença",
+      "como_integrar": "Diffusers/ComfyUI com GPU grande ou quantização; conferir o card de cada checkpoint",
+      "sinalizacao": "✅ Código aberto — Apache-2.0 (checkpoints citados)",
+      "rea": false,
+      "estrelas": 8573,
+      "forks": 591,
+      "ultimo_push": "2027-01-01T13:52:13Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 79,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 33.4,
+        "forks": 8.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "QwenLM",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "tencent-hunyuan-hunyuan3d-2-1",
+      "nome": "Tencent-Hunyuan/Hunyuan3D-2.1",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Imagem→asset 3D com textura PBR pronta p/ produção, pesos e código de treino públicos; alternativa ao TRELLIS.2",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Tencent Hunyuan 3D 2.1 Community License: não vale na UE/Reino Unido/Coreia do Sul, exige licença p/ quem tinha 1M+ usuários mensais no lançamento e veda melhorar outro modelo com as saídas",
+      "como_integrar": "Rodar local (shape ~10 GB VRAM, textura bem mais); manter Notice e cópia da licença ao redistribuir",
+      "sinalizacao": "⚠️ Híbrido — licença comunitária com restrições por região/escala",
+      "rea": false,
+      "estrelas": 5026,
+      "forks": 728,
+      "ultimo_push": "2027-01-01T18:27:20Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 72,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.4,
+        "forks": 9.1,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "3d",
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "Tencent-Hunyuan",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "zhengpeng7-birefnet",
+      "nome": "ZhengPeng7/BiRefNet",
+      "url": "https://github.com/ZhengPeng7/BiRefNet",
+      "categoria_id": 7,
+      "categoria": "IA generativa aplicada a projetos",
+      "descricao": "Segmentação e remoção de fundo de imagem em alta resolução (general/HR/matting/lite), alternativa forte ao rembg",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT no código e nos pesos lançados da v1; v2 usa backbone com licença própria",
+      "como_integrar": "Transformers (trust_remote_code, revisar), ONNX ou ComfyUI",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 4590,
+      "forks": 368,
+      "ultimo_push": "2026-12-31T22:46:49Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 76,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.1,
+        "forks": 8.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "ia-generativa",
+        "imagem"
+      ],
+      "autor": "ZhengPeng7",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "public-apis-public-apis",
@@ -6876,7 +8634,7 @@
         "login"
       ],
       "autor": "public-apis",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "brasilapi",
@@ -6907,7 +8665,7 @@
         "dados"
       ],
       "autor": "brasilapi.com.br",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ibge-servico-de-dados",
@@ -6938,7 +8696,7 @@
         "dados"
       ],
       "autor": "servicodados.ibge.gov.br",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "banco-central-dados-abertos-sgs",
@@ -6969,7 +8727,7 @@
         "dados"
       ],
       "autor": "api.bcb.gov.br",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dados-gov-br",
@@ -7001,7 +8759,7 @@
         "dados"
       ],
       "autor": "dados.gov.br",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "viacep",
@@ -7032,7 +8790,7 @@
         "dados"
       ],
       "autor": "viacep.com.br",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openstreetmap-nominatim",
@@ -7063,7 +8821,7 @@
         "dados"
       ],
       "autor": "openstreetmap.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "open-meteo",
@@ -7095,7 +8853,7 @@
         "qualidade"
       ],
       "autor": "open-meteo.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "open-library-gutendex",
@@ -7127,7 +8885,7 @@
         "dados"
       ],
       "autor": "openlibrary.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "met-museum-open-access-art-institute-of-chicago",
@@ -7158,7 +8916,7 @@
         "dados"
       ],
       "autor": "metmuseum.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "jsonplaceholder",
@@ -7190,7 +8948,7 @@
         "testes"
       ],
       "autor": "jsonplaceholder.typicode.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "coingecko",
@@ -7221,7 +8979,7 @@
         "dados"
       ],
       "autor": "coingecko.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "hugging-face-hub-datasets",
@@ -7253,7 +9011,7 @@
         "ia-generativa"
       ],
       "autor": "huggingface.co",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "kaggle-datasets",
@@ -7284,7 +9042,7 @@
         "dados"
       ],
       "autor": "kaggle.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "awesome-public-datasets",
@@ -7317,7 +9075,7 @@
         "dados"
       ],
       "autor": "awesomedata",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "markitdown",
@@ -7352,7 +9110,7 @@
         "imagem"
       ],
       "autor": "microsoft",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "duckdb-duckdb",
@@ -7385,7 +9143,7 @@
         "dados"
       ],
       "autor": "duckdb",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "docling-project-docling",
@@ -7419,7 +9177,7 @@
         "mcp"
       ],
       "autor": "docling-project",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "base-dos-dados",
@@ -7451,7 +9209,7 @@
         "mcp"
       ],
       "autor": "basedosdados.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "unclecode-crawl4ai",
@@ -7485,7 +9243,7 @@
         "mcp"
       ],
       "autor": "unclecode",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openalex",
@@ -7517,7 +9275,7 @@
         "dados"
       ],
       "autor": "openalex.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "baidu-unlimited-ocr",
@@ -7551,7 +9309,207 @@
         "imagem"
       ],
       "autor": "baidu",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "firecrawl-firecrawl",
+      "nome": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+      "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+      "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+      "rea": false,
+      "estrelas": 227213,
+      "forks": 11845,
+      "ultimo_push": "2026-12-31T19:35:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 92,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 45,
+        "forks": 13.0,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "mcp"
+      ],
+      "autor": "firecrawl",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "gbif-api",
+      "nome": "GBIF API",
+      "url": "https://techdocs.gbif.org/en/openapi/",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "API de dados de biodiversidade: bilhões de registros de ocorrência de espécies + taxonomia p/ mapas, ciência e projetos de nicho",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Dados por dataset: CC0, CC BY ou CC BY-NC; leitura sem chave",
+      "como_integrar": "REST JSON em api.gbif.org, filtrando por licença na consulta p/ uso comercial",
+      "sinalizacao": "⚠️ Licença por dataset — filtrar CC0/CC BY antes de usar",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 69,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 25.0,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "dados"
+      ],
+      "autor": "techdocs.gbif.org",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "opendatalab-mineru",
+      "nome": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+      "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+      "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+      "rea": false,
+      "estrelas": 90888,
+      "forks": 7298,
+      "ultimo_push": "2027-01-01T13:38:15Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.1,
+        "forks": 12.3,
+        "atividade": 15.0,
+        "licenca": 9.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "ia-generativa",
+        "imagem",
+        "skills"
+      ],
+      "autor": "opendatalab",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "d4vinci-scrapling",
+      "nome": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "BSD-3-Clause",
+      "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+      "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+      "rea": false,
+      "estrelas": 111266,
+      "forks": 11750,
+      "ultimo_push": "2027-01-01T13:38:52Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 96,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 42.8,
+        "forks": 13.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados",
+        "mcp",
+        "skills"
+      ],
+      "autor": "D4Vinci",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "wikidata-query-service",
+      "nome": "Wikidata + Query Service",
+      "url": "https://query.wikidata.org",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Grafo de conhecimento com 120M+ itens: consultas SPARQL, API de entidades JSON/RDF e dumps completos de dados",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0 nos dados, sem atribuição exigida",
+      "como_integrar": "GET/POST SPARQL sem chave, com User-Agent identificável e respeito a 429",
+      "sinalizacao": "✅ Aberto — CC0 (dados)",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "licenca": 40.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 15,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "agentes",
+        "api",
+        "dados"
+      ],
+      "autor": "query.wikidata.org",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "pncp-api-de-consultas",
+      "nome": "PNCP — API de consultas",
+      "url": "https://pncp.gov.br/api/consulta",
+      "categoria_id": 8,
+      "categoria": "Dados e APIs",
+      "descricao": "Licitações, contratações, atas e contratos de todos os entes públicos do Brasil (Lei 14.133/2021): base p/ alertas de editais e análise de compras públicas",
+      "codigo_aberto": "parcial",
+      "licenca_ou_condicoes": "Dados oficiais públicos, sem licença CC nomeada; consulta pública, escrita credenciada",
+      "como_integrar": "REST/JSON sem autenticação p/ consultar (UF, município, modalidade, datas), paginando com calma",
+      "sinalizacao": "⚠️ Híbrido — consulta pública; conferir condições antes de redistribuir em massa",
+      "rea": false,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 62,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "licenca": 24.0,
+        "integracao": 17.5,
+        "clareza_sinalizacao": 10,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "api",
+        "dados",
+        "login"
+      ],
+      "autor": "pncp.gov.br",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "playwright",
@@ -7582,7 +9540,7 @@
         "testes"
       ],
       "autor": "playwright.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vitest",
@@ -7614,7 +9572,7 @@
         "testes"
       ],
       "autor": "vitest.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "testing-library",
@@ -7645,7 +9603,7 @@
         "testes"
       ],
       "autor": "testing-library.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "eslint-typescript-eslint",
@@ -7676,7 +9634,7 @@
         "typescript"
       ],
       "autor": "eslint.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "prettier",
@@ -7706,7 +9664,7 @@
         "qualidade"
       ],
       "autor": "prettier.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "biome",
@@ -7736,7 +9694,7 @@
         "qualidade"
       ],
       "autor": "biomejs.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "axe-core",
@@ -7768,7 +9726,7 @@
         "qualidade"
       ],
       "autor": "dequelabs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "pa11y",
@@ -7799,7 +9757,7 @@
         "qualidade"
       ],
       "autor": "pa11y.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "lighthouse-lighthouse-ci",
@@ -7833,7 +9791,7 @@
         "seo"
       ],
       "autor": "GoogleChrome",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "storybook-2",
@@ -7867,7 +9825,7 @@
         "testes"
       ],
       "autor": "storybook.js.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "style-dictionary",
@@ -7898,7 +9856,7 @@
         "qualidade"
       ],
       "autor": "styledictionary.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "gitleaks",
@@ -7929,7 +9887,7 @@
         "qualidade"
       ],
       "autor": "gitleaks",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "semgrep",
@@ -7959,7 +9917,7 @@
         "qualidade"
       ],
       "autor": "semgrep.dev",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "trivy-osv-scanner",
@@ -7990,7 +9948,7 @@
         "qualidade"
       ],
       "autor": "aquasecurity",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "renovate",
@@ -8021,7 +9979,7 @@
         "qualidade"
       ],
       "autor": "renovatebot",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dependabot-github",
@@ -8051,7 +10009,7 @@
         "qualidade"
       ],
       "autor": null,
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "docusaurus",
@@ -8082,7 +10040,7 @@
         "qualidade"
       ],
       "autor": "docusaurus.io",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "wcag-wai-aria-authoring-practices",
@@ -8113,7 +10071,7 @@
         "qualidade"
       ],
       "autor": "w3.org",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "oxc-oxlint-oxfmt",
@@ -8144,7 +10102,7 @@
         "qualidade"
       ],
       "autor": "oxc-project",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "webpro-nl-knip",
@@ -8177,7 +10135,7 @@
         "qualidade"
       ],
       "autor": "webpro-nl",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ossf-scorecard",
@@ -8211,7 +10169,7 @@
         "qualidade"
       ],
       "autor": "ossf",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "zizmorcore-zizmor",
@@ -8242,7 +10200,7 @@
         "qualidade"
       ],
       "autor": "zizmorcore",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "ast-grep-ast-grep",
@@ -8274,7 +10232,7 @@
         "qualidade"
       ],
       "autor": "ast-grep",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "openhackai-openhack",
@@ -8306,7 +10264,7 @@
         "qualidade"
       ],
       "autor": "openhackai",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mswjs-msw-mock-service-worker",
@@ -8340,7 +10298,308 @@
         "testes"
       ],
       "autor": "mswjs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "googlechrome-modern-web-guidance",
+      "nome": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Skills/guias oficiais (Chrome/Edge/Firefox/MDN) de APIs web modernas, performance e acessibilidade p/ agente não gerar padrões legados",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0 (código) e CC BY 4.0 (guias em guides/, exige atribuição)",
+      "como_integrar": "npx modern-web-guidance@latest install (skill) ou CLI search/retrieve/legacy-scan; revisar antes de instalar",
+      "sinalizacao": "✅ Aberto — Apache-2.0 (código) e CC BY 4.0 (guias)",
+      "rea": false,
+      "estrelas": 32150,
+      "forks": 1453,
+      "ultimo_push": "2026-12-31T19:08:01Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 38.3,
+        "forks": 10.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "agentes",
+        "api",
+        "performance",
+        "qualidade",
+        "skills"
+      ],
+      "autor": "GoogleChrome",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "astral-sh-ty",
+      "nome": "astral-sh/ty",
+      "url": "https://github.com/astral-sh/ty",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Type checker e language server Python em Rust (equipe do uv/Ruff), alternativa rápida a mypy/Pyright p/ validar código gerado por agentes",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "uvx ty check no CI/pre-commit e LSP no editor",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 20795,
+      "forks": 382,
+      "ultimo_push": "2026-12-31T14:44:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 82,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 36.7,
+        "forks": 8.2,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "qualidade"
+      ],
+      "autor": "astral-sh",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "antithesishq-bombadil",
+      "nome": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Testes property-based de UI web/terminal: explora a interface sozinho e valida propriedades, achando bugs de sequência que teste roteirizado não pega",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT; ainda 0.x",
+      "como_integrar": "Especificação TypeScript + execução local/CI (há GitHub Action)",
+      "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+      "rea": false,
+      "estrelas": 4580,
+      "forks": 161,
+      "ultimo_push": "2026-12-31T19:28:26Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 75,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.1,
+        "forks": 7.1,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "qualidade",
+        "testes",
+        "typescript"
+      ],
+      "autor": "antithesishq",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "guidepup-guidepup",
+      "nome": "guidepup/guidepup",
+      "url": "https://github.com/guidepup/guidepup",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Automação de leitores de tela reais (NVDA/Orca/VoiceOver) com uma API só, p/ testes de acessibilidade do que o usuário realmente ouve",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "npm @guidepup/guidepup com Playwright/Jest e setup de CI próprio",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 619,
+      "forks": 26,
+      "ultimo_push": "2026-12-29T19:50:12Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 68,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 23.7,
+        "forks": 4.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "acessibilidade",
+        "api",
+        "qualidade",
+        "testes"
+      ],
+      "autor": "guidepup",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "astral-sh-ruff",
+      "nome": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Linter e formatador Python em Rust com 900+ regras, substituindo Flake8/Black/isort num binário só; qualidade de código no CI",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "uv add --dev ruff; ruff check e ruff format no CI/pre-commit, config no pyproject.toml",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 52406,
+      "forks": 2894,
+      "ultimo_push": "2027-01-01T13:24:51Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 88,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 40.1,
+        "forks": 11.0,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "qualidade"
+      ],
+      "autor": "astral-sh",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "nvidia-garak",
+      "nome": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Scanner de vulnerabilidades de LLM (red teaming) com 190+ probes: prompt injection, jailbreak, vazamento de dados e alucinação; complementa promptfoo/Inspect",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0",
+      "como_integrar": "pip install garak apontando p/ modelo local ou endpoint REST; chaves só via variável de ambiente",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 13846,
+      "forks": 2044,
+      "ultimo_push": "2027-01-01T12:55:57Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 86,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.2,
+        "forks": 10.6,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "dados",
+        "ia-generativa",
+        "prompts",
+        "qualidade"
+      ],
+      "autor": "NVIDIA",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "openai-codex-security",
+      "nome": "openai/codex-security",
+      "url": "https://github.com/openai/codex-security",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "CLI/SDK de segurança com IA que encontra, valida e ajuda a corrigir vulnerabilidades, com relatórios e GitHub Action",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Apache-2.0; uso exige acesso a modelo/conta e pode gerar custo",
+      "como_integrar": "npm install --global @openai/codex-security ou SDK TypeScript/Action; relatórios podem conter código, revisar antes de compartilhar",
+      "sinalizacao": "✅ Código aberto — Apache-2.0",
+      "rea": false,
+      "estrelas": 14971,
+      "forks": 1277,
+      "ultimo_push": "2027-01-01T19:19:02Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 85,
+      "faixa": "destaque",
+      "score_detalhe": {
+        "estrelas": 35.5,
+        "forks": 9.9,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "qualidade",
+        "typescript"
+      ],
+      "autor": "openai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "dubzzz-fast-check",
+      "nome": "dubzzz/fast-check",
+      "url": "https://github.com/dubzzz/fast-check",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Testes baseados em propriedades p/ JavaScript/TypeScript: geração de entradas, shrinking e testes de modelo, além dos exemplos fixos",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "Dependência dev com Vitest/Jest; agente escreve propriedades/invariantes",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 5528,
+      "forks": 226,
+      "ultimo_push": "2027-01-01T15:03:17Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 76,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 31.8,
+        "forks": 7.5,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "ia-generativa",
+        "qualidade",
+        "testes",
+        "typescript"
+      ],
+      "autor": "dubzzz",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "schemathesis-schemathesis",
+      "nome": "schemathesis/schemathesis",
+      "url": "https://github.com/schemathesis/schemathesis",
+      "categoria_id": 9,
+      "categoria": "Qualidade de projeto",
+      "descricao": "Fuzzing e teste de APIs OpenAPI/GraphQL/gRPC/SOAP a partir do schema, incluindo fluxos stateful e violações de contrato",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "MIT",
+      "como_integrar": "CLI, pytest ou GitHub Action; envia requisições reais que alteram dados, usar só em dev/staging",
+      "sinalizacao": "✅ Código aberto — MIT",
+      "rea": false,
+      "estrelas": 3964,
+      "forks": 258,
+      "ultimo_push": "2027-01-01T05:12:34Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 78,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 30.6,
+        "forks": 7.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 10.0
+      },
+      "tags": [
+        "api",
+        "dados",
+        "qualidade",
+        "testes"
+      ],
+      "autor": "schemathesis",
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "sindresorhus-awesome",
@@ -8371,7 +10630,7 @@
         "curadoria"
       ],
       "autor": "sindresorhus",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "0ex-more-awesome",
@@ -8402,7 +10661,7 @@
         "curadoria"
       ],
       "autor": "0ex",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "fluyeporlaweb-awesome-design-stack",
@@ -8434,7 +10693,7 @@
         "skills"
       ],
       "autor": "fluyeporlaweb",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "awesome-design-resources-bryntay",
@@ -8465,7 +10724,7 @@
         "curadoria"
       ],
       "autor": "bryntay",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "awwwards",
@@ -8495,7 +10754,7 @@
         "curadoria"
       ],
       "autor": "awwwards.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "land-book-lapa-ninja",
@@ -8526,7 +10785,7 @@
         "landing"
       ],
       "autor": "land-book.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "godly-recent",
@@ -8557,7 +10816,7 @@
         "curadoria"
       ],
       "autor": "godly.website",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "siteinspire",
@@ -8587,7 +10846,7 @@
         "curadoria"
       ],
       "autor": "siteinspire.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "mobbin",
@@ -8617,7 +10876,7 @@
         "curadoria"
       ],
       "autor": "mobbin.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "refero",
@@ -8647,7 +10906,7 @@
         "curadoria"
       ],
       "autor": "refero.design",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dribbble-behance",
@@ -8677,7 +10936,7 @@
         "curadoria"
       ],
       "autor": "dribbble.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "css-design-awards-the-fwa",
@@ -8708,7 +10967,7 @@
         "curadoria"
       ],
       "autor": "cssdesignawards.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "one-page-love",
@@ -8738,7 +10997,7 @@
         "curadoria"
       ],
       "autor": "onepagelove.com",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "voltagent-awesome-design-md",
@@ -8770,7 +11029,7 @@
         "curadoria"
       ],
       "autor": "VoltAgent",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "dukeluo-awesome-awesome-ai",
@@ -8801,7 +11060,7 @@
         "curadoria"
       ],
       "autor": "dukeluo",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "vostoklabs-ui-catalogue",
@@ -8836,7 +11095,7 @@
         "video"
       ],
       "autor": "vostoklabs",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "awesome-selfhosted-awesome-selfhosted",
@@ -8869,7 +11128,7 @@
         "saas"
       ],
       "autor": "awesome-selfhosted",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "piotrkulpinski-open-source-alternatives",
@@ -8900,7 +11159,7 @@
         "curadoria"
       ],
       "autor": "piotrkulpinski",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
     },
     {
       "id": "aloth-awesome-ai-agents",
@@ -8933,7 +11192,138 @@
         "dados"
       ],
       "autor": "aloth",
-      "verificado_em": "2026-12-31"
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "benchflow-ai-awesome-evals",
+      "nome": "benchflow-ai/awesome-evals",
+      "url": "https://github.com/benchflow-ai/awesome-evals",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Curadoria anotada sobre avaliação de agentes (540+ links, 143 notas): papers, ferramentas, benchmarks e playbook executável de evals",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0-1.0 (lista); recursos linkados mantêm licenças próprias",
+      "como_integrar": "Leitura direta em Markdown; PATTERNS.md como referência de evals no projeto",
+      "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+      "rea": false,
+      "estrelas": 1567,
+      "forks": 250,
+      "ultimo_push": "2026-12-31T12:01:48Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 70,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 27.1,
+        "forks": 7.7,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      },
+      "tags": [
+        "agentes",
+        "curadoria"
+      ],
+      "autor": "benchflow-ai",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "mokevnin-dev-quality-gates",
+      "nome": "mokevnin/dev-quality-gates",
+      "url": "https://github.com/mokevnin/dev-quality-gates",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Curadoria opinativa de quality gates: uma ferramenta recomendada por tarefa (lint, testes, segredos, CI, hooks), com limites declarados e critério de falhar o build",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "CC0-1.0 (lista)",
+      "como_integrar": "Apontar o agente p/ o guia de adoção do repo ou consultar o JSON de ferramentas",
+      "sinalizacao": "✅ Aberto — CC0-1.0 (lista)",
+      "rea": false,
+      "estrelas": 454,
+      "forks": 31,
+      "ultimo_push": "2026-12-27T15:04:46Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 64,
+      "faixa": "nicho",
+      "score_detalhe": {
+        "estrelas": 22.6,
+        "forks": 4.8,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 7.0
+      },
+      "tags": [
+        "agentes",
+        "curadoria",
+        "qualidade",
+        "testes"
+      ],
+      "autor": "mokevnin",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "regards-design",
+      "nome": "regards.design",
+      "url": "https://www.regards.design/",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Biblioteca de 3.190+ seções de 340+ sites buscáveis por aparência (editorial, glassy, brutalist), tipo de seção e interações gravadas, com MCP p/ o agente buscar no meio da tarefa",
+      "codigo_aberto": "nao",
+      "licenca_ou_condicoes": "Serviço hospedado comercial: plano Free com limites diários/mensais e planos pagos; MCP incluído em todos os planos",
+      "como_integrar": "Conectar o MCP na conta e usar como referência de layout; não redistribuir o acervo",
+      "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão",
+      "rea": true,
+      "estrelas": null,
+      "forks": null,
+      "ultimo_push": null,
+      "metricas_coletadas_em": null,
+      "score": 40,
+      "faixa": "experimental",
+      "score_detalhe": {
+        "licenca": 8.0,
+        "integracao": 13.8,
+        "clareza_sinalizacao": 8,
+        "baseline_neutro_popularidade": 10
+      },
+      "tags": [
+        "agentes",
+        "curadoria",
+        "mcp"
+      ],
+      "autor": "regards.design",
+      "verificado_em": "2027-01-01"
+    },
+    {
+      "id": "alexpate-awesome-design-systems",
+      "nome": "alexpate/awesome-design-systems",
+      "url": "https://github.com/alexpate/awesome-design-systems",
+      "categoria_id": 10,
+      "categoria": "Curadorias e meta-recursos",
+      "descricao": "Curadoria ampla de design systems reais, marcando componentes, voz/tom, kit de design e código público",
+      "codigo_aberto": "sim",
+      "licenca_ou_condicoes": "Unlicense na lista; cada design system linkado tem licença própria",
+      "como_integrar": "Índice/link p/ escolher referências; conferir a licença de cada sistema antes de reutilizar",
+      "sinalizacao": "✅ Aberto — Unlicense (lista)",
+      "rea": false,
+      "estrelas": 26658,
+      "forks": 1727,
+      "ultimo_push": "2027-01-01T18:04:44Z",
+      "metricas_coletadas_em": "2026-12-30",
+      "score": 83,
+      "faixa": "sólido",
+      "score_detalhe": {
+        "estrelas": 37.6,
+        "forks": 10.3,
+        "atividade": 15.0,
+        "licenca": 15.0,
+        "integracao": 5.5
+      },
+      "tags": [
+        "audio",
+        "curadoria",
+        "design-system"
+      ],
+      "autor": "alexpate",
+      "verificado_em": "2027-01-01"
     }
   ]
 }

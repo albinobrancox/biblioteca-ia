@@ -1,7 +1,7 @@
 {
  "tag": "dados",
- "total": 33,
- "gerado_em": "2026-12-31",
+ "total": 43,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "markitdown",
@@ -25,6 +25,25 @@
     "imagem"
    ],
    "autor": "microsoft"
+  },
+  {
+   "id": "d3-d3-d3",
+   "nome": "D3 (d3/d3)",
+   "url": "https://github.com/d3/d3",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de dados sob medida em SVG/Canvas/HTML (escalas, eixos, layouts, geo), alternativa aos gráficos prontos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "ISC",
+   "como_integrar": "npm i d3 ou módulos d3-* isolados",
+   "sinalizacao": "✅ Código aberto — ISC",
+   "rea": false,
+   "score": 97,
+   "faixa": "destaque",
+   "tags": [
+    "dados"
+   ],
+   "autor": "d3"
   },
   {
    "id": "thedotmack-claude-mem",
@@ -69,6 +88,29 @@
    "autor": "public-apis"
   },
   {
+   "id": "d4vinci-scrapling",
+   "nome": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Framework Python de scraping/crawling (fetch stealth, spiders concorrentes, Markdown limpo) com servidor MCP e Agent Skill próprios; alternativa local ao Crawl4AI/Firecrawl",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause",
+   "como_integrar": "pip install com extra de IA p/ o MCP ou biblioteca/CLI; respeitar termos e robots.txt dos sites-alvo",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp",
+    "skills"
+   ],
+   "autor": "D4Vinci"
+  },
+  {
    "id": "unclecode-crawl4ai",
    "nome": "unclecode/crawl4ai",
    "url": "https://github.com/unclecode/crawl4ai",
@@ -110,6 +152,28 @@
     "saas"
    ],
    "autor": "awesome-selfhosted"
+  },
+  {
+   "id": "firecrawl-firecrawl",
+   "nome": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Busca, scraping e crawl da web devolvendo Markdown/JSON limpo p/ agentes, com MCP e CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "AGPL-3.0 no servidor; SDKs e alguns componentes MIT (varia por pacote); cloud tem recursos extras fechados",
+   "como_integrar": "API/SDK (Python/Node), MCP oficial ou self-host via Docker respeitando o copyleft AGPL",
+   "sinalizacao": "⚠️ Licença varia por pacote (AGPL-3.0 no núcleo, MIT nos SDKs)",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "mcp"
+   ],
+   "autor": "firecrawl"
   },
   {
    "id": "duckdb-duckdb",
@@ -221,6 +285,30 @@
    "autor": "vercel-labs"
   },
   {
+   "id": "opendatalab-mineru",
+   "nome": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Converte PDF, Office, scans e imagens em Markdown/JSON estruturado p/ RAG e agentes, com tabelas, fórmulas e OCR, rodando local; traz skill própria",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MinerU Open Source License: Apache-2.0 com termos adicionais (licença comercial acima de limites grandes de uso; atribuição visível em serviço online p/ terceiros)",
+   "como_integrar": "pip install mineru, CLI ou SDK Python; modelos baixam no primeiro uso",
+   "sinalizacao": "⚠️ Híbrido — Apache-2.0 com termos adicionais",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem",
+    "skills"
+   ],
+   "autor": "opendatalab"
+  },
+  {
    "id": "docling-project-docling",
    "nome": "docling-project/docling",
    "url": "https://github.com/docling-project/docling",
@@ -241,6 +329,28 @@
     "mcp"
    ],
    "autor": "docling-project"
+  },
+  {
+   "id": "nvidia-garak",
+   "nome": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Scanner de vulnerabilidades de LLM (red teaming) com 190+ probes: prompt injection, jailbreak, vazamento de dados e alucinação; complementa promptfoo/Inspect",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install garak apontando p/ modelo local ou endpoint REST; chaves só via variável de ambiente",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 86,
+   "faixa": "destaque",
+   "tags": [
+    "dados",
+    "ia-generativa",
+    "prompts",
+    "qualidade"
+   ],
+   "autor": "NVIDIA"
   },
   {
    "id": "k-dense-ai-scientific-agent-skills",
@@ -304,6 +414,27 @@
    "autor": "ant.design"
   },
   {
+   "id": "wikidata-query-service",
+   "nome": "Wikidata + Query Service",
+   "url": "https://query.wikidata.org",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Grafo de conhecimento com 120M+ itens: consultas SPARQL, API de entidades JSON/RDF e dumps completos de dados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "CC0 nos dados, sem atribuição exigida",
+   "como_integrar": "GET/POST SPARQL sem chave, com User-Agent identificável e respeito a 429",
+   "sinalizacao": "✅ Aberto — CC0 (dados)",
+   "rea": false,
+   "score": 82,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "query.wikidata.org"
+  },
+  {
    "id": "baidu-unlimited-ocr",
    "nome": "baidu/Unlimited-OCR",
    "url": "https://github.com/baidu/Unlimited-OCR",
@@ -348,6 +479,28 @@
     "skills"
    ],
    "autor": "googleanalytics"
+  },
+  {
+   "id": "schemathesis-schemathesis",
+   "nome": "schemathesis/schemathesis",
+   "url": "https://github.com/schemathesis/schemathesis",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Fuzzing e teste de APIs OpenAPI/GraphQL/gRPC/SOAP a partir do schema, incluindo fluxos stateful e violações de contrato",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "CLI, pytest ou GitHub Action; envia requisições reais que alteram dados, usar só em dev/staging",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "schemathesis"
   },
   {
    "id": "brasilapi",
@@ -578,6 +731,49 @@
    "autor": "basedosdados.org"
   },
   {
+   "id": "gbif-api",
+   "nome": "GBIF API",
+   "url": "https://techdocs.gbif.org/en/openapi/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "API de dados de biodiversidade: bilhões de registros de ocorrência de espécies + taxonomia p/ mapas, ciência e projetos de nicho",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados por dataset: CC0, CC BY ou CC BY-NC; leitura sem chave",
+   "como_integrar": "REST JSON em api.gbif.org, filtrando por licença na consulta p/ uso comercial",
+   "sinalizacao": "⚠️ Licença por dataset — filtrar CC0/CC BY antes de usar",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "api",
+    "dados"
+   ],
+   "autor": "techdocs.gbif.org"
+  },
+  {
+   "id": "allenai-objaverse-xl",
+   "nome": "allenai/objaverse-xl",
+   "url": "https://github.com/allenai/objaverse-xl",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Dataset de 10M+ objetos 3D com scripts/API de download p/ cenas, jogos e treino de modelos de imagem/3D",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Conjunto sob ODC-By v1.0, mas cada objeto tem licença própria (inclui variantes NC/SA e dados Polycam só não-comerciais); scripts Apache-2.0",
+   "como_integrar": "Baixar via scripts/API filtrando os metadados de licença de cada objeto antes de qualquer uso comercial",
+   "sinalizacao": "⚠️ Licença por objeto — conferir o item específico antes de usar",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "api",
+    "dados",
+    "ia-generativa",
+    "imagem"
+   ],
+   "autor": "allenai"
+  },
+  {
    "id": "open-meteo",
    "nome": "Open-Meteo",
    "url": "https://open-meteo.com/",
@@ -617,6 +813,27 @@
     "dados"
    ],
    "autor": "kaggle.com"
+  },
+  {
+   "id": "pncp-api-de-consultas",
+   "nome": "PNCP — API de consultas",
+   "url": "https://pncp.gov.br/api/consulta",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Licitações, contratações, atas e contratos de todos os entes públicos do Brasil (Lei 14.133/2021): base p/ alertas de editais e análise de compras públicas",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados oficiais públicos, sem licença CC nomeada; consulta pública, escrita credenciada",
+   "como_integrar": "REST/JSON sem autenticação p/ consultar (UF, município, modalidade, datas), paginando com calma",
+   "sinalizacao": "⚠️ Híbrido — consulta pública; conferir condições antes de redistribuir em massa",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados",
+    "login"
+   ],
+   "autor": "pncp.gov.br"
   },
   {
    "id": "aloth-awesome-ai-agents",

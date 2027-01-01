@@ -1,7 +1,7 @@
 {
  "tag": "css",
- "total": 22,
- "gerado_em": "2026-12-31",
+ "total": 29,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "hyperframes",
@@ -328,6 +328,52 @@
    "autor": "skeletonlabs"
   },
   {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen"
+  },
+  {
+   "id": "knadh-oat",
+   "nome": "knadh/oat",
+   "url": "https://github.com/knadh/oat",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Biblioteca de UI semântica e ultraleve (cerca de 10 KB de CSS+JS), zero dependências e sem framework/build; contraponto de nicho ao ecossistema React/Tailwind, com skill de agente no repo",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Incluir CSS/JS via CDN, npm ou download e escrever HTML semântico",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "knadh"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -350,6 +396,71 @@
     "vue"
    ],
    "autor": "chakra-ui"
+  },
+  {
+   "id": "argyleink-open-props",
+   "nome": "argyleink/open-props",
+   "url": "https://github.com/argyleink/open-props",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Tokens de design como CSS custom properties (cores, tamanhos, sombras, easings, animações) sem framework — alternativa CSS puro ao Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i open-props + import do CSS (ou pacotes individuais) e uso via var(--size-4)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "argyleink"
+  },
+  {
+   "id": "huntabyte-bits-ui",
+   "nome": "huntabyte/bits-ui",
+   "url": "https://github.com/huntabyte/bits-ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "svelte"
+   ],
+   "autor": "huntabyte"
+  },
+  {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick"
   },
   {
    "id": "jakubantalik-transitions-dev",
@@ -375,6 +486,29 @@
    "autor": "Jakubantalik"
   },
   {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller"
+  },
+  {
    "id": "shoelace-style-webawesome",
    "nome": "shoelace-style/webawesome",
    "url": "https://github.com/shoelace-style/webawesome",
@@ -394,6 +528,29 @@
     "design-system"
    ],
    "autor": "shoelace-style"
+  },
+  {
+   "id": "givemotion-givemotion",
+   "nome": "givemotion/givemotion",
+   "url": "https://github.com/givemotion/givemotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+   "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 67,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "givemotion"
   },
   {
    "id": "animate-css",

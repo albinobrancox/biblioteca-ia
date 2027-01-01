@@ -1,7 +1,7 @@
 {
  "tag": "documentacao",
- "total": 9,
- "gerado_em": "2026-12-31",
+ "total": 11,
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "deusdata-codebase-memory-mcp",
@@ -46,6 +46,29 @@
     "skills"
    ],
    "autor": "Graphify-Labs"
+  },
+  {
+   "id": "astro-withastro-astro",
+   "nome": "Astro (withastro/astro)",
+   "url": "https://github.com/withastro/astro",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Framework de sites de conteúdo com ilhas interativas e pouco JavaScript enviado; mistura React/Vue/Svelte só onde precisa, ótimo p/ landing e documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm create astro@latest; integrações via astro add",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "documentacao",
+    "landing",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withastro"
   },
   {
    "id": "meta-astryx",
@@ -176,6 +199,29 @@
     "qualidade"
    ],
    "autor": "docusaurus.io"
+  },
+  {
+   "id": "ibelick-motion-primitives",
+   "nome": "ibelick/motion-primitives",
+   "url": "https://github.com/ibelick/motion-primitives",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Kit de componentes animados React sobre Motion e Tailwind (efeitos de texto, números, dock, diálogo morphing), p/ copiar e customizar",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo; existe Motion-Primitives Pro pago e separado, fora do repo",
+   "como_integrar": "Copiar o componente da documentação ou via CLI do projeto",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; Pro pago à parte",
+   "rea": false,
+   "score": 75,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "css",
+    "design-system",
+    "documentacao",
+    "react"
+   ],
+   "autor": "ibelick"
   },
   {
    "id": "llms-txt",

@@ -33,7 +33,7 @@
     "react"
    ],
    "autor": "ui.shadcn.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tailwind-css",
@@ -63,7 +63,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "radix-ui",
@@ -91,7 +91,7 @@
    },
    "tags": [],
    "autor": "radix-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "material-ui-mui",
@@ -121,7 +121,7 @@
     "react"
    ],
    "autor": "mui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ant-design",
@@ -152,7 +152,7 @@
     "design-system"
    ],
    "autor": "ant.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "mantine",
@@ -182,7 +182,7 @@
     "design-system"
    ],
    "autor": "mantine.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "chakra-ui",
@@ -212,7 +212,7 @@
     "design-system"
    ],
    "autor": "chakra-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vuetify",
@@ -242,7 +242,7 @@
     "vue"
    ],
    "autor": "vuetifyjs.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "primevue-primereact",
@@ -273,7 +273,7 @@
     "vue"
    ],
    "autor": "primevue.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "magic-ui",
@@ -305,7 +305,7 @@
     "landing"
    ],
    "autor": "magicui.design",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "react-bits",
@@ -337,7 +337,7 @@
     "react"
    ],
    "autor": "reactbits.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "aceternity-ui",
@@ -368,7 +368,7 @@
     "landing"
    ],
    "autor": "ui.aceternity.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tailwind-plus",
@@ -398,7 +398,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "bootstrap",
@@ -429,7 +429,7 @@
     "design-system"
    ],
    "autor": "getbootstrap.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "daisyui",
@@ -460,7 +460,7 @@
     "design-system"
    ],
    "autor": "daisyui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "storybook",
@@ -492,7 +492,7 @@
     "testes"
    ],
    "autor": "storybook.js.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "tanstack-table-query",
@@ -520,7 +520,7 @@
    },
    "tags": [],
    "autor": "tanstack.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "recharts",
@@ -550,7 +550,7 @@
     "react"
    ],
    "autor": "recharts.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "base-ui",
@@ -582,7 +582,7 @@
     "react"
    ],
    "autor": "base-ui.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "meta-astryx",
@@ -617,7 +617,7 @@
     "react"
    ],
    "autor": "meta",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "shoelace-style-webawesome",
@@ -650,7 +650,7 @@
     "design-system"
    ],
    "autor": "shoelace-style",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "adobe-react-spectrum",
@@ -684,7 +684,7 @@
     "react"
    ],
    "autor": "adobe",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "nuxt-ui",
@@ -717,7 +717,7 @@
     "vue"
    ],
    "autor": "nuxt",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "skeletonlabs-skeleton",
@@ -751,7 +751,7 @@
     "svelte"
    ],
    "autor": "skeletonlabs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "chakra-ui-ark",
@@ -787,7 +787,7 @@
     "vue"
    ],
    "autor": "chakra-ui",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "copilotkit-copilotkit",
@@ -821,7 +821,7 @@
     "react"
    ],
    "autor": "CopilotKit",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openui-thesys",
@@ -858,7 +858,7 @@
     "vue"
    ],
    "autor": "thesysdev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "penpot",
@@ -893,7 +893,7 @@
     "saas"
    ],
    "autor": "penpot",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "xyflow-react-flow-svelte-flow-vue-flow",
@@ -929,7 +929,7 @@
     "vue"
    ],
    "autor": "xyflow",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "chenglou-pretext",
@@ -960,7 +960,307 @@
     "fontes"
    ],
    "autor": "chenglou",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "aidenybai-react-grab",
+   "nome": "aidenybai/react-grab",
+   "url": "https://github.com/aidenybai/react-grab",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Em desenvolvimento, copiar um elemento da UI React gerando contexto com componente e arquivo/linha p/ colar no agente de código",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npx grab@latest init na raiz (Next/Vite/Webpack), só em desenvolvimento",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 7814,
+   "forks": 346,
+   "ultimo_push": "2026-12-31T09:32:28Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.1,
+    "forks": 8.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "react"
+   ],
+   "autor": "aidenybai",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "huntabyte-bits-ui",
+   "nome": "huntabyte/bits-ui",
+   "url": "https://github.com/huntabyte/bits-ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 3733,
+   "forks": 281,
+   "ultimo_push": "2026-12-30T10:09:11Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.3,
+    "forks": 7.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "svelte"
+   ],
+   "autor": "huntabyte",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "argyleink-open-props",
+   "nome": "argyleink/open-props",
+   "url": "https://github.com/argyleink/open-props",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Tokens de design como CSS custom properties (cores, tamanhos, sombras, easings, animações) sem framework — alternativa CSS puro ao Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i open-props + import do CSS (ou pacotes individuais) e uso via var(--size-4)",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 5646,
+   "forks": 226,
+   "ultimo_push": "2026-12-31T13:04:24Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.9,
+    "forks": 7.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "css"
+   ],
+   "autor": "argyleink",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "bilalgursen-liquid-glass",
+   "nome": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Controles React desenhados em WebGL2 como lente de vidro com refração real e física de mola, um arquivo por componente; traz skill de agente e llms.txt próprios",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Registry shadcn ou copiar a pasta de componentes; exige React 19 e Tailwind v4",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 8549,
+   "forks": 490,
+   "ultimo_push": "2027-01-01T13:31:51Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.4,
+    "forks": 8.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 8.5
+   },
+   "tags": [
+    "3d",
+    "agentes",
+    "css",
+    "design-system",
+    "react",
+    "skills"
+   ],
+   "autor": "bilalgursen",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "flohoeller-affectui",
+   "nome": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Componentes React p/ interfaces de agentes de IA (tool calls, traces, aprovações, handoffs, contexto) e UI geral, um arquivo autossuficiente por item, sem Tailwind",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no repo (itens grátis); itens Pro são pagos e ficam fora do repo",
+   "como_integrar": "shadcn CLI pelo registry oficial, MCP próprio ou copiar o arquivo (React 19)",
+   "sinalizacao": "⚠️ Híbrido — MIT no repo; itens Pro pagos fora dele",
+   "rea": false,
+   "estrelas": 3238,
+   "forks": 214,
+   "ultimo_push": "2027-01-01T13:31:40Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 71,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 29.8,
+    "forks": 7.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "css",
+    "design-system",
+    "mcp",
+    "react"
+   ],
+   "autor": "flohoeller",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "knadh-oat",
+   "nome": "knadh/oat",
+   "url": "https://github.com/knadh/oat",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Biblioteca de UI semântica e ultraleve (cerca de 10 KB de CSS+JS), zero dependências e sem framework/build; contraponto de nicho ao ecossistema React/Tailwind, com skill de agente no repo",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Incluir CSS/JS via CDN, npm ou download e escrever HTML semântico",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 5789,
+   "forks": 270,
+   "ultimo_push": "2027-01-01T09:24:35Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.9,
+    "forks": 7.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "css",
+    "react",
+    "skills"
+   ],
+   "autor": "knadh",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "astro-withastro-astro",
+   "nome": "Astro (withastro/astro)",
+   "url": "https://github.com/withastro/astro",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Framework de sites de conteúdo com ilhas interativas e pouco JavaScript enviado; mistura React/Vue/Svelte só onde precisa, ótimo p/ landing e documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm create astro@latest; integrações via astro add",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 65151,
+   "forks": 4034,
+   "ultimo_push": "2027-01-01T19:09:14Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 92,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 40.9,
+    "forks": 11.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "documentacao",
+    "landing",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withastro",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "d3-d3-d3",
+   "nome": "D3 (d3/d3)",
+   "url": "https://github.com/d3/d3",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Visualização de dados sob medida em SVG/Canvas/HTML (escalas, eixos, layouts, geo), alternativa aos gráficos prontos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "ISC",
+   "como_integrar": "npm i d3 ou módulos d3-* isolados",
+   "sinalizacao": "✅ Código aberto — ISC",
+   "rea": false,
+   "estrelas": 114297,
+   "forks": 22635,
+   "ultimo_push": "2027-01-01T18:47:48Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 97,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 42.9,
+    "forks": 13.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "dados"
+   ],
+   "autor": "d3",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "maplibre-gl-js",
+   "nome": "MapLibre GL JS",
+   "url": "https://github.com/maplibre/maplibre-gl-js",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Mapas vetoriais interativos WebGL no navegador com estilo por JSON (fork aberto do Mapbox GL v1)",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "BSD-3-Clause no código; tiles/dados do provedor têm licença própria",
+   "como_integrar": "npm i maplibre-gl + fonte de tiles com atribuição (ex.: OpenStreetMap)",
+   "sinalizacao": "✅ Código aberto — BSD-3-Clause (tiles à parte)",
+   "rea": false,
+   "estrelas": 12502,
+   "forks": 1480,
+   "ultimo_push": "2027-01-01T18:27:58Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 85,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 34.8,
+    "forks": 10.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d"
+   ],
+   "autor": "maplibre",
+   "verificado_em": "2027-01-01"
   }
  ]
 }

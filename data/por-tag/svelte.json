@@ -1,8 +1,31 @@
 {
  "tag": "svelte",
- "total": 6,
- "gerado_em": "2026-12-31",
+ "total": 10,
+ "gerado_em": "2027-01-01",
  "itens": [
+  {
+   "id": "astro-withastro-astro",
+   "nome": "Astro (withastro/astro)",
+   "url": "https://github.com/withastro/astro",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Framework de sites de conteúdo com ilhas interativas e pouco JavaScript enviado; mistura React/Vue/Svelte só onde precisa, ótimo p/ landing e documentação",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm create astro@latest; integrações via astro add",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "documentacao",
+    "landing",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withastro"
+  },
   {
    "id": "xyflow-react-flow-svelte-flow-vue-flow",
    "nome": "xyflow (React Flow / Svelte Flow / Vue Flow)",
@@ -99,6 +122,51 @@
    "autor": "chakra-ui"
   },
   {
+   "id": "huntabyte-bits-ui",
+   "nome": "huntabyte/bits-ui",
+   "url": "https://github.com/huntabyte/bits-ui",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Primitivas headless acessíveis p/ Svelte 5 (base do shadcn-svelte): comportamento e acessibilidade prontos, visual livre em CSS/Tailwind",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i bits-ui e compor os componentes com o design system do projeto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "css",
+    "design-system",
+    "svelte"
+   ],
+   "autor": "huntabyte"
+  },
+  {
+   "id": "threlte-threlte",
+   "nome": "threlte/threlte",
+   "url": "https://github.com/threlte/threlte",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo em Svelte (equivalente Svelte do React Three Fiber) p/ cenas 3D e animação, com extras, física Rapier e XR em pacotes separados",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @threlte/core three e montar a cena com componentes Svelte",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "svelte"
+   ],
+   "autor": "threlte"
+  },
+  {
    "id": "iconify",
    "nome": "Iconify",
    "url": "https://github.com/iconify/iconify",
@@ -145,6 +213,31 @@
     "vue"
    ],
    "autor": "DavidHDev"
+  },
+  {
+   "id": "withevergrow-withicons",
+   "nome": "withevergrow/withicons",
+   "url": "https://github.com/withevergrow/withicons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "1.200 ícones desenhados à mão em 34 estilos bem diferentes (clay, pixel, sketch, brutal, kawaii), todos animados, com loaders; forte contra visual genérico",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (nome e logo fora da licença)",
+   "como_integrar": "Pacotes npm p/ React/Vue/Svelte e outros, Iconify, MCP e skill de busca por significado",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "score": 54,
+   "faixa": "nicho",
+   "tags": [
+    "animacao",
+    "icones",
+    "mcp",
+    "react",
+    "skills",
+    "svelte",
+    "vue"
+   ],
+   "autor": "withevergrow"
   }
  ]
 }

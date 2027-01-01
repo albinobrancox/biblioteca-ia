@@ -35,7 +35,7 @@
     "video"
    ],
    "autor": "heygen-com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "motion-canvas",
@@ -66,7 +66,7 @@
     "video"
    ],
    "autor": "motioncanvas.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "revideo",
@@ -98,7 +98,7 @@
     "video"
    ],
    "autor": "midrender",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "manim",
@@ -129,7 +129,7 @@
     "video"
    ],
    "autor": "manim.community",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "moviepy",
@@ -161,7 +161,7 @@
     "video"
    ],
    "autor": "Zulko",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "editly",
@@ -193,7 +193,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "ffmpeg",
@@ -224,7 +224,7 @@
     "video"
    ],
    "autor": "ffmpeg.org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "remotion",
@@ -256,7 +256,7 @@
     "video"
    ],
    "autor": "remotion.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "remocn",
@@ -288,7 +288,7 @@
     "video"
    ],
    "autor": "remocn.dev",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "lottie-lottie-web",
@@ -320,7 +320,7 @@
     "video"
    ],
    "autor": "airbnb",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "lottiefiles",
@@ -352,7 +352,7 @@
     "video"
    ],
    "autor": "lottiefiles.com",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "whisper-cpp",
@@ -384,7 +384,7 @@
     "video"
    ],
    "autor": "ggml-org",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "opencut",
@@ -416,7 +416,7 @@
     "video"
    ],
    "autor": "OpenCut-app",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "losslesscut",
@@ -448,7 +448,7 @@
     "video"
    ],
    "autor": "mifi",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "shotstack-creatomate-json2video",
@@ -480,7 +480,7 @@
     "video"
    ],
    "autor": "shotstack.io",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openfilm",
@@ -516,7 +516,7 @@
     "video"
    ],
    "autor": "openfilm",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "openmontageinc-openmontage",
@@ -550,7 +550,7 @@
     "video"
    ],
    "autor": "OpenMontageInc",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "vanilagy-mediabunny",
@@ -584,7 +584,7 @@
     "video"
    ],
    "autor": "Vanilagy",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -619,7 +619,7 @@
     "video"
    ],
    "autor": "getopenscreen",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "leonxlnx-cinetic",
@@ -654,7 +654,7 @@
     "video"
    ],
    "autor": "Leonxlnx",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "0xsline-openchatcut",
@@ -690,7 +690,7 @@
     "video"
    ],
    "autor": "0xsline",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
   },
   {
    "id": "velornlabs-velorn",
@@ -725,7 +725,279 @@
     "video"
    ],
    "autor": "VelornLabs",
-   "verificado_em": "2026-12-31"
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "nexu-io-openmotion",
+   "nome": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Estúdio de vídeo agêntico: recria um vídeo de referência como motion graphics HTML editável com o brand kit do usuário e exporta MP4",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código); templates/assets de marcas e saídas de provedores BYOK (imagem/voz/música) têm termos próprios",
+   "como_integrar": "Skill/MCP no agente (npx skills add nexu-io/openmotion --skill openmotion) ou self-host; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 21867,
+   "forks": 2206,
+   "ultimo_push": "2026-12-31T19:24:33Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.8,
+    "forks": 10.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "nexu-io",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "augani-openreel-video",
+   "nome": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo completo no navegador (WebCodecs/WebGPU, timeline multitrack, legendas, color grading), alternativa aberta ao CapCut, com MCP p/ agente",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Editor web ou self-host (Node 22.13+ / pnpm); o chat de IA é opcional e envia instruções/frames ao endpoint escolhido — ativar com ciência",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 6928,
+   "forks": 1078,
+   "ultimo_push": "2026-12-31T18:27:43Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.6,
+    "forks": 9.7,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "mcp",
+    "video"
+   ],
+   "autor": "Augani",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "jub0t-concat",
+   "nome": "jub0t/Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor de vídeo local estilo CapCut (legendas, remoção de fundo, cortes por transcrição) com servidor MCP embutido: o agente edita o mesmo projeto da interface",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "AGPL-3.0-or-later (copyleft de rede); opções extras de licença p/ produto fechado pequeno e comercial",
+   "como_integrar": "App desktop oficial ou MCP local e API JSON-RPC",
+   "sinalizacao": "✅ Código aberto — AGPL-3.0-or-later",
+   "rea": false,
+   "estrelas": 31289,
+   "forks": 3809,
+   "ultimo_push": "2027-01-01T13:38:57Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 90,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.2,
+    "forks": 11.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "mcp",
+    "video"
+   ],
+   "autor": "jub0t",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "vincentwei1021-video-shotcraft",
+   "nome": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Skill p/ agentes que monta promo de vídeo de produto em Remotion a partir de capturas reais da página, com receitas de planos, corte no beat e sound design",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (código/docs); áudio Freesound por arquivo (CC0/CC BY, manter créditos) e Remotion com licença própria",
+   "como_integrar": "npx skills add Vincentwei1021/video-shotcraft; revisar a skill antes de usar",
+   "sinalizacao": "✅ Código aberto — Apache-2.0; ⚠️ áudio por arquivo e licença do Remotion",
+   "rea": false,
+   "estrelas": 30227,
+   "forks": 2781,
+   "ultimo_push": "2027-01-01T13:38:29Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 86,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 38.0,
+    "forks": 11.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills",
+    "video"
+   ],
+   "autor": "Vincentwei1021",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "givemotion-givemotion",
+   "nome": "givemotion/givemotion",
+   "url": "https://github.com/givemotion/givemotion",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Motor HTML/CSS p/ MP4 feito p/ agentes, zero dependências npm, 12 estilos prontos e re-render só dos trechos alterados; alternativa enxuta ao HyperFrames/Remotion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (fontes SIL OFL; Chrome/ffmpeg à parte)",
+   "como_integrar": "npx givemotion init ou skill do agente; Node 20+ e ffmpeg",
+   "sinalizacao": "✅ Código aberto — MIT (nicho promissor)",
+   "rea": false,
+   "estrelas": 637,
+   "forks": 79,
+   "ultimo_push": "2027-01-01T07:47:33Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 67,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 23.8,
+    "forks": 6.1,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "css",
+    "skills",
+    "video"
+   ],
+   "autor": "givemotion",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "wyattblue-auto-editor",
+   "nome": "WyattBlue/auto-editor",
+   "url": "https://github.com/WyattBlue/auto-editor",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "CLI que corta silêncios e trechos parados de vídeo automaticamente e exporta a timeline p/ Premiere/Resolve/Final Cut/Shotcut/Kdenlive/OTIO",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Unlicense (domínio público)",
+   "como_integrar": "Binário das releases do GitHub por CLI; conferir --help da versão (flags mudam)",
+   "sinalizacao": "✅ Aberto — Unlicense",
+   "rea": false,
+   "estrelas": 6730,
+   "forks": 894,
+   "ultimo_push": "2027-01-01T19:12:00Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 82,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 32.5,
+    "forks": 9.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "WyattBlue",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "opentimelineio-otio",
+   "nome": "OpenTimelineIO (OTIO)",
+   "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Formato/API aberto de intercâmbio de timelines de edição de vídeo: ponte entre o pipeline do agente e o editor humano",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "pip install OpenTimelineIO; adaptadores p/ FCP XML/FCPXML",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 2203,
+   "forks": 393,
+   "ultimo_push": "2027-01-01T18:48:08Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 28.4,
+    "forks": 8.3,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "api",
+    "video"
+   ],
+   "autor": "AcademySoftwareFoundation",
+   "verificado_em": "2027-01-01"
+  },
+  {
+   "id": "ffmpegwasm-ffmpeg-wasm",
+   "nome": "ffmpegwasm/ffmpeg.wasm",
+   "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "FFmpeg em WebAssembly: converter, cortar e comprimir áudio/vídeo 100% no navegador, sem upload",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Wrapper JS MIT; core distribuído compilado com GPL/libx264, obrigações variam por build/pacote",
+   "como_integrar": "npm i @ffmpeg/ffmpeg @ffmpeg/util + core via CDN; multithread exige COOP/COEP",
+   "sinalizacao": "⚠️ Híbrido — MIT no wrapper, GPL no core; conferir o build antes de distribuir",
+   "rea": false,
+   "estrelas": 18142,
+   "forks": 1141,
+   "ultimo_push": "2027-01-01T16:39:28Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.2,
+    "forks": 9.8,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "audio",
+    "video"
+   ],
+   "autor": "ffmpegwasm",
+   "verificado_em": "2027-01-01"
   }
  ]
 }
