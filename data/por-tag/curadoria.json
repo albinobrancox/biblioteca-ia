@@ -1,7 +1,7 @@
 {
  "tag": "curadoria",
- "total": 42,
- "gerado_em": "2027-01-01",
+ "total": 45,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -48,6 +48,28 @@
     "login"
    ],
    "autor": "public-apis"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo"
   },
   {
    "id": "sindresorhus-awesome",
@@ -324,6 +346,27 @@
    "autor": "cursor"
   },
   {
+   "id": "lycheeverse-lychee",
+   "nome": "lycheeverse/lychee",
+   "url": "https://github.com/lycheeverse/lychee",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador rápido de links quebrados e e-mails em Markdown, HTML e sites; qualidade de documentação e catálogos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT e Apache-2.0 (LICENSE-MIT e LICENSE-APACHE)",
+   "como_integrar": "CLI, hook de pre-commit ou GitHub Action lycheeverse/lychee-action",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "curadoria",
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "lycheeverse"
+  },
+  {
    "id": "piotrkulpinski-open-source-alternatives",
    "nome": "piotrkulpinski/open-source-alternatives",
    "url": "https://github.com/piotrkulpinski/open-source-alternatives",
@@ -341,6 +384,27 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski"
+  },
+  {
+   "id": "hesreallyhim-awesome-claude-code",
+   "nome": "hesreallyhim/awesome-claude-code",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria seletiva de skills, hooks, plugins, subagentes e guias p/ agentes de código; índice de descoberta",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "CC BY-NC-ND 4.0 (não comercial, sem derivados); itens linkados têm licenças próprias",
+   "como_integrar": "Consultar como índice; não redistribuir versão modificada nem usar comercialmente sem o mantenedor",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (CC BY-NC-ND 4.0)",
+   "rea": true,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "hesreallyhim"
   },
   {
    "id": "bestofjs-bestofjs",

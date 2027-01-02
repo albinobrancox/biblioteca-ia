@@ -1,7 +1,7 @@
 {
  "tag": "documentacao",
- "total": 12,
- "gerado_em": "2027-01-01",
+ "total": 13,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "deusdata-codebase-memory-mcp",
@@ -197,6 +197,27 @@
     "qualidade"
    ],
    "autor": "vale-cli"
+  },
+  {
+   "id": "lycheeverse-lychee",
+   "nome": "lycheeverse/lychee",
+   "url": "https://github.com/lycheeverse/lychee",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador rápido de links quebrados e e-mails em Markdown, HTML e sites; qualidade de documentação e catálogos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT e Apache-2.0 (LICENSE-MIT e LICENSE-APACHE)",
+   "como_integrar": "CLI, hook de pre-commit ou GitHub Action lycheeverse/lychee-action",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "curadoria",
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "lycheeverse"
   },
   {
    "id": "ibelick-motion-primitives",

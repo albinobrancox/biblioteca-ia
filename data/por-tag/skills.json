@@ -1,7 +1,7 @@
 {
  "tag": "skills",
- "total": 78,
- "gerado_em": "2027-01-01",
+ "total": 84,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "morluto-rea",
@@ -264,6 +264,28 @@
     "skills"
    ],
    "autor": "D4Vinci"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo"
   },
   {
    "id": "tt-a1i-archify",
@@ -1000,6 +1022,28 @@
    "autor": "K-Dense-AI"
   },
   {
+   "id": "kajisho5-ffmpeg-skill",
+   "nome": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill + MCP de edição de vídeo p/ agentes: 41 ferramentas FFmpeg estruturadas (cortes, legendas, grading, vertical, loudness) rodando local, sem nuvem nem chave",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (trechos adaptados de browser-use/video-use, também MIT, declarados no LICENSE)",
+   "como_integrar": "npx ffmpeg-skill setup e registrar skill/MCP no agente; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "kajisho5"
+  },
+  {
    "id": "ueberdosis-tiptap",
    "nome": "ueberdosis/tiptap",
    "url": "https://github.com/ueberdosis/tiptap",
@@ -1044,6 +1088,27 @@
     "video"
    ],
    "autor": "nexu-io"
+  },
+  {
+   "id": "0x0funky-agent-sprite-forge",
+   "nome": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "5 skills que viram pipeline de arte 2D p/ jogos: personagens pixel art, spritesheets animadas, tilemaps e exportação p/ Godot/Unity/Tiled",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; a pintura usa CLI de imagem logado ou chave de API própria",
+   "como_integrar": "npx skills add 0x0funky/agent-sprite-forge -g só nas skills usadas; revisar scripts antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "0x0funky"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -1332,6 +1397,28 @@
    "autor": "google-labs-code"
   },
   {
+   "id": "exa-labs-exa-mcp-server",
+   "nome": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial da Exa: busca web semântica e leitura de páginas limpas p/ o agente pesquisar com fontes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no servidor; a API de busca por trás é serviço com cota/pago, termos próprios",
+   "como_integrar": "MCP remoto https://mcp.exa.ai/mcp (sem chave, com limite) ou servidor local do repo",
+   "sinalizacao": "✅ Código aberto — MIT (servidor); API com cota",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "fontes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "exa-labs"
+  },
+  {
    "id": "software-mansion-typegpu",
    "nome": "software-mansion/TypeGPU",
    "url": "https://github.com/software-mansion/TypeGPU",
@@ -1352,6 +1439,27 @@
     "typescript"
    ],
    "autor": "software-mansion"
+  },
+  {
+   "id": "hesreallyhim-awesome-claude-code",
+   "nome": "hesreallyhim/awesome-claude-code",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria seletiva de skills, hooks, plugins, subagentes e guias p/ agentes de código; índice de descoberta",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "CC BY-NC-ND 4.0 (não comercial, sem derivados); itens linkados têm licenças próprias",
+   "como_integrar": "Consultar como índice; não redistribuir versão modificada nem usar comercialmente sem o mantenedor",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (CC BY-NC-ND 4.0)",
+   "rea": true,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "hesreallyhim"
   },
   {
    "id": "grafana-mcp-grafana",
@@ -1706,6 +1814,27 @@
     "skills"
    ],
    "autor": "hub.docker.com"
+  },
+  {
+   "id": "getsentry-sentry-mcp",
+   "nome": "getsentry/sentry-mcp",
+   "url": "https://github.com/getsentry/sentry-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Sentry: agente lê issues, stack traces e eventos de produção e propõe a correção na mesma sessão",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-Apache-2.0 (source-available; uso interno ok, uso concorrente proibido; vira Apache-2.0 após 2 anos de cada versão)",
+   "como_integrar": "MCP remoto https://mcp.sentry.dev/mcp com OAuth, escopado por org/projeto",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1)",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "getsentry"
   }
  ]
 }

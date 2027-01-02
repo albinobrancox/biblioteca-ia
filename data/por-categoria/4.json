@@ -33,7 +33,7 @@
     "vue"
    ],
    "autor": "motion.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "gsap",
@@ -64,7 +64,7 @@
     "scroll"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "three-js-https-threejs-org-exemplos",
@@ -95,7 +95,7 @@
     "animacao"
    ],
    "autor": "threejs.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "react-three-fiber-drei",
@@ -128,7 +128,7 @@
     "react"
    ],
    "autor": "pmndrs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "lenis",
@@ -159,7 +159,7 @@
     "scroll"
    ],
    "autor": "lenis.darkroom.engineering",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "anime-js",
@@ -189,7 +189,7 @@
     "animacao"
    ],
    "autor": "animejs.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "codrops",
@@ -222,7 +222,7 @@
     "scroll"
    ],
    "autor": "tympanus.net",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "shadertoy",
@@ -252,7 +252,7 @@
     "animacao"
    ],
    "autor": "shadertoy.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "codepen",
@@ -283,7 +283,7 @@
     "css"
    ],
    "autor": "codepen.io",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vanta-js",
@@ -315,7 +315,7 @@
     "animacao"
    ],
    "autor": "tengbao",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tsparticles",
@@ -346,7 +346,7 @@
     "animacao"
    ],
    "autor": "tsparticles",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "animate-css",
@@ -377,7 +377,7 @@
     "css"
    ],
    "autor": "animate.style",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "autoanimate",
@@ -407,7 +407,7 @@
     "animacao"
    ],
    "autor": "auto-animate.formkit.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "react-spring",
@@ -438,7 +438,7 @@
     "react"
    ],
    "autor": "react-spring.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "aos",
@@ -470,7 +470,7 @@
     "scroll"
    ],
    "autor": "michalsnik",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "barba-js",
@@ -500,7 +500,7 @@
     "animacao"
    ],
    "autor": "barba.js.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "lygia",
@@ -531,7 +531,7 @@
     "animacao"
    ],
    "autor": "patriciogonzalezvivo",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "gsap-demos-showcase",
@@ -562,7 +562,7 @@
     "curadoria"
    ],
    "autor": "gsap.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "paper-shaders",
@@ -593,7 +593,7 @@
     "react"
    ],
    "autor": "shaders.paper.design",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "pixijs-pixijs",
@@ -625,7 +625,7 @@
     "animacao"
    ],
    "autor": "pixijs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "uxcentury-open-bone",
@@ -658,7 +658,7 @@
     "mcp"
    ],
    "autor": "UXCentury",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "processing-p5-js",
@@ -692,7 +692,7 @@
     "ia-generativa"
    ],
    "autor": "processing",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "davidhdev-canvas-ui",
@@ -728,7 +728,7 @@
     "vue"
    ],
    "autor": "DavidHDev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "babylonjs-babylon-js",
@@ -761,7 +761,7 @@
     "typescript"
    ],
    "autor": "BabylonJS",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "rive-app-rive-wasm",
@@ -793,7 +793,7 @@
     "react"
    ],
    "autor": "rive-app",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "fournarin-claymation",
@@ -827,7 +827,7 @@
     "skills"
    ],
    "autor": "fournarin",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "jakubantalik-transitions-dev",
@@ -862,7 +862,7 @@
     "skills"
    ],
    "autor": "Jakubantalik",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "software-mansion-typegpu",
@@ -896,7 +896,7 @@
     "typescript"
    ],
    "autor": "software-mansion",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "threlte-threlte",
@@ -931,7 +931,7 @@
     "svelte"
    ],
    "autor": "threlte",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "unicorn-studio",
@@ -964,7 +964,7 @@
     "mcp"
    ],
    "autor": "unicorn.studio",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "21ar-open-ui",
@@ -997,7 +997,7 @@
     "design-system"
    ],
    "autor": "21ar",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ibelick-motion-primitives",
@@ -1032,7 +1032,7 @@
     "react"
    ],
    "autor": "ibelick",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "theatre-js",
@@ -1064,7 +1064,7 @@
     "animacao"
    ],
    "autor": "theatre-js",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "phaser",
@@ -1099,7 +1099,7 @@
     "typescript"
    ],
    "autor": "phaserjs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "oframe-ogl",
@@ -1133,7 +1133,7 @@
     "landing"
    ],
    "autor": "oframe",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "argyleink-gl-flip",
@@ -1166,7 +1166,7 @@
     "api"
    ],
    "autor": "argyleink",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "oframe-ogpu",
@@ -1200,7 +1200,76 @@
     "api"
    ],
    "autor": "oframe",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "barvian-number-flow",
+   "nome": "barvian/number-flow",
+   "url": "https://github.com/barvian/number-flow",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componente de número animado dígito a dígito (preços, KPIs, contadores) com formatação Intl e respeito a prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @number-flow/react (há Vue/Svelte/vanilla) no lugar do número estático",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 8327,
+   "forks": 200,
+   "ultimo_push": "2027-01-01T23:00:34Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 81,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 33.3,
+    "forks": 7.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "animacao",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "barvian",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "tresjs-tres",
+   "nome": "Tresjs/tres",
+   "url": "https://github.com/Tresjs/tres",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo com componentes Vue (equivalente Vue do React Three Fiber), helpers Cientos e integração Nuxt; cenas 3D e animação no navegador",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @tresjs/core three e montar a cena como componentes Vue dentro de <TresCanvas>",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 3813,
+   "forks": 216,
+   "ultimo_push": "2027-01-01T12:56:36Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.4,
+    "forks": 7.5,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "vue"
+   ],
+   "autor": "Tresjs",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

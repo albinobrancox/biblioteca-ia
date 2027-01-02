@@ -1,7 +1,7 @@
 {
  "tag": "react",
- "total": 35,
- "gerado_em": "2027-01-01",
+ "total": 41,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "astro-withastro-astro",
@@ -25,6 +25,27 @@
     "vue"
    ],
    "autor": "withastro"
+  },
+  {
+   "id": "videojs-video-js",
+   "nome": "videojs/video.js",
+   "url": "https://github.com/videojs/video.js/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Player de vídeo web modular e composável (HTML/React), reconstrução que uniu Video.js, Plyr, Vidstack, Media Chrome e Mux Player",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm i @videojs/html ou @videojs/react e compor controles/skin no layout",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "react",
+    "video"
+   ],
+   "autor": "videojs"
   },
   {
    "id": "shadcn-ui",
@@ -271,6 +292,26 @@
    "autor": "ueberdosis"
   },
   {
+   "id": "microsoft-fluentui-system-icons",
+   "nome": "microsoft/fluentui-system-icons",
+   "url": "https://github.com/microsoft/fluentui-system-icons",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Ícones da linguagem Fluent (regular/filled, vários tamanhos) em SVG e pacotes p/ React, Android, iOS e Flutter",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm install @fluentui/svg-icons ou usar os SVGs de assets/ direto",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "icones",
+    "react"
+   ],
+   "autor": "microsoft"
+  },
+  {
    "id": "radix-ui",
    "nome": "Radix UI",
    "url": "https://www.radix-ui.com/",
@@ -375,6 +416,28 @@
    "autor": "iconoir.com"
   },
   {
+   "id": "barvian-number-flow",
+   "nome": "barvian/number-flow",
+   "url": "https://github.com/barvian/number-flow",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componente de número animado dígito a dígito (preços, KPIs, contadores) com formatação Intl e respeito a prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @number-flow/react (há Vue/Svelte/vanilla) no lugar do número estático",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "barvian"
+  },
+  {
    "id": "skeletonlabs-skeleton",
    "nome": "skeletonlabs/skeleton",
    "url": "https://github.com/skeletonlabs/skeleton",
@@ -443,6 +506,28 @@
    "autor": "knadh"
   },
   {
+   "id": "chakra-ui-zag",
+   "nome": "chakra-ui/zag",
+   "url": "https://github.com/chakra-ui/zag",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Lógica headless e acessível de componentes (diálogo, menu, combobox, date picker) como máquinas de estado, p/ React/Vue/Solid/Svelte/vanilla",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @zag-js/<componente> + adaptador do framework e ligar os prop getters ao markup/estilo próprios",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -485,6 +570,29 @@
     "react"
    ],
    "autor": "aidenybai"
+  },
+  {
+   "id": "tresjs-tres",
+   "nome": "Tresjs/tres",
+   "url": "https://github.com/Tresjs/tres",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo com componentes Vue (equivalente Vue do React Three Fiber), helpers Cientos e integração Nuxt; cenas 3D e animação no navegador",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @tresjs/core three e montar a cena como componentes Vue dentro de <TresCanvas>",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "vue"
+   ],
+   "autor": "Tresjs"
   },
   {
    "id": "threlte-threlte",
@@ -625,6 +733,28 @@
     "vue"
    ],
    "autor": "DavidHDev"
+  },
+  {
+   "id": "gl-transitions-gl-transitions",
+   "nome": "gl-transitions/gl-transitions",
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Coleção de 100+ transições GLSL entre duas imagens/vídeos numa especificação única, com pacotes p/ web, React e render de vídeo via CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no projeto; cada transição declara a própria licença no cabeçalho (maioria MIT, duas BSD)",
+   "como_integrar": "npm i gl-transitions e aplicar o shader com progress 0→1 entre os frames",
+   "sinalizacao": "⚠️ Híbrido — conferir a licença no cabeçalho da transição escolhida",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "imagem",
+    "react",
+    "video"
+   ],
+   "autor": "gl-transitions"
   },
   {
    "id": "react-bits",

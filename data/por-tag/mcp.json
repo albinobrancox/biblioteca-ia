@@ -1,7 +1,7 @@
 {
  "tag": "mcp",
- "total": 59,
- "gerado_em": "2027-01-01",
+ "total": 62,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "morluto-rea",
@@ -614,6 +614,28 @@
    "autor": "googleapis"
   },
   {
+   "id": "kajisho5-ffmpeg-skill",
+   "nome": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill + MCP de edição de vídeo p/ agentes: 41 ferramentas FFmpeg estruturadas (cortes, legendas, grading, vertical, loudness) rodando local, sem nuvem nem chave",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (trechos adaptados de browser-use/video-use, também MIT, declarados no LICENSE)",
+   "como_integrar": "npx ffmpeg-skill setup e registrar skill/MCP no agente; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "kajisho5"
+  },
+  {
    "id": "getzep-graphiti",
    "nome": "getzep/graphiti",
    "url": "https://github.com/getzep/graphiti",
@@ -966,6 +988,28 @@
    "autor": "anthropics"
   },
   {
+   "id": "exa-labs-exa-mcp-server",
+   "nome": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial da Exa: busca web semântica e leitura de páginas limpas p/ o agente pesquisar com fontes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no servidor; a API de busca por trás é serviço com cota/pago, termos próprios",
+   "como_integrar": "MCP remoto https://mcp.exa.ai/mcp (sem chave, com limite) ou servidor local do repo",
+   "sinalizacao": "✅ Código aberto — MIT (servidor); API com cota",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "fontes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "exa-labs"
+  },
+  {
    "id": "dicebear-dicebear",
    "nome": "dicebear/dicebear",
    "url": "https://github.com/dicebear/dicebear",
@@ -1274,6 +1318,27 @@
     "skills"
    ],
    "autor": "hub.docker.com"
+  },
+  {
+   "id": "getsentry-sentry-mcp",
+   "nome": "getsentry/sentry-mcp",
+   "url": "https://github.com/getsentry/sentry-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Sentry: agente lê issues, stack traces e eventos de produção e propõe a correção na mesma sessão",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-Apache-2.0 (source-available; uso interno ok, uso concorrente proibido; vira Apache-2.0 após 2 anos de cada versão)",
+   "como_integrar": "MCP remoto https://mcp.sentry.dev/mcp com OAuth, escopado por org/projeto",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1)",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "getsentry"
   },
   {
    "id": "regards-design",

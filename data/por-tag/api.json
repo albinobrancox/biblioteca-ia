@@ -1,7 +1,7 @@
 {
  "tag": "api",
- "total": 69,
- "gerado_em": "2027-01-01",
+ "total": 71,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "markitdown",
@@ -1085,6 +1085,27 @@
    "autor": "docs.openaq.org"
   },
   {
+   "id": "open-food-facts",
+   "nome": "Open Food Facts",
+   "url": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Base colaborativa mundial de produtos alimentícios (ingredientes, nutrição) consultável por código de barras via API; dados abertos p/ apps de comida/saúde",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Banco ODbL, conteúdos Database Contents License, imagens CC BY-SA",
+   "como_integrar": "GET na API JSON por barcode com User-Agent próprio; p/ volume, baixar os exports diários",
+   "sinalizacao": "⚠️ Híbrido — ODbL/DbCL/CC BY-SA por parte; ODbL exige share-alike da base derivada",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openfoodfacts.github.io"
+  },
+  {
    "id": "guidepup-guidepup",
    "nome": "guidepup/guidepup",
    "url": "https://github.com/guidepup/guidepup",
@@ -1256,6 +1277,26 @@
     "login"
    ],
    "autor": "pncp.gov.br"
+  },
+  {
+   "id": "mapbiomas-brasil",
+   "nome": "MapBiomas Brasil",
+   "url": "https://brasil.mapbiomas.org/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Mapas anuais de cobertura/uso da terra do Brasil (1985–2024) em GeoTIFF e estatísticas CSV/Excel; dados geoespaciais p/ projetos de meio ambiente",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados públicos e gratuitos com referência à fonte; toolkit declara CC BY 4.0, documentos de coleções citam CC BY-SA",
+   "como_integrar": "Baixar GeoTIFF/CSV da plataforma ou acessar assets no Google Earth Engine, citando a coleção",
+   "sinalizacao": "⚠️ Híbrido — confirmar a licença da coleção específica (CC BY × CC BY-SA)",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "api",
+    "dados"
+   ],
+   "autor": "brasil.mapbiomas.org"
   },
   {
    "id": "argyleink-gl-flip",

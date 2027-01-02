@@ -1,7 +1,7 @@
 {
  "tag": "prompts",
- "total": 10,
- "gerado_em": "2027-01-01",
+ "total": 11,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "openmontageinc-openmontage",
@@ -159,6 +159,28 @@
     "qualidade"
    ],
    "autor": "NVIDIA"
+  },
+  {
+   "id": "facebookresearch-sam2",
+   "nome": "facebookresearch/sam2",
+   "url": "https://github.com/facebookresearch/sam2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação visual por prompt (ponto/caixa) em imagens e vídeos, com rastreamento de objetos; modelo de IA generativa/visão p/ recortes e máscaras",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos checkpoints (fontes do demo em SIL OFL 1.1)",
+   "como_integrar": "Clonar, baixar checkpoint SAM 2.1 e usar os predictors de imagem/vídeo (ou via Hugging Face)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "prompts",
+    "video"
+   ],
+   "autor": "facebookresearch"
   },
   {
    "id": "promptfoo",

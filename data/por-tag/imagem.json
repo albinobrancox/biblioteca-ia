@@ -1,7 +1,7 @@
 {
  "tag": "imagem",
- "total": 40,
- "gerado_em": "2027-01-01",
+ "total": 43,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "markitdown",
@@ -260,6 +260,28 @@
     "imagem"
    ],
    "autor": "Tongyi-MAI"
+  },
+  {
+   "id": "facebookresearch-sam2",
+   "nome": "facebookresearch/sam2",
+   "url": "https://github.com/facebookresearch/sam2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação visual por prompt (ponto/caixa) em imagens e vídeos, com rastreamento de objetos; modelo de IA generativa/visão p/ recortes e máscaras",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos checkpoints (fontes do demo em SIL OFL 1.1)",
+   "como_integrar": "Clonar, baixar checkpoint SAM 2.1 e usar os predictors de imagem/vídeo (ou via Hugging Face)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "prompts",
+    "video"
+   ],
+   "autor": "facebookresearch"
   },
   {
    "id": "open-peeps-humaaans",
@@ -551,6 +573,28 @@
    "autor": "Tencent-Hunyuan"
   },
   {
+   "id": "gl-transitions-gl-transitions",
+   "nome": "gl-transitions/gl-transitions",
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Coleção de 100+ transições GLSL entre duas imagens/vídeos numa especificação única, com pacotes p/ web, React e render de vídeo via CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no projeto; cada transição declara a própria licença no cabeçalho (maioria MIT, duas BSD)",
+   "como_integrar": "npm i gl-transitions e aplicar o shader com progress 0→1 entre os frames",
+   "sinalizacao": "⚠️ Híbrido — conferir a licença no cabeçalho da transição escolhida",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "imagem",
+    "react",
+    "video"
+   ],
+   "autor": "gl-transitions"
+  },
+  {
    "id": "smithsonian-open-access",
    "nome": "Smithsonian Open Access",
    "url": "https://www.si.edu/openaccess/faq",
@@ -640,6 +684,27 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "openmoji",
+   "nome": "OpenMoji",
+   "url": "https://openmoji.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Emojis desenhados em estilo próprio, em SVG/PNG, p/ interfaces e vídeos sem depender dos emojis do sistema; banco de imagem/ícones aberto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Gráficos CC BY-SA 4.0 (atribuição + share-alike); código do repo LGPL-3.0",
+   "como_integrar": "Baixar SVG/PNG do repo ou montar a URL pelo codepoint Unicode do emoji",
+   "sinalizacao": "⚠️ Híbrido — arte CC BY-SA 4.0, código LGPL-3.0",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "icones",
+    "imagem",
+    "video"
+   ],
+   "autor": "openmoji.org"
   },
   {
    "id": "huggingface-diffusers-js",

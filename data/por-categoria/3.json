@@ -33,7 +33,7 @@
     "react"
    ],
    "autor": "ui.shadcn.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tailwind-css",
@@ -63,7 +63,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "radix-ui",
@@ -95,7 +95,7 @@
     "react"
    ],
    "autor": "radix-ui.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "material-ui-mui",
@@ -125,7 +125,7 @@
     "react"
    ],
    "autor": "mui.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ant-design",
@@ -156,7 +156,7 @@
     "design-system"
    ],
    "autor": "ant.design",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mantine",
@@ -186,7 +186,7 @@
     "design-system"
    ],
    "autor": "mantine.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "chakra-ui",
@@ -216,7 +216,7 @@
     "design-system"
    ],
    "autor": "chakra-ui.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vuetify",
@@ -246,7 +246,7 @@
     "vue"
    ],
    "autor": "vuetifyjs.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "primevue-primereact",
@@ -277,7 +277,7 @@
     "vue"
    ],
    "autor": "primevue.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "magic-ui",
@@ -309,7 +309,7 @@
     "landing"
    ],
    "autor": "magicui.design",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "react-bits",
@@ -341,7 +341,7 @@
     "react"
    ],
    "autor": "reactbits.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "aceternity-ui",
@@ -372,7 +372,7 @@
     "landing"
    ],
    "autor": "ui.aceternity.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tailwind-plus",
@@ -402,7 +402,7 @@
     "css"
    ],
    "autor": "tailwindcss.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "bootstrap",
@@ -433,7 +433,7 @@
     "design-system"
    ],
    "autor": "getbootstrap.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "daisyui",
@@ -464,7 +464,7 @@
     "design-system"
    ],
    "autor": "daisyui.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "storybook",
@@ -497,7 +497,7 @@
     "testes"
    ],
    "autor": "storybook.js.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tanstack-table-query",
@@ -529,7 +529,7 @@
     "typescript"
    ],
    "autor": "tanstack.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "recharts",
@@ -559,7 +559,7 @@
     "react"
    ],
    "autor": "recharts.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "base-ui",
@@ -591,7 +591,7 @@
     "react"
    ],
    "autor": "base-ui.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "meta-astryx",
@@ -626,7 +626,7 @@
     "react"
    ],
    "autor": "meta",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "shoelace-style-webawesome",
@@ -659,7 +659,7 @@
     "design-system"
    ],
    "autor": "shoelace-style",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "adobe-react-spectrum",
@@ -693,7 +693,7 @@
     "react"
    ],
    "autor": "adobe",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "nuxt-ui",
@@ -726,7 +726,7 @@
     "vue"
    ],
    "autor": "nuxt",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "skeletonlabs-skeleton",
@@ -760,7 +760,7 @@
     "svelte"
    ],
    "autor": "skeletonlabs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "chakra-ui-ark",
@@ -796,7 +796,7 @@
     "vue"
    ],
    "autor": "chakra-ui",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "copilotkit-copilotkit",
@@ -830,7 +830,7 @@
     "react"
    ],
    "autor": "CopilotKit",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openui-thesys",
@@ -867,7 +867,7 @@
     "vue"
    ],
    "autor": "thesysdev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "penpot",
@@ -902,7 +902,7 @@
     "saas"
    ],
    "autor": "penpot",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "xyflow-react-flow-svelte-flow-vue-flow",
@@ -938,7 +938,7 @@
     "vue"
    ],
    "autor": "xyflow",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "chenglou-pretext",
@@ -969,7 +969,7 @@
     "fontes"
    ],
    "autor": "chenglou",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "aidenybai-react-grab",
@@ -1001,7 +1001,7 @@
     "react"
    ],
    "autor": "aidenybai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "huntabyte-bits-ui",
@@ -1035,7 +1035,7 @@
     "svelte"
    ],
    "autor": "huntabyte",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "argyleink-open-props",
@@ -1067,7 +1067,7 @@
     "css"
    ],
    "autor": "argyleink",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "bilalgursen-liquid-glass",
@@ -1103,7 +1103,7 @@
     "skills"
    ],
    "autor": "bilalgursen",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "flohoeller-affectui",
@@ -1138,7 +1138,7 @@
     "react"
    ],
    "autor": "flohoeller",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "knadh-oat",
@@ -1172,7 +1172,7 @@
     "skills"
    ],
    "autor": "knadh",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "astro-withastro-astro",
@@ -1207,7 +1207,7 @@
     "vue"
    ],
    "autor": "withastro",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "d3-d3-d3",
@@ -1238,7 +1238,7 @@
     "dados"
    ],
    "autor": "d3",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "maplibre-gl-js",
@@ -1269,7 +1269,7 @@
     "3d"
    ],
    "autor": "maplibre",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ueberdosis-tiptap",
@@ -1304,7 +1304,7 @@
     "vue"
    ],
    "autor": "ueberdosis",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "unocss-unocss",
@@ -1336,7 +1336,7 @@
     "icones"
    ],
    "autor": "unocss",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "kobaltedev-kobalte",
@@ -1369,7 +1369,7 @@
     "design-system"
    ],
    "autor": "kobaltedev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "visgl-deck-gl",
@@ -1402,7 +1402,41 @@
     "react"
    ],
    "autor": "visgl",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "chakra-ui-zag",
+   "nome": "chakra-ui/zag",
+   "url": "https://github.com/chakra-ui/zag",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Lógica headless e acessível de componentes (diálogo, menu, combobox, date picker) como máquinas de estado, p/ React/Vue/Solid/Svelte/vanilla",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @zag-js/<componente> + adaptador do framework e ligar os prop getters ao markup/estilo próprios",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 5336,
+   "forks": 369,
+   "ultimo_push": "2027-01-01T23:37:40Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 80,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.6,
+    "forks": 8.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

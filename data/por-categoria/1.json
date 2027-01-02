@@ -32,7 +32,7 @@
     "testes"
    ],
    "autor": "agents.md",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "llms-txt",
@@ -64,7 +64,7 @@
     "skills"
    ],
    "autor": "llmstxt.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "agent-skills-agentskills-io",
@@ -95,7 +95,7 @@
     "skills"
    ],
    "autor": "agentskills.io",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "anthropics-skills",
@@ -128,7 +128,7 @@
     "skills"
    ],
    "autor": "anthropics",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "morluto-rea",
@@ -161,7 +161,7 @@
     "skills"
    ],
    "autor": "morluto",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mattpocock-skills",
@@ -194,7 +194,7 @@
     "skills"
    ],
    "autor": "mattpocock",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "obra-superpowers",
@@ -227,7 +227,7 @@
     "skills"
    ],
    "autor": "obra",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -263,7 +263,7 @@
     "skills"
    ],
    "autor": "nextlevelbuilder",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "leonxlnx-taste-skill",
@@ -298,7 +298,7 @@
     "video"
    ],
    "autor": "Leonxlnx",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "pbakaus-impeccable",
@@ -335,7 +335,7 @@
     "skills"
    ],
    "autor": "pbakaus",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tt-a1i-archify",
@@ -369,7 +369,7 @@
     "video"
    ],
    "autor": "tt-a1i",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "addyosmani-agent-skills",
@@ -401,7 +401,7 @@
     "skills"
    ],
    "autor": "addyosmani",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "voltagent-claude-code-skills",
@@ -434,7 +434,7 @@
     "skills"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "composiohq-awesome-claude-skills",
@@ -468,7 +468,7 @@
     "skills"
    ],
    "autor": "ComposioHQ",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "sagargupta16-awesome-skills",
@@ -501,7 +501,7 @@
     "skills"
    ],
    "autor": "Sagargupta16",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "skillmatic-ai-awesome-agent-skills",
@@ -534,7 +534,7 @@
     "skills"
    ],
    "autor": "skillmatic-ai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "patrickjs-awesome-cursorrules",
@@ -567,7 +567,7 @@
     "skills"
    ],
    "autor": "PatrickJS",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "prompts-chat",
@@ -601,7 +601,7 @@
     "skills"
    ],
    "autor": "f",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "fabric",
@@ -634,7 +634,7 @@
     "skills"
    ],
    "autor": "danielmiessler",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "official-mcp-registry",
@@ -667,7 +667,7 @@
     "skills"
    ],
    "autor": "registry.modelcontextprotocol.io",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "punkpeye-awesome-mcp-servers",
@@ -701,7 +701,7 @@
     "skills"
    ],
    "autor": "punkpeye",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "modelcontextprotocol-servers",
@@ -733,7 +733,7 @@
     "skills"
    ],
    "autor": "modelcontextprotocol",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "context7-upstash-context7",
@@ -768,7 +768,7 @@
     "skills"
    ],
    "autor": "upstash",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "microsoft-playwright-mcp",
@@ -801,7 +801,7 @@
     "skills"
    ],
    "autor": "microsoft",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "github-github-mcp-server",
@@ -834,7 +834,7 @@
     "skills"
    ],
    "autor": "github",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mcp-brasil-mcp-brasil",
@@ -868,7 +868,7 @@
     "skills"
    ],
    "autor": "Mcp-Brasil",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "github-mcp-registry-https-github-com-mcp-docker-mcp-catalog",
@@ -901,7 +901,7 @@
     "skills"
    ],
    "autor": "hub.docker.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vercel-labs-skills",
@@ -933,7 +933,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -968,7 +968,7 @@
     "skills"
    ],
    "autor": "ChromeDevTools",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "google-skills",
@@ -1001,7 +1001,7 @@
     "skills"
    ],
    "autor": "google",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "k-dense-ai-scientific-agent-skills",
@@ -1034,7 +1034,7 @@
     "skills"
    ],
    "autor": "K-Dense-AI",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vercel-labs-agent-desktop",
@@ -1069,7 +1069,7 @@
     "skills"
    ],
    "autor": "vercel-labs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "trailofbits-skills",
@@ -1101,7 +1101,7 @@
     "skills"
    ],
    "autor": "trailofbits",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "deusdata-codebase-memory-mcp",
@@ -1135,7 +1135,7 @@
     "skills"
    ],
    "autor": "DeusData",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "nvidia-skillspector",
@@ -1170,7 +1170,7 @@
     "skills"
    ],
    "autor": "NVIDIA",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dietrichgebert-ponytail",
@@ -1202,7 +1202,7 @@
     "skills"
    ],
    "autor": "DietrichGebert",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mksglu-context-mode",
@@ -1235,7 +1235,7 @@
     "skills"
    ],
    "autor": "mksglu",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mvanhorn-last30days-skill",
@@ -1267,7 +1267,7 @@
     "skills"
    ],
    "autor": "mvanhorn",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "sickn33-agentic-awesome-skills",
@@ -1301,7 +1301,7 @@
     "skills"
    ],
    "autor": "sickn33",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "cloudflare-security-audit-skill",
@@ -1333,7 +1333,7 @@
     "skills"
    ],
    "autor": "cloudflare",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "googleanalytics-google-analytics-mcp",
@@ -1369,7 +1369,7 @@
     "skills"
    ],
    "autor": "googleanalytics",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "affaan-m-ecc",
@@ -1401,7 +1401,7 @@
     "skills"
    ],
    "autor": "affaan-m",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "panniantong-agent-reach",
@@ -1434,7 +1434,7 @@
     "skills"
    ],
    "autor": "Panniantong",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mishafyi-openfigma-mcp",
@@ -1468,7 +1468,7 @@
     "skills"
    ],
    "autor": "mishafyi",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "juliusbrussee-caveman",
@@ -1500,7 +1500,7 @@
     "skills"
    ],
    "autor": "JuliusBrussee",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "cursor-plugins",
@@ -1534,7 +1534,7 @@
     "skills"
    ],
    "autor": "cursor",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "elementalsouls-claude-bughunter",
@@ -1566,7 +1566,7 @@
     "skills"
    ],
    "autor": "elementalsouls",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "google-labs-code-stitch-skills",
@@ -1599,7 +1599,7 @@
     "skills"
    ],
    "autor": "google-labs-code",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "obsidianmd-obsidian-skills",
@@ -1631,7 +1631,7 @@
     "skills"
    ],
    "autor": "obsidianmd",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "prefecthq-fastmcp",
@@ -1665,7 +1665,7 @@
     "skills"
    ],
    "autor": "PrefectHQ",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "coreyhaines31-marketingskills",
@@ -1698,7 +1698,7 @@
     "skills"
    ],
    "autor": "coreyhaines31",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "emilkowalski-skills",
@@ -1732,7 +1732,7 @@
     "skills"
    ],
    "autor": "emilkowalski",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "grafana-mcp-grafana",
@@ -1765,7 +1765,7 @@
     "skills"
    ],
    "autor": "grafana",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "googleapis-mcp-toolbox",
@@ -1799,7 +1799,139 @@
     "skills"
    ],
    "autor": "googleapis",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "kajisho5-ffmpeg-skill",
+   "nome": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill + MCP de edição de vídeo p/ agentes: 41 ferramentas FFmpeg estruturadas (cortes, legendas, grading, vertical, loudness) rodando local, sem nuvem nem chave",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (trechos adaptados de browser-use/video-use, também MIT, declarados no LICENSE)",
+   "como_integrar": "npx ffmpeg-skill setup e registrar skill/MCP no agente; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 20107,
+   "forks": 1627,
+   "ultimo_push": "2027-01-02T01:30:34Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.5,
+    "forks": 10.2,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "kajisho5",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "0x0funky-agent-sprite-forge",
+   "nome": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "5 skills que viram pipeline de arte 2D p/ jogos: personagens pixel art, spritesheets animadas, tilemaps e exportação p/ Godot/Unity/Tiled",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; a pintura usa CLI de imagem logado ou chave de API própria",
+   "como_integrar": "npx skills add 0x0funky/agent-sprite-forge -g só nas skills usadas; revisar scripts antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 16724,
+   "forks": 1351,
+   "ultimo_push": "2027-01-02T01:33:22Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 83,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 35.9,
+    "forks": 10.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "0x0funky",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "exa-labs-exa-mcp-server",
+   "nome": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial da Exa: busca web semântica e leitura de páginas limpas p/ o agente pesquisar com fontes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no servidor; a API de busca por trás é serviço com cota/pago, termos próprios",
+   "como_integrar": "MCP remoto https://mcp.exa.ai/mcp (sem chave, com limite) ou servidor local do repo",
+   "sinalizacao": "✅ Código aberto — MIT (servidor); API com cota",
+   "rea": false,
+   "estrelas": 5401,
+   "forks": 437,
+   "ultimo_push": "2027-01-02T00:28:57Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.7,
+    "forks": 8.4,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "fontes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "exa-labs",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "getsentry-sentry-mcp",
+   "nome": "getsentry/sentry-mcp",
+   "url": "https://github.com/getsentry/sentry-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Sentry: agente lê issues, stack traces e eventos de produção e propõe a correção na mesma sessão",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-Apache-2.0 (source-available; uso interno ok, uso concorrente proibido; vira Apache-2.0 após 2 anos de cada versão)",
+   "como_integrar": "MCP remoto https://mcp.sentry.dev/mcp com OAuth, escopado por org/projeto",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1)",
+   "rea": true,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 40,
+   "faixa": "experimental",
+   "score_detalhe": {
+    "licenca": 3.0,
+    "integracao": 7.0,
+    "renormalizado_sem_metricas": true
+   },
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "getsentry",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

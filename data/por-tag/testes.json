@@ -1,7 +1,7 @@
 {
  "tag": "testes",
- "total": 15,
- "gerado_em": "2027-01-01",
+ "total": 16,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "jsonplaceholder",
@@ -259,6 +259,27 @@
     "typescript"
    ],
    "autor": "antithesishq"
+  },
+  {
+   "id": "ibma-equal-access",
+   "nome": "IBMa/equal-access",
+   "url": "https://github.com/IBMa/equal-access",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Ferramentas IBM de checagem automatizada de acessibilidade (regras WCAG/IBM), alternativa ao axe-core p/ testes a11y",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Pacote npm accessibility-checker no CI (Playwright/Puppeteer/Selenium) ou extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "IBMa"
   },
   {
    "id": "agents-md",

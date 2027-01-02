@@ -1,7 +1,7 @@
 {
  "tag": "video",
- "total": 50,
- "gerado_em": "2027-01-01",
+ "total": 57,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "leonxlnx-taste-skill",
@@ -116,6 +116,27 @@
    "autor": "Comfy-Org"
   },
   {
+   "id": "videojs-video-js",
+   "nome": "videojs/video.js",
+   "url": "https://github.com/videojs/video.js/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Player de vídeo web modular e composável (HTML/React), reconstrução que uniu Video.js, Plyr, Vidstack, Media Chrome e Mux Player",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm i @videojs/html ou @videojs/react e compor controles/skin no layout",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "react",
+    "video"
+   ],
+   "autor": "videojs"
+  },
+  {
    "id": "opencut",
    "nome": "OpenCut",
    "url": "https://github.com/OpenCut-app/editor",
@@ -177,6 +198,26 @@
     "video"
    ],
    "autor": "jub0t"
+  },
+  {
+   "id": "glaxnimate",
+   "nome": "Glaxnimate",
+   "url": "https://glaxnimate.org/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor desktop de animação vetorial 2D/motion design que importa/exporta Lottie, SVG animado, GIF e WebP; criar Lottie sem After Effects",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0-or-later (alguns submódulos com termos próprios)",
+   "como_integrar": "Instalar o app (Linux/Windows/macOS), animar e exportar Lottie p/ o player web",
+   "sinalizacao": "✅ Código aberto — GPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "glaxnimate.org"
   },
   {
    "id": "losslesscut",
@@ -347,6 +388,28 @@
    "autor": "Wan-Video"
   },
   {
+   "id": "kajisho5-ffmpeg-skill",
+   "nome": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill + MCP de edição de vídeo p/ agentes: 41 ferramentas FFmpeg estruturadas (cortes, legendas, grading, vertical, loudness) rodando local, sem nuvem nem chave",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (trechos adaptados de browser-use/video-use, também MIT, declarados no LICENSE)",
+   "como_integrar": "npx ffmpeg-skill setup e registrar skill/MCP no agente; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "kajisho5"
+  },
+  {
    "id": "nexu-io-openmotion",
    "nome": "nexu-io/openmotion",
    "url": "https://github.com/nexu-io/openmotion",
@@ -368,6 +431,28 @@
     "video"
    ],
    "autor": "nexu-io"
+  },
+  {
+   "id": "facebookresearch-sam2",
+   "nome": "facebookresearch/sam2",
+   "url": "https://github.com/facebookresearch/sam2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação visual por prompt (ponto/caixa) em imagens e vídeos, com rastreamento de objetos; modelo de IA generativa/visão p/ recortes e máscaras",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos checkpoints (fontes do demo em SIL OFL 1.1)",
+   "como_integrar": "Clonar, baixar checkpoint SAM 2.1 e usar os predictors de imagem/vídeo (ou via Hugging Face)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "prompts",
+    "video"
+   ],
+   "autor": "facebookresearch"
   },
   {
    "id": "moviepy",
@@ -650,6 +735,26 @@
    "autor": "meituan-longcat"
   },
   {
+   "id": "lllyasviel-framepack",
+   "nome": "lllyasviel/FramePack",
+   "url": "https://github.com/lllyasviel/FramePack",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Image-to-video progressivo (até ~1 min) em GPU modesta (6 GB VRAM) com modelo 13B; IA generativa de vídeo local",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0; pesos sem licença declarada no card e derivados do HunyuanVideo (licença comunitária Tencent)",
+   "como_integrar": "Clonar e rodar demo_gradio.py (GPU NVIDIA); pesos baixam do Hugging Face",
+   "sinalizacao": "⚠️ Híbrido — código Apache-2.0; conferir a licença dos pesos antes de uso comercial",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "lllyasviel"
+  },
+  {
    "id": "editly",
    "nome": "Editly",
    "url": "https://github.com/mifi/editly",
@@ -758,6 +863,28 @@
     "video"
    ],
    "autor": "shinyobjectz"
+  },
+  {
+   "id": "gl-transitions-gl-transitions",
+   "nome": "gl-transitions/gl-transitions",
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Coleção de 100+ transições GLSL entre duas imagens/vídeos numa especificação única, com pacotes p/ web, React e render de vídeo via CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no projeto; cada transição declara a própria licença no cabeçalho (maioria MIT, duas BSD)",
+   "como_integrar": "npm i gl-transitions e aplicar o shader com progress 0→1 entre os frames",
+   "sinalizacao": "⚠️ Híbrido — conferir a licença no cabeçalho da transição escolhida",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "imagem",
+    "react",
+    "video"
+   ],
+   "autor": "gl-transitions"
   },
   {
    "id": "hunyuanvideo-tencent",
@@ -890,6 +1017,27 @@
     "video"
    ],
    "autor": "vostoklabs"
+  },
+  {
+   "id": "openmoji",
+   "nome": "OpenMoji",
+   "url": "https://openmoji.org/",
+   "categoria_id": 6,
+   "categoria": "Bancos de mídia e assets",
+   "descricao": "Emojis desenhados em estilo próprio, em SVG/PNG, p/ interfaces e vídeos sem depender dos emojis do sistema; banco de imagem/ícones aberto",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Gráficos CC BY-SA 4.0 (atribuição + share-alike); código do repo LGPL-3.0",
+   "como_integrar": "Baixar SVG/PNG do repo ou montar a URL pelo codepoint Unicode do emoji",
+   "sinalizacao": "⚠️ Híbrido — arte CC BY-SA 4.0, código LGPL-3.0",
+   "rea": false,
+   "score": 62,
+   "faixa": "nicho",
+   "tags": [
+    "icones",
+    "imagem",
+    "video"
+   ],
+   "autor": "openmoji.org"
   },
   {
    "id": "minimax-h3",

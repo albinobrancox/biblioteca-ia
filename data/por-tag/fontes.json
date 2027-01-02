@@ -1,7 +1,7 @@
 {
  "tag": "fontes",
- "total": 9,
- "gerado_em": "2027-01-01",
+ "total": 10,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -150,6 +150,28 @@
     "fontes"
    ],
    "autor": "fontsource.org"
+  },
+  {
+   "id": "exa-labs-exa-mcp-server",
+   "nome": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial da Exa: busca web semântica e leitura de páginas limpas p/ o agente pesquisar com fontes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no servidor; a API de busca por trás é serviço com cota/pago, termos próprios",
+   "como_integrar": "MCP remoto https://mcp.exa.ai/mcp (sem chave, com limite) ou servidor local do repo",
+   "sinalizacao": "✅ Código aberto — MIT (servidor); API com cota",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "fontes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "exa-labs"
   },
   {
    "id": "fontshare",

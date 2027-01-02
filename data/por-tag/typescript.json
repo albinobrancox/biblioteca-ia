@@ -1,7 +1,7 @@
 {
  "tag": "typescript",
- "total": 16,
- "gerado_em": "2027-01-01",
+ "total": 17,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "browser-use-browser-use",
@@ -154,6 +154,26 @@
     "typescript"
    ],
    "autor": "strands-agents"
+  },
+  {
+   "id": "superradcompany-microsandbox",
+   "nome": "superradcompany/microsandbox",
+   "url": "https://github.com/superradcompany/microsandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox local em microVMs com isolamento de hardware p/ rodar código não confiável do agente na própria máquina, sem servidor; ainda beta",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "SDK Python (uv add microsandbox), TypeScript, Rust ou Go; exige KVM no Linux ou Apple Silicon no macOS",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (beta)",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "superradcompany"
   },
   {
    "id": "tanstack-table-query",

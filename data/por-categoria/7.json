@@ -34,7 +34,7 @@
     "video"
    ],
    "autor": "Comfy-Org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "invokeai",
@@ -66,7 +66,7 @@
     "imagem"
    ],
    "autor": "invoke-ai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "automatic1111-sd-webui",
@@ -97,7 +97,7 @@
     "ia-generativa"
    ],
    "autor": "AUTOMATIC1111",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "hugging-face-diffusers",
@@ -128,7 +128,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "flux-1-schnell",
@@ -160,7 +160,7 @@
     "imagem"
    ],
    "autor": "black-forest-labs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "flux-1-2-dev-black-forest-labs",
@@ -193,7 +193,7 @@
     "qualidade"
    ],
    "autor": "black-forest-labs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "sdxl-stability-ai",
@@ -225,7 +225,7 @@
     "imagem"
    ],
    "autor": "Stability-AI",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "stable-diffusion-3-5",
@@ -257,7 +257,7 @@
     "imagem"
    ],
    "autor": "Stability-AI",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "wan-2-1-2-2",
@@ -290,7 +290,7 @@
     "video"
    ],
    "autor": "Wan-Video",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "cogvideox-https-github-com-zai-org-cogvideo-ltx-video",
@@ -320,7 +320,7 @@
     "video"
    ],
    "autor": "Lightricks",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "hunyuanvideo-tencent",
@@ -352,7 +352,7 @@
     "video"
    ],
    "autor": "Tencent-Hunyuan",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "whisper",
@@ -384,7 +384,7 @@
     "ia-generativa"
    ],
    "autor": "openai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "kokoro",
@@ -416,7 +416,7 @@
     "ia-generativa"
    ],
    "autor": "hexgrad",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "piper",
@@ -448,7 +448,7 @@
     "ia-generativa"
    ],
    "autor": "rhasspy",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "bark",
@@ -480,7 +480,7 @@
     "ia-generativa"
    ],
    "autor": "suno-ai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "musicgen-audiocraft-meta",
@@ -512,7 +512,7 @@
     "ia-generativa"
    ],
    "autor": "facebookresearch",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "rembg",
@@ -543,7 +543,7 @@
     "ia-generativa"
    ],
    "autor": "danielgatis",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "real-esrgan",
@@ -576,7 +576,7 @@
     "video"
    ],
    "autor": "xinntao",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "gfpgan",
@@ -607,7 +607,7 @@
     "ia-generativa"
    ],
    "autor": "TencentARC",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "midjourney-runway-elevenlabs-suno-referencia",
@@ -641,7 +641,7 @@
     "video"
    ],
    "autor": null,
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "qwen3-tts",
@@ -673,7 +673,7 @@
     "ia-generativa"
    ],
    "autor": "QwenLM",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ace-music-ace-step-1-5",
@@ -707,7 +707,7 @@
     "video"
    ],
    "autor": "ACE-Music",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "magenta-realtime-3",
@@ -739,7 +739,7 @@
     "prompts"
    ],
    "autor": "hf.co",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tongyi-mai-z-image",
@@ -771,7 +771,7 @@
     "imagem"
    ],
    "autor": "Tongyi-MAI",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openbmb-voxcpm",
@@ -804,7 +804,7 @@
     "ia-generativa"
    ],
    "autor": "OpenBMB",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "microsoft-trellis-2",
@@ -837,7 +837,7 @@
     "imagem"
    ],
    "autor": "microsoft",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "huggingface-diffusers-js",
@@ -871,7 +871,7 @@
     "video"
    ],
    "autor": "huggingface",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "flux-2-klein-4b-black-forest-labs",
@@ -905,7 +905,7 @@
     "imagem"
    ],
    "autor": "black-forest-labs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "lightricks-ltx-2",
@@ -939,7 +939,7 @@
     "video"
    ],
    "autor": "Lightricks",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "baidu-unlimited-svg",
@@ -971,7 +971,7 @@
     "imagem"
    ],
    "autor": "baidu",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "cohere-transcribe-2",
@@ -1002,7 +1002,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface.co",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "sandai-org-magi-2",
@@ -1036,7 +1036,7 @@
     "video"
    ],
    "autor": "SandAI-org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "qwenlm-qwen-image",
@@ -1068,7 +1068,7 @@
     "imagem"
    ],
    "autor": "QwenLM",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "tencent-hunyuan-hunyuan3d-2-1",
@@ -1101,7 +1101,7 @@
     "imagem"
    ],
    "autor": "Tencent-Hunyuan",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "zhengpeng7-birefnet",
@@ -1133,7 +1133,7 @@
     "imagem"
    ],
    "autor": "ZhengPeng7",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "meituan-longcat-longcat-video",
@@ -1167,7 +1167,7 @@
     "video"
    ],
    "autor": "meituan-longcat",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "minimax-h3",
@@ -1199,7 +1199,73 @@
     "video"
    ],
    "autor": "huggingface.co",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "facebookresearch-sam2",
+   "nome": "facebookresearch/sam2",
+   "url": "https://github.com/facebookresearch/sam2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação visual por prompt (ponto/caixa) em imagens e vídeos, com rastreamento de objetos; modelo de IA generativa/visão p/ recortes e máscaras",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos checkpoints (fontes do demo em SIL OFL 1.1)",
+   "como_integrar": "Clonar, baixar checkpoint SAM 2.1 e usar os predictors de imagem/vídeo (ou via Hugging Face)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "estrelas": 20457,
+   "forks": 2645,
+   "ultimo_push": "2027-01-02T00:38:56Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 84,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.6,
+    "forks": 10.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "prompts",
+    "video"
+   ],
+   "autor": "facebookresearch",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "lllyasviel-framepack",
+   "nome": "lllyasviel/FramePack",
+   "url": "https://github.com/lllyasviel/FramePack",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Image-to-video progressivo (até ~1 min) em GPU modesta (6 GB VRAM) com modelo 13B; IA generativa de vídeo local",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0; pesos sem licença declarada no card e derivados do HunyuanVideo (licença comunitária Tencent)",
+   "como_integrar": "Clonar e rodar demo_gradio.py (GPU NVIDIA); pesos baixam do Hugging Face",
+   "sinalizacao": "⚠️ Híbrido — código Apache-2.0; conferir a licença dos pesos antes de uso comercial",
+   "rea": false,
+   "estrelas": 17638,
+   "forks": 1816,
+   "ultimo_push": "2027-01-02T01:03:59Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 78,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 36.1,
+    "forks": 10.4,
+    "atividade": 15.0,
+    "licenca": 9.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "lllyasviel",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

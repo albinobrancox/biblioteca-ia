@@ -1,7 +1,7 @@
 {
  "tag": "svelte",
- "total": 10,
- "gerado_em": "2027-01-01",
+ "total": 12,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "astro-withastro-astro",
@@ -76,6 +76,28 @@
    "autor": "thesysdev"
   },
   {
+   "id": "barvian-number-flow",
+   "nome": "barvian/number-flow",
+   "url": "https://github.com/barvian/number-flow",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componente de número animado dígito a dígito (preços, KPIs, contadores) com formatação Intl e respeito a prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @number-flow/react (há Vue/Svelte/vanilla) no lugar do número estático",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "barvian"
+  },
+  {
    "id": "skeletonlabs-skeleton",
    "nome": "skeletonlabs/skeleton",
    "url": "https://github.com/skeletonlabs/skeleton",
@@ -96,6 +118,28 @@
     "svelte"
    ],
    "autor": "skeletonlabs"
+  },
+  {
+   "id": "chakra-ui-zag",
+   "nome": "chakra-ui/zag",
+   "url": "https://github.com/chakra-ui/zag",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Lógica headless e acessível de componentes (diálogo, menu, combobox, date picker) como máquinas de estado, p/ React/Vue/Solid/Svelte/vanilla",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @zag-js/<componente> + adaptador do framework e ligar os prop getters ao markup/estilo próprios",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui"
   },
   {
    "id": "chakra-ui-ark",

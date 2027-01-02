@@ -1,7 +1,7 @@
 {
  "tag": "ia-generativa",
- "total": 59,
- "gerado_em": "2027-01-01",
+ "total": 63,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "markitdown",
@@ -69,6 +69,28 @@
     "ia-generativa"
    ],
    "autor": "AUTOMATIC1111"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo"
   },
   {
    "id": "langchain",
@@ -300,6 +322,26 @@
     "testes"
    ],
    "autor": "confident-ai"
+  },
+  {
+   "id": "berriai-litellm",
+   "nome": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Gateway/SDK único estilo OpenAI p/ chamar vários provedores de LLM com roteamento, fallback, limites e custo por chave",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT fora de litellm/enterprise/; essa pasta tem licença própria separada",
+   "como_integrar": "pip install litellm como SDK ou proxy self-hosted (Docker)",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; não usar a pasta enterprise sem conferir a licença dela",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa"
+   ],
+   "autor": "BerriAI"
   },
   {
    "id": "copilotkit-copilotkit",
@@ -680,6 +722,28 @@
    "autor": "Tongyi-MAI"
   },
   {
+   "id": "facebookresearch-sam2",
+   "nome": "facebookresearch/sam2",
+   "url": "https://github.com/facebookresearch/sam2",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Segmentação visual por prompt (ponto/caixa) em imagens e vídeos, com rastreamento de objetos; modelo de IA generativa/visão p/ recortes e máscaras",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 no código e nos checkpoints (fontes do demo em SIL OFL 1.1)",
+   "como_integrar": "Clonar, baixar checkpoint SAM 2.1 e usar os predictors de imagem/vídeo (ou via Hugging Face)",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (código e pesos)",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "imagem",
+    "prompts",
+    "video"
+   ],
+   "autor": "facebookresearch"
+  },
+  {
    "id": "qwen3-tts",
    "nome": "Qwen3-TTS",
    "url": "https://github.com/QwenLM/Qwen3-TTS",
@@ -924,6 +988,26 @@
     "video"
    ],
    "autor": "meituan-longcat"
+  },
+  {
+   "id": "lllyasviel-framepack",
+   "nome": "lllyasviel/FramePack",
+   "url": "https://github.com/lllyasviel/FramePack",
+   "categoria_id": 7,
+   "categoria": "IA generativa aplicada a projetos",
+   "descricao": "Image-to-video progressivo (até ~1 min) em GPU modesta (6 GB VRAM) com modelo 13B; IA generativa de vídeo local",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Código Apache-2.0; pesos sem licença declarada no card e derivados do HunyuanVideo (licença comunitária Tencent)",
+   "como_integrar": "Clonar e rodar demo_gradio.py (GPU NVIDIA); pesos baixam do Hugging Face",
+   "sinalizacao": "⚠️ Híbrido — código Apache-2.0; conferir a licença dos pesos antes de uso comercial",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "ia-generativa",
+    "video"
+   ],
+   "autor": "lllyasviel"
   },
   {
    "id": "flux-2-klein-4b-black-forest-labs",

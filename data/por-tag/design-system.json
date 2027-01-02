@@ -1,7 +1,7 @@
 {
  "tag": "design-system",
- "total": 38,
- "gerado_em": "2027-01-01",
+ "total": 40,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -501,6 +501,28 @@
    "autor": "bilalgursen"
   },
   {
+   "id": "chakra-ui-zag",
+   "nome": "chakra-ui/zag",
+   "url": "https://github.com/chakra-ui/zag",
+   "categoria_id": 3,
+   "categoria": "Frontend",
+   "descricao": "Lógica headless e acessível de componentes (diálogo, menu, combobox, date picker) como máquinas de estado, p/ React/Vue/Solid/Svelte/vanilla",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @zag-js/<componente> + adaptador do framework e ligar os prop getters ao markup/estilo próprios",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 80,
+   "faixa": "sólido",
+   "tags": [
+    "design-system",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "chakra-ui"
+  },
+  {
    "id": "chakra-ui-ark",
    "nome": "chakra-ui/ark",
    "url": "https://github.com/chakra-ui/ark",
@@ -545,6 +567,29 @@
     "svelte"
    ],
    "autor": "huntabyte"
+  },
+  {
+   "id": "tresjs-tres",
+   "nome": "Tresjs/tres",
+   "url": "https://github.com/Tresjs/tres",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo com componentes Vue (equivalente Vue do React Three Fiber), helpers Cientos e integração Nuxt; cenas 3D e animação no navegador",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @tresjs/core three e montar a cena como componentes Vue dentro de <TresCanvas>",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "vue"
+   ],
+   "autor": "Tresjs"
   },
   {
    "id": "threlte-threlte",

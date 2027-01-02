@@ -1,7 +1,7 @@
 {
  "tag": "agentes",
- "total": 162,
- "gerado_em": "2027-01-01",
+ "total": 172,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "morluto-rea",
@@ -344,6 +344,28 @@
     "skills"
    ],
    "autor": "D4Vinci"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo"
   },
   {
    "id": "tt-a1i-archify",
@@ -878,6 +900,25 @@
    "autor": "ChromeDevTools"
   },
   {
+   "id": "topoteretes-cognee",
+   "nome": "topoteretes/cognee",
+   "url": "https://github.com/topoteretes/cognee",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de agentes em grafo de conhecimento + vetores: ingere documentos, código e conversas e recupera contexto entre sessões de forma rastreável",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; nuvem gerenciada opcional é serviço à parte",
+   "como_integrar": "pip install cognee ou Docker self-hosted",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes"
+   ],
+   "autor": "topoteretes"
+  },
+  {
    "id": "meta-astryx",
    "nome": "meta/astryx",
    "url": "https://github.com/meta/astryx",
@@ -1263,6 +1304,26 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol"
+  },
+  {
+   "id": "berriai-litellm",
+   "nome": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Gateway/SDK único estilo OpenAI p/ chamar vários provedores de LLM com roteamento, fallback, limites e custo por chave",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT fora de litellm/enterprise/; essa pasta tem licença própria separada",
+   "como_integrar": "pip install litellm como SDK ou proxy self-hosted (Docker)",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; não usar a pasta enterprise sem conferir a licença dela",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa"
+   ],
+   "autor": "BerriAI"
   },
   {
    "id": "copilotkit-copilotkit",
@@ -1833,6 +1894,28 @@
    "autor": "K-Dense-AI"
   },
   {
+   "id": "kajisho5-ffmpeg-skill",
+   "nome": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "Skill + MCP de edição de vídeo p/ agentes: 41 ferramentas FFmpeg estruturadas (cortes, legendas, grading, vertical, loudness) rodando local, sem nuvem nem chave",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT (trechos adaptados de browser-use/video-use, também MIT, declarados no LICENSE)",
+   "como_integrar": "npx ffmpeg-skill setup e registrar skill/MCP no agente; revisar antes de usar",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 84,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills",
+    "video"
+   ],
+   "autor": "kajisho5"
+  },
+  {
    "id": "crewai",
    "nome": "CrewAI",
    "url": "https://github.com/crewAIInc/crewAI",
@@ -1982,6 +2065,27 @@
    "autor": "webpro-nl"
   },
   {
+   "id": "0x0funky-agent-sprite-forge",
+   "nome": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "5 skills que viram pipeline de arte 2D p/ jogos: personagens pixel art, spritesheets animadas, tilemaps e exportação p/ Godot/Unity/Tiled",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; a pintura usa CLI de imagem logado ou chave de API própria",
+   "como_integrar": "npx skills add 0x0funky/agent-sprite-forge -g só nas skills usadas; revisar scripts antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "0x0funky"
+  },
+  {
    "id": "promptfoo",
    "nome": "promptfoo",
    "url": "https://github.com/promptfoo/promptfoo",
@@ -2001,6 +2105,26 @@
     "testes"
    ],
    "autor": "promptfoo"
+  },
+  {
+   "id": "superradcompany-microsandbox",
+   "nome": "superradcompany/microsandbox",
+   "url": "https://github.com/superradcompany/microsandbox",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Sandbox local em microVMs com isolamento de hardware p/ rodar código não confiável do agente na própria máquina, sem servidor; ainda beta",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "SDK Python (uv add microsandbox), TypeScript, Rust ou Go; exige KVM no Linux ou Apple Silicon no macOS",
+   "sinalizacao": "✅ Código aberto — Apache-2.0 (beta)",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "typescript"
+   ],
+   "autor": "superradcompany"
   },
   {
    "id": "getopenscreen-openscreen",
@@ -2595,6 +2719,28 @@
    "autor": "aidenybai"
   },
   {
+   "id": "exa-labs-exa-mcp-server",
+   "nome": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial da Exa: busca web semântica e leitura de páginas limpas p/ o agente pesquisar com fontes",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT no servidor; a API de busca por trás é serviço com cota/pago, termos próprios",
+   "como_integrar": "MCP remoto https://mcp.exa.ai/mcp (sem chave, com limite) ou servidor local do repo",
+   "sinalizacao": "✅ Código aberto — MIT (servidor); API com cota",
+   "rea": false,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "fontes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "exa-labs"
+  },
+  {
    "id": "inspect-ai",
    "nome": "Inspect AI",
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
@@ -2678,6 +2824,27 @@
     "imagem"
    ],
    "autor": "black-forest-labs"
+  },
+  {
+   "id": "hesreallyhim-awesome-claude-code",
+   "nome": "hesreallyhim/awesome-claude-code",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria seletiva de skills, hooks, plugins, subagentes e guias p/ agentes de código; índice de descoberta",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "CC BY-NC-ND 4.0 (não comercial, sem derivados); itens linkados têm licenças próprias",
+   "como_integrar": "Consultar como índice; não redistribuir versão modificada nem usar comercialmente sem o mantenedor",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (CC BY-NC-ND 4.0)",
+   "rea": true,
+   "score": 77,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "hesreallyhim"
   },
   {
    "id": "grafana-mcp-grafana",
@@ -3088,6 +3255,27 @@
    "autor": "docs.openaq.org"
   },
   {
+   "id": "open-food-facts",
+   "nome": "Open Food Facts",
+   "url": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Base colaborativa mundial de produtos alimentícios (ingredientes, nutrição) consultável por código de barras via API; dados abertos p/ apps de comida/saúde",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Banco ODbL, conteúdos Database Contents License, imagens CC BY-SA",
+   "como_integrar": "GET na API JSON por barcode com User-Agent próprio; p/ volume, baixar os exports diários",
+   "sinalizacao": "⚠️ Híbrido — ODbL/DbCL/CC BY-SA por parte; ODbL exige share-alike da base derivada",
+   "rea": false,
+   "score": 69,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openfoodfacts.github.io"
+  },
+  {
    "id": "skillmatic-ai-awesome-agent-skills",
    "nome": "skillmatic-ai/awesome-agent-skills",
    "url": "https://github.com/skillmatic-ai/awesome-agent-skills",
@@ -3431,6 +3619,27 @@
     "skills"
    ],
    "autor": "hub.docker.com"
+  },
+  {
+   "id": "getsentry-sentry-mcp",
+   "nome": "getsentry/sentry-mcp",
+   "url": "https://github.com/getsentry/sentry-mcp",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "MCP oficial do Sentry: agente lê issues, stack traces e eventos de produção e propõe a correção na mesma sessão",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "FSL-1.1-Apache-2.0 (source-available; uso interno ok, uso concorrente proibido; vira Apache-2.0 após 2 anos de cada versão)",
+   "como_integrar": "MCP remoto https://mcp.sentry.dev/mcp com OAuth, escopado por org/projeto",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (FSL-1.1)",
+   "rea": true,
+   "score": 40,
+   "faixa": "experimental",
+   "tags": [
+    "agentes",
+    "mcp",
+    "skills"
+   ],
+   "autor": "getsentry"
   },
   {
    "id": "regards-design",

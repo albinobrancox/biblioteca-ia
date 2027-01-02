@@ -1,6 +1,6 @@
 {
- "total": 131,
- "gerado_em": "2027-01-01",
+ "total": 136,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "morluto-rea",
@@ -426,6 +426,28 @@
     "skills"
    ],
    "autor": "D4Vinci"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 96,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo"
   },
   {
    "id": "tt-a1i-archify",
@@ -979,6 +1001,27 @@
    "autor": "phaserjs"
   },
   {
+   "id": "videojs-video-js",
+   "nome": "videojs/video.js",
+   "url": "https://github.com/videojs/video.js/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Player de vídeo web modular e composável (HTML/React), reconstrução que uniu Video.js, Plyr, Vidstack, Media Chrome e Mux Player",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm i @videojs/html ou @videojs/react e compor controles/skin no layout",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "react",
+    "video"
+   ],
+   "autor": "videojs"
+  },
+  {
    "id": "openbmb-voxcpm",
    "nome": "OpenBMB/VoxCPM",
    "url": "https://github.com/OpenBMB/VoxCPM",
@@ -1145,6 +1188,25 @@
    "autor": "ChromeDevTools"
   },
   {
+   "id": "topoteretes-cognee",
+   "nome": "topoteretes/cognee",
+   "url": "https://github.com/topoteretes/cognee",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Memória de agentes em grafo de conhecimento + vetores: ingere documentos, código e conversas e recupera contexto entre sessões de forma rastreável",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0; nuvem gerenciada opcional é serviço à parte",
+   "como_integrar": "pip install cognee ou Docker self-hosted",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "agentes"
+   ],
+   "autor": "topoteretes"
+  },
+  {
    "id": "shadcn-ui",
    "nome": "shadcn/ui",
    "url": "https://ui.shadcn.com/",
@@ -1296,6 +1358,26 @@
     "video"
    ],
    "autor": "jub0t"
+  },
+  {
+   "id": "glaxnimate",
+   "nome": "Glaxnimate",
+   "url": "https://glaxnimate.org/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor desktop de animação vetorial 2D/motion design que importa/exporta Lottie, SVG animado, GIF e WebP; criar Lottie sem After Effects",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0-or-later (alguns submódulos com termos próprios)",
+   "como_integrar": "Instalar o app (Linux/Windows/macOS), animar e exportar Lottie p/ o player web",
+   "sinalizacao": "✅ Código aberto — GPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "glaxnimate.org"
   },
   {
    "id": "cohere-transcribe-2",
@@ -1735,6 +1817,26 @@
     "typescript"
    ],
    "autor": "ag-ui-protocol"
+  },
+  {
+   "id": "berriai-litellm",
+   "nome": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "categoria_id": 2,
+   "categoria": "Boas práticas e infraestrutura para agentes/IA",
+   "descricao": "Gateway/SDK único estilo OpenAI p/ chamar vários provedores de LLM com roteamento, fallback, limites e custo por chave",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT fora de litellm/enterprise/; essa pasta tem licença própria separada",
+   "como_integrar": "pip install litellm como SDK ou proxy self-hosted (Docker)",
+   "sinalizacao": "⚠️ Híbrido — núcleo MIT; não usar a pasta enterprise sem conferir a licença dela",
+   "rea": false,
+   "score": 88,
+   "faixa": "destaque",
+   "tags": [
+    "agentes",
+    "ia-generativa"
+   ],
+   "autor": "BerriAI"
   },
   {
    "id": "copilotkit-copilotkit",

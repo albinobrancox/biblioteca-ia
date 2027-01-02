@@ -31,7 +31,7 @@
     "testes"
    ],
    "autor": "playwright.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vitest",
@@ -63,7 +63,7 @@
     "testes"
    ],
    "autor": "vitest.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "testing-library",
@@ -94,7 +94,7 @@
     "testes"
    ],
    "autor": "testing-library.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "eslint-typescript-eslint",
@@ -125,7 +125,7 @@
     "typescript"
    ],
    "autor": "eslint.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "prettier",
@@ -155,7 +155,7 @@
     "qualidade"
    ],
    "autor": "prettier.io",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "biome",
@@ -185,7 +185,7 @@
     "qualidade"
    ],
    "autor": "biomejs.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "axe-core",
@@ -217,7 +217,7 @@
     "qualidade"
    ],
    "autor": "dequelabs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "pa11y",
@@ -248,7 +248,7 @@
     "qualidade"
    ],
    "autor": "pa11y.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "lighthouse-lighthouse-ci",
@@ -282,7 +282,7 @@
     "seo"
    ],
    "autor": "GoogleChrome",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "style-dictionary",
@@ -313,7 +313,7 @@
     "qualidade"
    ],
    "autor": "styledictionary.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "gitleaks",
@@ -344,7 +344,7 @@
     "qualidade"
    ],
    "autor": "gitleaks",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "semgrep",
@@ -374,7 +374,7 @@
     "qualidade"
    ],
    "autor": "semgrep.dev",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "trivy-osv-scanner",
@@ -405,7 +405,7 @@
     "qualidade"
    ],
    "autor": "aquasecurity",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "renovate",
@@ -436,7 +436,7 @@
     "qualidade"
    ],
    "autor": "renovatebot",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dependabot-github",
@@ -467,7 +467,7 @@
     "qualidade"
    ],
    "autor": "dependabot",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "docusaurus",
@@ -498,7 +498,7 @@
     "qualidade"
    ],
    "autor": "docusaurus.io",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "wcag-wai-aria-authoring-practices",
@@ -529,7 +529,7 @@
     "qualidade"
    ],
    "autor": "w3.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "oxc-oxlint-oxfmt",
@@ -560,7 +560,7 @@
     "qualidade"
    ],
    "autor": "oxc-project",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "webpro-nl-knip",
@@ -593,7 +593,7 @@
     "qualidade"
    ],
    "autor": "webpro-nl",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ossf-scorecard",
@@ -627,7 +627,7 @@
     "qualidade"
    ],
    "autor": "ossf",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "zizmorcore-zizmor",
@@ -658,7 +658,7 @@
     "qualidade"
    ],
    "autor": "zizmorcore",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ast-grep-ast-grep",
@@ -690,7 +690,7 @@
     "qualidade"
    ],
    "autor": "ast-grep",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openhackai-openhack",
@@ -722,7 +722,7 @@
     "qualidade"
    ],
    "autor": "openhackai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mswjs-msw-mock-service-worker",
@@ -756,7 +756,7 @@
     "testes"
    ],
    "autor": "mswjs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "googlechrome-modern-web-guidance",
@@ -792,7 +792,7 @@
     "skills"
    ],
    "autor": "GoogleChrome",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "astral-sh-ty",
@@ -824,7 +824,7 @@
     "qualidade"
    ],
    "autor": "astral-sh",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "antithesishq-bombadil",
@@ -857,7 +857,7 @@
     "typescript"
    ],
    "autor": "antithesishq",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "guidepup-guidepup",
@@ -891,7 +891,7 @@
     "testes"
    ],
    "autor": "guidepup",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "astral-sh-ruff",
@@ -922,7 +922,7 @@
     "qualidade"
    ],
    "autor": "astral-sh",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "nvidia-garak",
@@ -956,7 +956,7 @@
     "qualidade"
    ],
    "autor": "NVIDIA",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openai-codex-security",
@@ -988,7 +988,7 @@
     "typescript"
    ],
    "autor": "openai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dubzzz-fast-check",
@@ -1023,7 +1023,7 @@
     "typescript"
    ],
    "autor": "dubzzz",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "schemathesis-schemathesis",
@@ -1057,7 +1057,7 @@
     "testes"
    ],
    "autor": "schemathesis",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "grafana-k6",
@@ -1092,7 +1092,7 @@
     "typescript"
    ],
    "autor": "grafana",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vale-cli-vale",
@@ -1124,7 +1124,104 @@
     "qualidade"
    ],
    "autor": "vale-cli",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "rhysd-actionlint",
+   "nome": "rhysd/actionlint",
+   "url": "https://github.com/rhysd/actionlint",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador estático de workflows do GitHub Actions: sintaxe, expressões, inputs de actions e riscos de injeção de script; qualidade de CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Binário local ou job de CI sobre .github/workflows",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "estrelas": 4523,
+   "forks": 321,
+   "ultimo_push": "2027-01-01T08:16:10Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 76,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 31.0,
+    "forks": 8.0,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "rhysd",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "lycheeverse-lychee",
+   "nome": "lycheeverse/lychee",
+   "url": "https://github.com/lycheeverse/lychee",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador rápido de links quebrados e e-mails em Markdown, HTML e sites; qualidade de documentação e catálogos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT e Apache-2.0 (LICENSE-MIT e LICENSE-APACHE)",
+   "como_integrar": "CLI, hook de pre-commit ou GitHub Action lycheeverse/lychee-action",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "estrelas": 4259,
+   "forks": 271,
+   "ultimo_push": "2027-01-02T00:14:30Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 79,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 30.8,
+    "forks": 7.8,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "curadoria",
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "lycheeverse",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "ibma-equal-access",
+   "nome": "IBMa/equal-access",
+   "url": "https://github.com/IBMa/equal-access",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Ferramentas IBM de checagem automatizada de acessibilidade (regras WCAG/IBM), alternativa ao axe-core p/ testes a11y",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Pacote npm accessibility-checker no CI (Playwright/Puppeteer/Selenium) ou extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 790,
+   "forks": 115,
+   "ultimo_push": "2026-12-12T14:03:30Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 71,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 24.6,
+    "forks": 6.6,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 10.0
+   },
+   "tags": [
+    "acessibilidade",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "IBMa",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

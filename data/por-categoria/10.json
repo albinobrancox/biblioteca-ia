@@ -31,7 +31,7 @@
     "curadoria"
    ],
    "autor": "sindresorhus",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "0ex-more-awesome",
@@ -62,7 +62,7 @@
     "curadoria"
    ],
    "autor": "0ex",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "fluyeporlaweb-awesome-design-stack",
@@ -94,7 +94,7 @@
     "skills"
    ],
    "autor": "fluyeporlaweb",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "awesome-design-resources-bryntay",
@@ -125,7 +125,7 @@
     "curadoria"
    ],
    "autor": "bryntay",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "awwwards",
@@ -155,7 +155,7 @@
     "curadoria"
    ],
    "autor": "awwwards.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "land-book-lapa-ninja",
@@ -186,7 +186,7 @@
     "landing"
    ],
    "autor": "land-book.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "godly-recent",
@@ -217,7 +217,7 @@
     "curadoria"
    ],
    "autor": "godly.website",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "siteinspire",
@@ -247,7 +247,7 @@
     "curadoria"
    ],
    "autor": "siteinspire.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mobbin",
@@ -277,7 +277,7 @@
     "curadoria"
    ],
    "autor": "mobbin.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "refero",
@@ -307,7 +307,7 @@
     "curadoria"
    ],
    "autor": "refero.design",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dribbble-https-dribbble-com-behance",
@@ -337,7 +337,7 @@
     "curadoria"
    ],
    "autor": "behance.net",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "css-design-awards-the-fwa",
@@ -368,7 +368,7 @@
     "curadoria"
    ],
    "autor": "cssdesignawards.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "one-page-love",
@@ -398,7 +398,7 @@
     "curadoria"
    ],
    "autor": "onepagelove.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "voltagent-awesome-design-md",
@@ -430,7 +430,7 @@
     "curadoria"
    ],
    "autor": "VoltAgent",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dukeluo-awesome-awesome-ai",
@@ -461,7 +461,7 @@
     "curadoria"
    ],
    "autor": "dukeluo",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "vostoklabs-ui-catalogue",
@@ -496,7 +496,7 @@
     "video"
    ],
    "autor": "vostoklabs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "awesome-selfhosted-awesome-selfhosted",
@@ -529,7 +529,7 @@
     "saas"
    ],
    "autor": "awesome-selfhosted",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "piotrkulpinski-open-source-alternatives",
@@ -560,7 +560,7 @@
     "curadoria"
    ],
    "autor": "piotrkulpinski",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "aloth-awesome-ai-agents",
@@ -593,7 +593,7 @@
     "dados"
    ],
    "autor": "aloth",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "benchflow-ai-awesome-evals",
@@ -625,7 +625,7 @@
     "curadoria"
    ],
    "autor": "benchflow-ai",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "mokevnin-dev-quality-gates",
@@ -659,7 +659,7 @@
     "testes"
    ],
    "autor": "mokevnin",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "regards-design",
@@ -691,7 +691,7 @@
     "mcp"
    ],
    "autor": "regards.design",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "alexpate-awesome-design-systems",
@@ -724,7 +724,7 @@
     "design-system"
    ],
    "autor": "alexpate",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "bestofjs-bestofjs",
@@ -756,7 +756,74 @@
     "curadoria"
    ],
    "autor": "bestofjs",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "shubhamsaboo-awesome-llm-apps",
+   "nome": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria com código de 100+ agentes, skills e apps RAG prontos p/ rodar, como ponto de partida de projetos de IA",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0 (repo); alguns templates exigem chave de API do modelo",
+   "como_integrar": "Clonar e usar a pasta do template desejado, conferindo dependências",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "estrelas": 150266,
+   "forks": 22237,
+   "ultimo_push": "2027-01-02T00:35:07Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 96,
+   "faixa": "destaque",
+   "score_detalhe": {
+    "estrelas": 44.0,
+    "forks": 13.9,
+    "atividade": 15.0,
+    "licenca": 15.0,
+    "integracao": 8.5
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "ia-generativa",
+    "skills"
+   ],
+   "autor": "Shubhamsaboo",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "hesreallyhim-awesome-claude-code",
+   "nome": "hesreallyhim/awesome-claude-code",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "categoria_id": 10,
+   "categoria": "Curadorias e meta-recursos",
+   "descricao": "Curadoria seletiva de skills, hooks, plugins, subagentes e guias p/ agentes de código; índice de descoberta",
+   "codigo_aberto": "nao",
+   "licenca_ou_condicoes": "CC BY-NC-ND 4.0 (não comercial, sem derivados); itens linkados têm licenças próprias",
+   "como_integrar": "Consultar como índice; não redistribuir versão modificada nem usar comercialmente sem o mantenedor",
+   "sinalizacao": "REA — verificar licença/uso antes de integrar; não copiar sem permissão (CC BY-NC-ND 4.0)",
+   "rea": true,
+   "estrelas": 61238,
+   "forks": 5158,
+   "ultimo_push": "2027-01-02T01:34:34Z",
+   "metricas_coletadas_em": "2026-12-30",
+   "score": 77,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "estrelas": 40.6,
+    "forks": 11.8,
+    "atividade": 15.0,
+    "licenca": 3.0,
+    "integracao": 7.0
+   },
+   "tags": [
+    "agentes",
+    "curadoria",
+    "skills"
+   ],
+   "autor": "hesreallyhim",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

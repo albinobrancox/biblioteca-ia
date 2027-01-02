@@ -1,7 +1,7 @@
 {
  "tag": "animacao",
- "total": 79,
- "gerado_em": "2027-01-01",
+ "total": 85,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "pbakaus-impeccable",
@@ -139,6 +139,27 @@
    "autor": "phaserjs"
   },
   {
+   "id": "videojs-video-js",
+   "nome": "videojs/video.js",
+   "url": "https://github.com/videojs/video.js/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Player de vídeo web modular e composável (HTML/React), reconstrução que uniu Video.js, Plyr, Vidstack, Media Chrome e Mux Player",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "npm i @videojs/html ou @videojs/react e compor controles/skin no layout",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 92,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "react",
+    "video"
+   ],
+   "autor": "videojs"
+  },
+  {
    "id": "opencut",
    "nome": "OpenCut",
    "url": "https://github.com/OpenCut-app/editor",
@@ -220,6 +241,26 @@
     "video"
    ],
    "autor": "jub0t"
+  },
+  {
+   "id": "glaxnimate",
+   "nome": "Glaxnimate",
+   "url": "https://glaxnimate.org/",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Editor desktop de animação vetorial 2D/motion design que importa/exporta Lottie, SVG animado, GIF e WebP; criar Lottie sem After Effects",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "GPL-3.0-or-later (alguns submódulos com termos próprios)",
+   "como_integrar": "Instalar o app (Linux/Windows/macOS), animar e exportar Lottie p/ o player web",
+   "sinalizacao": "✅ Código aberto — GPL-3.0-or-later",
+   "rea": false,
+   "score": 90,
+   "faixa": "destaque",
+   "tags": [
+    "animacao",
+    "video"
+   ],
+   "autor": "glaxnimate.org"
   },
   {
    "id": "processing-p5-js",
@@ -411,6 +452,27 @@
     "video"
    ],
    "autor": "nexu-io"
+  },
+  {
+   "id": "0x0funky-agent-sprite-forge",
+   "nome": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "categoria_id": 1,
+   "categoria": "Skills para agentes de IA e sua usabilidade",
+   "descricao": "5 skills que viram pipeline de arte 2D p/ jogos: personagens pixel art, spritesheets animadas, tilemaps e exportação p/ Godot/Unity/Tiled",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT; a pintura usa CLI de imagem logado ou chave de API própria",
+   "como_integrar": "npx skills add 0x0funky/agent-sprite-forge -g só nas skills usadas; revisar scripts antes",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 83,
+   "faixa": "sólido",
+   "tags": [
+    "agentes",
+    "animacao",
+    "skills"
+   ],
+   "autor": "0x0funky"
   },
   {
    "id": "moviepy",
@@ -680,6 +742,28 @@
    "autor": "WyattBlue"
   },
   {
+   "id": "barvian-number-flow",
+   "nome": "barvian/number-flow",
+   "url": "https://github.com/barvian/number-flow",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Componente de número animado dígito a dígito (preços, KPIs, contadores) com formatação Intl e respeito a prefers-reduced-motion",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Instalar @number-flow/react (há Vue/Svelte/vanilla) no lugar do número estático",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 81,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "react",
+    "svelte",
+    "vue"
+   ],
+   "autor": "barvian"
+  },
+  {
    "id": "vanilagy-mediabunny",
    "nome": "Vanilagy/mediabunny",
    "url": "https://github.com/Vanilagy/mediabunny",
@@ -824,6 +908,29 @@
     "animacao"
    ],
    "autor": "theatre-js"
+  },
+  {
+   "id": "tresjs-tres",
+   "nome": "Tresjs/tres",
+   "url": "https://github.com/Tresjs/tres",
+   "categoria_id": 4,
+   "categoria": "Efeitos de página e animação web",
+   "descricao": "Three.js declarativo com componentes Vue (equivalente Vue do React Three Fiber), helpers Cientos e integração Nuxt; cenas 3D e animação no navegador",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "npm i @tresjs/core three e montar a cena como componentes Vue dentro de <TresCanvas>",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 78,
+   "faixa": "sólido",
+   "tags": [
+    "3d",
+    "animacao",
+    "design-system",
+    "react",
+    "vue"
+   ],
+   "autor": "Tresjs"
   },
   {
    "id": "software-mansion-typegpu",
@@ -1134,6 +1241,28 @@
     "video"
    ],
    "autor": "shinyobjectz"
+  },
+  {
+   "id": "gl-transitions-gl-transitions",
+   "nome": "gl-transitions/gl-transitions",
+   "url": "https://github.com/gl-transitions/gl-transitions",
+   "categoria_id": 5,
+   "categoria": "Efeitos de vídeo e motion",
+   "descricao": "Coleção de 100+ transições GLSL entre duas imagens/vídeos numa especificação única, com pacotes p/ web, React e render de vídeo via CLI",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "MIT no projeto; cada transição declara a própria licença no cabeçalho (maioria MIT, duas BSD)",
+   "como_integrar": "npm i gl-transitions e aplicar o shader com progress 0→1 entre os frames",
+   "sinalizacao": "⚠️ Híbrido — conferir a licença no cabeçalho da transição escolhida",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "animacao",
+    "imagem",
+    "react",
+    "video"
+   ],
+   "autor": "gl-transitions"
   },
   {
    "id": "react-bits",

@@ -34,7 +34,7 @@
     "login"
    ],
    "autor": "public-apis",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "brasilapi",
@@ -65,7 +65,7 @@
     "dados"
    ],
    "autor": "brasilapi.com.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "ibge-servico-de-dados",
@@ -96,7 +96,7 @@
     "dados"
    ],
    "autor": "servicodados.ibge.gov.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "banco-central-dados-abertos-sgs",
@@ -127,7 +127,7 @@
     "dados"
    ],
    "autor": "api.bcb.gov.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "dados-gov-br",
@@ -159,7 +159,7 @@
     "dados"
    ],
    "autor": "dados.gov.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "viacep",
@@ -190,7 +190,7 @@
     "dados"
    ],
    "autor": "viacep.com.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openstreetmap-nominatim",
@@ -221,7 +221,7 @@
     "dados"
    ],
    "autor": "openstreetmap.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "open-meteo",
@@ -253,7 +253,7 @@
     "qualidade"
    ],
    "autor": "open-meteo.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "open-library-gutendex",
@@ -285,7 +285,7 @@
     "dados"
    ],
    "autor": "openlibrary.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "met-museum-open-access-art-institute-of-chicago",
@@ -316,7 +316,7 @@
     "dados"
    ],
    "autor": "metmuseum.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "jsonplaceholder",
@@ -348,7 +348,7 @@
     "testes"
    ],
    "autor": "jsonplaceholder.typicode.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "coingecko",
@@ -379,7 +379,7 @@
     "dados"
    ],
    "autor": "coingecko.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "hugging-face-hub-datasets",
@@ -411,7 +411,7 @@
     "ia-generativa"
    ],
    "autor": "huggingface.co",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "kaggle-datasets",
@@ -442,7 +442,7 @@
     "dados"
    ],
    "autor": "kaggle.com",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "awesome-public-datasets",
@@ -475,7 +475,7 @@
     "dados"
    ],
    "autor": "awesomedata",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "markitdown",
@@ -510,7 +510,7 @@
     "imagem"
    ],
    "autor": "microsoft",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "duckdb-duckdb",
@@ -543,7 +543,7 @@
     "dados"
    ],
    "autor": "duckdb",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "docling-project-docling",
@@ -577,7 +577,7 @@
     "mcp"
    ],
    "autor": "docling-project",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "base-dos-dados",
@@ -609,7 +609,7 @@
     "mcp"
    ],
    "autor": "basedosdados.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "unclecode-crawl4ai",
@@ -643,7 +643,7 @@
     "mcp"
    ],
    "autor": "unclecode",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openalex",
@@ -675,7 +675,7 @@
     "dados"
    ],
    "autor": "openalex.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "baidu-unlimited-ocr",
@@ -709,7 +709,7 @@
     "imagem"
    ],
    "autor": "baidu",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "firecrawl-firecrawl",
@@ -743,7 +743,7 @@
     "mcp"
    ],
    "autor": "firecrawl",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "gbif-api",
@@ -774,7 +774,7 @@
     "dados"
    ],
    "autor": "techdocs.gbif.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "opendatalab-mineru",
@@ -810,7 +810,7 @@
     "skills"
    ],
    "autor": "opendatalab",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "d4vinci-scrapling",
@@ -845,7 +845,7 @@
     "skills"
    ],
    "autor": "D4Vinci",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "wikidata-query-service",
@@ -877,7 +877,7 @@
     "dados"
    ],
    "autor": "query.wikidata.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "pncp-api-de-consultas",
@@ -909,7 +909,7 @@
     "login"
    ],
    "autor": "pncp.gov.br",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "okfn-brasil-querido-diario",
@@ -943,7 +943,7 @@
     "documentacao"
    ],
    "autor": "okfn-brasil",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
   },
   {
    "id": "openaq-api",
@@ -976,7 +976,70 @@
     "qualidade"
    ],
    "autor": "docs.openaq.org",
-   "verificado_em": "2027-01-01"
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "open-food-facts",
+   "nome": "Open Food Facts",
+   "url": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Base colaborativa mundial de produtos alimentícios (ingredientes, nutrição) consultável por código de barras via API; dados abertos p/ apps de comida/saúde",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Banco ODbL, conteúdos Database Contents License, imagens CC BY-SA",
+   "como_integrar": "GET na API JSON por barcode com User-Agent próprio; p/ volume, baixar os exports diários",
+   "sinalizacao": "⚠️ Híbrido — ODbL/DbCL/CC BY-SA por parte; ODbL exige share-alike da base derivada",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 69,
+   "faixa": "sólido",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 25.0,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "agentes",
+    "api",
+    "dados"
+   ],
+   "autor": "openfoodfacts.github.io",
+   "verificado_em": "2027-01-02"
+  },
+  {
+   "id": "mapbiomas-brasil",
+   "nome": "MapBiomas Brasil",
+   "url": "https://brasil.mapbiomas.org/",
+   "categoria_id": 8,
+   "categoria": "Dados e APIs",
+   "descricao": "Mapas anuais de cobertura/uso da terra do Brasil (1985–2024) em GeoTIFF e estatísticas CSV/Excel; dados geoespaciais p/ projetos de meio ambiente",
+   "codigo_aberto": "parcial",
+   "licenca_ou_condicoes": "Dados públicos e gratuitos com referência à fonte; toolkit declara CC BY 4.0, documentos de coleções citam CC BY-SA",
+   "como_integrar": "Baixar GeoTIFF/CSV da plataforma ou acessar assets no Google Earth Engine, citando a coleção",
+   "sinalizacao": "⚠️ Híbrido — confirmar a licença da coleção específica (CC BY × CC BY-SA)",
+   "rea": false,
+   "estrelas": null,
+   "forks": null,
+   "ultimo_push": null,
+   "metricas_coletadas_em": null,
+   "score": 62,
+   "faixa": "nicho",
+   "score_detalhe": {
+    "licenca": 24.0,
+    "integracao": 17.5,
+    "clareza_sinalizacao": 10,
+    "baseline_neutro_popularidade": 10
+   },
+   "tags": [
+    "api",
+    "dados"
+   ],
+   "autor": "brasil.mapbiomas.org",
+   "verificado_em": "2027-01-02"
   }
  ]
 }

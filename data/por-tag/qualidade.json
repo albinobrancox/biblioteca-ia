@@ -1,7 +1,7 @@
 {
  "tag": "qualidade",
- "total": 45,
- "gerado_em": "2027-01-01",
+ "total": 48,
+ "gerado_em": "2027-01-02",
  "itens": [
   {
    "id": "stablyai-orca",
@@ -682,6 +682,27 @@
    "autor": "vale-cli"
   },
   {
+   "id": "lycheeverse-lychee",
+   "nome": "lycheeverse/lychee",
+   "url": "https://github.com/lycheeverse/lychee",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador rápido de links quebrados e e-mails em Markdown, HTML e sites; qualidade de documentação e catálogos",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT e Apache-2.0 (LICENSE-MIT e LICENSE-APACHE)",
+   "como_integrar": "CLI, hook de pre-commit ou GitHub Action lycheeverse/lychee-action",
+   "sinalizacao": "✅ Código aberto — MIT/Apache-2.0",
+   "rea": false,
+   "score": 79,
+   "faixa": "sólido",
+   "tags": [
+    "curadoria",
+    "documentacao",
+    "qualidade"
+   ],
+   "autor": "lycheeverse"
+  },
+  {
    "id": "meituan-longcat-longcat-video",
    "nome": "meituan-longcat/LongCat-Video",
    "url": "https://github.com/meituan-longcat/LongCat-Video",
@@ -749,6 +770,25 @@
    "autor": "dubzzz"
   },
   {
+   "id": "rhysd-actionlint",
+   "nome": "rhysd/actionlint",
+   "url": "https://github.com/rhysd/actionlint",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Verificador estático de workflows do GitHub Actions: sintaxe, expressões, inputs de actions e riscos de injeção de script; qualidade de CI",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "MIT",
+   "como_integrar": "Binário local ou job de CI sobre .github/workflows",
+   "sinalizacao": "✅ Código aberto — MIT",
+   "rea": false,
+   "score": 76,
+   "faixa": "sólido",
+   "tags": [
+    "qualidade"
+   ],
+   "autor": "rhysd"
+  },
+  {
    "id": "antithesishq-bombadil",
    "nome": "antithesishq/bombadil",
    "url": "https://github.com/antithesishq/bombadil",
@@ -789,6 +829,27 @@
     "qualidade"
    ],
    "autor": "black-forest-labs"
+  },
+  {
+   "id": "ibma-equal-access",
+   "nome": "IBMa/equal-access",
+   "url": "https://github.com/IBMa/equal-access",
+   "categoria_id": 9,
+   "categoria": "Qualidade de projeto",
+   "descricao": "Ferramentas IBM de checagem automatizada de acessibilidade (regras WCAG/IBM), alternativa ao axe-core p/ testes a11y",
+   "codigo_aberto": "sim",
+   "licenca_ou_condicoes": "Apache-2.0",
+   "como_integrar": "Pacote npm accessibility-checker no CI (Playwright/Puppeteer/Selenium) ou extensão de navegador",
+   "sinalizacao": "✅ Código aberto — Apache-2.0",
+   "rea": false,
+   "score": 71,
+   "faixa": "sólido",
+   "tags": [
+    "acessibilidade",
+    "qualidade",
+    "testes"
+   ],
+   "autor": "IBMa"
   },
   {
    "id": "openaq-api",

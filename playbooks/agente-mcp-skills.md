@@ -13,6 +13,7 @@ Objetivo: agente de código/produto com ferramentas reais e processo confiável.
 - Harness pronto: [ECC](https://github.com/affaan-m/ECC) (MIT) reúne skills/subagentes/hooks/memória multi-agente — revisar hooks antes de ativar. Navegador: [browser-use](https://github.com/browser-use/browser-use) (MIT). Web p/ agente: [Firecrawl](https://github.com/firecrawl/firecrawl) (AGPL-3.0 no servidor, MIT nos SDKs). Evals: [awesome-evals](https://github.com/benchflow-ai/awesome-evals) (CC0-1.0).
 - Dados/observabilidade via MCP: [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) (Apache-2.0) p/ bancos e [mcp-grafana](https://github.com/grafana/mcp-grafana) (Apache-2.0) p/ métricas/logs, preferindo modo read-only.
 - Construir o próprio MCP: [FastMCP](https://github.com/PrefectHQ/fastmcp) (Apache-2.0) em Python; automação visual com MCP: [n8n](https://github.com/n8n-io/n8n) (⚠️ SUL/Enterprise por arquivo).
+- Memória em grafo: [cognee](https://github.com/topoteretes/cognee) (Apache-2.0). Gateway multi-provedor: [litellm](https://github.com/BerriAI/litellm) (⚠️ núcleo MIT, pasta enterprise à parte). Busca web via MCP: [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) (MIT no servidor, API com cota).
 - Descoberta: [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT, lista) e o MCP desta biblioteca (`mcp/`).
 
 ## Alternativa de estilo diferente

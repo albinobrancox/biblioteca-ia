@@ -5,6 +5,12 @@
    "0ex-more-awesome"
   ]
  },
+ "0x0funky": {
+  "count": 1,
+  "ids": [
+   "0x0funky-agent-sprite-forge"
+  ]
+ },
  "0xsline": {
   "count": 1,
   "ids": [
@@ -51,6 +57,12 @@
   "count": 1,
   "ids": [
    "babylonjs-babylon-js"
+  ]
+ },
+ "BerriAI": {
+  "count": 1,
+  "ids": [
+   "berriai-litellm"
   ]
  },
  "ChromeDevTools": {
@@ -124,6 +136,12 @@
   "count": 1,
   "ids": [
    "graphify-labs-graphify"
+  ]
+ },
+ "IBMa": {
+  "count": 1,
+  "ids": [
+   "ibma-equal-access"
   ]
  },
  "Jakubantalik": {
@@ -232,6 +250,12 @@
    "sandai-org-magi-2"
   ]
  },
+ "Shubhamsaboo": {
+  "count": 1,
+  "ids": [
+   "shubhamsaboo-awesome-llm-apps"
+  ]
+ },
  "Stability-AI": {
   "count": 2,
   "ids": [
@@ -262,6 +286,12 @@
   "count": 1,
   "ids": [
    "tongyi-mai-z-image"
+  ]
+ },
+ "Tresjs": {
+  "count": 1,
+  "ids": [
+   "tresjs-tres"
   ]
  },
  "UKGovernmentBEIS": {
@@ -509,6 +539,12 @@
    "barba-js"
   ]
  },
+ "barvian": {
+  "count": 1,
+  "ids": [
+   "barvian-number-flow"
+  ]
+ },
  "base-ui.com": {
   "count": 1,
   "ids": [
@@ -559,6 +595,12 @@
    "flux-2-klein-4b-black-forest-labs"
   ]
  },
+ "brasil.mapbiomas.org": {
+  "count": 1,
+  "ids": [
+   "mapbiomas-brasil"
+  ]
+ },
  "brasilapi.com.br": {
   "count": 1,
   "ids": [
@@ -591,9 +633,10 @@
   ]
  },
  "chakra-ui": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "chakra-ui-ark"
+   "chakra-ui-ark",
+   "chakra-ui-zag"
   ]
  },
  "chakra-ui.com": {
@@ -782,6 +825,12 @@
    "eslint-typescript-eslint"
   ]
  },
+ "exa-labs": {
+  "count": 1,
+  "ids": [
+   "exa-labs-exa-mcp-server"
+  ]
+ },
  "f": {
   "count": 1,
   "ids": [
@@ -789,9 +838,10 @@
   ]
  },
  "facebookresearch": {
-  "count": 1,
+  "count": 2,
   "ids": [
-   "musicgen-audiocraft-meta"
+   "musicgen-audiocraft-meta",
+   "facebookresearch-sam2"
   ]
  },
  "ffmpeg.org": {
@@ -873,6 +923,12 @@
    "getopenscreen-openscreen"
   ]
  },
+ "getsentry": {
+  "count": 1,
+  "ids": [
+   "getsentry-sentry-mcp"
+  ]
+ },
  "getzep": {
   "count": 1,
   "ids": [
@@ -902,6 +958,18 @@
   "count": 1,
   "ids": [
    "givemotion-givemotion"
+  ]
+ },
+ "gl-transitions": {
+  "count": 1,
+  "ids": [
+   "gl-transitions-gl-transitions"
+  ]
+ },
+ "glaxnimate.org": {
+  "count": 1,
+  "ids": [
+   "glaxnimate"
   ]
  },
  "godly.website": {
@@ -971,6 +1039,12 @@
   "count": 1,
   "ids": [
    "heroicons"
+  ]
+ },
+ "hesreallyhim": {
+  "count": 1,
+  "ids": [
+   "hesreallyhim-awesome-claude-code"
   ]
  },
  "hexgrad": {
@@ -1073,6 +1147,12 @@
    "kaggle-datasets"
   ]
  },
+ "kajisho5": {
+  "count": 1,
+  "ids": [
+   "kajisho5-ffmpeg-skill"
+  ]
+ },
  "kenney.nl": {
   "count": 1,
   "ids": [
@@ -1128,6 +1208,12 @@
    "letta"
   ]
  },
+ "lllyasviel": {
+  "count": 1,
+  "ids": [
+   "lllyasviel-framepack"
+  ]
+ },
  "llmstxt.org": {
   "count": 1,
   "ids": [
@@ -1144,6 +1230,12 @@
   "count": 1,
   "ids": [
    "lucide"
+  ]
+ },
+ "lycheeverse": {
+  "count": 1,
+  "ids": [
+   "lycheeverse-lychee"
   ]
  },
  "magicui.design": {
@@ -1213,11 +1305,12 @@
   ]
  },
  "microsoft": {
-  "count": 5,
+  "count": 6,
   "ids": [
    "microsoft-playwright-mcp",
    "microsoft-agent-framework",
    "autogen",
+   "microsoft-fluentui-system-icons",
    "microsoft-trellis-2",
    "markitdown"
   ]
@@ -1406,6 +1499,12 @@
    "openfilm"
   ]
  },
+ "openfoodfacts.github.io": {
+  "count": 1,
+  "ids": [
+   "open-food-facts"
+  ]
+ },
  "opengameart.org": {
   "count": 1,
   "ids": [
@@ -1428,6 +1527,12 @@
   "count": 1,
   "ids": [
    "open-library-gutendex"
+  ]
+ },
+ "openmoji.org": {
+  "count": 1,
+  "ids": [
+   "openmoji"
   ]
  },
  "openpeeps.com": {
@@ -1670,6 +1775,12 @@
    "piper"
   ]
  },
+ "rhysd": {
+  "count": 1,
+  "ids": [
+   "rhysd-actionlint"
+  ]
+ },
  "rive-app": {
   "count": 1,
   "ids": [
@@ -1808,6 +1919,12 @@
    "bark"
   ]
  },
+ "superradcompany": {
+  "count": 1,
+  "ids": [
+   "superradcompany-microsandbox"
+  ]
+ },
  "tabler.io": {
   "count": 1,
   "ids": [
@@ -1873,6 +1990,12 @@
   "count": 1,
   "ids": [
    "threlte-threlte"
+  ]
+ },
+ "topoteretes": {
+  "count": 1,
+  "ids": [
+   "topoteretes-cognee"
   ]
  },
  "trailofbits": {
@@ -1977,6 +2100,12 @@
   "count": 1,
   "ids": [
    "viacep"
+  ]
+ },
+ "videojs": {
+  "count": 1,
+  "ids": [
+   "videojs-video-js"
   ]
  },
  "visgl": {

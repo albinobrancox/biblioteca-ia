@@ -1,26 +1,26 @@
 {
- "total": 372,
- "gerado_em": "2027-01-01",
+ "total": 396,
+ "gerado_em": "2027-01-02",
  "por_categoria": {
-  "1": 54,
-  "2": 45,
-  "3": 43,
-  "4": 37,
-  "5": 32,
-  "6": 35,
-  "7": 37,
-  "8": 30,
-  "9": 35,
-  "10": 24
+  "1": 58,
+  "2": 48,
+  "3": 44,
+  "4": 39,
+  "5": 35,
+  "6": 37,
+  "7": 39,
+  "8": 32,
+  "9": 38,
+  "10": 26
  },
  "por_faixa": {
-  "sólido": 179,
-  "nicho": 42,
-  "destaque": 131,
-  "experimental": 20
+  "sólido": 195,
+  "nicho": 44,
+  "destaque": 136,
+  "experimental": 21
  },
- "codigo_aberto": 259,
- "rea": 57,
- "verificar": 56,
- "com_metricas_github": 250
+ "codigo_aberto": 275,
+ "rea": 59,
+ "verificar": 62,
+ "com_metricas_github": 269
 }
